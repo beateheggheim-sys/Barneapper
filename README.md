@@ -1,4 +1,4 @@
-# Lesing og trening
+# Barneapper
 
 Statisk nettsted for GitHub Pages: to glosebøker (7–9 og 10–12 år) og en hockeyapp. Fremgang lagres i nettleseren på barnets enhet (localStorage). Ingen server.
 
