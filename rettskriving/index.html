@@ -159,5 +159,6 @@ document.addEventListener('input',e=>{if(e.target.id==='ans')ui.typed=e.target.v
 document.addEventListener('submit',e=>{e.preventDefault();if(ui.checked)return;const v=$('#ans').value;if(!v.trim())return;ui.typed=v;const x=ui.order[ui.i];mark(norm(v)===norm(String(x.a)))});
 document.addEventListener('change',e=>{if(e.target.id==='vsel'){P.voice=e.target.value;LS.set('p',P);say('Hei! Dette er min stemme.')}});
 if('speechSynthesis' in window){try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{if(ui.view==='home'&&!document.querySelector('#vsel:focus'))render()}}catch(e){}}
+if(KIND==='stave'){fetch('../data/rettskriving.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(!j||!Array.isArray(j.extra))return;for(const e of j.extra){const n=e&&e.niva;if(!n)continue;for(const L in n){if(!STAVE[L])continue;for(const k in n[L]){const a=n[L][k];if(!Array.isArray(a)||!STAVE[L][k])continue;for(const it of a){if(Array.isArray(it)&&it.length>=2&&it.every(s=>typeof s==='string'&&s)&&!STAVE[L][k].some(x=>x[0]===it[0]&&x[1]===it[1]))STAVE[L][k].push(it)}}}}}).catch(()=>{})}
 render();
 }</script></body></html>
