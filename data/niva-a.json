@@ -1,0 +1,1768 @@
+{
+ "lists": [
+  {
+   "id": "dyr",
+   "name": "Dyr",
+   "words": [
+    {
+     "no": "hund",
+     "en": "dog"
+    },
+    {
+     "no": "katt",
+     "en": "cat"
+    },
+    {
+     "no": "hest",
+     "en": "horse"
+    },
+    {
+     "no": "ku",
+     "en": "cow"
+    },
+    {
+     "no": "gris",
+     "en": "pig"
+    },
+    {
+     "no": "sau",
+     "en": "sheep"
+    },
+    {
+     "no": "fugl",
+     "en": "bird"
+    },
+    {
+     "no": "fisk",
+     "en": "fish"
+    },
+    {
+     "no": "kanin",
+     "en": "rabbit"
+    },
+    {
+     "no": "mus",
+     "en": "mouse"
+    },
+    {
+     "no": "and",
+     "en": "duck"
+    },
+    {
+     "no": "høne",
+     "en": "hen/chicken"
+    },
+    {
+     "no": "bjørn",
+     "en": "bear"
+    },
+    {
+     "no": "ulv",
+     "en": "wolf"
+    },
+    {
+     "no": "rev",
+     "en": "fox"
+    },
+    {
+     "no": "elefant",
+     "en": "elephant"
+    },
+    {
+     "no": "løve",
+     "en": "lion"
+    },
+    {
+     "no": "ape",
+     "en": "monkey"
+    },
+    {
+     "no": "slange",
+     "en": "snake"
+    },
+    {
+     "no": "skilpadde",
+     "en": "turtle/tortoise"
+    }
+   ]
+  },
+  {
+   "id": "farger",
+   "name": "Farger",
+   "words": [
+    {
+     "no": "rød",
+     "en": "red"
+    },
+    {
+     "no": "blå",
+     "en": "blue"
+    },
+    {
+     "no": "gul",
+     "en": "yellow"
+    },
+    {
+     "no": "grønn",
+     "en": "green"
+    },
+    {
+     "no": "svart",
+     "en": "black"
+    },
+    {
+     "no": "hvit",
+     "en": "white"
+    },
+    {
+     "no": "rosa",
+     "en": "pink"
+    },
+    {
+     "no": "lilla",
+     "en": "purple"
+    },
+    {
+     "no": "oransje",
+     "en": "orange"
+    },
+    {
+     "no": "brun",
+     "en": "brown"
+    },
+    {
+     "no": "grå",
+     "en": "grey/gray"
+    },
+    {
+     "no": "gull",
+     "en": "gold"
+    },
+    {
+     "no": "sølv",
+     "en": "silver"
+    },
+    {
+     "no": "mørk",
+     "en": "dark"
+    },
+    {
+     "no": "lys",
+     "en": "light"
+    }
+   ]
+  },
+  {
+   "id": "tall",
+   "name": "Tall",
+   "words": [
+    {
+     "no": "en",
+     "en": "one"
+    },
+    {
+     "no": "to",
+     "en": "two"
+    },
+    {
+     "no": "tre",
+     "en": "three"
+    },
+    {
+     "no": "fire",
+     "en": "four"
+    },
+    {
+     "no": "fem",
+     "en": "five"
+    },
+    {
+     "no": "seks",
+     "en": "six"
+    },
+    {
+     "no": "sju",
+     "en": "seven"
+    },
+    {
+     "no": "åtte",
+     "en": "eight"
+    },
+    {
+     "no": "ni",
+     "en": "nine"
+    },
+    {
+     "no": "ti",
+     "en": "ten"
+    },
+    {
+     "no": "elleve",
+     "en": "eleven"
+    },
+    {
+     "no": "tolv",
+     "en": "twelve"
+    },
+    {
+     "no": "tretten",
+     "en": "thirteen"
+    },
+    {
+     "no": "tjue",
+     "en": "twenty"
+    },
+    {
+     "no": "tretti",
+     "en": "thirty"
+    },
+    {
+     "no": "femti",
+     "en": "fifty"
+    },
+    {
+     "no": "hundre",
+     "en": "hundred/one hundred"
+    },
+    {
+     "no": "tusen",
+     "en": "thousand/one thousand"
+    },
+    {
+     "no": "første",
+     "en": "first"
+    },
+    {
+     "no": "andre",
+     "en": "second"
+    },
+    {
+     "no": "tredje",
+     "en": "third"
+    }
+   ]
+  },
+  {
+   "id": "tid",
+   "name": "Dager, måneder og tid",
+   "words": [
+    {
+     "no": "mandag",
+     "en": "Monday"
+    },
+    {
+     "no": "tirsdag",
+     "en": "Tuesday"
+    },
+    {
+     "no": "onsdag",
+     "en": "Wednesday"
+    },
+    {
+     "no": "torsdag",
+     "en": "Thursday"
+    },
+    {
+     "no": "fredag",
+     "en": "Friday"
+    },
+    {
+     "no": "lørdag",
+     "en": "Saturday"
+    },
+    {
+     "no": "søndag",
+     "en": "Sunday"
+    },
+    {
+     "no": "januar",
+     "en": "January"
+    },
+    {
+     "no": "februar",
+     "en": "February"
+    },
+    {
+     "no": "mars",
+     "en": "March"
+    },
+    {
+     "no": "april",
+     "en": "April"
+    },
+    {
+     "no": "mai",
+     "en": "May"
+    },
+    {
+     "no": "juni",
+     "en": "June"
+    },
+    {
+     "no": "juli",
+     "en": "July"
+    },
+    {
+     "no": "august",
+     "en": "August"
+    },
+    {
+     "no": "september",
+     "en": "September"
+    },
+    {
+     "no": "oktober",
+     "en": "October"
+    },
+    {
+     "no": "november",
+     "en": "November"
+    },
+    {
+     "no": "desember",
+     "en": "December"
+    },
+    {
+     "no": "i dag",
+     "en": "today"
+    },
+    {
+     "no": "i morgen",
+     "en": "tomorrow"
+    },
+    {
+     "no": "i går",
+     "en": "yesterday"
+    },
+    {
+     "no": "uke",
+     "en": "week"
+    },
+    {
+     "no": "måned",
+     "en": "month"
+    },
+    {
+     "no": "år",
+     "en": "year"
+    }
+   ]
+  },
+  {
+   "id": "kropp",
+   "name": "Kroppen",
+   "words": [
+    {
+     "no": "hode",
+     "en": "head"
+    },
+    {
+     "no": "øye",
+     "en": "eye"
+    },
+    {
+     "no": "øre",
+     "en": "ear"
+    },
+    {
+     "no": "nese",
+     "en": "nose"
+    },
+    {
+     "no": "munn",
+     "en": "mouth"
+    },
+    {
+     "no": "tann",
+     "en": "tooth"
+    },
+    {
+     "no": "hår",
+     "en": "hair"
+    },
+    {
+     "no": "ansikt",
+     "en": "face"
+    },
+    {
+     "no": "hals",
+     "en": "neck"
+    },
+    {
+     "no": "skulder",
+     "en": "shoulder"
+    },
+    {
+     "no": "arm",
+     "en": "arm"
+    },
+    {
+     "no": "hånd",
+     "en": "hand"
+    },
+    {
+     "no": "finger",
+     "en": "finger"
+    },
+    {
+     "no": "mage",
+     "en": "tummy/stomach/belly"
+    },
+    {
+     "no": "rygg",
+     "en": "back"
+    },
+    {
+     "no": "bein",
+     "en": "leg"
+    },
+    {
+     "no": "kne",
+     "en": "knee"
+    },
+    {
+     "no": "fot",
+     "en": "foot"
+    },
+    {
+     "no": "tå",
+     "en": "toe"
+    },
+    {
+     "no": "hjerte",
+     "en": "heart"
+    }
+   ]
+  },
+  {
+   "id": "familie",
+   "name": "Familie og folk",
+   "words": [
+    {
+     "no": "mamma",
+     "en": "mum/mom/mother"
+    },
+    {
+     "no": "pappa",
+     "en": "dad/father"
+    },
+    {
+     "no": "bror",
+     "en": "brother"
+    },
+    {
+     "no": "søster",
+     "en": "sister"
+    },
+    {
+     "no": "bestemor",
+     "en": "grandmother/grandma/granny"
+    },
+    {
+     "no": "bestefar",
+     "en": "grandfather/grandpa"
+    },
+    {
+     "no": "tante",
+     "en": "aunt"
+    },
+    {
+     "no": "onkel",
+     "en": "uncle"
+    },
+    {
+     "no": "fetter",
+     "en": "cousin"
+    },
+    {
+     "no": "baby",
+     "en": "baby"
+    },
+    {
+     "no": "familie",
+     "en": "family"
+    },
+    {
+     "no": "gutt",
+     "en": "boy"
+    },
+    {
+     "no": "jente",
+     "en": "girl"
+    },
+    {
+     "no": "mann",
+     "en": "man"
+    },
+    {
+     "no": "kvinne",
+     "en": "woman"
+    },
+    {
+     "no": "barn",
+     "en": "child"
+    },
+    {
+     "no": "barn (flere)",
+     "en": "children"
+    },
+    {
+     "no": "venn",
+     "en": "friend"
+    },
+    {
+     "no": "nabo",
+     "en": "neighbour/neighbor"
+    }
+   ]
+  },
+  {
+   "id": "klaer",
+   "name": "Klær",
+   "words": [
+    {
+     "no": "genser",
+     "en": "jumper/sweater"
+    },
+    {
+     "no": "bukse",
+     "en": "trousers/pants"
+    },
+    {
+     "no": "skjorte",
+     "en": "shirt"
+    },
+    {
+     "no": "t-skjorte",
+     "en": "t-shirt"
+    },
+    {
+     "no": "kjole",
+     "en": "dress"
+    },
+    {
+     "no": "skjørt",
+     "en": "skirt"
+    },
+    {
+     "no": "jakke",
+     "en": "jacket"
+    },
+    {
+     "no": "frakk",
+     "en": "coat"
+    },
+    {
+     "no": "lue",
+     "en": "hat"
+    },
+    {
+     "no": "votter",
+     "en": "mittens/gloves"
+    },
+    {
+     "no": "skjerf",
+     "en": "scarf"
+    },
+    {
+     "no": "sko",
+     "en": "shoes"
+    },
+    {
+     "no": "støvler",
+     "en": "boots"
+    },
+    {
+     "no": "sokker",
+     "en": "socks"
+    },
+    {
+     "no": "shorts",
+     "en": "shorts"
+    },
+    {
+     "no": "pysjamas",
+     "en": "pyjamas/pajamas"
+    },
+    {
+     "no": "briller",
+     "en": "glasses"
+    }
+   ]
+  },
+  {
+   "id": "hjemme",
+   "name": "Hjemme",
+   "words": [
+    {
+     "no": "hus",
+     "en": "house"
+    },
+    {
+     "no": "hjem",
+     "en": "home"
+    },
+    {
+     "no": "rom",
+     "en": "room"
+    },
+    {
+     "no": "kjøkken",
+     "en": "kitchen"
+    },
+    {
+     "no": "bad",
+     "en": "bathroom"
+    },
+    {
+     "no": "soverom",
+     "en": "bedroom"
+    },
+    {
+     "no": "stue",
+     "en": "living room"
+    },
+    {
+     "no": "dør",
+     "en": "door"
+    },
+    {
+     "no": "vindu",
+     "en": "window"
+    },
+    {
+     "no": "seng",
+     "en": "bed"
+    },
+    {
+     "no": "stol",
+     "en": "chair"
+    },
+    {
+     "no": "bord",
+     "en": "table"
+    },
+    {
+     "no": "sofa",
+     "en": "sofa"
+    },
+    {
+     "no": "lampe",
+     "en": "lamp"
+    },
+    {
+     "no": "tak",
+     "en": "roof"
+    },
+    {
+     "no": "gulv",
+     "en": "floor"
+    },
+    {
+     "no": "trapp",
+     "en": "stairs"
+    },
+    {
+     "no": "hage",
+     "en": "garden"
+    },
+    {
+     "no": "kjøleskap",
+     "en": "fridge"
+    },
+    {
+     "no": "klokke",
+     "en": "clock"
+    }
+   ]
+  },
+  {
+   "id": "mat",
+   "name": "Mat og drikke",
+   "words": [
+    {
+     "no": "eple",
+     "en": "apple"
+    },
+    {
+     "no": "brød",
+     "en": "bread"
+    },
+    {
+     "no": "melk",
+     "en": "milk"
+    },
+    {
+     "no": "ost",
+     "en": "cheese"
+    },
+    {
+     "no": "egg",
+     "en": "egg"
+    },
+    {
+     "no": "banan",
+     "en": "banana"
+    },
+    {
+     "no": "vann",
+     "en": "water"
+    },
+    {
+     "no": "kake",
+     "en": "cake"
+    },
+    {
+     "no": "smør",
+     "en": "butter"
+    },
+    {
+     "no": "suppe",
+     "en": "soup"
+    },
+    {
+     "no": "appelsin",
+     "en": "orange"
+    },
+    {
+     "no": "jordbær",
+     "en": "strawberry"
+    },
+    {
+     "no": "gulrot",
+     "en": "carrot"
+    },
+    {
+     "no": "potet",
+     "en": "potato"
+    },
+    {
+     "no": "kjøtt",
+     "en": "meat"
+    },
+    {
+     "no": "kylling",
+     "en": "chicken"
+    },
+    {
+     "no": "ris",
+     "en": "rice"
+    },
+    {
+     "no": "saft",
+     "en": "juice"
+    },
+    {
+     "no": "is",
+     "en": "ice cream"
+    },
+    {
+     "no": "sukker",
+     "en": "sugar"
+    },
+    {
+     "no": "frokost",
+     "en": "breakfast"
+    },
+    {
+     "no": "lunsj",
+     "en": "lunch"
+    },
+    {
+     "no": "middag",
+     "en": "dinner"
+    },
+    {
+     "no": "sulten",
+     "en": "hungry"
+    },
+    {
+     "no": "tørst",
+     "en": "thirsty"
+    }
+   ]
+  },
+  {
+   "id": "skolen",
+   "name": "På skolen",
+   "words": [
+    {
+     "no": "blyant",
+     "en": "pencil"
+    },
+    {
+     "no": "viskelær",
+     "en": "rubber/eraser"
+    },
+    {
+     "no": "bok",
+     "en": "book"
+    },
+    {
+     "no": "lærer",
+     "en": "teacher"
+    },
+    {
+     "no": "elev",
+     "en": "pupil/student"
+    },
+    {
+     "no": "pult",
+     "en": "desk"
+    },
+    {
+     "no": "linjal",
+     "en": "ruler"
+    },
+    {
+     "no": "saks",
+     "en": "scissors"
+    },
+    {
+     "no": "skolesekk",
+     "en": "school bag/schoolbag"
+    },
+    {
+     "no": "friminutt",
+     "en": "break/playtime"
+    },
+    {
+     "no": "klasserom",
+     "en": "classroom"
+    },
+    {
+     "no": "tavle",
+     "en": "board/whiteboard"
+    },
+    {
+     "no": "papir",
+     "en": "paper"
+    },
+    {
+     "no": "penn",
+     "en": "pen"
+    },
+    {
+     "no": "lekser",
+     "en": "homework"
+    },
+    {
+     "no": "spørsmål",
+     "en": "question"
+    },
+    {
+     "no": "svar",
+     "en": "answer"
+    },
+    {
+     "no": "matte",
+     "en": "maths/math"
+    },
+    {
+     "no": "engelsk",
+     "en": "English"
+    },
+    {
+     "no": "gym",
+     "en": "PE"
+    }
+   ]
+  },
+  {
+   "id": "vaer",
+   "name": "Vær og årstider",
+   "words": [
+    {
+     "no": "vær",
+     "en": "weather"
+    },
+    {
+     "no": "sol",
+     "en": "sun"
+    },
+    {
+     "no": "regn",
+     "en": "rain"
+    },
+    {
+     "no": "snø",
+     "en": "snow"
+    },
+    {
+     "no": "vind",
+     "en": "wind"
+    },
+    {
+     "no": "sky",
+     "en": "cloud"
+    },
+    {
+     "no": "storm",
+     "en": "storm"
+    },
+    {
+     "no": "tåke",
+     "en": "fog"
+    },
+    {
+     "no": "varm",
+     "en": "warm"
+    },
+    {
+     "no": "het",
+     "en": "hot"
+    },
+    {
+     "no": "kald",
+     "en": "cold"
+    },
+    {
+     "no": "solrik",
+     "en": "sunny"
+    },
+    {
+     "no": "regnfull",
+     "en": "rainy"
+    },
+    {
+     "no": "vinter",
+     "en": "winter"
+    },
+    {
+     "no": "vår",
+     "en": "spring"
+    },
+    {
+     "no": "sommer",
+     "en": "summer"
+    },
+    {
+     "no": "høst",
+     "en": "autumn/fall"
+    },
+    {
+     "no": "himmel",
+     "en": "sky"
+    },
+    {
+     "no": "regnbue",
+     "en": "rainbow"
+    },
+    {
+     "no": "is",
+     "en": "ice"
+    }
+   ]
+  },
+  {
+   "id": "natur",
+   "name": "Naturen",
+   "words": [
+    {
+     "no": "tre",
+     "en": "tree"
+    },
+    {
+     "no": "blomst",
+     "en": "flower"
+    },
+    {
+     "no": "skog",
+     "en": "forest"
+    },
+    {
+     "no": "fjell",
+     "en": "mountain"
+    },
+    {
+     "no": "sjø",
+     "en": "sea"
+    },
+    {
+     "no": "innsjø",
+     "en": "lake"
+    },
+    {
+     "no": "elv",
+     "en": "river"
+    },
+    {
+     "no": "strand",
+     "en": "beach"
+    },
+    {
+     "no": "stein",
+     "en": "stone/rock"
+    },
+    {
+     "no": "gress",
+     "en": "grass"
+    },
+    {
+     "no": "blad",
+     "en": "leaf"
+    },
+    {
+     "no": "øy",
+     "en": "island"
+    },
+    {
+     "no": "himmel",
+     "en": "sky"
+    },
+    {
+     "no": "stjerne",
+     "en": "star"
+    },
+    {
+     "no": "måne",
+     "en": "moon"
+    },
+    {
+     "no": "jord",
+     "en": "earth/soil"
+    },
+    {
+     "no": "sand",
+     "en": "sand"
+    },
+    {
+     "no": "bakke",
+     "en": "hill"
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "name": "Transport og byen",
+   "words": [
+    {
+     "no": "bil",
+     "en": "car"
+    },
+    {
+     "no": "buss",
+     "en": "bus"
+    },
+    {
+     "no": "tog",
+     "en": "train"
+    },
+    {
+     "no": "fly",
+     "en": "plane/aeroplane/airplane"
+    },
+    {
+     "no": "båt",
+     "en": "boat"
+    },
+    {
+     "no": "sykkel",
+     "en": "bike/bicycle"
+    },
+    {
+     "no": "skip",
+     "en": "ship"
+    },
+    {
+     "no": "vei",
+     "en": "road"
+    },
+    {
+     "no": "gate",
+     "en": "street"
+    },
+    {
+     "no": "by",
+     "en": "town/city"
+    },
+    {
+     "no": "butikk",
+     "en": "shop/store"
+    },
+    {
+     "no": "sykehus",
+     "en": "hospital"
+    },
+    {
+     "no": "bibliotek",
+     "en": "library"
+    },
+    {
+     "no": "park",
+     "en": "park"
+    },
+    {
+     "no": "bro",
+     "en": "bridge"
+    },
+    {
+     "no": "stasjon",
+     "en": "station"
+    },
+    {
+     "no": "lekeplass",
+     "en": "playground"
+    },
+    {
+     "no": "kirke",
+     "en": "church"
+    }
+   ]
+  },
+  {
+   "id": "fritid",
+   "name": "Fritid og sport",
+   "words": [
+    {
+     "no": "fotball",
+     "en": "football/soccer"
+    },
+    {
+     "no": "ball",
+     "en": "ball"
+    },
+    {
+     "no": "spill",
+     "en": "game"
+    },
+    {
+     "no": "leke",
+     "en": "play"
+    },
+    {
+     "no": "svømme",
+     "en": "swim"
+    },
+    {
+     "no": "løpe",
+     "en": "run"
+    },
+    {
+     "no": "hoppe",
+     "en": "jump"
+    },
+    {
+     "no": "danse",
+     "en": "dance"
+    },
+    {
+     "no": "synge",
+     "en": "sing"
+    },
+    {
+     "no": "tegne",
+     "en": "draw"
+    },
+    {
+     "no": "male",
+     "en": "paint"
+    },
+    {
+     "no": "lese",
+     "en": "read"
+    },
+    {
+     "no": "sykle",
+     "en": "ride a bike/cycle"
+    },
+    {
+     "no": "ski",
+     "en": "ski"
+    },
+    {
+     "no": "lag",
+     "en": "team"
+    },
+    {
+     "no": "vinne",
+     "en": "win"
+    },
+    {
+     "no": "tape",
+     "en": "lose"
+    },
+    {
+     "no": "bursdag",
+     "en": "birthday"
+    },
+    {
+     "no": "gave",
+     "en": "present/gift"
+    },
+    {
+     "no": "ferie",
+     "en": "holiday/vacation"
+    }
+   ]
+  },
+  {
+   "id": "verb",
+   "name": "Ting vi gjør (verb)",
+   "words": [
+    {
+     "no": "gå",
+     "en": "walk/go"
+    },
+    {
+     "no": "komme",
+     "en": "come"
+    },
+    {
+     "no": "spise",
+     "en": "eat"
+    },
+    {
+     "no": "drikke",
+     "en": "drink"
+    },
+    {
+     "no": "sove",
+     "en": "sleep"
+    },
+    {
+     "no": "se",
+     "en": "see/look"
+    },
+    {
+     "no": "høre",
+     "en": "hear/listen"
+    },
+    {
+     "no": "snakke",
+     "en": "talk/speak"
+    },
+    {
+     "no": "si",
+     "en": "say"
+    },
+    {
+     "no": "skrive",
+     "en": "write"
+    },
+    {
+     "no": "lage",
+     "en": "make"
+    },
+    {
+     "no": "hjelpe",
+     "en": "help"
+    },
+    {
+     "no": "gi",
+     "en": "give"
+    },
+    {
+     "no": "ta",
+     "en": "take"
+    },
+    {
+     "no": "kjøpe",
+     "en": "buy"
+    },
+    {
+     "no": "åpne",
+     "en": "open"
+    },
+    {
+     "no": "lukke",
+     "en": "close/shut"
+    },
+    {
+     "no": "like",
+     "en": "like"
+    },
+    {
+     "no": "elske",
+     "en": "love"
+    },
+    {
+     "no": "vite",
+     "en": "know"
+    },
+    {
+     "no": "tenke",
+     "en": "think"
+    },
+    {
+     "no": "finne",
+     "en": "find"
+    },
+    {
+     "no": "vente",
+     "en": "wait"
+    },
+    {
+     "no": "bo",
+     "en": "live"
+    },
+    {
+     "no": "jobbe",
+     "en": "work"
+    }
+   ]
+  },
+  {
+   "id": "adjektiv",
+   "name": "Hvordan er det? (adjektiv)",
+   "words": [
+    {
+     "no": "stor",
+     "en": "big/large"
+    },
+    {
+     "no": "liten",
+     "en": "small/little"
+    },
+    {
+     "no": "lang",
+     "en": "long"
+    },
+    {
+     "no": "kort",
+     "en": "short"
+    },
+    {
+     "no": "høy",
+     "en": "tall"
+    },
+    {
+     "no": "gammel",
+     "en": "old"
+    },
+    {
+     "no": "ny",
+     "en": "new"
+    },
+    {
+     "no": "ung",
+     "en": "young"
+    },
+    {
+     "no": "glad",
+     "en": "happy"
+    },
+    {
+     "no": "lei seg",
+     "en": "sad"
+    },
+    {
+     "no": "sint",
+     "en": "angry"
+    },
+    {
+     "no": "redd",
+     "en": "scared/afraid"
+    },
+    {
+     "no": "trøtt",
+     "en": "tired"
+    },
+    {
+     "no": "snill",
+     "en": "kind/nice"
+    },
+    {
+     "no": "morsom",
+     "en": "funny/fun"
+    },
+    {
+     "no": "fin",
+     "en": "nice/pretty"
+    },
+    {
+     "no": "pen",
+     "en": "pretty/beautiful"
+    },
+    {
+     "no": "sterk",
+     "en": "strong"
+    },
+    {
+     "no": "rask",
+     "en": "fast/quick"
+    },
+    {
+     "no": "treg",
+     "en": "slow"
+    },
+    {
+     "no": "lett",
+     "en": "easy"
+    },
+    {
+     "no": "vanskelig",
+     "en": "difficult/hard"
+    },
+    {
+     "no": "rik",
+     "en": "rich"
+    },
+    {
+     "no": "fattig",
+     "en": "poor"
+    },
+    {
+     "no": "ren",
+     "en": "clean"
+    },
+    {
+     "no": "skitten",
+     "en": "dirty"
+    },
+    {
+     "no": "full",
+     "en": "full"
+    },
+    {
+     "no": "tom",
+     "en": "empty"
+    }
+   ]
+  },
+  {
+   "id": "smaaord",
+   "name": "Små, viktige ord",
+   "words": [
+    {
+     "no": "og",
+     "en": "and"
+    },
+    {
+     "no": "men",
+     "en": "but"
+    },
+    {
+     "no": "eller",
+     "en": "or"
+    },
+    {
+     "no": "fordi",
+     "en": "because"
+    },
+    {
+     "no": "med",
+     "en": "with"
+    },
+    {
+     "no": "uten",
+     "en": "without"
+    },
+    {
+     "no": "i",
+     "en": "in"
+    },
+    {
+     "no": "på",
+     "en": "on"
+    },
+    {
+     "no": "under",
+     "en": "under"
+    },
+    {
+     "no": "over",
+     "en": "over"
+    },
+    {
+     "no": "bak",
+     "en": "behind"
+    },
+    {
+     "no": "foran",
+     "en": "in front of"
+    },
+    {
+     "no": "ved siden av",
+     "en": "next to"
+    },
+    {
+     "no": "mellom",
+     "en": "between"
+    },
+    {
+     "no": "opp",
+     "en": "up"
+    },
+    {
+     "no": "ned",
+     "en": "down"
+    },
+    {
+     "no": "her",
+     "en": "here"
+    },
+    {
+     "no": "der",
+     "en": "there"
+    },
+    {
+     "no": "nå",
+     "en": "now"
+    },
+    {
+     "no": "alltid",
+     "en": "always"
+    },
+    {
+     "no": "aldri",
+     "en": "never"
+    },
+    {
+     "no": "ofte",
+     "en": "often"
+    },
+    {
+     "no": "kanskje",
+     "en": "maybe/perhaps"
+    },
+    {
+     "no": "veldig",
+     "en": "very"
+    },
+    {
+     "no": "også",
+     "en": "also/too"
+    }
+   ]
+  },
+  {
+   "id": "sporreord",
+   "name": "Spørreord og fraser",
+   "words": [
+    {
+     "no": "hva",
+     "en": "what"
+    },
+    {
+     "no": "hvem",
+     "en": "who"
+    },
+    {
+     "no": "hvor",
+     "en": "where"
+    },
+    {
+     "no": "når",
+     "en": "when"
+    },
+    {
+     "no": "hvorfor",
+     "en": "why"
+    },
+    {
+     "no": "hvordan",
+     "en": "how"
+    },
+    {
+     "no": "hvor mange",
+     "en": "how many"
+    },
+    {
+     "no": "hvilken",
+     "en": "which"
+    },
+    {
+     "no": "hei",
+     "en": "hello/hi"
+    },
+    {
+     "no": "ha det",
+     "en": "bye/goodbye"
+    },
+    {
+     "no": "takk",
+     "en": "thank you/thanks"
+    },
+    {
+     "no": "vær så snill",
+     "en": "please"
+    },
+    {
+     "no": "unnskyld",
+     "en": "sorry/excuse me"
+    },
+    {
+     "no": "ja",
+     "en": "yes"
+    },
+    {
+     "no": "nei",
+     "en": "no"
+    },
+    {
+     "no": "god morgen",
+     "en": "good morning"
+    },
+    {
+     "no": "god natt",
+     "en": "good night"
+    },
+    {
+     "no": "værsågod",
+     "en": "here you are"
+    },
+    {
+     "no": "hvordan har du det",
+     "en": "how are you"
+    },
+    {
+     "no": "jeg heter",
+     "en": "my name is"
+    }
+   ]
+  },
+  {
+   "id": "jobber",
+   "name": "Yrker",
+   "words": [
+    {
+     "no": "lege",
+     "en": "doctor"
+    },
+    {
+     "no": "sykepleier",
+     "en": "nurse"
+    },
+    {
+     "no": "politi",
+     "en": "police officer/policeman/policewoman"
+    },
+    {
+     "no": "brannmann",
+     "en": "firefighter/fireman"
+    },
+    {
+     "no": "bonde",
+     "en": "farmer"
+    },
+    {
+     "no": "kokk",
+     "en": "cook/chef"
+    },
+    {
+     "no": "sjåfør",
+     "en": "driver"
+    },
+    {
+     "no": "pilot",
+     "en": "pilot"
+    },
+    {
+     "no": "tannlege",
+     "en": "dentist"
+    },
+    {
+     "no": "baker",
+     "en": "baker"
+    },
+    {
+     "no": "maler",
+     "en": "painter"
+    },
+    {
+     "no": "sjef",
+     "en": "boss"
+    },
+    {
+     "no": "forfatter",
+     "en": "writer/author"
+    },
+    {
+     "no": "kunstner",
+     "en": "artist"
+    },
+    {
+     "no": "sanger",
+     "en": "singer"
+    },
+    {
+     "no": "butikkansatt",
+     "en": "shop assistant"
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "max",
+   "title": "Max and the Red Ball",
+   "paras": [
+    "This is Max. Max is a big brown [dog|hund]. He lives in a small yellow house with Emma and her mum and dad.",
+    "Max has a red ball. It is his [favourite|favoritt] toy. Every morning, Emma [throws|kaster] the ball in the garden, and Max runs and runs.",
+    "One day, the ball is [gone|borte]. Max looks under the table. No ball. He looks behind the sofa. No ball. He looks in the kitchen. No ball!",
+    "Max is sad. He [lies down|legger seg] by the door. Emma sits next to him. “Don't be sad, Max,” she says. “We can find it together.”",
+    "They go out into the garden. It is cold, and there is snow on the ground. Emma sees something red under a [bush|busk]. Is it the ball? No. It is an apple.",
+    "Then Max starts to [dig|grave] in the snow. He digs and digs. And there it is – the red ball! Max put it there [yesterday|i går], and he [forgot|glemte].",
+    "Emma laughs. “Silly dog!” she says. Max [wags his tail|logrer med halen]. He is very happy now."
+   ]
+  },
+  {
+   "id": "snowman",
+   "title": "The Snowman",
+   "paras": [
+    "It is Saturday. Leo looks out of the window. Everything is white! It [snowed|snødde] all night.",
+    "Leo puts on his warm jacket, his hat, his [mittens|votter] and his boots. Then he runs outside.",
+    "His little sister Mia comes too. “Let's make a snowman!” she says.",
+    "They roll a big ball of snow for the [body|kropp]. Then they roll a smaller ball for the head. It is [heavy|tung]! Dad helps them put the head on top.",
+    "Mia finds two stones for the eyes. Leo gets a [carrot|gulrot] from the kitchen for the nose. Mum gives them an old [scarf|skjerf].",
+    "“What is his name?” asks Mia. Leo thinks for a moment. “His name is Mr Frost,” he says.",
+    "In the evening, it gets dark. Leo looks out of the window again. Mr Frost is standing in the garden. The moon is [shining|skinner] on him.",
+    "“Good night, Mr Frost,” Leo [whispers|hvisker]. He thinks the snowman [smiles|smiler] back."
+   ]
+  },
+  {
+   "id": "pizza",
+   "title": "Pizza Friday",
+   "paras": [
+    "Every Friday, Noah's family makes pizza. It is the best day of the week!",
+    "First, Dad makes the [dough|deig]. He mixes [flour|mel], water, salt and [yeast|gjær]. Noah helps him. His hands get white and [sticky|klissete].",
+    "Then they wait. The dough must [grow|vokse] for one hour. Noah and his big brother play a game while they wait.",
+    "Now it is time to put things on the pizza. Noah's brother wants ham and [pineapple|ananas]. Mum wants [mushrooms|sopp] and [peppers|paprika]. Noah only wants cheese. Lots and lots of cheese!",
+    "Dad puts the pizza in the [oven|stekeovn]. After fifteen minutes, the kitchen smells [wonderful|herlig].",
+    "They sit down at the table. “Mmm, this is [delicious|kjempegodt],” says Mum. Noah eats four pieces. He is very [full|mett].",
+    "“Can we have pizza tomorrow too?” he asks. Everybody laughs. “No,” says Dad. “Tomorrow we are having [fish soup|fiskesuppe].”"
+   ]
+  },
+  {
+   "id": "newgirl",
+   "title": "The New Girl",
+   "paras": [
+    "On Monday, there is a new girl in Sofie's class. Her name is Amira. She comes from another country, and she does not speak much Norwegian yet. But she speaks English!",
+    "At break time, Amira stands alone by the wall. She looks [shy|sjenert].",
+    "Sofie walks over to her. She is a little [nervous|nervøs]. “Hi,” she says in English. “My name is Sofie. Do you want to play?”",
+    "Amira smiles. “Yes, please!” she says. “I like [skipping|å hoppe tau]. Do you?”",
+    "Sofie [nods|nikker]. They find a skipping rope and jump together. Then they play [tag|sisten] with the other children.",
+    "After school, Amira says, “Thank you, Sofie. You are very kind.” Sofie [feels|føler seg] warm inside.",
+    "Now Sofie [teaches|lærer] Amira Norwegian words, and Amira helps Sofie with English. They are best friends."
+   ]
+  },
+  {
+   "id": "match",
+   "title": "The Big Match",
+   "paras": [
+    "Today is a big day for Jonas. His ice hockey team is playing a match!",
+    "Jonas puts on his [helmet|hjelm], his [skates|skøyter] and his gloves. His heart is [beating|banker] fast.",
+    "The match starts. The other team is good. They [score|scorer] a goal. Then another one. It is 2–0.",
+    "In the break, the [coach|trener] talks to the team. “Don't [give up|gi opp],” she says. “Work together and pass the puck.”",
+    "The players go back on the ice. Jonas passes the puck to Ella. Ella shoots – and it's a goal! 2–1!",
+    "Then, with one minute [left|igjen], Jonas gets the puck. He skates as fast as he can. He shoots … GOAL! It is 2–2.",
+    "The match ends. Nobody wins, but everybody is happy. Jonas's mum and dad [cheer|heier] from the [stands|tribunen].",
+    "“That was the best match ever,” says Jonas. He is tired, but very [proud|stolt]."
+   ]
+  },
+  {
+   "id": "rain",
+   "title": "A Rainy Day",
+   "paras": [
+    "It is raining. It is raining a lot. Ida and her big brother Tom cannot go outside.",
+    "“I'm [bored|lei meg],” says Ida. “Me too,” says Tom. They look out of the window. The garden is wet and grey.",
+    "Then Tom has an [idea|idé]. “Let's build a [den|hytte]!” They take all the [blankets|tepper] and [pillows|puter] in the house. They put them over the chairs and the table.",
+    "The den is dark and [cosy|koselig]. Ida gets a [torch|lommelykt]. Tom gets a book and some [biscuits|kjeks].",
+    "They lie inside the den and read. Tom reads about pirates. Ida looks at the pictures. Outside, the rain [drums|tromme] on the window.",
+    "Mum puts her head inside. “Can I come in?” she asks. “Only if you know the [password|passordet],” says Ida. Mum thinks. “Chocolate?” Ida and Tom laugh. “Yes! Come in!”",
+    "Now Ida thinks rainy days are the best days."
+   ]
+  }
+ ]
+}

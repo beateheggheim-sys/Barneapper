@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gloseboka 10–12 år</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Gloser 10–12"><meta name="theme-color" content="#2350d0"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="../icons/glose.png"><link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Patrick+Hand&display=swap" rel="stylesheet"><style>
+/* VOICE   vennlig og tydelig for barn: store ord, lite tekst, store knapper
+   IDEA    en ekte glosebok: linjert skrivebokpapir med rød marg, gloser på kartotekkort, en billett når dagen er gjort
+   PICTURE dagens oppdrag / billetten øverst; det store kortet i øving; boksiden i e-boka
+   COLOUR  papirhvitt, blekkblått, rød marg, gul overstrykingstusj, grønn billett
+   TYPE    Patrick Hand for gloser og titler, Nunito for lesetekst og resten. LAYOUT én kolonne, maks 720px */
+:root{color-scheme:light dark;--bg:light-dark(#fdfeff,#121c33);--line:light-dark(#dbe7f7,#22325a);--ink:light-dark(#1b2a4a,#eaf0ff);--soft:light-dark(#56668a,#a9b6d6);--blue:light-dark(#2350d0,#8fb0ff);--card:light-dark(#ffffff,#1b2846);--margin:light-dark(#f2a3a6,#8a3b48);--hi:#ffd84a;--hil:light-dark(#ffe37a,rgba(255,216,74,.32));--ok:light-dark(#178a4c,#5fd394);--bad:light-dark(#d23c45,#ff7b84);--btnink:light-dark(#fff,#0f1a33);--sh:0 2px 0 light-dark(#c9d6ea,#0b1224);--lift:0 10px 26px light-dark(rgba(20,40,90,.12),rgba(0,0,0,.35))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh;background:linear-gradient(90deg,transparent max(3vw,12px),var(--margin) max(3vw,12px) calc(max(3vw,12px) + 2px),transparent 0),repeating-linear-gradient(180deg,var(--bg) 0 35px,var(--line) 35px 36px)}
+.wrap{max-width:720px;margin:0 auto;padding:24px 20px 96px 34px}
+h1{font:400 clamp(34px,7vw,48px)/1.05 'Patrick Hand',cursive;margin:6px 0 6px;text-wrap:balance;overflow-wrap:anywhere}
+h2{font:400 32px/1.1 'Patrick Hand',cursive;margin:0}
+.sec-h{font:400 30px/1.1 'Patrick Hand',cursive;margin:34px 0 12px}
+.hl{background:linear-gradient(transparent 58%,var(--hil) 58% 92%,transparent 92%);padding:0 6px}
+.lead{color:var(--soft);margin:0 0 22px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tabs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tab{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:16px 18px 14px;background:var(--card);border-radius:6px;box-shadow:var(--sh),var(--lift);text-align:left;border-top:6px solid var(--c);min-height:112px;transition:transform .15s}
+.tab:hover{transform:translateY(-2px)}
+.tname{font:400 27px/1.05 'Patrick Hand',cursive;overflow-wrap:anywhere}
+.tmeta{color:var(--soft);font-size:14px}
+.tab.new{background:transparent;border:2px dashed var(--soft);box-shadow:none}
+.stars{display:inline-flex;gap:2px;margin-top:auto}.stars svg{width:22px;height:22px;fill:var(--line)}.stars svg.on{fill:var(--hi);filter:drop-shadow(0 1px 0 #b98d00)}
+.done .stars svg{width:64px;height:64px}
+.note{font-size:14px;color:var(--soft);margin-top:24px}
+.back{color:var(--blue);font-weight:800;padding:8px 0;min-height:44px}
+.dir{display:inline-flex;flex-wrap:wrap;background:var(--card);border-radius:24px;padding:4px;box-shadow:var(--sh);margin:6px 0 18px}
+.dir button{padding:10px 16px;border-radius:999px;font-weight:700;font-size:15px;min-height:44px}
+.dir [aria-pressed=true]{background:var(--blue);color:var(--btnink)}
+.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.mode{background:var(--card);border-radius:8px;padding:16px;text-align:left;box-shadow:var(--sh),var(--lift);display:flex;flex-direction:column;gap:2px}
+.mode b{font:400 32px/1 'Patrick Hand',cursive;color:var(--blue)}.mode span{font-size:14px;color:var(--soft)}
+.mode:disabled{opacity:.5;cursor:default}
+.words{background:var(--card);border-radius:6px;box-shadow:var(--sh);margin:0 0 16px;overflow:hidden}
+.wrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;align-items:center;gap:8px;padding:4px 8px 4px 16px;border-bottom:1px solid var(--line);font:400 23px/1.25 'Patrick Hand',cursive;min-height:52px;overflow-wrap:anywhere}
+.wrow:last-child{border-bottom:0}.wrow .en{color:var(--blue)}
+.spk{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--blue);flex:none}
+.spk:hover{background:var(--line)}
+.spk.big{width:64px;height:64px;background:var(--card);box-shadow:var(--sh),var(--lift)}.spk.big svg{width:30px;height:30px}
+.btn{min-height:48px;padding:10px 22px;border-radius:999px;background:var(--blue);color:var(--btnink);font-weight:800;font-size:17px}
+.btn.ok{background:var(--ok)}.btn.bad{background:var(--bad)}
+.btn.ghost{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2px currentColor}
+.btn.bad.ghost{color:var(--bad)}.btn:disabled{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:18px 0}
+.row.start{justify-content:flex-start}
+.prog{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:4px}.prog i{display:block;height:100%;background:var(--hi);border-radius:9px;transition:width .3s}
+.count{text-align:center;color:var(--soft);font-size:14px;margin:6px 0 10px}
+.card{display:block;width:100%;height:min(50vh,330px);perspective:1200px;position:relative;margin:8px 0}
+.face{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--card);border-radius:10px;box-shadow:var(--sh),var(--lift);backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .5s cubic-bezier(.3,.7,.3,1);border-top:8px solid var(--margin);padding:20px}
+.backf{transform:rotateY(180deg);background-image:repeating-linear-gradient(180deg,transparent 0 43px,var(--line) 43px 44px)}
+.card.flip .front{transform:rotateY(-180deg)}.card.flip .backf{transform:rotateY(0)}
+.face small,.ask small{font-size:14px;color:var(--soft);font-weight:700}
+.face em{font-style:normal;font-size:14px;color:var(--soft)}
+.word{font:400 clamp(44px,12vw,76px)/1.05 'Patrick Hand',cursive;text-align:center;overflow-wrap:anywhere}
+.backf .word{color:var(--blue)}
+.ask{display:flex;flex-direction:column;align-items:center;gap:8px;background:var(--card);border-radius:10px;box-shadow:var(--sh),var(--lift);padding:28px 18px 22px;border-top:8px solid var(--margin);margin:8px 0 16px;text-align:center}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.opt{background:var(--card);border-radius:8px;box-shadow:var(--sh);padding:14px 10px;min-height:76px;font:400 30px/1.1 'Patrick Hand',cursive;overflow-wrap:anywhere}
+.opt.ok{background:var(--ok);color:var(--btnink)}.opt.bad{background:var(--bad);color:var(--btnink)}
+.opt:disabled{cursor:default}.opt:disabled:not(.ok):not(.bad){opacity:.5}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:8px;padding:10px 12px;width:100%;min-height:48px}
+input:focus,textarea:focus{outline:none;border-color:var(--blue)}
+#ans{font:400 34px/1.2 'Patrick Hand',cursive;text-align:center;max-width:420px}
+.fb{font-weight:800;margin:2px 0 0}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.ask .row{margin:8px 0 0}
+.lbl{font-weight:700;display:block;margin:10px 0 6px}
+.ehead,.erow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 44px;gap:8px;margin-bottom:8px;align-items:center}
+.ehead{margin-top:18px;font-weight:700;font-size:14px;color:var(--soft)}
+.x{width:44px;height:44px;border-radius:50%;font-size:28px;line-height:1;color:var(--bad)}
+details{margin:16px 0;background:var(--card);border-radius:8px;padding:10px 14px;box-shadow:var(--sh)}summary{cursor:pointer;font-weight:700;min-height:32px}textarea{min-height:130px;margin:8px 0;font-family:inherit}
+.tip{font-size:14px;color:var(--soft)}
+.confirm{background:var(--card);border:2px solid var(--bad);border-radius:8px;padding:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.done{text-align:center;padding-top:16px}
+.empty{padding:16px;color:var(--soft);margin:0}
+.mission{background:var(--card);border-radius:10px;box-shadow:var(--sh),var(--lift);padding:18px 18px 6px;border-left:8px solid var(--hi);margin-top:8px}
+.mission .tmeta{margin:2px 0 6px}
+.mrow{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.mrow b{display:block;font-size:18px}.mrow span.s{color:var(--soft);font-size:15px}
+.chk{width:38px;height:38px;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center;flex:none;font-weight:800;color:var(--soft)}
+.chk.on{background:var(--ok);border-color:var(--ok);color:var(--btnink)}.chk svg{width:20px;height:20px}
+.mbar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:6px}.mbar i{display:block;height:100%;background:var(--ok);border-radius:9px}
+.ticket{margin-top:8px;border-radius:12px;overflow:hidden;box-shadow:var(--lift)}
+.tk-top{background:var(--ok);color:var(--btnink);padding:20px 20px 22px;display:flex;gap:14px;align-items:center;position:relative}
+.tk-top::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:14px;background:radial-gradient(circle at 7px 7px,var(--card) 6px,transparent 6.5px) 0 0/22px 14px repeat-x}
+.tk-top small{font-weight:800;font-size:14px;opacity:.9}.tk-top h2{font-size:clamp(30px,7vw,40px)}
+.tk-top .chk{width:54px;height:54px;background:var(--btnink);border-color:var(--btnink);color:var(--ok)}.tk-top .chk svg{width:30px;height:30px}
+.tk-body{background:var(--card);padding:20px}
+.tk-body ul{margin:0;padding-left:18px}.tk-body li{margin:0 0 6px}
+.tk-time{color:var(--soft);font-size:14px;margin:10px 0 0}
+.pill{display:inline-block;background:var(--hil);border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px;white-space:nowrap}
+.rhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.page{background:var(--card);border-radius:10px;box-shadow:var(--sh),var(--lift);padding:24px 22px 8px;font:500 clamp(19px,4.6vw,21px)/1.75 Nunito,system-ui,sans-serif;min-height:42vh;border-top:8px solid var(--margin)}
+.page p{margin:0 0 1em}
+.gl{border-bottom:2px dotted var(--blue);cursor:pointer;color:var(--blue)}
+#pop{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:16px;padding:10px 12px 10px 18px;display:none;align-items:center;gap:10px;width:max-content;max-width:92vw;z-index:5;box-shadow:var(--lift)}
+#pop.show{display:flex}#pop b{font:400 28px/1 'Patrick Hand',cursive}#pop .spk{color:var(--bg)}
+#idle{position:fixed;inset:0;background:rgba(10,18,40,.6);display:none;place-items:center;z-index:6;padding:20px}
+#idle.show{display:grid}#idle div{background:var(--card);border-radius:14px;padding:24px;max-width:360px;text-align:center}
+.big-clock{font:400 clamp(72px,22vw,128px)/1 'Patrick Hand',cursive;text-align:center;margin:24px 0 8px;font-variant-numeric:tabular-nums}
+#toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-weight:700;opacity:0;transition:.25s;pointer-events:none;white-space:nowrap;z-index:7}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){.modes{grid-template-columns:1fr}.mode{flex-direction:row;align-items:baseline;gap:12px}.wrap{padding-right:14px}.page{padding:20px 16px 4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><div id="root"></div>
+<script id="data" type="application/json">{"cfg": {"pfx": "gb1012", "generic": true, "heading": "Gloseboka", "lead": "Ord for 10–12 år. Velg et tema og øv.", "pageChars": 700, "wpm": 90, "idleSec": 150, "src": "../data/niva-b.json", "colors": ["#0f8c9c", "#d14a2b", "#3d4fc4", "#178a4c", "#c28a00", "#8e3bb0"]}, "rules": {"minutes": 15}}</script>
+<script>{
+const APP=document.currentScript.textContent;
+const CSS=document.querySelector('style').textContent;
+const TITLE=document.title;
+const FONT='<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">';
+let data;try{data=JSON.parse(document.getElementById('data').textContent)}catch(e){data={lists:[]}}
+data.lists=data.lists||[];data.stories=data.stories||[];
+let LOADED=false;function applyData(d){const mine=(()=>{try{return JSON.parse(localStorage.getItem((data.cfg.pfx||'glose')+'-mine'))||[]}catch(e){return[]}})();data.lists=[...mine,...(d.lists||[])];data.stories=d.stories||[]}
+{let c=null;try{c=JSON.parse(localStorage.getItem((data.cfg&&data.cfg.pfx||'glose')+'-cache'))}catch(e){}applyData(c||{lists:[],stories:[]})}
+data.rules=data.rules||{minutes:15};data.cfg=data.cfg||{};
+const CFG=data.cfg,PFX=CFG.pfx||'glose',K=n=>PFX+'-'+n;
+document.body.insertAdjacentHTML('beforeend','<div id="toast" role="status" aria-live="polite"></div><div id="pop" role="dialog" aria-live="polite"></div><div id="idle"><div><h2>Er du der?</h2><p>Tiden står på pause. Trykk for å lese videre.</p><button class="btn">Jeg leser!</button></div></div>');
+const root=document.getElementById('root');
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(k)}catch(e){}}};
+let STORE_OK=true;try{localStorage.setItem(K('t'),'1');localStorage.removeItem(K('t'))}catch(e){STORE_OK=false}
+let SINCE=LS.get(K('since'),null);if(!SINCE){SINCE=Date.now();LS.set(K('since'),SINCE)}
+let best=LS.get(K('best'),{});
+let prof=LS.get(K('profile'),{});
+const MIN=()=>CFG.generic&&prof.minutes?prof.minutes:data.rules.minutes;
+const gen=n=>/[sxz]$/i.test(n)?n+"'":n+'s';
+{let HN='';try{HN=decodeURIComponent((location.hash||'').slice(1))}catch(e){}if(CFG.generic&&!prof.name&&/^[A-Za-z][A-Za-z0-9-]{0,29}$/.test(HN))prof.name=HN}
+const HEAD=()=>CFG.generic&&prof.name?gen(prof.name)+' glosebok':(CFG.heading||TITLE);
+let art=null,artReady=false,lastView='';
+const ui={view:'home',id:null,dir:'no-en'};
+try{const s=JSON.parse(sessionStorage.getItem(K('ui'))||'null');sessionStorage.removeItem(K('ui'));if(s)Object.assign(ui,s)}catch(e){}
+const COLORS=CFG.colors||['#2350d0','#e0603a','#178a4c','#b23ab2','#d79a00','#0f8c9c'];
+const list=()=>data.lists.find(l=>l.id===ui.id);
+const story=()=>data.stories.find(s=>s.id===ui.sid);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const norm=s=>String(s).toLowerCase().replace(/[.!?,]/g,'').replace(/[’`]/g,"'").replace(/\s+/g,' ').trim();
+const alts=s=>String(s).split('/').map(norm).filter(Boolean);
+const first=s=>String(s).split('/')[0].trim();
+const q=w=>ui.dir==='no-en'?w.no:w.en, a=w=>ui.dir==='no-en'?w.en:w.no;
+const lev=(s,t)=>{const d=[...Array(t.length+1).keys()];for(let i=1;i<=s.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=t.length;j++){const tmp=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(s[i-1]===t[j-1]?0:1));p=tmp}}return d[t.length]};
+const pad=n=>String(n).padStart(2,'0');
+const fmt=s=>Math.floor(s/60)+':'+pad(s%60);
+const hhmm=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())};
+const dayKey=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const canSpeak='speechSynthesis' in window;
+function speak(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(first(t));u.lang='en-GB';u.rate=.85;const vs=speechSynthesis.getVoices();const v=vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function speakLong(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.85;const vs=speechSynthesis.getVoices();const v=vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+const SPK='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const spkBtn=(en,cls='')=>canSpeak?`<button class="spk ${cls}" data-say="${esc(en)}" aria-label="Hør ${esc(first(en))}">${SPK}</button>`:'';
+const stars=n=>`<span class="stars" role="img" aria-label="${n} av 3 stjerner">${[1,2,3].map(i=>`<svg viewBox="0 0 24 24" class="${i<=n?'on':''}"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>`).join('')}</span>`;
+const starCount=p=>p>=90?3:p>=70?2:p>=40?1:0;
+const back=v=>`<button class="back" data-back="${v}">← Tilbake</button>`;
+const prog=()=>`<div class="prog"><i style="width:${Math.round(ui.i/ui.order.length*100)}%"></i></div><p class="count">${ui.i+1} av ${ui.order.length}</p>`;
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2400)}
+
+/* ---- dagens oppdrag ---- */
+let T=null;
+function getT(){const d=dayKey();if(!T)T=LS.get(K('today'),null);if(!T||T.date!==d)T={date:d,practice:[],sec:0,reads:[]};return T}
+function saveT(){const t=getT();const need=MIN()*60;if(!t.doneAt&&t.practice.length&&t.sec>=need)t.doneAt=hhmm();LS.set(K('today'),t)}
+const pdesc=p=>`${p.list} – ${p.mode==='quiz'?'Quiz':'Skriv'}, ${p.right} av ${p.n} riktige (kl. ${p.at})`;
+function vMission(){const t=getT(),m=MIN(),need=m*60,pOk=t.practice.length>0,rOk=t.sec>=need;
+if(pOk&&rOk){const d=new Date();const ds=d.toLocaleDateString('nb-NO',{weekday:'long',day:'numeric',month:'long'});
+return `<section class="ticket"><div class="tk-top"><span class="chk">${CHECK}</span><div><small>Skjermtid-billett · ${CFG.generic&&prof.name?esc(prof.name)+' · ':''}${esc(ds)}</small><h2>Du kan spørre om skjermtid!</h2></div></div>
+<div class="tk-body"><ul><li><b>Gloser:</b> ${t.practice.map(p=>esc(pdesc(p))).join('<br>')}</li>
+<li><b>Lesing:</b> ${Math.floor(t.sec/60)} min i dag – ${t.reads.filter(r=>r.sec>=60).map(r=>`${esc(r.title)} (${r.kind==='b'?'bok':'e-bok'}, ${Math.round(r.sec/60)} min)`).join(', ')}</li>
+${t.reads.filter(r=>r.note).map(r=>`<li><b>Om «${esc(r.title)}»:</b> ${esc(r.note)}</li>`).join('')}</ul>
+<p class="tk-time">Fullført kl. ${esc(t.doneAt||hhmm())} i dag.</p></div></section>`}
+return `<section class="mission"><h2>Dagens oppdrag</h2><p class="tmeta">Gjør begge deler før du spør om skjermtid.</p>
+<div class="mrow"><span class="chk ${pOk?'on':''}">${pOk?CHECK:'1'}</span><div><b>Øv på gloser</b><span class="s">${pOk?esc(pdesc(t.practice[t.practice.length-1])):'Fullfør en runde med Quiz eller Skriv, minst halvparten riktig'}</span></div></div>
+<div class="mrow" style="border:0"><span class="chk ${rOk?'on':''}">${rOk?CHECK:'2'}</span><div style="flex:1"><b>Les i ${m} minutter</b><span class="s">${Math.floor(t.sec/60)} av ${m} minutter lest i dag</span><div class="mbar"><i style="width:${Math.min(100,t.sec/need*100)}%"></i></div></div></div>
+<div class="row start"><button class="btn" data-go="read">Les i e-boka</button><button class="btn ghost" data-go="book">Jeg leser i en vanlig bok</button></div></section>`}
+
+function vHome(){return `<h1><span class="hl">${esc(HEAD())}</span></h1><p class="lead">${esc(CFG.lead||'Velg en liste og øv på engelske gloser.')}</p>${STORE_OK?'':'<p class="confirm" style="display:block;margin-bottom:16px"><b>Denne enheten lar ikke siden lagre noe.</b> Navn og fremgang forsvinner når siden lukkes. Åpne lenken i Safari eller Chrome i stedet for fra hjemskjermen.</p>'}
+${vMission()}
+<h2 class="sec-h">Gloser</h2>
+${!data.lists.length&&!LOADED?'<p class="empty">Henter gloser …</p>':''}<div class="tabs">${data.lists.map((l,k)=>`<button class="tab" style="--c:${COLORS[k%COLORS.length]}" data-open="${esc(l.id)}"><span class="tname">${esc(l.name)}</span><span class="tmeta">${l.words.length} gloser</span>${stars(starCount(best[l.id]||0))}</button>`).join('')}
+<button class="tab new" data-act="newlist"><span class="tname">+ Ny liste</span><span class="tmeta">Legg inn ukas gloser fra skolen</span></button></div>
+<h2 class="sec-h">Lesing</h2>
+<div class="row start"><button class="btn" data-go="read">Åpne e-boka</button><button class="btn ghost" data-go="book">Tidtaker for vanlig bok</button></div>
+${CFG.generic?vAdult():art?`<details><summary>For voksne: innstillinger</summary><label class="lbl" for="rmin">Minutter lesing per dag</label><input id="rmin" type="number" min="1" max="120" inputmode="numeric" value="${data.rules.minutes}" style="max-width:140px"><div class="row start"><button class="btn" data-act="saverules">Lagre</button></div><p class="tip">Bare du som eier siden kan endre dette. Barna ser ikke denne boksen når de bruker delingslenken.</p></details>`:''}
+${artReady&&!art?'<p class="note">Egne lister lagres bare på denne enheten.</p>':''}${STORE_OK?`<p class="note">Fremgangen lagres på denne enheten, sammenhengende siden ${esc(new Date(SINCE).toLocaleString('nb-NO',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}.</p>`:''}`}
+
+function vSetup(){return `<h1><span class="hl">Hei!</span></h1><p class="lead">Dette er en glosebok for engelsk. Hva heter du?</p>
+<label class="lbl" for="pname">Navnet ditt</label><input id="pname" autocomplete="off" maxlength="30">
+<div class="row start"><button class="btn ok" data-act="setupgo">Start</button><button class="btn ghost" data-act="setupskip">Hopp over</button></div><p class="tip">Navnet lagres bare på denne enheten.</p>`}
+function vAdult(){const f=`<label class="lbl" for="pname2">Barnets navn</label><input id="pname2" maxlength="30" value="${esc(prof.name||'')}"><label class="lbl" for="pmin">Minutter lesing per dag</label><input id="pmin" type="number" min="1" max="120" inputmode="numeric" value="${MIN()}" style="max-width:140px">`;
+let body;if(!prof.pin)body=`<p class="tip">Lag en firesifret kode, så kan ikke barnet endre innstillingene. Alt lagres bare på denne enheten.</p>${f}<label class="lbl" for="ppin">Ny kode (4 sifre)</label><input id="ppin" type="password" inputmode="numeric" maxlength="4" style="max-width:140px"><div class="row start"><button class="btn" data-act="saveprof">Lagre</button></div>`;
+else if(!ui.unlocked)body=`<label class="lbl" for="upin">Skriv koden</label><input id="upin" type="password" inputmode="numeric" maxlength="4" style="max-width:140px"><div class="row start"><button class="btn" data-act="unlock">Lås opp</button></div><p class="tip">Glemt koden? Slett nettstedsdata for siden i nettleseren. Da nullstilles også fremgangen.</p>`;
+else body=`${f}<div class="row start"><button class="btn" data-act="saveprof">Lagre</button><button class="btn ghost" data-act="lock">Lås</button></div>`;
+return `<details ${ui.adultOpen?'open':''} id="adult"><summary>For voksne: navn og innstillinger</summary>${body}</details>`}
+
+/* ---- gloser ---- */
+function vList(){const l=list();return `${back('home')}<h1>${esc(l.name)}</h1>
+<div class="dir" role="group" aria-label="Retning"><button data-dir="no-en" aria-pressed="${ui.dir==='no-en'}">Norsk → engelsk</button><button data-dir="en-no" aria-pressed="${ui.dir==='en-no'}">Engelsk → norsk</button></div>
+<div class="modes">${[['cards','Kort','Snu kortet og si ordet'],['quiz','Quiz','Velg riktig svar'],['write','Skriv','Skriv ordet selv']].map(([m,t,d])=>`<button class="mode" data-mode="${m}" ${l.words.length?'':'disabled'}><b>${t}</b><span>${d}</span></button>`).join('')}</div>
+<p class="tip">Quiz og Skriv teller på dagens oppdrag.</p>
+<div class="row"><button class="btn ghost" data-act="showlist" aria-expanded="${!!ui.showList}">${ui.showList?'Skjul glosene':'Se alle glosene (fasit)'}</button>${l.mine?'<button class="btn ghost" data-act="edit">Endre gloser</button>':''}</div>
+${ui.showList?`<div class="words">${l.words.map(w=>`<div class="wrow"><span>${esc(w.no)}</span><span class="en">${esc(w.en)}</span>${spkBtn(w.en)}</div>`).join('')||'<p class="empty">Ingen gloser ennå.</p>'}</div>`:''}`}
+
+function vCards(){const w=ui.order[ui.i];return `${back('list')}${prog()}
+<button class="card ${ui.flip?'flip':''}" data-act="flip" aria-label="Snu kortet"><span class="face front"><small>${ui.dir==='no-en'?'Norsk':'Engelsk'}</small><span class="word">${esc(q(w))}</span><em>Trykk for å snu</em></span><span class="face backf"><small>${ui.dir==='no-en'?'Engelsk':'Norsk'}</small><span class="word">${esc(a(w))}</span></span></button>
+<div class="row">${spkBtn(w.en,'big')}</div>
+<div class="row"><button class="btn bad" data-know="0">Øv mer</button><button class="btn ok" data-know="1">Jeg kunne den!</button></div>`}
+
+function mkOpts(){const w=ui.order[ui.i],key=x=>norm(a(x)),seen=new Set([key(w)]),pick=[];
+for(const x of [...shuffle(list().words),...shuffle(data.lists.flatMap(l=>l.words))]){if(pick.length>=3)break;const k=key(x);if(k&&!seen.has(k)){seen.add(k);pick.push(x)}}
+ui.opts=shuffle([w,...pick]);ui.picked=null}
+
+function vQuiz(){const w=ui.order[ui.i],done=ui.picked!==null;return `${back('list')}${prog()}
+<div class="ask"><small>Hva betyr</small><span class="word">${esc(q(w))}</span>${ui.dir==='en-no'?spkBtn(w.en):''}</div>
+<div class="opts">${ui.opts.map((o,k)=>{let c='';if(done){if(o===w)c='ok';else if(k===ui.picked)c='bad'}return `<button class="opt ${c}" data-pick="${k}" ${done?'disabled':''}>${esc(first(a(o)))}</button>`}).join('')}</div>
+${done?`<div class="row"><button class="btn" data-act="next" id="nextb">Neste →</button></div>`:''}`}
+
+function vWrite(){const w=ui.order[ui.i],c=ui.checked,ans=first(a(w));return `${back('list')}${prog()}
+<form class="ask" id="wf"><small>Skriv på ${ui.dir==='no-en'?'engelsk':'norsk'}</small><span class="word">${esc(q(w))}</span>
+<input id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${c?'disabled':''} value="${esc(ui.typed||'')}" placeholder="${ui.hint?esc(ans.slice(0,ui.hint))+'…':'Skriv her'}" aria-label="Svar">
+${c==='ok'?`<p class="fb ok">Riktig!</p>`:c==='near'?`<p class="fb ok">Nesten! Det staves <b>${esc(ans)}</b></p>`:c==='bad'?`<p class="fb bad">Riktig svar: <b>${esc(ans)}</b></p>`:''}
+<div class="row">${c?`${ui.dir==='no-en'?spkBtn(w.en):''}<button class="btn" type="button" data-act="next" id="nextb">Neste →</button>`:`<button class="btn ghost" type="button" data-act="hint">Hint</button><button class="btn ok" type="submit">Sjekk</button>`}</div></form>`}
+
+function vDone(){const n=ui.order.length,p=Math.round(ui.right/n*100),s=starCount(p),counted=ui.counted;
+return `<div class="done">${stars(s)}<h1>${['Fint forsøk – prøv igjen!','Godt jobbet!','Kjempebra!','Supert!'][s]}</h1><p class="lead">${ui.right} av ${n} riktige${counted?' · teller på dagens oppdrag':''}</p>${!counted&&!ui.retry&&ui.mode!=='cards'?`<p class="tip">For at runden skal telle på dagens oppdrag, må du ha minst halvparten riktig. Prøv én gang til!</p>`:''}
+<div class="row">${ui.wrong.length?`<button class="btn ok" data-act="retry">Øv på de ${ui.wrong.length} vanskelige</button>`:''}<button class="btn" data-act="again">Én gang til</button><button class="btn ghost" data-back="home">Til forsiden</button></div>
+${ui.wrong.length?`<div class="words">${ui.wrong.map(w=>`<div class="wrow"><span>${esc(w.no)}</span><span class="en">${esc(w.en)}</span>${spkBtn(w.en)}</div>`).join('')}</div>`:''}</div>`}
+
+function vEdit(){const d=ui.draft;return `${back(ui.isNew?'home':'list')}<h1>${ui.isNew?'Ny liste':'Endre gloser'}</h1>
+<label class="lbl" for="lname">Navn på listen</label><input id="lname" value="${esc(d.name)}" placeholder="F.eks. Uke 48">
+<div class="ehead"><span>Norsk</span><span>Engelsk</span></div>
+<div>${d.words.map((w,k)=>`<div class="erow"><input data-k="${k}" data-f="no" value="${esc(w.no)}" aria-label="Norsk ord ${k+1}"><input data-k="${k}" data-f="en" value="${esc(w.en)}" aria-label="Engelsk ord ${k+1}" autocapitalize="off"><button class="x" data-del="${k}" aria-label="Slett glose ${k+1}">×</button></div>`).join('')}</div>
+<div class="row start"><button class="btn ghost" data-act="addrow">+ Legg til glose</button></div>
+<details><summary>Lim inn mange gloser på en gang</summary><textarea id="bulk" placeholder="hund - dog&#10;katt - cat&#10;hest - horse"></textarea><button class="btn ghost" data-act="bulk">Legg til</button></details>
+<p class="tip">Flere riktige svar? Skill dem med skråstrek, for eksempel rubber/eraser.</p>
+<div class="row"><button class="btn ok" data-act="save">Lagre</button>${ui.isNew?'':`<button class="btn bad ghost" data-act="dellist">Slett listen</button>`}</div>
+${ui.confirmDel?`<div class="confirm">Slette «${esc(d.name)}»? <button class="btn bad" data-act="dellist2">Ja, slett</button><button class="btn ghost" data-act="nodel">Avbryt</button></div>`:''}`}
+
+/* ---- e-bok ---- */
+const MK=/\[([^|\]]+)\|([^\]]+)\]/g;
+const plain=s=>String(s).replace(MK,'$1');
+const wcount=s=>s.paras.map(plain).join(' ').split(/\s+/).filter(Boolean).length;
+function para(s){let out='',last=0;String(s).replace(MK,(m,w,n,i)=>{out+=esc(s.slice(last,i))+`<span class="gl" role="button" tabindex="0" data-gl="${esc(w)}" data-no="${esc(n)}">${esc(w)}</span>`;last=i+m.length;return m});return out+esc(s.slice(last))}
+function pages(s){const lim=CFG.pageChars||480,P=[];let cur=[],len=0;for(const p of s.paras){const n=plain(p).length;if(cur.length&&len+n>lim){P.push(cur);cur=[];len=0}cur.push(p);len+=n}if(cur.length)P.push(cur);return P}
+function vRead(){const t=getT();return `${back('home')}<div class="rhead"><h1>E-boka</h1><span class="pill">Lest i dag: ${Math.floor(t.sec/60)} min</span></div>
+<p class="lead">Trykk på de blå ordene for å se hva de betyr på norsk. Tiden teller mens du leser, også når du leser en historie på nytt eller hører den lest høyt.</p>
+<div class="tabs">${data.stories.map((s,k)=>{const wc=wcount(s),rd=t.reads.some(r=>r.kind==='e'&&r.title===s.title);return `<button class="tab" style="--c:${COLORS[(k+2)%COLORS.length]}" data-story="${esc(s.id)}"><span class="tname">${esc(s.title)}</span><span class="tmeta">${wc} ord · ca. ${Math.max(1,Math.round(wc/(CFG.wpm||60)))} min</span>${rd?'<span class="pill" style="margin-top:auto">Lest i dag</span>':''}</button>`}).join('')||'<p class="empty">Ingen tekster ennå.</p>'}</div>
+${art?`<details><summary>For voksne: legg til en tekst</summary><label class="lbl" for="stitle">Tittel</label><input id="stitle"><label class="lbl" for="stext">Tekst (tom linje mellom avsnitt)</label><textarea id="stext" style="min-height:200px"></textarea><p class="tip">Vil du at et ord skal kunne trykkes på, skriv [word|ord], for eksempel [brave|modig].</p><button class="btn" data-act="addstory">Legg til</button></details>`:''}`}
+function vStory(){const s=story(),P=pages(s),pg=Math.min(ui.page||0,P.length-1),last=pg===P.length-1,t=getT();
+return `<div class="rhead">${back('read')}<span class="pill" id="rt">Lest i dag: ${fmt(t.sec)} av ${typeof MIN==='function'?MIN():data.rules.minutes} min</span></div><h1>${esc(s.title)}</h1>
+<article class="page">${P[pg].map(p=>`<p>${para(p)}</p>`).join('')}</article>
+<div class="row"><button class="btn ghost" data-act="prevp" ${pg?'':'disabled'}>← Forrige</button><span class="count" style="margin:0">Side ${pg+1} av ${P.length}</span>${last?`<button class="btn ok" data-go="read">Ferdig!</button>`:`<button class="btn" data-act="nextp">Neste →</button>`}</div>
+${canSpeak?'<div class="row"><button class="btn ghost" data-act="aloud">Hør siden lest høyt</button></div>':''}
+${art&&s.custom?'<div class="row"><button class="btn bad ghost" data-act="delstory">Slett denne teksten</button></div>':''}`}
+
+/* ---- vanlig bok ---- */
+function vBook(){const run=LS.get(K('bookrun'),null),t=getT();
+if(!run)return `${back('home')}<h1>Jeg leser i en vanlig bok</h1><p class="lead">Start tidtakeren når du begynner å lese. Når du er ferdig, skriver du én setning om hva du leste.</p>
+<label class="lbl" for="btitle">Hva heter boka?</label><input id="btitle" value="${esc(LS.get(K('lastbook'),''))}" placeholder="Tittel på boka">
+<div class="row start"><button class="btn ok" data-act="bookstart">Start tidtakeren</button></div><p class="tip">Lest i dag: ${Math.floor(t.sec/60)} min. Maks 60 minutter telles per økt.</p>`;
+if(ui.bookStop)return `<h1>Bra lest!</h1><p class="lead">Du leste i <b>${esc(run.title)}</b> i ${Math.floor(Math.min(Date.now()-run.start,3600000)/60000)} minutter.</p>
+<label class="lbl" for="bnote">Skriv én setning om det du leste</label><textarea id="bnote" style="min-height:110px" placeholder="F.eks. Hovedpersonen fant et kart i kjelleren …">${esc(ui.note||'')}</textarea>
+<div class="row"><button class="btn ok" data-act="booksave">Lagre lesetiden</button><button class="btn ghost" data-act="bookresume">Les mer</button></div>
+<div class="row"><button class="btn bad ghost" data-act="bookcancel">Avbryt uten å lagre</button></div>`;
+return `<h1>Du leser: ${esc(run.title)}</h1><p class="big-clock" id="bt">${fmt(Math.floor(Math.min(Date.now()-run.start,3600000)/1000))}</p><p class="count">Tidtakeren går selv om skjermen slukker.</p>
+<div class="row"><button class="btn ok" data-act="bookstop">Ferdig – lagre tiden</button></div>`}
+
+function render(){if(['list','cards','quiz','write','done'].includes(ui.view)&&!list())ui.view='home';if(ui.view==='story'&&!story())ui.view='read';
+const v={home:vHome,list:vList,cards:vCards,quiz:vQuiz,write:vWrite,done:vDone,edit:vEdit,setup:vSetup,read:vRead,story:vStory,book:vBook}[ui.view]||vHome;
+root.innerHTML=`<main class="wrap">${v()}</main>`;
+if(lastView!==ui.view){scrollTo(0,0);lastView=ui.view;hidePop()}
+if(ui.view==='write'&&!ui.checked){const i=$('#ans');if(i){i.focus();const n=i.value.length;i.setSelectionRange(n,n)}}
+const nb=$('#nextb');if(nb)nb.focus({preventScroll:true})}
+
+function start(mode,words){ui.view=mode;ui.mode=mode;ui.order=shuffle(words||list().words);ui.i=0;ui.right=0;ui.wrong=[];ui.counted=false;reset();if(mode==='quiz')mkOpts();render()}
+function reset(){ui.flip=false;ui.picked=null;ui.hint=0;ui.checked=null;ui.typed=''}
+function next(){ui.i++;reset();if(ui.i>=ui.order.length){const n=ui.order.length;if(!ui.retry){const p=Math.round(ui.right/n*100);best[ui.id]=Math.max(best[ui.id]||0,p);LS.set(K('best'),best);
+if(ui.mode!=='cards'&&p>=(CFG.minPct||50)){const t=getT();t.practice.push({list:list().name,mode:ui.mode,right:ui.right,n,at:hhmm()});saveT();ui.counted=true}}ui.view='done'}else if(ui.view==='quiz')mkOpts();render()}
+function check(){const w=ui.order[ui.i],t=norm($('#ans').value);if(!t)return;ui.typed=$('#ans').value;const opts=alts(a(w));
+const ok=opts.includes(t),near=!ok&&opts.some(x=>x.length>=5&&lev(x,t)===1);
+ui.checked=ok?'ok':near?'near':'bad';if(ok||near)ui.right++;else ui.wrong.push(w);if(ui.dir==='no-en')speak(w.en);render()}
+
+function buildHTML(d){const json=JSON.stringify(d).replace(/</g,'\\u003c'),S='scr'+'ipt';
+return '<!DOCTYPE html>\n<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc(TITLE)+'</title>'+FONT+'<style>'+CSS+'</style></head><body><div id="root"></div>\n<'+S+' id="data" type="application/json">'+json+'</'+S+'>\n<'+S+'>'+APP+'</'+S+'></body></html>'}
+async function persist(){LS.set(K('mine'),data.lists.filter(l=>l.mine));toast('Lagret');render()}
+
+/* ---- ordforklaring ---- */
+let pt;function showPop(w,n){const p=$('#pop');p.innerHTML=`<b>${esc(w)}</b><span>= ${esc(n)}</span>${spkBtn(w)}`;p.classList.add('show');speak(w);clearTimeout(pt);pt=setTimeout(hidePop,6000)}
+function hidePop(){const p=$('#pop');if(p)p.classList.remove('show')}
+
+/* ---- lesetid ---- */
+const IDLE=Math.max(CFG.idleSec||150,240)*1000;let lastAct=Date.now(),tick=0;
+const act=()=>{lastAct=Date.now();if($('#idle').classList.contains('show'))$('#idle').classList.remove('show')};
+['pointerdown','keydown','wheel','touchstart'].forEach(ev=>addEventListener(ev,act,{passive:true}));
+addEventListener('scroll',act,{passive:true});
+setInterval(()=>{
+if(canSpeak&&speechSynthesis.speaking)lastAct=Date.now();
+if(ui.view==='story'&&document.visibilityState==='visible'){
+ if(Date.now()-lastAct<IDLE){const t=getT(),s=story();t.sec++;let r=t.reads.find(r=>r.kind==='e'&&r.title===s.title);if(!r)t.reads.push(r={kind:'e',title:s.title,sec:0});r.sec++;
+  if(++tick%5===0)saveT();const el=$('#rt');if(el)el.textContent='Lest i dag: '+fmt(t.sec)+' av '+(typeof MIN==='function'?MIN():data.rules.minutes)+' min'}
+ else $('#idle').classList.add('show')}
+if(ui.view==='book'&&!ui.bookStop){const run=LS.get(K('bookrun'),null),el=$('#bt');if(run&&el)el.textContent=fmt(Math.floor(Math.min(Date.now()-run.start,3600000)/1000))}
+},1000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveT();else lastAct=Date.now()});
+addEventListener('pagehide',()=>saveT());
+
+document.addEventListener('click',e=>{
+const g=e.target.closest('.gl');if(g)return showPop(g.dataset.gl,g.dataset.no);
+if(e.target.closest('#idle')){act();return}
+const b=e.target.closest('button');if(!b)return;const D=b.dataset;
+if(D.say!==undefined)return speak(D.say);
+if(D.open){ui.id=D.open;ui.view='list';ui.showList=false;return render()}
+if(D.back){ui.view=D.back;ui.confirmDel=false;ui.bookStop=false;saveT();return render()}
+if(D.go){saveT();ui.view=D.go;return render()}
+if(D.story){ui.sid=D.story;ui.page=0;ui.view='story';lastAct=Date.now();return render()}
+if(D.dir){ui.dir=D.dir;return render()}
+if(D.mode){ui.retry=false;ui.showList=false;return start(D.mode)}
+if(D.know!==undefined){if(D.know==='1')ui.right++;else ui.wrong.push(ui.order[ui.i]);return next()}
+if(D.pick!==undefined){if(ui.picked!==null)return;ui.picked=+D.pick;const w=ui.order[ui.i];if(ui.opts[ui.picked]===w){ui.right++;if(ui.dir==='no-en')speak(w.en)}else ui.wrong.push(w);return render()}
+if(D.del!==undefined){ui.draft.words.splice(+D.del,1);return render()}
+switch(D.act){
+case 'setupgo':{const n=$('#pname').value.trim();if(!n)return toast('Skriv navnet ditt først');prof.name=n;LS.set(K('profile'),prof);ui.view='home';return render()}
+case 'setupskip':prof.skip=true;LS.set(K('profile'),prof);ui.view='home';return render();
+case 'unlock':if($('#upin').value===prof.pin){ui.unlocked=true;ui.adultOpen=true}else{toast('Feil kode');ui.adultOpen=true}return render();
+case 'lock':ui.unlocked=false;ui.adultOpen=false;return render();
+case 'saveprof':{const n=$('#pname2').value.trim(),m=Math.round(+$('#pmin').value);if(!(m>=1&&m<=120))return toast('Velg mellom 1 og 120 minutter');
+if(!prof.pin){const p=$('#ppin').value;if(!/^\d{4}$/.test(p))return toast('Koden må være fire sifre');prof.pin=p}
+prof.name=n;prof.minutes=m;LS.set(K('profile'),prof);ui.unlocked=false;ui.adultOpen=false;saveT();render();return toast('Lagret')}
+case 'showlist':ui.showList=!ui.showList;return render();
+case 'flip':ui.flip=!ui.flip;if(ui.flip&&ui.dir==='no-en')speak(ui.order[ui.i].en);return render();
+case 'next':return next();
+case 'hint':{ui.typed=$('#ans').value;const m=first(a(ui.order[ui.i])).length;ui.hint=Math.min(ui.hint+1,m);return render()}
+case 'retry':{const w=ui.wrong;ui.retry=true;return start(ui.mode,w)}
+case 'again':ui.retry=false;return start(ui.mode);
+case 'newlist':ui.isNew=true;ui.confirmDel=false;ui.draft={name:'',words:[{no:'',en:''},{no:'',en:''},{no:'',en:''}]};ui.view='edit';return render();
+case 'edit':ui.isNew=false;ui.confirmDel=false;ui.draft=JSON.parse(JSON.stringify(list()));if(!ui.draft.words.length)ui.draft.words.push({no:'',en:''});ui.view='edit';return render();
+case 'addrow':{ui.draft.words.push({no:'',en:''});render();const ins=root.querySelectorAll('[data-f=no]');ins[ins.length-1].focus();return}
+case 'bulk':{const t=$('#bulk').value;ui.draft.words=ui.draft.words.filter(w=>w.no.trim()||w.en.trim());for(const ln of t.split('\n')){const m=ln.split(/\s*(?:\t|=|:|;|,|–|—|\s-\s)\s*/);if(m.length>=2&&m[0].trim()&&m[1].trim())ui.draft.words.push({no:m[0].trim(),en:m.slice(1).join(' ').trim()})}return render()}
+case 'save':{const d=ui.draft;d.name=d.name.trim()||'Ny liste';d.words=d.words.map(w=>({no:w.no.trim(),en:w.en.trim()})).filter(w=>w.no&&w.en);
+if(ui.isNew){d.id='l'+Date.now().toString(36);d.mine=true;data.lists.unshift(d)}else data.lists=data.lists.map(l=>l.id===d.id?d:l);
+ui.id=d.id;ui.view='list';return persist()}
+case 'dellist':ui.confirmDel=true;return render();
+case 'nodel':ui.confirmDel=false;return render();
+case 'dellist2':data.lists=data.lists.filter(l=>l.id!==ui.draft.id);delete best[ui.draft.id];LS.set(K('best'),best);ui.view='home';ui.confirmDel=false;return persist();
+case 'saverules':{const v=Math.round(+$('#rmin').value);if(!(v>=1&&v<=120))return toast('Velg mellom 1 og 120 minutter');data.rules.minutes=v;ui.view='home';return persist()}
+case 'nextp':ui.page++;hidePop();render();return scrollTo(0,0);
+case 'prevp':ui.page=Math.max(0,ui.page-1);hidePop();render();return scrollTo(0,0);
+case 'aloud':{const P=pages(story());speakLong(P[Math.min(ui.page,P.length-1)].map(plain).join(' '));return}
+case 'addstory':{const ti=$('#stitle').value.trim(),tx=$('#stext').value.trim();if(!ti||!tx)return toast('Skriv både tittel og tekst');
+data.stories.push({id:'s'+Date.now().toString(36),title:ti,custom:true,paras:tx.split(/\n\s*\n/).map(p=>p.replace(/\s*\n\s*/g,' ').trim()).filter(Boolean)});ui.view='read';return persist()}
+case 'delstory':data.stories=data.stories.filter(s=>s.id!==ui.sid);ui.view='read';return persist();
+case 'bookstart':{const ti=$('#btitle').value.trim();if(!ti)return toast('Skriv hva boka heter først');LS.set(K('lastbook'),ti);LS.set(K('bookrun'),{start:Date.now(),title:ti});ui.bookStop=false;return render()}
+case 'bookstop':ui.bookStop=true;ui.note='';return render();
+case 'bookresume':ui.bookStop=false;return render();
+case 'bookcancel':LS.del(K('bookrun'));ui.bookStop=false;ui.view='home';return render();
+case 'booksave':{const note=$('#bnote').value.trim();if(note.length<10)return toast('Skriv litt mer om hva du leste');const run=LS.get(K('bookrun'),null);if(!run){ui.view='home';return render()}
+const sec=Math.floor(Math.min(Date.now()-run.start,3600000)/1000),t=getT();t.sec+=sec;t.reads.push({kind:'b',title:run.title,sec,note});saveT();LS.del(K('bookrun'));ui.bookStop=false;ui.view='home';render();return toast(Math.floor(sec/60)+' minutter lagret')}}});
+
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='ans')ui.typed=t.value;else if(t.id==='bnote')ui.note=t.value;else if(t.id==='lname')ui.draft.name=t.value;else if(t.dataset.k!==undefined)ui.draft.words[+t.dataset.k][t.dataset.f]=t.value});
+document.addEventListener('keydown',e=>{const t=e.target;
+if(e.key==='Enter'&&t.classList&&t.classList.contains('gl')){e.preventDefault();return showPop(t.dataset.gl,t.dataset.no)}
+if(ui.view==='story'&&!/INPUT|TEXTAREA/.test(t.tagName)){const P=pages(story());if(e.key==='ArrowRight'&&ui.page<P.length-1){ui.page++;return render()}if(e.key==='ArrowLeft'&&ui.page>0){ui.page--;return render()}}
+if(e.key!=='Enter'||t.dataset.f===undefined)return;e.preventDefault();const k=+t.dataset.k;
+if(t.dataset.f==='no')root.querySelector(`[data-k="${k}"][data-f=en]`).focus();else{const n=root.querySelector(`[data-k="${k+1}"][data-f=no]`);if(n)n.focus();else root.querySelector('[data-act=addrow]').click()}});
+document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='wf')check()});
+
+if(LS.get(K('bookrun'),null)&&ui.view==='home')ui.view='book';
+if(CFG.generic&&!prof.name&&!prof.skip&&ui.view==='home')ui.view='setup';
+render();
+artReady=true;
+fetch(CFG.src+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(!d||!Array.isArray(d.lists))return;LS.set(K('cache'),d);applyData(d);LOADED=true;if(['home','read','list'].includes(ui.view)&&!document.querySelector('input:focus,textarea:focus'))render()}).catch(()=>{LOADED=true;if(ui.view==='home')render()});
+}</script></body></html>

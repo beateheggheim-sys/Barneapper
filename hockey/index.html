@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hockeytrening</title><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Hockey"><meta name="theme-color" content="#0c1b2a"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="../icons/hockey.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sporty, energetic, made for a 7- and 12-year-old, never childish
+   IDEA: an arena scoreboard + a coach's practice card
+   PICTURE: the scoreboard (level, points, streak) on top of the rink
+   COLOUR and TYPE: ice white, deep rink ink, goal-light red; Barlow Condensed scoreboard numerals + Barlow
+   LAYOUT: one column, scoreboard, then practice cards, bottom tab bar */
+:root{color-scheme:light dark;--bg:light-dark(#eef5f9,#09131d);--card:light-dark(#ffffff,#122232);--ink:light-dark(#0c1b2a,#e8f1f7);--mute:light-dark(#5a6b7a,#93a7b8);--line:light-dark(#d5e2ea,#22364a);--red:#e2231a;--blue:light-dark(#1559a8,#5aa2ee);--board:#0c1b2a;--gold:#f2b705}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
+h2{font-size:28px;margin:0 0 12px}h3{font-size:22px}
+.wrap{max-width:640px;margin:0 auto;padding:16px}
+.board{background:var(--board);color:#fff;border-radius:18px;padding:18px;position:relative;overflow:hidden}
+.board:after{content:"";position:absolute;left:50%;top:-40px;width:160px;height:160px;border:3px solid #e2231a55;border-radius:50%;transform:translateX(-50%);pointer-events:none}
+.board .top{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:1}
+.board .name{font-size:32px}.lvl{color:var(--gold);font-family:"Barlow Condensed";font-size:20px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;position:relative;z-index:1}
+.stat{background:#ffffff12;border-radius:12px;padding:10px;text-align:center}
+.stat .num{font-size:38px;color:#fff}.stat .num.r{color:#ff5a4f}.stat small{display:block;color:#b8c7d4;font-size:13px}
+.meter{height:12px;background:#ffffff22;border-radius:8px;margin-top:14px;overflow:hidden;position:relative;z-index:1}
+.meter i{display:block;height:100%;background:linear-gradient(90deg,#e2231a,#ff7a52);border-radius:8px;transition:width .6s}
+.mtext{font-size:13px;color:#b8c7d4;margin-top:6px;position:relative;z-index:1}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:12px}
+.sess{display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;width:100%;text-align:left;font:inherit;color:inherit}
+.sess p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.tag{font-size:13px;color:var(--blue);font-weight:600}
+.btn{min-height:44px;border:0;border-radius:12px;padding:10px 18px;font:600 16px Barlow,sans-serif;cursor:pointer;background:var(--red);color:#fff}
+.btn.sec{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.full{width:100%;margin-top:14px;font-size:18px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,.tab:focus-visible,.sess:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ex{border-top:1px solid var(--line);padding:14px 0;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px}
+.ex:first-of-type{border-top:0}
+.chk{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:transparent;cursor:pointer;font-size:22px;color:#fff}
+.chk.on{background:var(--red);border-color:var(--red)}
+.ex b{font-size:17px}.ex p{margin:2px 0 6px;color:var(--mute);font-size:15px}
+.goal{font-size:14px;font-weight:600}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+input,select,textarea{font:16px Barlow,sans-serif;min-height:44px;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+input[type=number]{width:110px}
+textarea{width:100%;min-height:90px}
+label{font-weight:600;display:block;margin:10px 0 4px}
+.pr{display:flex;justify-content:space-between;align-items:baseline;padding:10px 0;border-top:1px solid var(--line)}
+.pr:first-child{border-top:0}.pr .num{font-size:30px;color:var(--red)}
+.log{padding:10px 0;border-top:1px solid var(--line)}.log:first-child{border-top:0}
+.log small{color:var(--mute)}
+.tabs{position:fixed;bottom:0;left:0;right:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:4px 4px max(4px,env(safe-area-inset-bottom))}
+.tab{background:none;border:0;color:var(--mute);font:600 13px Barlow,sans-serif;min-height:56px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.tab svg{width:24px;height:24px}.tab.on{color:var(--red)}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--board);color:#fff;padding:12px 20px;border-radius:14px;font-weight:600;box-shadow:0 8px 30px #0005;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1}
+.muted{color:var(--mute);font-size:15px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}.chip{flex:none;min-height:40px;padding:6px 14px;border-radius:20px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:600 15px Barlow,sans-serif;cursor:pointer}.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.reward{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.reward:first-child{border-top:0}
+.cost{font-family:"Barlow Condensed";font-size:22px;color:var(--gold)}
+.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:16px;z-index:9}
+.modal.show{display:flex}.modal .card{max-width:420px;width:100%}
+@media(prefers-reduced-motion:reduce){.meter i,.toast{transition:none}}
+</style>
+</head>
+<body>
+<main class="wrap" id="app"></main>
+<nav class="tabs" id="tabs" hidden>
+  <button class="tab" data-v="home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9H3z"/></svg>Hjem</button>
+  <button class="tab" data-v="rec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 21h8M12 17v4M6 4h12v5a6 6 0 01-12 0zM6 6H3a3 3 0 003 4M18 6h3a3 3 0 01-3 4"/></svg>Rekorder</button>
+  <button class="tab" data-v="log"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg>Logg</button>
+  <button class="tab" data-v="shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h16v10H4zM2 6h20v4H2zM12 6v14M12 6c-2-4-6-3-5 0M12 6c2-4 6-3 5 0"/></svg>Premier</button>
+  <button class="tab" data-v="set"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg>Innstillinger</button>
+</nav>
+<div class="toast" id="toast"></div>
+<div class="modal" id="modal"><div class="card" id="mbody"></div></div>
+<script>
+{
+const KEY='hockey-v1';
+const EX={
+ // junior
+ skjump:{n:'Skøytehopp',h:'Hopp sidelengs fra ett bein til det andre, som et skøytetak. Land mykt.',t:'30 sek',u:'stk',r:1},
+ bal:{n:'Balanse på ett bein',h:'Stå på ett bein med armene ut. Bytt bein. Prøv med lukkede øyne når det går lett.',t:'2 × hvert bein',u:'sek',r:1},
+ frog:{n:'Froskehopp',h:'Sitt dypt ned og hopp så langt fram du klarer. Land på begge bein.',t:'8 hopp',u:null},
+ knee:{n:'Kneløft på stedet',h:'Løp på stedet og løft knærne høyt. Raske føtter!',t:'3 × 15 sek',u:null},
+ ballstick:{n:'Kølleføring med ball',h:'Før ballen fram og tilbake foran deg. Tell hvor mange touch du får.',t:'30 sek',u:'stk',r:1},
+ slalom:{n:'Slalom med ball',h:'Sett ut 4–5 sko eller kopper og før ballen rundt dem fram og tilbake.',t:'3 runder',u:null},
+ wallpass:{n:'Pasning mot vegg',h:'Pass ballen mot en vegg og ta imot. Bruk begge sider av bladet.',t:'20 pasninger',u:null},
+ bear:{n:'Bjørnegang',h:'Gå på hender og føtter med knærne rett over gulvet.',t:'3 × 10 meter',u:null},
+ crab:{n:'Krabbegang',h:'Mage opp, hender og føtter i gulvet. Gå baklengs og forlengs.',t:'3 × 10 meter',u:null},
+ plank:{n:'Planke',h:'Albuer og tær i gulvet, kroppen rett som en kølle. Ikke heng i hoftene.',t:'Så lenge du klarer',u:'sek',r:1},
+ superman:{n:'Superman',h:'Ligg på magen og løft armer og bein samtidig. Hold litt.',t:'2 × 8',u:null},
+ // ungdom
+ squat:{n:'Knebøy',h:'Føttene i skulderbredde, sitt ned til lårene er vannrette, knærne følger tærne.',t:'3 × 12',u:null},
+ lunge:{n:'Utfall',h:'Stort steg fram, senk bakre kne mot gulvet. Bytt bein.',t:'3 × 8 hvert bein',u:null},
+ wallsit:{n:'Veggsitt',h:'Rygg mot veggen, sitt med 90 grader i knærne.',t:'Så lenge du klarer',u:'sek',r:1},
+ sbal:{n:'Enbeins balanse med kølle',h:'Stå på ett bein i skøytestilling og før kølla rundt kroppen.',t:'2 × 30 sek hvert bein',u:null},
+ sprint:{n:'Sprint 10 meter',h:'Start fra skøytestilling, eksplosivt de første stegene. Gå tilbake rolig.',t:'6 drag',u:null},
+ jump:{n:'Spensthopp',h:'Hopp rett opp så høyt du kan, land mykt med bøyde knær.',t:'3 × 6',u:null},
+ rope:{n:'Hoppetau',h:'Raske, lette hopp på tå. Tell hopp på ett minutt.',t:'60 sek',u:'stk',r:1},
+ react:{n:'Reaksjonsstart',h:'Noen roper «nå» eller klapper, og du spurter 5 meter. Varier startstilling.',t:'8 starter',u:null},
+ push:{n:'Push-ups',h:'Rett kropp fra hode til hæl. Går det tungt: ta dem på knærne.',t:'Så mange du klarer',u:'stk',r:1},
+ side:{n:'Sideplanke',h:'Ligg på siden på albuen, løft hofta så kroppen blir rett. Begge sider.',t:'2 × 30 sek hver side',u:null},
+ bridge:{n:'Seteløft',h:'Ligg på ryggen med bøyde knær og løft hofta mot taket.',t:'3 × 12',u:null},
+ deadbug:{n:'Dead bug',h:'Ligg på ryggen, strekk motsatt arm og bein sakte ut mens korsryggen holdes i gulvet.',t:'3 × 8 hver side',u:null},
+ stick30:{n:'Kølleføring 30 sek',h:'Ball eller puck på plate. Raske touch med hodet oppe. Tell touch.',t:'30 sek',u:'stk',r:1},
+ shot:{n:'Skudd på blink',h:'Skyt 20 skudd mot et mål eller merke på veggen/nettet. Tell treff.',t:'20 skudd',u:'treff',r:1},
+ wrist:{n:'Håndleddsskudd',h:'Fokus på vektoverføring og å rulle håndleddene. Kvalitet foran fart.',t:'3 × 10',u:null},
+ mob:{n:'Hoftemobilitet',h:'Dype utfall med rotasjon, og «90/90» sittende. Rolig og kontrollert.',t:'5 minutter',u:null}
+};
+Object.assign(EX,{
+ plate30:{n:'Kølleføring på plata',h:'Puck eller ball på skyteplata. Små, raske touch foran deg. Tell touch på 30 sekunder.',t:'30 sek',u:'stk',r:1},
+ fig8:{n:'Åttetall rundt kopper',h:'Sett to kopper en køllelengde fra hverandre og før pucken i åttetall rundt dem. Hodet opp når du kan.',t:'3 × 30 sek',u:null},
+ wide:{n:'Bred–smal kølleføring',h:'Før pucken langt ut til siden og inn igjen, på forhånd og bakhånd. Myke hender.',t:'3 × 20 sek',u:null},
+ toedrag:{n:'Toe-drag',h:'Trekk pucken inn mot kroppen med tuppen av bladet, og ut igjen. Sakte først, så fortere.',t:'3 × 10 hver side',u:null},
+ oneh:{n:'Énhånds kølleføring',h:'Hold kølla bare med øverste hånd og før pucken fram og tilbake. Bygger sterke håndledd.',t:'3 × 20 sek',u:null},
+ shot10:{n:'Skudd på blink (10)',h:'Skyt 10 skudd mot et merke i målet eller på veggen. Tell treff.',t:'10 skudd',u:'treff',r:1},
+ snap:{n:'Snapshot',h:'Kort, raskt skudd uten stor oppladning. Flytt vekta fra bakre til fremre bein.',t:'3 × 10',u:null},
+ backhand:{n:'Bakhåndsskudd',h:'Pucken på bakhåndssiden. Skyv og løft med kroppen bak skuddet. Sikt lavt først.',t:'3 × 8',u:null},
+ moveshot:{n:'Skudd fra bevegelse',h:'To–tre steg med kølleføring langs plata, så skudd uten å stoppe. Begge retninger.',t:'3 × 6',u:null},
+ stepup:{n:'Step-opp',h:'Sett hele foten på stepbrettet, rett deg helt opp og gå kontrollert ned. Bytt bein.',t:'3 × 8 hvert bein',u:null},
+ lowbox:{n:'Hopp opp på lav kasse',h:'Lav kasse eller stepbrett. Hopp opp med begge bein, land mykt og gå ned igjen. Ikke hopp ned.',t:'3 × 5',u:null},
+ boxjump:{n:'Kassehopp',h:'Hopp opp og land stille i knebøy. Gå ned igjen, ikke hopp ned. Velg en høyde der du lander mykt.',t:'4 × 4',u:null},
+ latstep:{n:'Sidehopp over step',h:'Stå ved siden av stepbrettet og hopp sidelengs over og tilbake. Raske, lette føtter.',t:'3 × 20 sek',u:null},
+ slhop:{n:'Enbeinshopp med stopp',h:'Hopp framover på ett bein og hold landingen i 2 sekunder. Kneet over tærne.',t:'3 × 5 hvert bein',u:null},
+ skstop:{n:'Skøytehopp med stopp',h:'Skøytehopp sidelengs og stå helt stille på landingsbeinet i 2 sekunder før neste.',t:'3 × 6 hver side',u:null},
+ ladder:{n:'Stigeløp',h:'Lag en stige med tape på gulvet. Én fot i hver rute, så to, så sidelengs. Raskt, men riktig.',t:'6 runder',u:null},
+ lineh:{n:'Hopp over strek',h:'Hopp sidelengs fram og tilbake over en strek på gulvet. Tell hopp på 20 sekunder.',t:'20 sek',u:'stk',r:1},
+ toetap:{n:'Tå-tapp på step',h:'Tapp tærne vekselvis oppå stepbrettet så raskt du klarer.',t:'3 × 20 sek',u:null},
+ freeze:{n:'Frys!',h:'Løp, hink eller hopp rundt i rommet. Når noen roper «frys», står du stille på ett bein.',t:'3 minutter',u:null},
+ ballsq:{n:'Knebøy med ball',h:'Hold en ball rett fram og sitt ned som på en stol. Rett rygg.',t:'3 × 10',u:null},
+ trxrow:{n:'Slyngeroing',h:'Hold i slynga, len deg bakover med rett kropp og trekk brystet opp mot hendene. Jo mer du lener deg, jo tyngre.',t:'3 × 10',u:'stk',r:1},
+ trxsq:{n:'Slyngeknebøy',h:'Hold i slynga for støtte og sitt dypt ned. Fin for å lære god knebøy.',t:'3 × 10',u:null},
+ trxpush:{n:'Push-up i slynge',h:'Føttene i gulvet, hendene i slynga. Rett kropp, kontrollert ned. Tøft for skuldrene.',t:'3 × 8',u:null},
+ trxlunge:{n:'Utfall bakover med slynge',h:'Hold i slynga og ta et langt steg bakover ned i utfall. Bytt bein.',t:'3 × 8 hvert bein',u:null},
+ goblet:{n:'Goblet-knebøy',h:'Hold en lett manual inntil brystet og sitt dypt ned med rett rygg. Teknikk foran vekt.',t:'3 × 10',u:null},
+ rdl:{n:'Rumensk markløft',h:'Lette manualer. Skyv hofta bakover med nesten strake bein og rett rygg til du kjenner strekk bak på låret.',t:'3 × 10',u:null},
+ dbstep:{n:'Step-opp med manualer',h:'Som step-opp, men med en lett manual i hver hånd.',t:'3 × 8 hvert bein',u:null},
+ press:{n:'Skulderpress',h:'Lette manualer fra skuldrene og rett opp. Stram mage, ikke svai i ryggen.',t:'3 × 10',u:null},
+ carry:{n:'Bondegang',h:'Gå med en manual i hver hånd, rak rygg og stram mage.',t:'4 × 20 meter',u:null},
+ chop:{n:'Vedhugger',h:'Lett manual eller ball fra hofta diagonalt opp over motsatt skulder. Samme rotasjon som i et skudd.',t:'3 × 8 hver side',u:null},
+ mclimb:{n:'Fjellklatrer',h:'Fra push-up-stilling: dra knærne raskt vekselvis mot brystet.',t:'3 × 20 sek',u:null},
+ stepint:{n:'Step-intervaller',h:'Opp og ned på stepbrettet i høyt tempo i 30 sekunder, så 30 sekunder pause.',t:'6 runder',u:null},
+ burpee:{n:'Burpees',h:'Ned i push-up-stilling, opp igjen og hopp. Jevnt tempo hele veien.',t:'3 × 8',u:null},
+ groin:{n:'Lyskestrekk',h:'Sitt med fotsålene mot hverandre og press knærne rolig nedover. Viktig for skøyteløpere.',t:'2 × 30 sek',u:null},
+ tspine:{n:'Brystryggrotasjon',h:'Ligg på siden med bøyde knær og åpne den øverste armen bakover mot gulvet.',t:'8 hver side',u:null},
+ hamst:{n:'Baksidestrekk',h:'Ett strakt bein på stepbrettet. Len deg fram med rett rygg.',t:'2 × 30 sek hvert bein',u:null},
+ breathe:{n:'Rolig pust',h:'Ligg på ryggen med beina på kassa. Pust rolig inn gjennom nesa og lenge ut.',t:'2 minutter',u:null}
+});
+const JNO=['boxjump','goblet','rdl','dbstep','press','carry','trxpush'];
+const SESS={
+ junior:[
+  {id:'j1',c:'Bein og spenst',n:'Skøytebein',d:'Hopp og balanse som gjør deg stødig på isen.',ex:['skjump','bal','frog','knee']},
+  {id:'j2',c:'Hender',n:'Køllemagi',d:'Bli best med ballen – hender og øyne.',ex:['ballstick','slalom','wallpass']},
+  {id:'j3',c:'Styrke',n:'Sterk som en back',d:'Dyrelek som bygger sterk kropp.',ex:['bear','crab','plank','superman']},
+  {id:'j4',c:'Hender',n:'Skyteplate-moro',d:'Kølleføring og skudd på plata.',ex:['plate30','fig8','wide','shot10','wallpass']},
+  {id:'j5',c:'Bein og spenst',n:'Hinderløype',d:'Step, kasse og hopp – lag en løype i treningsrommet.',ex:['stepup','lowbox','bear','lineh','freeze']},
+  {id:'j6',c:'Styrke',n:'Superhelt-styrke',d:'Slynge og kroppsvekt for sterke armer og bein.',ex:['trxsq','trxrow','ballsq','plank','superman']},
+  {id:'j7',c:'Fart',n:'Raske føtter',d:'Stige, step og reaksjon.',ex:['ladder','lineh','toetap','react','skjump']},
+  {id:'j8',c:'Restitusjon',n:'Rolig dag',d:'Balanse og tøying etter kamp eller tung uke.',ex:['bal','groin','tspine','breathe']}
+ ],
+ ungdom:[
+  {id:'u1',c:'Bein og spenst',n:'Skøytekraft',d:'Bein og hofter for kraftigere skøytetak.',ex:['skjump','squat','lunge','wallsit','sbal']},
+  {id:'u2',c:'Fart',n:'Fart og spenst',d:'Eksplosive starter og raske føtter.',ex:['sprint','jump','rope','react']},
+  {id:'u3',c:'Styrke',n:'Kjerne og kropp',d:'Sterk midje vinner nærkamper.',ex:['plank','side','push','bridge','deadbug']},
+  {id:'u4',c:'Hender',n:'Hender og skudd',d:'Kølleføring og skudd hjemme.',ex:['stick30','shot','wrist','wallpass','mob']},
+  {id:'u5',c:'Hender',n:'Myke hender',d:'Ren kølleteknikk på skyteplata.',ex:['stick30','fig8','wide','toedrag','oneh']},
+  {id:'u6',c:'Hender',n:'Skuddøkt',d:'Alle skuddtypene – kvalitet før fart.',ex:['snap','wrist','backhand','moveshot','shot']},
+  {id:'u7',c:'Bein og spenst',n:'Spenst med kasse',d:'Hopp og landinger som gir eksplosive skøytetak.',ex:['boxjump','latstep','slhop','skstop','jump']},
+  {id:'u8',c:'Styrke',n:'Lette vekter',d:'Manualer med god teknikk – ikke tungt.',ex:['goblet','rdl','dbstep','press','carry']},
+  {id:'u9',c:'Styrke',n:'Slynge og overkropp',d:'Sterk rygg og skuldre for nærkamper og skudd.',ex:['trxrow','trxpush','trxlunge','chop','side']},
+  {id:'u10',c:'Fart',n:'Kondis',d:'Høy puls på step og gulv.',ex:['stepint','mclimb','burpee','ladder','rope']},
+  {id:'u11',c:'Restitusjon',n:'Restitusjon',d:'Mobilitet og tøying dagen etter kamp.',ex:['mob','groin','tspine','hamst','breathe']}
+ ]
+};
+const LV=[[0,'Rookie'],[100,'Juniorspiller'],[250,'Fast i laget'],[500,'Førstelinje'],[800,'Kaptein'],[1200,'All-Star'],[1700,'Proff'],[2500,'Legende']];
+const DEF_REW=[{n:'30 min ekstra skjermtid',c:50},{n:'Velge middag',c:80},{n:'Ny hockeytape',c:120},{n:'Tur eller kino med mamma/pappa',c:300}];
+let STORE_OK=true,SINCE=null;try{localStorage.setItem(KEY+'-t','1');localStorage.removeItem(KEY+'-t');SINCE=+localStorage.getItem(KEY+'-since')||null;if(!SINCE){SINCE=Date.now();localStorage.setItem(KEY+'-since',String(SINCE))}}catch(e){STORE_OK=false}
+let S=load();
+if(S){if(!S.custom)S.custom=[];if(!S.rewards)S.rewards=DEF_REW.slice();if(!S.spent)S.spent=[];if(!S.pr)S.pr={};}
+let view='home',cur=null,done={},vals={};
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||null}catch(e){return null}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Kunne ikke lagre på denne enheten')}}
+if(S)save();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2600)}
+const earned=()=>S.log.reduce((a,l)=>a+l.p,0);
+const spent=()=>S.spent.reduce((a,r)=>a+r.c,0);
+function level(p){let i=0;LV.forEach((l,k)=>{if(p>=l[0])i=k});return i}
+function wk(d){d=new Date(d);d.setHours(0,0,0,0);d.setDate(d.getDate()+3-(d.getDay()+6)%7);const w1=new Date(d.getFullYear(),0,4);return d.getFullYear()*100+1+Math.round(((d-w1)/864e5-3+(w1.getDay()+6)%7)/7)}
+function weekCount(k){return S.log.filter(l=>wk(l.t)===k).length}
+function streak(){const now=Date.now();let n=0,t=now;if(weekCount(wk(t))>=2)n=1;t-=7*864e5;while(weekCount(wk(t))>=2){n++;t-=7*864e5}return n}
+function setup(){
+ $('tabs').hidden=true;
+ $('app').innerHTML=`<div class="board"><h1 class="name">Hockeytrening</h1><p class="mtext" style="font-size:16px">Trening hjemme som gjør deg bedre på isen. Samle poeng, slå rekordene dine og gå opp i nivå.</p></div>
+ ${STORE_OK?'':`<div class="card" style="border-color:var(--red)">${storeLine()}</div>`}
+ <div class="card"><h2>Hvem trener?</h2>
+ <label for="nm">Navnet ditt</label><input id="nm" maxlength="20" autocomplete="off" style="width:100%">
+ <label for="ag">Nivå</label><select id="ag" style="width:100%"><option value="junior">Junior (ca. 6–9 år)</option><option value="ungdom">Ungdom (ca. 10–14 år)</option></select>
+ <button class="btn full" id="go">Start</button>
+ <p class="muted" style="margin-top:14px">Har du en sikkerhetskode fra før? <button class="btn sec" id="rest" style="margin-top:6px">Gjenopprett</button></p></div>`;
+ $('go').onclick=()=>{const n=$('nm').value.trim();if(!n){toast('Skriv navnet ditt');return}
+  S={name:n,age:$('ag').value,log:[],pr:{},spent:[],rewards:DEF_REW.slice(),pin:null,goal:3,custom:[]};save();go('home')};
+ $('rest').onclick=restoreDlg;
+}
+function go(v){view=v;render()}
+function render(){
+ if(!S)return setup();
+ $('tabs').hidden=false;
+ document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.v===view||((view==='sess'||view==='build')&&b.dataset.v==='home')));
+ ({home,sess,build,rec,log,shop,set})[view]();scrollTo(0,0);
+}
+const storeLine=()=>STORE_OK?`Lagret på denne enheten sammenhengende siden ${new Date(SINCE).toLocaleString('no-NO',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}.`:'<b style="color:var(--red)">Denne enheten lar ikke appen lagre noe. Åpne lenken i Safari eller Chrome.</b>';
+function board(){
+ const e=earned(),i=level(e),nx=LV[i+1],from=LV[i][0];
+ const pct=nx?Math.round((e-from)/(nx[0]-from)*100):100;
+ return `<div class="board"><div class="top"><h1 class="name">${esc(S.name)}</h1><span class="lvl">${LV[i][1]}</span></div>
+ <div class="stats"><div class="stat"><span class="num">${e-spent()}</span><small>poeng å bruke</small></div>
+ <div class="stat"><span class="num r">${weekCount(wk(Date.now()))}/${S.goal}</span><small>økter denne uka</small></div>
+ <div class="stat"><span class="num">${streak()}</span><small>uker på rad</small></div></div>
+ <div class="meter"><i style="width:${pct}%"></i></div>
+ <div class="mtext">${nx?`${nx[0]-e} poeng til <b>${nx[1]}</b>`:'Høyeste nivå – du er en legende!'} · ${e} poeng totalt</div></div>`;
+}
+let filt='Alle',pick=[];
+const allSess=()=>SESS[S.age].concat(S.custom||[]);
+function home(){
+ const list=allSess();
+ const cats=['Alle',...new Set(list.map(s=>s.c))];
+ if(!cats.includes(filt))filt='Alle';
+ const shown=list.filter(s=>filt==='Alle'||s.c===filt);
+ const last=id=>{const l=S.log.filter(x=>x.s===id).pop();return l?'Sist: '+new Date(l.t).toLocaleDateString('no-NO',{day:'numeric',month:'short'}):'Ikke prøvd ennå'};
+ $('app').innerHTML=(STORE_OK?'':`<div class="card" style="border-color:var(--red)">${storeLine()}</div>`)+board()+`<h2 style="margin-top:22px">Velg økt</h2><div class="chips">${cats.map(c=>`<button class="chip ${c===filt?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>`+
+ shown.map(s=>`<div class="card"><button class="sess" data-s="${esc(s.id)}"><div><span class="tag">${esc(s.c)} · ${s.ex.length} øvelser · ${last(s.id)}</span><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p></div><span class="btn" aria-hidden="true">Start</span></button></div>`).join('')+
+ `<button class="btn sec full" id="mk">+ Lag din egen økt</button><p class="muted" style="margin-top:14px">Uke på rad = minst 2 økter i uka. Varm opp med litt jogging og hopp først.</p>`;
+ document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filt=b.dataset.c;home()});
+ document.querySelectorAll('.sess').forEach(b=>b.onclick=()=>{cur=list.find(s=>s.id===b.dataset.s);done={};vals={};go('sess')});
+ $('mk').onclick=()=>{pick=[];go('build')};
+}
+function build(){
+ const ks=Object.keys(EX).filter(k=>S.age==='ungdom'||!JNO.includes(k)).sort((a,b)=>EX[a].n.localeCompare(EX[b].n,'no'));
+ $('app').innerHTML=`<button class="btn sec" id="back">← Tilbake</button><div class="card"><h2>Lag din egen økt</h2>
+ <label for="cn">Navn på økta</label><input id="cn" maxlength="30" style="width:100%" placeholder="F.eks. Min favorittøkt">
+ <p class="muted">Trykk på øvelsene i den rekkefølgen du vil gjøre dem. Velg 3–6.</p><div id="pl"></div>
+ <button class="btn full" id="svc">Lagre økt</button></div>`;
+ const draw=()=>{$('pl').innerHTML=ks.map(k=>{const i=pick.indexOf(k);return `<div class="ex"><button class="chk ${i>=0?'on':''}" data-k="${k}" aria-label="Velg ${EX[k].n}">${i>=0?i+1:''}</button><div><b>${EX[k].n}</b><p>${EX[k].h}</p><div class="goal">${EX[k].t}</div></div></div>`}).join('');
+  document.querySelectorAll('#pl .chk').forEach(c=>c.onclick=()=>{const k=c.dataset.k,i=pick.indexOf(k);i>=0?pick.splice(i,1):pick.push(k);const y=scrollY;draw();scrollTo(0,y)})};
+ draw();
+ $('back').onclick=()=>go('home');
+ $('svc').onclick=()=>{const n=$('cn').value.trim();if(!n){toast('Gi økta et navn');return}if(pick.length<2){toast('Velg minst 2 øvelser');return}
+  S.custom=S.custom||[];S.custom.push({id:'c'+Date.now(),c:'Egne økter',n,d:'Min egen økt.',ex:pick.slice()});save();filt='Egne økter';go('home');toast('Økta er lagret!')};
+}
+function sess(){
+ $('app').innerHTML=`<button class="btn sec" id="back">← Tilbake</button><div class="card"><span class="tag">Dagens økt</span><h2>${esc(cur.n)}</h2><p class="muted">${esc(cur.d)}</p>`+
+ cur.ex.map(k=>{const e=EX[k],b=S.pr[k];return `<div class="ex"><button class="chk ${done[k]?'on':''}" data-k="${k}" aria-label="Ferdig med ${e.n}">${done[k]?'✓':''}</button><div><b>${e.n}</b><p>${e.h}</p><div class="goal">Mål: ${e.t}</div>${e.u?`<div class="row" style="margin-top:8px"><input type="number" inputmode="numeric" min="0" data-v="${k}" placeholder="${e.u}" value="${vals[k]??''}" aria-label="Resultat ${e.n}"><span class="muted">${e.u}${b!=null?` · rekord ${b}`:''}</span></div>`:''}</div></div>`}).join('')+
+ `<button class="btn full" id="fin">Ferdig med økta</button>${cur.id[0]==='c'?'<button class="btn sec full" id="del">Slett denne økta</button>':''}</div>`;
+ $('back').onclick=()=>go('home');
+ document.querySelectorAll('.chk').forEach(c=>c.onclick=()=>{done[c.dataset.k]=!done[c.dataset.k];c.classList.toggle('on');c.textContent=done[c.dataset.k]?'✓':''});
+ document.querySelectorAll('[data-v]').forEach(i=>i.oninput=()=>{vals[i.dataset.v]=i.value;if(i.value!==''){done[i.dataset.v]=true;const c=document.querySelector(`.chk[data-k="${i.dataset.v}"]`);c.classList.add('on');c.textContent='✓'}});
+ $('fin').onclick=finish;
+ const dl=$('del');if(dl)dl.onclick=()=>modal(`<h3>Slette «${esc(cur.n)}»?</h3><p class="muted">Loggen beholdes.</p><div class="row" style="margin-top:12px"><button class="btn" id="ok">Slett</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{S.custom=S.custom.filter(s=>s.id!==cur.id);save();go('home')});
+}
+function finish(){
+ const ks=cur.ex.filter(k=>done[k]);
+ if(!ks.length){toast('Kryss av øvelsene du har gjort');return}
+ let p=10+ks.length*3,prs=[];
+ if(ks.length===cur.ex.length)p+=5;
+ const res={};
+ ks.forEach(k=>{const v=parseFloat(vals[k]);if(!isNaN(v)&&v>0){res[k]=v;if(EX[k].r&&(S.pr[k]==null||v>S.pr[k])){if(S.pr[k]!=null){p+=15;prs.push(EX[k].n)}S.pr[k]=v}}});
+ const before=level(earned());
+ S.log.push({t:Date.now(),s:cur.id,n:cur.n,ex:ks,res,p});save();
+ const after=level(earned());
+ go('home');
+ toast(after>before?`Nytt nivå: ${LV[after][1]}! +${p} poeng`:prs.length?`Ny rekord i ${prs.join(', ')}! +${p} poeng`:`Bra jobba! +${p} poeng`);
+}
+function rec(){
+ const ks=[...new Set(allSess().flatMap(s=>s.ex))].filter(k=>EX[k].r);
+ $('app').innerHTML=board()+`<div class="card"><h2>Mine rekorder</h2>`+ks.map(k=>`<div class="pr"><div><b>${EX[k].n}</b><br><small class="muted">${EX[k].t}</small></div><div><span class="num">${S.pr[k]??'–'}</span> <small class="muted">${EX[k].u}</small></div></div>`).join('')+
+ `</div><p class="muted">Ny rekord gir 15 bonuspoeng. Første gang du skriver inn et resultat blir det startrekorden din.</p>`;
+}
+function log(){
+ const l=S.log.slice().reverse();
+ $('app').innerHTML=`<div class="card"><h2>Treningslogg</h2>`+(l.length?l.map(x=>`<div class="log"><b>${esc(x.n)}</b> <span class="tag">+${x.p} p</span><br><small>${new Date(x.t).toLocaleString('no-NO',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})} · ${x.ex.length} øvelser${Object.keys(x.res).length?' · '+Object.entries(x.res).map(([k,v])=>`${EX[k].n} ${v}`).join(', '):''}</small></div>`).join(''):'<p class="muted">Ingen økter ennå. Velg en økt på Hjem!</p>')+
+ `</div><button class="btn full" id="share">Kopier ukesrapport til mamma/pappa</button>`;
+ $('share').onclick=()=>{const k=wk(Date.now()),w=S.log.filter(x=>wk(x.t)===k);
+  const txt=`${S.name} – hockeytrening denne uka: ${w.length} økter (${w.map(x=>x.n).join(', ')||'ingen'}). ${earned()} poeng totalt, nivå ${LV[level(earned())][1]}, ${streak()} uker på rad.`+(Object.keys(S.pr).length?' Rekorder: '+Object.entries(S.pr).map(([k,v])=>`${EX[k].n} ${v} ${EX[k].u}`).join(', ')+'.':'');
+  copy(txt,'Kopiert! Lim inn i en melding.')};
+}
+function shop(){
+ const pts=earned()-spent();
+ $('app').innerHTML=board()+`<div class="card"><h2>Premier</h2>`+S.rewards.map((r,i)=>`<div class="reward"><div><b>${esc(r.n)}</b><br><span class="cost">${r.c} p</span></div><button class="btn ${pts<r.c?'sec':''}" data-i="${i}">${pts<r.c?`Mangler ${r.c-pts}`:'Løs inn'}</button></div>`).join('')+
+ `</div><div class="card"><h3>Innløst</h3>${S.spent.length?S.spent.slice().reverse().map(r=>`<div class="log">${esc(r.n)} <span class="tag">−${r.c} p</span><br><small>${new Date(r.t).toLocaleDateString('no-NO')}</small></div>`).join(''):'<p class="muted">Ingenting ennå.</p>'}</div>
+ <p class="muted">En voksen godkjenner med PIN. Voksne kan endre premiene under Innstillinger.</p>`;
+ document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{const r=S.rewards[b.dataset.i];if(pts<r.c){toast(`Du trenger ${r.c-pts} poeng til`);return}
+  if(!S.pin){toast('En voksen må sette PIN under Innstillinger først');return}
+  pinDlg(`Godkjenn: ${r.n} (${r.c} poeng)`,()=>{S.spent.push({n:r.n,c:r.c,t:Date.now()});save();go('shop');toast('Premie innløst!')})});
+}
+function set(){
+ $('app').innerHTML=`<div class="card"><h2>Innstillinger</h2>
+ <label for="nm">Navn</label><input id="nm" maxlength="20" value="${esc(S.name)}" style="width:100%">
+ <label for="ag">Nivå</label><select id="ag" style="width:100%"><option value="junior">Junior (ca. 6–9 år)</option><option value="ungdom">Ungdom (ca. 10–14 år)</option></select>
+ <label for="gl">Ukemål (økter)</label><input id="gl" type="number" min="1" max="7" value="${S.goal}">
+ <button class="btn full" id="sv">Lagre</button></div>
+ <div class="card"><h3>For voksne</h3><p class="muted">PIN brukes til å godkjenne premier og endre premielisten.</p>
+ <button class="btn sec" id="pin">${S.pin?'Endre PIN':'Sett PIN'}</button> <button class="btn sec" id="rw">Endre premier</button></div>
+ <div class="card"><h3>Sikkerhetskopi</h3><p class="muted">${storeLine()} Slettes nettleserdata, forsvinner det. Kopier koden av og til og send den til mamma eller pappa, så kan alt hentes tilbake.</p>
+ <button class="btn sec" id="bk">Kopier sikkerhetskode</button> <button class="btn sec" id="rs">Gjenopprett</button></div>`;
+ $('ag').value=S.age;
+ $('sv').onclick=()=>{const n=$('nm').value.trim();if(n)S.name=n;S.age=$('ag').value;S.goal=Math.min(7,Math.max(1,parseInt($('gl').value)||3));save();toast('Lagret')};
+ $('pin').onclick=()=>{const setNew=()=>modal(`<h3>Ny PIN (4 siffer)</h3><input id="p1" type="password" inputmode="numeric" maxlength="4" style="width:100%;margin-top:10px"><div class="row" style="margin-top:12px"><button class="btn" id="ok">Lagre</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{const v=$('p1').value;if(!/^\d{4}$/.test(v)){toast('Bruk 4 siffer');return false}S.pin=v;save();toast('PIN lagret');go('set')});
+  S.pin?pinDlg('Skriv nåværende PIN',setNew):setNew()};
+ $('rw').onclick=()=>{const ed=()=>modal(`<h3>Premier</h3><p class="muted">Én per linje: navn ; poeng</p><textarea id="rt">${esc(S.rewards.map(r=>r.n+' ; '+r.c).join('\n'))}</textarea><div class="row" style="margin-top:12px"><button class="btn" id="ok">Lagre</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
+   const r=$('rt').value.split('\n').map(l=>l.split(';')).filter(a=>a[0].trim()&&parseInt(a[1])>0).map(a=>({n:a[0].trim().slice(0,60),c:parseInt(a[1])}));if(!r.length){toast('Legg inn minst én premie');return false}S.rewards=r;save();toast('Premier lagret')});
+  S.pin?pinDlg('Skriv PIN for å endre premier',ed):toast('Sett PIN først')};
+ $('bk').onclick=()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify(S)))),'Sikkerhetskode kopiert');
+ $('rs').onclick=restoreDlg;
+}
+function copy(t,msg){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(msg)).catch(()=>modal(`<h3>Kopier teksten</h3><textarea readonly>${esc(t)}</textarea><div class="row" style="margin-top:12px"><button class="btn" id="ok">Lukk</button></div>`,()=>{}))}
+function modal(html,onOk){$('mbody').innerHTML=html;$('modal').classList.add('show');const f=$('mbody').querySelector('input,textarea');if(f)f.focus();
+ $('ok').onclick=()=>{if(onOk()!==false)close()};const c=$('cx');if(c)c.onclick=close}
+function close(){$('modal').classList.remove('show')}
+function pinDlg(title,onOk){modal(`<h3>${esc(title)}</h3><input id="pp" type="password" inputmode="numeric" maxlength="4" placeholder="PIN" style="width:100%;margin-top:10px"><div class="row" style="margin-top:12px"><button class="btn" id="ok">OK</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{if($('pp').value!==S.pin){toast('Feil PIN');return false}close();setTimeout(onOk,50);return false})}
+function restoreDlg(){modal(`<h3>Gjenopprett</h3><p class="muted">Lim inn sikkerhetskoden. Det som ligger her nå blir erstattet.</p><textarea id="rc"></textarea><div class="row" style="margin-top:12px"><button class="btn" id="ok">Gjenopprett</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
+ try{const d=JSON.parse(decodeURIComponent(escape(atob($('rc').value.trim()))));if(!d.name||!Array.isArray(d.log))throw 0;d.rewards=d.rewards||DEF_REW.slice();d.spent=d.spent||[];d.pr=d.pr||{};d.goal=d.goal||3;d.custom=d.custom||[];S=d;save();toast('Gjenopprettet!');setTimeout(()=>go('home'),50)}catch(e){toast('Ugyldig kode');return false}})}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>go(b.dataset.v));
+render();
+}
+</script>
+</body>
+</html>

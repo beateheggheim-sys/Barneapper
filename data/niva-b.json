@@ -1,0 +1,1756 @@
+{
+ "lists": [
+  {
+   "id": "verb-fortid",
+   "name": "Uregelrette verb – fortid",
+   "words": [
+    {
+     "no": "gikk (gå)",
+     "en": "went"
+    },
+    {
+     "no": "så (se)",
+     "en": "saw"
+    },
+    {
+     "no": "spiste (spise)",
+     "en": "ate"
+    },
+    {
+     "no": "drakk (drikke)",
+     "en": "drank"
+    },
+    {
+     "no": "kom (komme)",
+     "en": "came"
+    },
+    {
+     "no": "tok (ta)",
+     "en": "took"
+    },
+    {
+     "no": "ga (gi)",
+     "en": "gave"
+    },
+    {
+     "no": "fikk (få)",
+     "en": "got"
+    },
+    {
+     "no": "gjorde (gjøre)",
+     "en": "did"
+    },
+    {
+     "no": "hadde (ha)",
+     "en": "had"
+    },
+    {
+     "no": "var (være)",
+     "en": "was/were"
+    },
+    {
+     "no": "sa (si)",
+     "en": "said"
+    },
+    {
+     "no": "skrev (skrive)",
+     "en": "wrote"
+    },
+    {
+     "no": "leste (lese)",
+     "en": "read"
+    },
+    {
+     "no": "sov (sove)",
+     "en": "slept"
+    },
+    {
+     "no": "sprang (løpe)",
+     "en": "ran"
+    },
+    {
+     "no": "svømte (svømme)",
+     "en": "swam"
+    },
+    {
+     "no": "kjøpte (kjøpe)",
+     "en": "bought"
+    },
+    {
+     "no": "tenkte (tenke)",
+     "en": "thought"
+    },
+    {
+     "no": "fant (finne)",
+     "en": "found"
+    },
+    {
+     "no": "lærte (lære)",
+     "en": "learnt/learned"
+    },
+    {
+     "no": "forsto (forstå)",
+     "en": "understood"
+    },
+    {
+     "no": "glemte (glemme)",
+     "en": "forgot"
+    },
+    {
+     "no": "begynte (begynne)",
+     "en": "began"
+    },
+    {
+     "no": "vant (vinne)",
+     "en": "won"
+    },
+    {
+     "no": "mistet (miste)",
+     "en": "lost"
+    },
+    {
+     "no": "kjørte (kjøre)",
+     "en": "drove"
+    },
+    {
+     "no": "fløy (fly)",
+     "en": "flew"
+    },
+    {
+     "no": "brakk (brekke)",
+     "en": "broke"
+    },
+    {
+     "no": "sang (synge)",
+     "en": "sang"
+    }
+   ]
+  },
+  {
+   "id": "folelser",
+   "name": "Følelser",
+   "words": [
+    {
+     "no": "glad",
+     "en": "happy"
+    },
+    {
+     "no": "lei seg",
+     "en": "sad/upset"
+    },
+    {
+     "no": "sint",
+     "en": "angry"
+    },
+    {
+     "no": "redd",
+     "en": "scared/afraid/frightened"
+    },
+    {
+     "no": "nervøs",
+     "en": "nervous"
+    },
+    {
+     "no": "spent",
+     "en": "excited"
+    },
+    {
+     "no": "stolt",
+     "en": "proud"
+    },
+    {
+     "no": "flau",
+     "en": "embarrassed"
+    },
+    {
+     "no": "sjenert",
+     "en": "shy"
+    },
+    {
+     "no": "skuffet",
+     "en": "disappointed"
+    },
+    {
+     "no": "overrasket",
+     "en": "surprised"
+    },
+    {
+     "no": "forvirret",
+     "en": "confused"
+    },
+    {
+     "no": "bekymret",
+     "en": "worried"
+    },
+    {
+     "no": "lettet",
+     "en": "relieved"
+    },
+    {
+     "no": "sjalu",
+     "en": "jealous"
+    },
+    {
+     "no": "ensom",
+     "en": "lonely"
+    },
+    {
+     "no": "kjedet seg",
+     "en": "bored"
+    },
+    {
+     "no": "fornøyd",
+     "en": "pleased/satisfied"
+    },
+    {
+     "no": "irritert",
+     "en": "annoyed/irritated"
+    },
+    {
+     "no": "takknemlig",
+     "en": "grateful/thankful"
+    }
+   ]
+  },
+  {
+   "id": "personlighet",
+   "name": "Personlighet",
+   "words": [
+    {
+     "no": "snill",
+     "en": "kind"
+    },
+    {
+     "no": "ærlig",
+     "en": "honest"
+    },
+    {
+     "no": "modig",
+     "en": "brave"
+    },
+    {
+     "no": "morsom",
+     "en": "funny"
+    },
+    {
+     "no": "smart",
+     "en": "clever/smart"
+    },
+    {
+     "no": "lat",
+     "en": "lazy"
+    },
+    {
+     "no": "flittig",
+     "en": "hard-working"
+    },
+    {
+     "no": "høflig",
+     "en": "polite"
+    },
+    {
+     "no": "frekk",
+     "en": "rude/cheeky"
+    },
+    {
+     "no": "tålmodig",
+     "en": "patient"
+    },
+    {
+     "no": "utålmodig",
+     "en": "impatient"
+    },
+    {
+     "no": "egoistisk",
+     "en": "selfish"
+    },
+    {
+     "no": "sjenerøs",
+     "en": "generous"
+    },
+    {
+     "no": "pålitelig",
+     "en": "reliable"
+    },
+    {
+     "no": "kreativ",
+     "en": "creative"
+    },
+    {
+     "no": "rolig",
+     "en": "calm/quiet"
+    },
+    {
+     "no": "selvsikker",
+     "en": "confident"
+    },
+    {
+     "no": "vennlig",
+     "en": "friendly"
+    },
+    {
+     "no": "sta",
+     "en": "stubborn"
+    },
+    {
+     "no": "nysgjerrig",
+     "en": "curious"
+    }
+   ]
+  },
+  {
+   "id": "sterke-adj",
+   "name": "Sterkere ord enn «very»",
+   "words": [
+    {
+     "no": "veldig bra",
+     "en": "excellent/great/brilliant"
+    },
+    {
+     "no": "veldig dårlig",
+     "en": "terrible/awful"
+    },
+    {
+     "no": "veldig stor",
+     "en": "huge/enormous"
+    },
+    {
+     "no": "veldig liten",
+     "en": "tiny"
+    },
+    {
+     "no": "veldig kald",
+     "en": "freezing"
+    },
+    {
+     "no": "veldig varm",
+     "en": "boiling"
+    },
+    {
+     "no": "veldig sulten",
+     "en": "starving"
+    },
+    {
+     "no": "veldig trøtt",
+     "en": "exhausted"
+    },
+    {
+     "no": "veldig redd",
+     "en": "terrified"
+    },
+    {
+     "no": "veldig glad",
+     "en": "delighted"
+    },
+    {
+     "no": "veldig sint",
+     "en": "furious"
+    },
+    {
+     "no": "veldig morsom",
+     "en": "hilarious"
+    },
+    {
+     "no": "veldig rar",
+     "en": "bizarre"
+    },
+    {
+     "no": "veldig pen",
+     "en": "gorgeous/beautiful"
+    },
+    {
+     "no": "veldig skitten",
+     "en": "filthy"
+    },
+    {
+     "no": "veldig gammel",
+     "en": "ancient"
+    },
+    {
+     "no": "veldig viktig",
+     "en": "essential/vital"
+    },
+    {
+     "no": "veldig overrasket",
+     "en": "amazed/astonished"
+    }
+   ]
+  },
+  {
+   "id": "bindeord",
+   "name": "Bindeord – lengre setninger",
+   "words": [
+    {
+     "no": "fordi",
+     "en": "because"
+    },
+    {
+     "no": "derfor",
+     "en": "so/therefore"
+    },
+    {
+     "no": "men",
+     "en": "but"
+    },
+    {
+     "no": "likevel",
+     "en": "still/anyway/however"
+    },
+    {
+     "no": "selv om",
+     "en": "although/even though"
+    },
+    {
+     "no": "mens",
+     "en": "while"
+    },
+    {
+     "no": "hvis",
+     "en": "if"
+    },
+    {
+     "no": "med mindre",
+     "en": "unless"
+    },
+    {
+     "no": "før",
+     "en": "before"
+    },
+    {
+     "no": "etter at",
+     "en": "after"
+    },
+    {
+     "no": "til slutt",
+     "en": "finally/in the end/eventually"
+    },
+    {
+     "no": "først",
+     "en": "first/first of all"
+    },
+    {
+     "no": "så (deretter)",
+     "en": "then"
+    },
+    {
+     "no": "dessuten",
+     "en": "besides/also/moreover"
+    },
+    {
+     "no": "for eksempel",
+     "en": "for example"
+    },
+    {
+     "no": "i stedet for",
+     "en": "instead of"
+    },
+    {
+     "no": "på grunn av",
+     "en": "because of"
+    },
+    {
+     "no": "i tillegg",
+     "en": "in addition/as well"
+    },
+    {
+     "no": "derimot",
+     "en": "on the other hand"
+    },
+    {
+     "no": "enten … eller",
+     "en": "either … or"
+    }
+   ]
+  },
+  {
+   "id": "tid-frekvens",
+   "name": "Tid og hvor ofte",
+   "words": [
+    {
+     "no": "alltid",
+     "en": "always"
+    },
+    {
+     "no": "vanligvis",
+     "en": "usually"
+    },
+    {
+     "no": "ofte",
+     "en": "often"
+    },
+    {
+     "no": "noen ganger",
+     "en": "sometimes"
+    },
+    {
+     "no": "sjelden",
+     "en": "rarely/seldom"
+    },
+    {
+     "no": "aldri",
+     "en": "never"
+    },
+    {
+     "no": "allerede",
+     "en": "already"
+    },
+    {
+     "no": "ennå ikke",
+     "en": "not yet"
+    },
+    {
+     "no": "fortsatt",
+     "en": "still"
+    },
+    {
+     "no": "snart",
+     "en": "soon"
+    },
+    {
+     "no": "nettopp",
+     "en": "just"
+    },
+    {
+     "no": "i det siste",
+     "en": "lately/recently"
+    },
+    {
+     "no": "for lenge siden",
+     "en": "a long time ago"
+    },
+    {
+     "no": "i morgen tidlig",
+     "en": "tomorrow morning"
+    },
+    {
+     "no": "i forgårs",
+     "en": "the day before yesterday"
+    },
+    {
+     "no": "i overmorgen",
+     "en": "the day after tomorrow"
+    },
+    {
+     "no": "hver dag",
+     "en": "every day"
+    },
+    {
+     "no": "to ganger",
+     "en": "twice"
+    },
+    {
+     "no": "en gang i uka",
+     "en": "once a week"
+    },
+    {
+     "no": "til slutt",
+     "en": "at last/finally"
+    }
+   ]
+  },
+  {
+   "id": "skolefag",
+   "name": "Skolen og fagene",
+   "words": [
+    {
+     "no": "fag",
+     "en": "subject"
+    },
+    {
+     "no": "matematikk",
+     "en": "maths/math"
+    },
+    {
+     "no": "naturfag",
+     "en": "science"
+    },
+    {
+     "no": "samfunnsfag",
+     "en": "social studies"
+    },
+    {
+     "no": "historie",
+     "en": "history"
+    },
+    {
+     "no": "geografi",
+     "en": "geography"
+    },
+    {
+     "no": "kunst og håndverk",
+     "en": "arts and crafts"
+    },
+    {
+     "no": "musikk",
+     "en": "music"
+    },
+    {
+     "no": "kroppsøving",
+     "en": "PE/physical education"
+    },
+    {
+     "no": "mat og helse",
+     "en": "food and health/home economics"
+    },
+    {
+     "no": "prøve",
+     "en": "test"
+    },
+    {
+     "no": "eksamen",
+     "en": "exam"
+    },
+    {
+     "no": "karakter",
+     "en": "grade/mark"
+    },
+    {
+     "no": "timeplan",
+     "en": "timetable/schedule"
+    },
+    {
+     "no": "lekser",
+     "en": "homework"
+    },
+    {
+     "no": "oppgave",
+     "en": "task/assignment"
+    },
+    {
+     "no": "svare",
+     "en": "answer"
+    },
+    {
+     "no": "forklare",
+     "en": "explain"
+    },
+    {
+     "no": "øve",
+     "en": "practise/practice"
+    },
+    {
+     "no": "rektor",
+     "en": "headteacher/principal"
+    }
+   ]
+  },
+  {
+   "id": "teknologi",
+   "name": "Teknologi og internett",
+   "words": [
+    {
+     "no": "datamaskin",
+     "en": "computer"
+    },
+    {
+     "no": "bærbar PC",
+     "en": "laptop"
+    },
+    {
+     "no": "nettbrett",
+     "en": "tablet"
+    },
+    {
+     "no": "skjerm",
+     "en": "screen"
+    },
+    {
+     "no": "tastatur",
+     "en": "keyboard"
+    },
+    {
+     "no": "mus",
+     "en": "mouse"
+    },
+    {
+     "no": "lade",
+     "en": "charge"
+    },
+    {
+     "no": "lader",
+     "en": "charger"
+    },
+    {
+     "no": "passord",
+     "en": "password"
+    },
+    {
+     "no": "laste ned",
+     "en": "download"
+    },
+    {
+     "no": "laste opp",
+     "en": "upload"
+    },
+    {
+     "no": "lagre",
+     "en": "save"
+    },
+    {
+     "no": "slette",
+     "en": "delete"
+    },
+    {
+     "no": "søke",
+     "en": "search"
+    },
+    {
+     "no": "nettside",
+     "en": "website"
+    },
+    {
+     "no": "app",
+     "en": "app"
+    },
+    {
+     "no": "innlogging",
+     "en": "login"
+    },
+    {
+     "no": "melding",
+     "en": "message"
+    },
+    {
+     "no": "dele",
+     "en": "share"
+    },
+    {
+     "no": "oppdatering",
+     "en": "update"
+    }
+   ]
+  },
+  {
+   "id": "spill-media",
+   "name": "Spill, film og media",
+   "words": [
+    {
+     "no": "spill",
+     "en": "game"
+    },
+    {
+     "no": "spiller",
+     "en": "player"
+    },
+    {
+     "no": "nivå",
+     "en": "level"
+    },
+    {
+     "no": "poeng",
+     "en": "points/score"
+    },
+    {
+     "no": "vinne",
+     "en": "win"
+    },
+    {
+     "no": "tape",
+     "en": "lose"
+    },
+    {
+     "no": "lag",
+     "en": "team"
+    },
+    {
+     "no": "motstander",
+     "en": "opponent"
+    },
+    {
+     "no": "utfordring",
+     "en": "challenge"
+    },
+    {
+     "no": "oppdrag",
+     "en": "mission/quest"
+    },
+    {
+     "no": "film",
+     "en": "film/movie"
+    },
+    {
+     "no": "serie",
+     "en": "series"
+    },
+    {
+     "no": "episode",
+     "en": "episode"
+    },
+    {
+     "no": "skuespiller",
+     "en": "actor"
+    },
+    {
+     "no": "regissør",
+     "en": "director"
+    },
+    {
+     "no": "publikum",
+     "en": "audience"
+    },
+    {
+     "no": "anmeldelse",
+     "en": "review"
+    },
+    {
+     "no": "nyheter",
+     "en": "news"
+    },
+    {
+     "no": "avis",
+     "en": "newspaper"
+    },
+    {
+     "no": "reklame",
+     "en": "advert/advertisement/ad"
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport og trening",
+   "words": [
+    {
+     "no": "trening",
+     "en": "training/practice"
+    },
+    {
+     "no": "kamp",
+     "en": "match/game"
+    },
+    {
+     "no": "turnering",
+     "en": "tournament"
+    },
+    {
+     "no": "mål",
+     "en": "goal"
+    },
+    {
+     "no": "dommer",
+     "en": "referee"
+    },
+    {
+     "no": "trener",
+     "en": "coach"
+    },
+    {
+     "no": "tilskuer",
+     "en": "spectator"
+    },
+    {
+     "no": "skøyter",
+     "en": "skates"
+    },
+    {
+     "no": "hockeykølle",
+     "en": "hockey stick"
+    },
+    {
+     "no": "puck",
+     "en": "puck"
+    },
+    {
+     "no": "keeper",
+     "en": "goalkeeper/goalie"
+    },
+    {
+     "no": "skade",
+     "en": "injury"
+    },
+    {
+     "no": "svett",
+     "en": "sweaty"
+    },
+    {
+     "no": "sliten",
+     "en": "tired/exhausted"
+    },
+    {
+     "no": "konkurranse",
+     "en": "competition"
+    },
+    {
+     "no": "lagkamerat",
+     "en": "teammate"
+    },
+    {
+     "no": "garderobe",
+     "en": "changing room/locker room"
+    },
+    {
+     "no": "bane",
+     "en": "pitch/rink/field"
+    },
+    {
+     "no": "uavgjort",
+     "en": "draw/tie"
+    },
+    {
+     "no": "seier",
+     "en": "victory/win"
+    }
+   ]
+  },
+  {
+   "id": "kropp-helse",
+   "name": "Kropp og helse",
+   "words": [
+    {
+     "no": "helse",
+     "en": "health"
+    },
+    {
+     "no": "sunn",
+     "en": "healthy"
+    },
+    {
+     "no": "syk",
+     "en": "ill/sick"
+    },
+    {
+     "no": "forkjølet",
+     "en": "have a cold"
+    },
+    {
+     "no": "feber",
+     "en": "fever/temperature"
+    },
+    {
+     "no": "hodepine",
+     "en": "headache"
+    },
+    {
+     "no": "vondt i magen",
+     "en": "stomach ache/tummy ache"
+    },
+    {
+     "no": "hoste",
+     "en": "cough"
+    },
+    {
+     "no": "nyse",
+     "en": "sneeze"
+    },
+    {
+     "no": "skade",
+     "en": "injury/hurt"
+    },
+    {
+     "no": "blod",
+     "en": "blood"
+    },
+    {
+     "no": "bein (skjelett)",
+     "en": "bone"
+    },
+    {
+     "no": "muskel",
+     "en": "muscle"
+    },
+    {
+     "no": "hjerne",
+     "en": "brain"
+    },
+    {
+     "no": "lunger",
+     "en": "lungs"
+    },
+    {
+     "no": "mage",
+     "en": "stomach"
+    },
+    {
+     "no": "søvn",
+     "en": "sleep"
+    },
+    {
+     "no": "medisin",
+     "en": "medicine"
+    },
+    {
+     "no": "lege",
+     "en": "doctor"
+    },
+    {
+     "no": "sykehus",
+     "en": "hospital"
+    }
+   ]
+  },
+  {
+   "id": "natur-miljo",
+   "name": "Natur, vær og miljø",
+   "words": [
+    {
+     "no": "miljø",
+     "en": "environment"
+    },
+    {
+     "no": "klima",
+     "en": "climate"
+    },
+    {
+     "no": "klimaendringer",
+     "en": "climate change"
+    },
+    {
+     "no": "forurensning",
+     "en": "pollution"
+    },
+    {
+     "no": "søppel",
+     "en": "rubbish/litter/trash"
+    },
+    {
+     "no": "resirkulere",
+     "en": "recycle"
+    },
+    {
+     "no": "spare",
+     "en": "save"
+    },
+    {
+     "no": "energi",
+     "en": "energy"
+    },
+    {
+     "no": "strøm",
+     "en": "electricity/power"
+    },
+    {
+     "no": "fornybar",
+     "en": "renewable"
+    },
+    {
+     "no": "oversvømmelse",
+     "en": "flood"
+    },
+    {
+     "no": "tørke",
+     "en": "drought"
+    },
+    {
+     "no": "jordskjelv",
+     "en": "earthquake"
+    },
+    {
+     "no": "vulkan",
+     "en": "volcano"
+    },
+    {
+     "no": "skog",
+     "en": "forest"
+    },
+    {
+     "no": "ørken",
+     "en": "desert"
+    },
+    {
+     "no": "hav",
+     "en": "ocean/sea"
+    },
+    {
+     "no": "kyst",
+     "en": "coast"
+    },
+    {
+     "no": "dal",
+     "en": "valley"
+    },
+    {
+     "no": "temperatur",
+     "en": "temperature"
+    }
+   ]
+  },
+  {
+   "id": "reise",
+   "name": "Reise og ferie",
+   "words": [
+    {
+     "no": "reise",
+     "en": "travel/journey/trip"
+    },
+    {
+     "no": "ferie",
+     "en": "holiday/vacation"
+    },
+    {
+     "no": "flyplass",
+     "en": "airport"
+    },
+    {
+     "no": "pass",
+     "en": "passport"
+    },
+    {
+     "no": "billett",
+     "en": "ticket"
+    },
+    {
+     "no": "bagasje",
+     "en": "luggage/baggage"
+    },
+    {
+     "no": "koffert",
+     "en": "suitcase"
+    },
+    {
+     "no": "fly",
+     "en": "plane/aeroplane"
+    },
+    {
+     "no": "avgang",
+     "en": "departure"
+    },
+    {
+     "no": "ankomst",
+     "en": "arrival"
+    },
+    {
+     "no": "forsinket",
+     "en": "delayed"
+    },
+    {
+     "no": "hotell",
+     "en": "hotel"
+    },
+    {
+     "no": "bestille",
+     "en": "book"
+    },
+    {
+     "no": "severdighet",
+     "en": "sight/attraction"
+    },
+    {
+     "no": "turist",
+     "en": "tourist"
+    },
+    {
+     "no": "utlandet",
+     "en": "abroad"
+    },
+    {
+     "no": "kart",
+     "en": "map"
+    },
+    {
+     "no": "valuta",
+     "en": "currency"
+    },
+    {
+     "no": "strand",
+     "en": "beach"
+    },
+    {
+     "no": "kyst",
+     "en": "coast"
+    }
+   ]
+  },
+  {
+   "id": "byen-vei",
+   "name": "Byen og veibeskrivelse",
+   "words": [
+    {
+     "no": "gå rett fram",
+     "en": "go straight on/go straight ahead"
+    },
+    {
+     "no": "ta til venstre",
+     "en": "turn left"
+    },
+    {
+     "no": "ta til høyre",
+     "en": "turn right"
+    },
+    {
+     "no": "i krysset",
+     "en": "at the crossroads/at the junction"
+    },
+    {
+     "no": "rundkjøring",
+     "en": "roundabout"
+    },
+    {
+     "no": "fortau",
+     "en": "pavement/sidewalk"
+    },
+    {
+     "no": "fotgjengerfelt",
+     "en": "zebra crossing/crosswalk"
+    },
+    {
+     "no": "lyskryss",
+     "en": "traffic lights"
+    },
+    {
+     "no": "hjørne",
+     "en": "corner"
+    },
+    {
+     "no": "på motsatt side",
+     "en": "opposite"
+    },
+    {
+     "no": "ved siden av",
+     "en": "next to"
+    },
+    {
+     "no": "mellom",
+     "en": "between"
+    },
+    {
+     "no": "bak",
+     "en": "behind"
+    },
+    {
+     "no": "nær",
+     "en": "near/close to"
+    },
+    {
+     "no": "langt unna",
+     "en": "far away"
+    },
+    {
+     "no": "kjøpesenter",
+     "en": "shopping centre/mall"
+    },
+    {
+     "no": "apotek",
+     "en": "chemist/pharmacy"
+    },
+    {
+     "no": "politistasjon",
+     "en": "police station"
+    },
+    {
+     "no": "rådhus",
+     "en": "town hall"
+    },
+    {
+     "no": "bensinstasjon",
+     "en": "petrol station/gas station"
+    }
+   ]
+  },
+  {
+   "id": "mat-laging",
+   "name": "Mat og matlaging",
+   "words": [
+    {
+     "no": "oppskrift",
+     "en": "recipe"
+    },
+    {
+     "no": "ingrediens",
+     "en": "ingredient"
+    },
+    {
+     "no": "kokk",
+     "en": "cook/chef"
+    },
+    {
+     "no": "komfyr",
+     "en": "cooker/stove"
+    },
+    {
+     "no": "stekeovn",
+     "en": "oven"
+    },
+    {
+     "no": "stekepanne",
+     "en": "frying pan"
+    },
+    {
+     "no": "kjele",
+     "en": "pot/saucepan"
+    },
+    {
+     "no": "kniv",
+     "en": "knife"
+    },
+    {
+     "no": "skjære",
+     "en": "cut/slice"
+    },
+    {
+     "no": "steke",
+     "en": "fry"
+    },
+    {
+     "no": "koke",
+     "en": "boil"
+    },
+    {
+     "no": "bake",
+     "en": "bake"
+    },
+    {
+     "no": "blande",
+     "en": "mix"
+    },
+    {
+     "no": "smake",
+     "en": "taste"
+    },
+    {
+     "no": "krydder",
+     "en": "spice"
+    },
+    {
+     "no": "salt",
+     "en": "salt"
+    },
+    {
+     "no": "pepper",
+     "en": "pepper"
+    },
+    {
+     "no": "mel",
+     "en": "flour"
+    },
+    {
+     "no": "deilig",
+     "en": "delicious/tasty"
+    },
+    {
+     "no": "ekkel",
+     "en": "disgusting"
+    }
+   ]
+  },
+  {
+   "id": "hjem-arbeid",
+   "name": "Hjemme og husarbeid",
+   "words": [
+    {
+     "no": "rydde",
+     "en": "tidy/tidy up"
+    },
+    {
+     "no": "vaske opp",
+     "en": "wash up/do the dishes"
+    },
+    {
+     "no": "støvsuge",
+     "en": "hoover/vacuum"
+    },
+    {
+     "no": "re opp sengen",
+     "en": "make the bed"
+    },
+    {
+     "no": "handle",
+     "en": "go shopping/shop"
+    },
+    {
+     "no": "lage mat",
+     "en": "cook"
+    },
+    {
+     "no": "tørke støv",
+     "en": "dust"
+    },
+    {
+     "no": "vaske klær",
+     "en": "do the laundry/do the washing"
+    },
+    {
+     "no": "ta ut søpla",
+     "en": "take out the rubbish/take out the trash"
+    },
+    {
+     "no": "oppvaskmaskin",
+     "en": "dishwasher"
+    },
+    {
+     "no": "vaskemaskin",
+     "en": "washing machine"
+    },
+    {
+     "no": "loft",
+     "en": "attic"
+    },
+    {
+     "no": "kjeller",
+     "en": "basement/cellar"
+    },
+    {
+     "no": "garasje",
+     "en": "garage"
+    },
+    {
+     "no": "nabo",
+     "en": "neighbour/neighbor"
+    },
+    {
+     "no": "flytte",
+     "en": "move"
+    },
+    {
+     "no": "leilighet",
+     "en": "flat/apartment"
+    },
+    {
+     "no": "gang",
+     "en": "hall/hallway"
+    },
+    {
+     "no": "møbler",
+     "en": "furniture"
+    },
+    {
+     "no": "lommepenger",
+     "en": "pocket money"
+    }
+   ]
+  },
+  {
+   "id": "jobb-framtid",
+   "name": "Jobb og framtid",
+   "words": [
+    {
+     "no": "jobb",
+     "en": "job/work"
+    },
+    {
+     "no": "yrke",
+     "en": "profession/occupation"
+    },
+    {
+     "no": "søke",
+     "en": "apply"
+    },
+    {
+     "no": "lønn",
+     "en": "salary/pay/wages"
+    },
+    {
+     "no": "sjef",
+     "en": "boss"
+    },
+    {
+     "no": "kollega",
+     "en": "colleague"
+    },
+    {
+     "no": "utdanning",
+     "en": "education"
+    },
+    {
+     "no": "universitet",
+     "en": "university"
+    },
+    {
+     "no": "ingeniør",
+     "en": "engineer"
+    },
+    {
+     "no": "advokat",
+     "en": "lawyer"
+    },
+    {
+     "no": "forsker",
+     "en": "scientist/researcher"
+    },
+    {
+     "no": "journalist",
+     "en": "journalist"
+    },
+    {
+     "no": "elektriker",
+     "en": "electrician"
+    },
+    {
+     "no": "snekker",
+     "en": "carpenter"
+    },
+    {
+     "no": "rørlegger",
+     "en": "plumber"
+    },
+    {
+     "no": "tannlege",
+     "en": "dentist"
+    },
+    {
+     "no": "veterinær",
+     "en": "vet/veterinarian"
+    },
+    {
+     "no": "programmerer",
+     "en": "programmer/developer"
+    },
+    {
+     "no": "drøm",
+     "en": "dream"
+    },
+    {
+     "no": "framtid",
+     "en": "future"
+    }
+   ]
+  },
+  {
+   "id": "samtale",
+   "name": "Fraser i samtale",
+   "words": [
+    {
+     "no": "jeg er enig",
+     "en": "I agree"
+    },
+    {
+     "no": "jeg er uenig",
+     "en": "I disagree"
+    },
+    {
+     "no": "jeg tror at",
+     "en": "I think that"
+    },
+    {
+     "no": "etter min mening",
+     "en": "in my opinion"
+    },
+    {
+     "no": "hva mener du",
+     "en": "what do you mean"
+    },
+    {
+     "no": "kan du gjenta",
+     "en": "can you repeat that/could you say that again"
+    },
+    {
+     "no": "jeg skjønner ikke",
+     "en": "I don't understand"
+    },
+    {
+     "no": "hvordan staves det",
+     "en": "how do you spell it"
+    },
+    {
+     "no": "det spiller ingen rolle",
+     "en": "it doesn't matter"
+    },
+    {
+     "no": "det går bra",
+     "en": "it's OK/it's fine"
+    },
+    {
+     "no": "ingen fare",
+     "en": "no problem/no worries"
+    },
+    {
+     "no": "lykke til",
+     "en": "good luck"
+    },
+    {
+     "no": "gratulerer",
+     "en": "congratulations"
+    },
+    {
+     "no": "god bedring",
+     "en": "get well soon"
+    },
+    {
+     "no": "ha det gøy",
+     "en": "have fun"
+    },
+    {
+     "no": "vi ses",
+     "en": "see you"
+    },
+    {
+     "no": "det var synd",
+     "en": "that's a shame/what a pity"
+    },
+    {
+     "no": "jeg gleder meg",
+     "en": "I'm looking forward to it"
+    },
+    {
+     "no": "skynd deg",
+     "en": "hurry up"
+    },
+    {
+     "no": "vær forsiktig",
+     "en": "be careful"
+    }
+   ]
+  },
+  {
+   "id": "lure-ord",
+   "name": "Lure ord (ligner, men betyr noe annet)",
+   "words": [
+    {
+     "no": "sensibel",
+     "en": "sensitive"
+    },
+    {
+     "no": "fornuftig",
+     "en": "sensible"
+    },
+    {
+     "no": "eventuelt",
+     "en": "possibly/if necessary"
+    },
+    {
+     "no": "til slutt",
+     "en": "eventually/finally"
+    },
+    {
+     "no": "aktuell",
+     "en": "relevant/current"
+    },
+    {
+     "no": "faktisk",
+     "en": "actually/in fact"
+    },
+    {
+     "no": "kontrollere",
+     "en": "check"
+    },
+    {
+     "no": "fabrikk",
+     "en": "factory"
+    },
+    {
+     "no": "sjef",
+     "en": "boss"
+    },
+    {
+     "no": "kokk",
+     "en": "chef/cook"
+    },
+    {
+     "no": "komfyr",
+     "en": "cooker/stove"
+    },
+    {
+     "no": "rar",
+     "en": "strange/weird"
+    },
+    {
+     "no": "blank",
+     "en": "shiny"
+    },
+    {
+     "no": "fart",
+     "en": "speed"
+    },
+    {
+     "no": "billett",
+     "en": "ticket"
+    },
+    {
+     "no": "sympatisk",
+     "en": "nice/likeable"
+    },
+    {
+     "no": "gift (ikke ugift)",
+     "en": "married"
+    },
+    {
+     "no": "gift (farlig)",
+     "en": "poison"
+    },
+    {
+     "no": "rabatt",
+     "en": "discount"
+    },
+    {
+     "no": "konkurranse",
+     "en": "competition"
+    }
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "id": "phone",
+   "title": "The Phone in the Lake",
+   "paras": [
+    "It was the first warm day of June, and Oliver had a plan. He and his best friend Sam were going to take the old [rowing boat|robåt] out on the lake behind Sam's grandparents' cabin. They wanted to catch fish – or at least, they wanted to try.",
+    "“Do you know how to row?” Oliver asked. “Of course,” said Sam, which was not completely [true|sant]. After ten minutes of going round in circles, they finally got the boat moving in the right direction.",
+    "The lake was quiet. The only sounds were the birds and the [splash|plasket] of the oars. Oliver took out his phone to film the view. “This is going to look amazing,” he said, holding the phone over the side of the boat to get a better [angle|vinkel].",
+    "That was a mistake. A fish jumped right next to the boat. Sam shouted, Oliver jumped, and the phone [slipped|gled] out of his hand. Plop. It disappeared into the dark water.",
+    "For a moment, neither of them said anything. Then Oliver groaned. “My mum is going to kill me. I've only had it for three months.” He [stared|stirret] at the water as if the phone might float back up. It didn't.",
+    "They rowed back to the cabin in silence. Sam's grandfather was sitting on the [porch|verandaen] with a cup of coffee. When he heard what had happened, he did not laugh, which Oliver was [grateful|takknemlig] for. Instead, he went into the [shed|boden] and came back with a long pole, a strong magnet and a roll of [tape|teip].",
+    "“Phones have metal in them,” he said. “It's worth a try. How deep was it where you dropped it?” The boys had no idea. Sam thought it was three metres. Oliver thought it was a hundred.",
+    "They went back out, this time with Grandad. For almost an hour, they moved the magnet slowly along the bottom. They pulled up a [rusty|rusten] can, an old fishing [hook|krok] and a bicycle bell. But no phone.",
+    "Oliver was about to give up when the pole suddenly felt heavier. Slowly, carefully, Grandad pulled it up. And there, stuck to the magnet and covered in [mud|gjørme], was the phone.",
+    "It did not work, of course. But that evening they put it in a bag of rice, and two days later, to everyone's [surprise|overraskelse], the screen lit up. Oliver had to explain everything to his mum anyway. She was not happy – but she did ask to see the video of the fish."
+   ]
+  },
+  {
+   "id": "lastminute",
+   "title": "The Last Minute",
+   "paras": [
+    "There were only four minutes left of the [final|finalen], and the Hawks were losing 3–2 against the Wolves.",
+    "Elias sat on the bench, breathing hard. His legs felt like jelly. He had played well, but he had also made one big mistake: in the second period, he had lost the puck, and the Wolves had scored.",
+    "“Elias, Noor, Henrik – you're up next,” the coach said. Elias felt his stomach [twist|vri seg]. What if he made another mistake? What if everyone [blamed|ga skylden til] him?",
+    "He [climbed|klatret] over the boards and skated onto the ice. The noise from the crowd was so loud he could hardly hear his own thoughts. He looked up and saw his little brother in the front row, holding a sign that said GO ELIAS!! with the letters getting smaller and smaller, because he had run out of space.",
+    "Elias [grinned|gliste]. Suddenly, he felt a bit calmer.",
+    "The Wolves had the puck. Their best player raced towards the goal, but Noor [blocked|blokkerte] the shot with her body. The puck bounced off the boards, and Elias got there first.",
+    "He did not think. He just skated. A [defender|forsvarer] came towards him, and he moved left, then right, the way he had [practised|øvd] a hundred times in the driveway at home. The defender missed. Now there was only the goalkeeper.",
+    "Elias could have shot. Instead, out of the corner of his eye, he saw Henrik coming in on the other side, completely [unmarked|umarkert]. He passed. Henrik shot. The red light came on.",
+    "3–3.",
+    "The rest of the match went by in a [blur|tåke]. Nobody scored in the last minutes, and the game went to a [penalty shootout|straffeslagkonkurranse]. The Hawks lost it 2–1. Elias missed his penalty.",
+    "In the changing room, he waited for someone to say something about it. But the coach only put a hand on his shoulder. “That pass,” she said. “That was the best thing I've seen all season. Anyone can shoot. It takes [courage|mot] to trust your teammates.”",
+    "On the way home, his little brother was still holding the sign. “You didn't win,” he said. “I know,” said Elias. And for some reason, he was smiling."
+   ]
+  },
+  {
+   "id": "aurora",
+   "title": "Northern Lights",
+   "paras": [
+    "When Lucy's cousin Ben came to visit from Manchester in January, he had one wish. “I want to see the northern lights,” he said on his very first evening. “That's the only thing on my list.”",
+    "Lucy's family lived in Tromsø, so she had seen them many times. “It's not like ordering a pizza,” she told him. “You need a clear sky, darkness and a bit of luck.”",
+    "The first night, it was [cloudy|overskyet]. The second night, it snowed so heavily that they could not see the house across the road. The third night, the sky was clear, but nothing happened. Ben stood in the garden for two hours, until his toes were [numb|nummen].",
+    "“Maybe they don't exist,” he said [gloomily|dystert]. “Maybe Norwegians just made them up for tourists.”",
+    "On the fourth day, Lucy's dad checked the [forecast|værmeldingen] on his phone and said, “Tonight. Put your warmest clothes on.” They drove out of the city, away from the streetlights, and parked by a frozen lake. The [silence|stillheten] was so complete that Ben could hear his own heartbeat.",
+    "At first, there was only a pale stripe across the sky, like a thin cloud. “Is that it?” Ben asked, trying not to sound [disappointed|skuffet].",
+    "“Wait,” said Lucy.",
+    "Slowly, the stripe grew brighter. It turned green, then began to move, [ripple|bølge] and dance, like a curtain in the wind. Then a [hint|snev] of pink appeared at the edges. The whole sky seemed to be alive.",
+    "Ben didn't say anything for a long time. Lucy had seen the lights many times before, but watching his face, it felt like seeing them for the first time again.",
+    "“Okay,” Ben finally whispered. “I take it back. They're real.”",
+    "On the way back to the car, he took about two hundred photos. None of them looked anything like what they had seen. “It doesn't matter,” he said. “I'll remember it anyway.”"
+   ]
+  },
+  {
+   "id": "robot",
+   "title": "The Robot Next Door",
+   "paras": [
+    "The new neighbours moved in on a Tuesday. Mia watched from her bedroom window as two men [unloaded|lastet ut] boxes, a sofa, a fridge – and a robot.",
+    "It was about the size of a ten-year-old, with a round head, two thin arms and wheels instead of feet. It rolled down the ramp of the van, stopped, and looked straight up at Mia's window. Then it waved.",
+    "Mia [ducked|dukket].",
+    "The next morning, the robot was in the neighbours' garden, [raking|raket] leaves. It worked very slowly and very carefully, picking up each leaf one by one. Mia's dad laughed. “At that speed, it'll be finished by Christmas.”",
+    "Mia went over to the fence. “Hello,” she said, feeling a bit silly. “Hello,” said the robot. Its voice was soft and a little [crackly|skurrete]. “My name is Tor. I am learning to be helpful. Am I being helpful?”",
+    "Mia looked at the pile of six leaves. “Maybe a rake would help,” she [suggested|foreslo]. Tor [tilted|vippet] its head. “What is a rake?”",
+    "That was the beginning of a strange friendship. Every afternoon after school, Mia taught Tor something new: how to use a rake, how to play noughts and crosses, and why people laugh at jokes even when they are not very funny. Tor was a terrible joke-teller but an excellent listener.",
+    "One day, Mia came home upset. She had [argued|kranglet] with her best friend and did not want to talk to anyone. She sat on the steps outside, and after a while, Tor rolled over and stopped next to her.",
+    "“You are sad,” it said. “Can I fix it?” “No,” said Mia. “Some things you can't fix. You just have to wait until they get better.” Tor was quiet for a long time. “Then I will wait with you,” it said.",
+    "And it did. They sat there until the streetlights came on. Mia did not feel completely better, but she felt a little less alone.",
+    "The next day, she [made up|ble venner igjen] with her friend. When she told Tor, its eyes [glowed|lyste] a bright, happy blue. “I have learned something new,” it said. “Waiting can be helpful too.”"
+   ]
+  },
+  {
+   "id": "map",
+   "title": "The Map in the Attic",
+   "paras": [
+    "Nobody had been up in Grandma's attic for years. It was dusty, dark and full of things nobody needed: old lamps, broken chairs, boxes of [faded|falmede] photos. So when Grandma asked Sara and Adam to help her [clear it out|rydde det] during the autumn holiday, they were not exactly excited.",
+    "After an hour, they had filled six bags with rubbish. Adam was [sneezing|nøs] every thirty seconds. Then Sara opened a small wooden box at the bottom of an old trunk.",
+    "Inside was a piece of paper, folded many times. When she opened it carefully, she saw that it was a hand-drawn map. It showed the house, the old [barn|låven], the stream and the forest behind. Near a big rock, someone had drawn a small black X.",
+    "“No way,” said Adam. “Treasure!”",
+    "They ran downstairs to show Grandma. She put on her glasses and looked at the map for a long time. Then she smiled. “Your grandfather drew this,” she said. “A very long time ago. Go and look, if you like. I'm not telling you anything.”",
+    "The rock was easy to find, but the ground around it was hard and full of roots. They took turns with the [spade|spaden]. Twice they found something hard, and twice it was just another stone. Adam wanted to give up. Sara didn't.",
+    "Then the spade hit something that made a hollow, metal sound. It was an old [biscuit tin|kakeboks], so rusty that they could hardly open it.",
+    "Inside there was no gold and no jewels. There were three glass marbles, a pocket knife, a photo of a young man and woman laughing on a bicycle, and a note. The [handwriting|håndskriften] was the same as on the map. It said: To whoever finds this – I hope you are as happy as I am today.",
+    "When they gave the tin to Grandma, she was quiet for a while. She held the photo very carefully. “That's us,” she said at last. “The summer we got [engaged|forlovet]. He must have buried it the next day.”",
+    "Adam looked at the marbles. Sara looked at Grandma. Neither of them said that it was not real treasure, because both of them knew that it was."
+   ]
+  }
+ ]
+}
