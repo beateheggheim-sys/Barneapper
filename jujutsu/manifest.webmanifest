@@ -1,0 +1,1 @@
+{"name": "Jujutsu hjemme", "short_name": "Jujutsu", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#1f2a44", "icons": [{"src": "../icons/jujutsu.png", "sizes": "512x512", "type": "image/png"}]}

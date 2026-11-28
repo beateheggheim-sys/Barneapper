@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="no"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mattetrening</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Matte"><meta name="theme-color" content="#c2410c"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="../icons/matte.png">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+/* VOICE   vennlig og tydelig for barn 8–14: store tall og ord, lite tekst, store knapper
+   IDEA    en ruteark- eller skrivebokside: oppgaver på kartotekkort
+   PICTURE den store oppgaven midt på skjermen
+   COLOUR  papirhvitt, én fast farge per app, gul overstrykingstusj som aksent
+   TYPE    Patrick Hand for oppgaver og titler, Nunito for resten. LAYOUT én kolonne, maks 720px */
+:root{color-scheme:light dark;--bg:light-dark(#fdfeff,#121c33);--line:light-dark(#dbe7f7,#22325a);--ink:light-dark(#1b2a4a,#eaf0ff);--soft:light-dark(#56668a,#a9b6d6);--blue:light-dark(#c2410c,#ffb08a);--card:light-dark(#ffffff,#1b2846);--margin:light-dark(#f2a3a6,#8a3b48);--hi:#ffd84a;--hil:light-dark(#ffe37a,rgba(255,216,74,.32));--ok:light-dark(#178a4c,#5fd394);--bad:light-dark(#d23c45,#ff7b84);--btnink:light-dark(#fff,#0f1a33);--sh:0 2px 0 light-dark(#c9d6ea,#0b1224);--lift:0 10px 26px light-dark(rgba(20,40,90,.12),rgba(0,0,0,.35))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:17px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;min-height:100vh;background:linear-gradient(90deg,transparent max(3vw,12px),var(--margin) max(3vw,12px) calc(max(3vw,12px) + 2px),transparent 0),repeating-linear-gradient(90deg,transparent 0 23px,var(--line) 23px 24px),repeating-linear-gradient(180deg,var(--bg) 0 23px,var(--line) 23px 24px)}
+.wrap{max-width:720px;margin:0 auto;padding:24px 20px 72px 34px}
+h1{font:400 clamp(34px,7vw,48px)/1.05 'Patrick Hand',cursive;margin:6px 0 6px;text-wrap:balance}
+h2{font:400 30px/1.1 'Patrick Hand',cursive;margin:28px 0 12px}
+.hl{background:linear-gradient(transparent 58%,var(--hil) 58% 92%,transparent 92%);padding:0 6px}
+.lead{color:var(--soft);margin:0 0 20px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tabs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tab{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:16px 18px 14px;background:var(--card);border-radius:6px;box-shadow:var(--sh),var(--lift);text-align:left;border-top:6px solid var(--blue);min-height:112px}
+.tname{font:400 27px/1.05 'Patrick Hand',cursive}.tmeta{color:var(--soft);font-size:14px}
+.lvl{display:grid;gap:12px}.lvl .tab{min-height:0;border-top-width:8px}
+.stars{display:inline-flex;gap:2px;margin-top:auto}.stars svg{width:22px;height:22px;fill:var(--line)}.stars svg.on{fill:var(--hi);filter:drop-shadow(0 1px 0 #b98d00)}
+.done .stars svg{width:64px;height:64px}
+.pill{display:inline-block;background:var(--hil);border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.chip{min-height:44px;min-width:44px;padding:6px 14px;border-radius:999px;background:var(--card);box-shadow:var(--sh);font-weight:800}
+.chip[aria-pressed=true]{background:var(--blue);color:var(--btnink)}
+.back{color:var(--blue);font-weight:800;padding:8px 0;min-height:44px}
+.btn{min-height:48px;padding:10px 22px;border-radius:999px;background:var(--blue);color:var(--btnink);font-weight:800;font-size:17px}
+.btn.ok{background:var(--ok)}.btn.ghost{background:transparent;color:var(--blue);box-shadow:inset 0 0 0 2px currentColor}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:18px 0}.row.start{justify-content:flex-start}
+.prog{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:4px}.prog i{display:block;height:100%;background:var(--hi);border-radius:9px;transition:width .3s}
+.count{text-align:center;color:var(--soft);font-size:14px;margin:6px 0 10px}
+.ask{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--card);border-radius:10px;box-shadow:var(--sh),var(--lift);padding:28px 18px 22px;border-top:8px solid var(--margin);margin:8px 0 16px;text-align:center}
+.ask small{font-size:14px;color:var(--soft);font-weight:700}
+.q{font:400 clamp(44px,13vw,80px)/1.05 'Patrick Hand',cursive;overflow-wrap:anywhere}
+.q.s{font-size:clamp(30px,8vw,44px)}
+input{font:400 40px/1.2 'Patrick Hand',cursive;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:8px;padding:6px 12px;width:100%;max-width:300px;text-align:center;min-height:56px}
+input:focus{outline:none;border-color:var(--blue)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.opt{background:var(--card);border-radius:8px;box-shadow:var(--sh);padding:14px 10px;min-height:76px;font:400 32px/1.1 'Patrick Hand',cursive;overflow-wrap:anywhere}
+.opt.ok{background:var(--ok);color:var(--btnink)}.opt.bad{background:var(--bad);color:var(--btnink)}.opt:disabled{cursor:default}.opt:disabled:not(.ok):not(.bad){opacity:.5}
+.fb{font-weight:800;margin:0}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+.list{background:var(--card);border-radius:6px;box-shadow:var(--sh);overflow:hidden;text-align:left}
+.list div{padding:10px 16px;border-bottom:1px solid var(--line);font:400 24px/1.25 'Patrick Hand',cursive}.list div:last-child{border:0}
+.note{font-size:14px;color:var(--soft);margin-top:22px}
+.today{background:var(--card);border-radius:10px;box-shadow:var(--sh);padding:14px 18px;border-left:8px solid var(--hi);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.today b{font:400 30px 'Patrick Hand',cursive}
+@media(max-width:520px){.wrap{padding-right:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><main class="wrap" id="root"></main>
+<script>{
+const KIND='matte',TITLE='Mattetrening',PFX='matte-';
+const STAVE={};
+const $=s=>document.querySelector(s),root=$('#root');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem(PFX+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(PFX+k,JSON.stringify(v))}catch(e){}}};
+let P=LS.get('p',{level:0,best:{},days:{}});
+const pad=n=>String(n).padStart(2,'0');const day=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const stars=n=>`<span class="stars" role="img" aria-label="${n} av 3 stjerner">${[1,2,3].map(i=>`<svg viewBox="0 0 24 24" class="${i<=n?'on':''}"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>`).join('')}</span>`;
+const starCount=p=>p>=90?3:p>=70?2:p>=40?1:0;
+const LEVELS=[['Nivå 1 – Start','ca. 3.–4. trinn (8–10 år)'],['Nivå 2 – Videre','ca. 5.–6. trinn (10–12 år)'],['Nivå 3 – Ekspert','ca. 7.–9. trinn (12–14 år)']];
+const N=10;const ui={view:P.level?'home':'pick',tables:[]};
+const minus='−',times='·';
+const fmt=n=>n<0?minus+Math.abs(n):String(n);
+function opts(ans,spread){const s=new Set([ans]);let g=0;while(s.size<4&&g++<50){const d=rnd(1,spread)*(Math.random()<.5?-1:1);s.add(ans+d)}return shuffle([...s]).map(fmt)}
+/* ---------- matte ---------- */
+const MODES={matte:{
+1:[['gange','Gangetabell','Velg tabeller'],['pm','Pluss og minus','Innen 100'],['dob','Dobbelt og halvparten','Doble og halvere'],['mix','Blandet','Litt av alt']],
+2:[['gange','Gangetabell','Opp til 12 og ukjent faktor'],['pm','Pluss og minus','Innen 1000'],['del','Deling','Dele uten rest'],['mix','Blandet','Også tosifret ganger ensifret']],
+3:[['store','Store gangestykker','11–15-gangen og kvadrattall'],['neg','Negative tall','Regn med minus'],['pro','Prosent og brøk','Prosent av og brøkdel av'],['mix','Blandet','Med regnerekkefølge']]},
+stave:{
+1:[['ord','Velg riktig ord','Hvilken skrivemåte er riktig?'],['og','og eller å','Fyll inn riktig ord'],['hor','Hør og skriv','Skriv ordet du hører']],
+2:[['ord','Velg riktig ord','Vanskeligere ord'],['og','og eller å','Fyll inn riktig ord'],['naar','nå eller når','Fyll inn riktig ord'],['hor','Hør og skriv','Skriv ordet du hører']],
+3:[['ord','Velg riktig ord','Lange og lånte ord'],['dem','de eller dem','Fyll inn riktig ord'],['sammen','Sammensatte ord','Skrives sammen eller hver for seg?'],['hor','Hør og skriv','Skriv ordet du hører']]}};
+function genMath(m,L){
+ const T=ui.tables.length?ui.tables:(L===1?[1,2,3,4,5,6,7,8,9,10]:[2,3,4,5,6,7,8,9,10,11,12]);
+ const g={
+ gange(){const a=pick(T),b=rnd(1,L===1?10:12);if(L===2&&Math.random()<.35)return{q:`? ${times} ${a} = ${a*b}`,a:b,t:'num'};return Math.random()<.5?{q:`${a} ${times} ${b}`,a:a*b,t:'num'}:{q:`${b} ${times} ${a}`,a:a*b,t:'num'}},
+ pm(){const M=L===1?100:1000;if(Math.random()<.5){const a=rnd(L===1?5:50,M-(L===1?5:50)),b=rnd(1,M-a);return{q:`${a} + ${b}`,a:a+b,t:'num'}}const a=rnd(L===1?10:100,M),b=rnd(1,a);return{q:`${a} ${minus} ${b}`,a:a-b,t:'num'}},
+ dob(){if(Math.random()<.5){const n=rnd(2,50);return{q:`Dobbelt av ${n}`,a:n*2,t:'num',s:1}}const n=rnd(1,50)*2;return{q:`Halvparten av ${n}`,a:n/2,t:'num',s:1}},
+ del(){const b=rnd(2,10),a=rnd(1,12);return{q:`${a*b} : ${b}`,a:a,t:'num'}},
+ tosif(){const a=rnd(11,49),b=rnd(2,9);return{q:`${a} ${times} ${b}`,a:a*b,t:'num'}},
+ store(){if(Math.random()<.4){const n=rnd(2,15);return Math.random()<.5?{q:`${n}²`,a:n*n,t:'num'}:{q:`√${n*n}`,a:n,t:'num'}}const a=rnd(11,15),b=rnd(2,12);return{q:`${a} ${times} ${b}`,a:a*b,t:'num'}},
+ neg(){const k=rnd(0,3);let q,a;if(k===0){const x=-rnd(1,20),y=rnd(1,20);q=`(${fmt(x)}) + ${y}`;a=x+y}else if(k===1){const x=rnd(1,20),y=rnd(x+1,30);q=`${x} ${minus} ${y}`;a=x-y}else if(k===2){const x=-rnd(2,9),y=rnd(2,9);q=`(${fmt(x)}) ${times} ${y}`;a=x*y}else{const y=rnd(2,9),r=-rnd(2,9);q=`${fmt(r*y)} : ${y}`;a=r}return{q,a,t:'choice',o:opts(a,6)}},
+ pro(){if(Math.random()<.5){const p=pick([10,20,25,50,75]),base=p===25||p===75?rnd(1,20)*4:rnd(1,20)*10;return{q:`${p} % av ${base}`,a:base*p/100,t:'num',s:1}}const [n,d]=pick([[1,2],[1,4],[3,4],[1,3],[2,3],[1,5],[2,5],[3,5],[1,10],[3,10]]),base=d*rnd(2,12);return{q:`${n}/${d} av ${base}`,a:base*n/d,t:'num',s:1}},
+ rek(){const a=rnd(2,9),b=rnd(2,9),c=rnd(2,9);return Math.random()<.5?{q:`${a} + ${b} ${times} ${c}`,a:a+b*c,t:'num'}:{q:`(${a+b} ${minus} ${b}) ${times} ${c}`,a:a*c,t:'num'}}};
+ if(m!=='mix')return g[m]();
+ const pool=L===1?['gange','pm','dob']:L===2?['gange','pm','del','tosif']:['store','neg','pro','rek'];return g[pick(pool)]();
+}
+/* ---------- stave ---------- */
+function genStave(m,L){const D=STAVE[L];
+ if(m==='ord'||m==='sammen'){const w=pick(D[m==='ord'?'ord':'sammen']);return{q:m==='ord'?'Hvilket ord er riktig skrevet?':'Hvordan skrives det?',a:w[0],t:'choice',o:shuffle(w.slice(0,3)),qs:1}}
+ if(m==='hor'){const w=pick(D.ord)[0];return{q:'Lytt og skriv ordet',a:w,t:'text',say:w,qs:1}}
+ const key=m,it=pick(D[key]),ans=it[1],cap=/^[A-ZÆØÅ]/.test(ans),choices=m==='og'?['og','å']:m==='naar'?['nå','når']:['de','dem'];
+ return{q:it[0],a:ans,t:'choice',o:choices.map(c=>cap?c[0].toUpperCase()+c.slice(1):c),qs:1,sent:1}}
+function gen(m,L){let tries=0,q;do{q=KIND==='matte'?genMath(m,L):genStave(m,L)}while(ui.order&&ui.order.some(x=>x.q===q.q&&String(x.a)===String(q.a))&&tries++<20);return q}
+/* ---------- tale ---------- */
+let NBV=null;function nbVoice(){if(!('speechSynthesis' in window))return null;const v=speechSynthesis.getVoices();return v.find(x=>/^(nb|no|nn)/i.test(x.lang))||null}
+function say(t){try{const v=nbVoice();if(!v)return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.8;speechSynthesis.speak(u);return true}catch(e){return false}}
+/* ---------- visninger ---------- */
+const lvl=()=>P.level;const modes=()=>MODES[KIND][lvl()];
+function todayStat(){return P.days[day()]||{r:0,c:0}}
+function vPick(){return `<h1><span class="hl">${esc(TITLE)}</span></h1><p class="lead">Velg nivå. Du kan bytte når som helst.</p><div class="lvl">${LEVELS.map((l,i)=>`<button class="tab" data-lvl="${i+1}"><span class="tname">${l[0]}</span><span class="tmeta">${l[1]}</span></button>`).join('')}</div><p class="note">Fremgangen lagres bare på denne enheten.</p>`}
+function vHome(){const t=todayStat();return `<h1><span class="hl">${esc(TITLE)}</span></h1>
+<p class="lead">${LEVELS[lvl()-1][0]} · <button class="back" data-act="lvl" style="padding:0;min-height:0">Bytt nivå</button></p>
+<div class="today"><span>I dag:</span><span><b>${t.r}</b> runder</span><span><b>${t.c}</b> riktige</span>${t.r>=3?'<span class="pill">Dagens mål nådd!</span>':'<span class="tmeta">Mål: 3 runder</span>'}</div>
+<h2>Velg øvelse</h2><div class="tabs">${modes().map(([k,n,d])=>`<button class="tab" data-mode="${k}"><span class="tname">${n}</span><span class="tmeta">${d}</span>${stars(starCount(P.best[lvl()+k]||0))}</button>`).join('')}</div>
+${ui.noVoice?'<p class="fb bad" style="margin-top:16px">Denne enheten har ingen norsk stemme, så «Hør og skriv» virker ikke her. Velg en annen øvelse.</p>':''}<p class="note">Én runde er ${N} oppgaver. Fremgangen lagres bare på denne enheten.</p>`}
+function vTables(){const all=lvl()===1?[1,2,3,4,5,6,7,8,9,10]:[2,3,4,5,6,7,8,9,10,11,12];return `<button class="back" data-back="home">← Tilbake</button><h1>Gangetabell</h1><p class="lead">Velg tabellene du vil øve på, eller ingen for alle.</p>
+<div class="chips">${all.map(n=>`<button class="chip" data-tab="${n}" aria-pressed="${ui.tables.includes(n)}">${n}</button>`).join('')}</div>
+<div class="row start"><button class="btn ok" data-act="go">Start</button>${ui.tables.length?`<button class="btn ghost" data-act="clear">Alle tabeller</button>`:''}</div>`}
+function vRound(){const x=ui.order[ui.i],c=ui.checked;const input=x.t==='num'||x.t==='text';
+return `<button class="back" data-back="home">← Avslutt</button><div class="prog"><i style="width:${ui.i/N*100}%"></i></div><p class="count">${ui.i+1} av ${N}</p>
+<form class="ask" id="f"><small>${x.sent?'Fyll inn':x.qs?'':'Regn ut'}</small><span class="q ${x.qs||x.s?'s':''}">${esc(x.q).replace('___','<u>&nbsp;?&nbsp;</u>')}</span>
+${x.say?`<button type="button" class="btn ghost" data-act="say">Hør ordet</button>`:''}
+${input?`<input id="ans" ${x.t==='num'?'inputmode="numeric" pattern="[0-9]*"':''} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" ${c?'disabled':''} value="${esc(ui.typed||'')}" aria-label="Svar">`:''}
+${c==='ok'?'<p class="fb ok">Riktig!</p>':c==='bad'?`<p class="fb bad">Riktig svar: ${esc(fmt(x.a))}</p>`:''}
+${input?`<div class="row" style="margin:6px 0 0">${c?'<button class="btn" type="button" data-act="next" id="nb">Neste →</button>':'<button class="btn ok" type="submit">Sjekk</button>'}</div>`:''}</form>
+${!input?`<div class="opts">${x.o.map((o,k)=>{let cl='';if(c){if(String(o)===fmt(x.a)||o===x.a)cl='ok';else if(k===ui.picked)cl='bad'}return `<button class="opt ${cl}" data-pick="${k}" ${c?'disabled':''}>${esc(o)}</button>`}).join('')}</div>${c?'<div class="row"><button class="btn" data-act="next" id="nb">Neste →</button></div>':''}`:''}`}
+function vDone(){const p=Math.round(ui.right/N*100),s=starCount(p);return `<div class="done" style="text-align:center;padding-top:16px">${stars(s)}<h1>${['Fint forsøk!','Godt jobbet!','Kjempebra!','Supert!'][s]}</h1><p class="lead">${ui.right} av ${N} riktige</p>
+<div class="row"><button class="btn ok" data-act="again">Én runde til</button><button class="btn ghost" data-back="home">Til forsiden</button></div>
+${ui.wrong.length?`<h2>Disse kan du øve mer på</h2><div class="list">${ui.wrong.map(x=>`<div>${esc(x.sent?x.q.replace('___',fmt(x.a)):x.qs?fmt(x.a):x.q+' = '+fmt(x.a))}</div>`).join('')}</div>`:''}</div>`}
+function render(){root.innerHTML=({pick:vPick,home:vHome,tables:vTables,round:vRound,done:vDone}[ui.view]||vHome)();scrollTo(0,0);
+ const a=$('#ans');if(a&&!ui.checked)a.focus();const nb=$('#nb');if(nb)nb.focus({preventScroll:true})}
+function start(){ui.view='round';ui.i=0;ui.right=0;ui.wrong=[];ui.order=[];for(let i=0;i<N;i++)ui.order.push(gen(ui.mode,lvl()));ui.checked=null;ui.typed='';ui.picked=null;render();const x=ui.order[0];if(x.say)setTimeout(()=>say(x.say),300)}
+function next(){ui.i++;ui.checked=null;ui.typed='';ui.picked=null;if(ui.i>=N){const p=Math.round(ui.right/N*100),k=lvl()+ui.mode;P.best[k]=Math.max(P.best[k]||0,p);const t=todayStat();t.r++;t.c+=ui.right;P.days[day()]=t;
+ const keys=Object.keys(P.days).sort();if(keys.length>60)delete P.days[keys[0]];LS.set('p',P);ui.view='done';return render()}render();const x=ui.order[ui.i];if(x.say)setTimeout(()=>say(x.say),300)}
+const norm=s=>String(s).trim().toLowerCase().replace(/\s+/g,' ').replace(/^[−-]/,'-');
+function mark(ok){ui.checked=ok?'ok':'bad';const x=ui.order[ui.i];if(ok)ui.right++;else ui.wrong.push(x);render()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
+ if(D.lvl){P.level=+D.lvl;LS.set('p',P);ui.view='home';return render()}
+ if(D.back){ui.view=D.back;return render()}
+ if(D.mode){if(D.mode==='hor'&&!nbVoice()){ui.noVoice=true;return render()}ui.noVoice=false;ui.mode=D.mode;if(D.mode==='gange'){ui.view='tables';return render()}ui.tables=[];return start()}
+ if(D.tab){const n=+D.tab,i=ui.tables.indexOf(n);i>=0?ui.tables.splice(i,1):ui.tables.push(n);return render()}
+ if(D.pick!==undefined){if(ui.checked)return;ui.picked=+D.pick;const x=ui.order[ui.i];return mark(String(x.o[ui.picked])===fmt(x.a))}
+ switch(D.act){case 'lvl':ui.view='pick';return render();case 'go':return start();case 'clear':ui.tables=[];return render();case 'next':return next();case 'again':return start();
+ case 'say':{const ok=say(ui.order[ui.i].say);if(!ok){const f=$('.fb')||document.createElement('p');f.className='fb bad';f.textContent='Denne enheten har ingen norsk stemme. Velg en annen øvelse.';$('#f').appendChild(f)}return}}});
+document.addEventListener('input',e=>{if(e.target.id==='ans')ui.typed=e.target.value});
+document.addEventListener('submit',e=>{e.preventDefault();if(ui.checked)return;const v=$('#ans').value;if(!v.trim())return;ui.typed=v;const x=ui.order[ui.i];mark(norm(v)===norm(String(x.a)))});
+if('speechSynthesis' in window){try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}}
+render();
+}</script></body></html>

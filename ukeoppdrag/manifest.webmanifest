@@ -1,0 +1,1 @@
+{"name": "Ukeoppdrag", "short_name": "Oppdrag", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#0b5e6b", "icons": [{"src": "../icons/ukeoppdrag.png", "sizes": "512x512", "type": "image/png"}]}

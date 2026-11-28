@@ -1,0 +1,1 @@
+{"name": "Mattetrening", "short_name": "Matte", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fdfeff", "theme_color": "#c2410c", "icons": [{"src": "../icons/matte.png", "sizes": "512x512", "type": "image/png"}]}

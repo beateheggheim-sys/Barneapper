@@ -1,0 +1,1 @@
+{"name": "Barneyoga", "short_name": "Yoga", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffffff", "theme_color": "#5b4b8a", "icons": [{"src": "../icons/yoga.png", "sizes": "512x512", "type": "image/png"}]}
