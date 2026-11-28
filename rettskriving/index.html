@@ -112,7 +112,9 @@ function genStave(m,L){const D=STAVE[L];
  return{q:it[0],a:ans,t:'choice',o:choices.map(c=>cap?c[0].toUpperCase()+c.slice(1):c),qs:1,sent:1}}
 function gen(m,L){let tries=0,q;do{q=KIND==='matte'?genMath(m,L):genStave(m,L)}while(ui.order&&ui.order.some(x=>x.q===q.q&&String(x.a)===String(q.a))&&tries++<20);return q}
 /* ---------- tale ---------- */
-let NBV=null;function nbVoice(){if(!('speechSynthesis' in window))return null;const v=speechSynthesis.getVoices();return v.find(x=>/^(nb|no|nn)/i.test(x.lang))||null}
+function nbVoices(){try{return speechSynthesis.getVoices().filter(x=>/^(nb|no|nn)/i.test(x.lang))}catch(e){return[]}}
+function nbVoice(){const vs=nbVoices();return vs.find(v=>v.voiceURI===P.voice)||vs[0]||null}
+function vVoice(){if(KIND!=='stave')return'';const vs=nbVoices();if(!vs.length)return'';const cur=nbVoice();return `<details style="margin-top:22px;background:var(--card);border-radius:8px;padding:10px 14px;box-shadow:var(--sh)"><summary style="cursor:pointer;font-weight:700;min-height:32px">Stemme for «Hør og skriv»</summary><select id="vsel" aria-label="Velg stemme" style="font:inherit;font-size:16px;min-height:48px;width:100%;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px">${vs.map(v=>`<option value="${esc(v.voiceURI)}" ${cur&&v.voiceURI===cur.voiceURI?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select><div class="row start"><button class="btn ghost" data-act="tryvoice">Prøv stemmen</button></div><p class="note" style="margin:0">Stemmene kommer fra enheten. Valget lagres bare her.</p></details>`}
 function say(t){try{const v=nbVoice();if(!v)return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.8;speechSynthesis.speak(u);return true}catch(e){return false}}
 /* ---------- visninger ---------- */
 const lvl=()=>P.level;const modes=()=>MODES[KIND][lvl()];
@@ -122,7 +124,7 @@ function vHome(){const t=todayStat();return `<h1><span class="hl">${esc(TITLE)}<
 <p class="lead">${LEVELS[lvl()-1][0]} · <button class="back" data-act="lvl" style="padding:0;min-height:0">Bytt nivå</button></p>
 <div class="today"><span>I dag:</span><span><b>${t.r}</b> runder</span><span><b>${t.c}</b> riktige</span>${t.r>=3?'<span class="pill">Dagens mål nådd!</span>':'<span class="tmeta">Mål: 3 runder</span>'}</div>
 <h2>Velg øvelse</h2><div class="tabs">${modes().map(([k,n,d])=>`<button class="tab" data-mode="${k}"><span class="tname">${n}</span><span class="tmeta">${d}</span>${stars(starCount(P.best[lvl()+k]||0))}</button>`).join('')}</div>
-${ui.noVoice?'<p class="fb bad" style="margin-top:16px">Denne enheten har ingen norsk stemme, så «Hør og skriv» virker ikke her. Velg en annen øvelse.</p>':''}<p class="note">Én runde er ${N} oppgaver. Fremgangen lagres bare på denne enheten.</p>`}
+${ui.noVoice?'<p class="fb bad" style="margin-top:16px">Denne enheten har ingen norsk stemme, så «Hør og skriv» virker ikke her. Velg en annen øvelse.</p>':''}${vVoice()}<p class="note">Én runde er ${N} oppgaver. Fremgangen lagres bare på denne enheten.</p>`}
 function vTables(){const all=lvl()===1?[1,2,3,4,5,6,7,8,9,10]:[2,3,4,5,6,7,8,9,10,11,12];return `<button class="back" data-back="home">← Tilbake</button><h1>Gangetabell</h1><p class="lead">Velg tabellene du vil øve på, eller ingen for alle.</p>
 <div class="chips">${all.map(n=>`<button class="chip" data-tab="${n}" aria-pressed="${ui.tables.includes(n)}">${n}</button>`).join('')}</div>
 <div class="row start"><button class="btn ok" data-act="go">Start</button>${ui.tables.length?`<button class="btn ghost" data-act="clear">Alle tabeller</button>`:''}</div>`}
@@ -150,10 +152,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  if(D.mode){if(D.mode==='hor'&&!nbVoice()){ui.noVoice=true;return render()}ui.noVoice=false;ui.mode=D.mode;if(D.mode==='gange'){ui.view='tables';return render()}ui.tables=[];return start()}
  if(D.tab){const n=+D.tab,i=ui.tables.indexOf(n);i>=0?ui.tables.splice(i,1):ui.tables.push(n);return render()}
  if(D.pick!==undefined){if(ui.checked)return;ui.picked=+D.pick;const x=ui.order[ui.i];return mark(String(x.o[ui.picked])===fmt(x.a))}
- switch(D.act){case 'lvl':ui.view='pick';return render();case 'go':return start();case 'clear':ui.tables=[];return render();case 'next':return next();case 'again':return start();
+ switch(D.act){case 'tryvoice':say('Hei! Slik høres jeg ut.');return;
+ case 'lvl':ui.view='pick';return render();case 'go':return start();case 'clear':ui.tables=[];return render();case 'next':return next();case 'again':return start();
  case 'say':{const ok=say(ui.order[ui.i].say);if(!ok){const f=$('.fb')||document.createElement('p');f.className='fb bad';f.textContent='Denne enheten har ingen norsk stemme. Velg en annen øvelse.';$('#f').appendChild(f)}return}}});
 document.addEventListener('input',e=>{if(e.target.id==='ans')ui.typed=e.target.value});
 document.addEventListener('submit',e=>{e.preventDefault();if(ui.checked)return;const v=$('#ans').value;if(!v.trim())return;ui.typed=v;const x=ui.order[ui.i];mark(norm(v)===norm(String(x.a)))});
-if('speechSynthesis' in window){try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}catch(e){}}
+document.addEventListener('change',e=>{if(e.target.id==='vsel'){P.voice=e.target.value;LS.set('p',P);say('Hei! Dette er min stemme.')}});
+if('speechSynthesis' in window){try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{if(ui.view==='home'&&!document.querySelector('#vsel:focus'))render()}}catch(e){}}
 render();
 }</script></body></html>

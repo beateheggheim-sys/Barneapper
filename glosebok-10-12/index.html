@@ -147,8 +147,11 @@ const fmt=s=>Math.floor(s/60)+':'+pad(s%60);
 const hhmm=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())};
 const dayKey=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())};
 const canSpeak='speechSynthesis' in window;
-function speak(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(first(t));u.lang='en-GB';u.rate=.85;const vs=speechSynthesis.getVoices();const v=vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
-function speakLong(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.85;const vs=speechSynthesis.getVoices();const v=vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function voices(){try{return speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang))}catch(e){return[]}}
+function pickV(){const vs=voices(),want=LS.get(K('voice'),'');return vs.find(v=>v.voiceURI===want)||vs.find(v=>/^en[-_]GB/i.test(v.lang))||vs[0]||null}
+function vVoice(){if(!canSpeak)return'';const vs=voices();if(!vs.length)return'';const cur=pickV();return `<details><summary>Stemme for engelsk</summary><label class="lbl" for="vsel">Velg stemme</label><select id="vsel" style="font:inherit;font-size:16px;min-height:48px;width:100%;border-radius:8px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px">${vs.map(v=>`<option value="${esc(v.voiceURI)}" ${cur&&v.voiceURI===cur.voiceURI?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select><div class="row start"><button class="btn ghost" data-act="tryvoice">Prøv stemmen</button></div><p class="tip">Stemmene kommer fra enheten. Valget lagres bare her.</p></details>`}
+function speak(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(first(t));u.lang='en-GB';u.rate=.85;const v=pickV();if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function speakLong(t){if(!canSpeak)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.85;const v=pickV();if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
 const SPK='<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 const CHECK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const spkBtn=(en,cls='')=>canSpeak?`<button class="spk ${cls}" data-say="${esc(en)}" aria-label="Hør ${esc(first(en))}">${SPK}</button>`:'';
@@ -183,7 +186,7 @@ ${!data.lists.length&&!LOADED?'<p class="empty">Henter gloser …</p>':''}<div c
 <h2 class="sec-h">Lesing</h2>
 <div class="row start"><button class="btn" data-go="read">Åpne e-boka</button><button class="btn ghost" data-go="book">Tidtaker for vanlig bok</button></div>
 ${CFG.generic?vAdult():art?`<details><summary>For voksne: innstillinger</summary><label class="lbl" for="rmin">Minutter lesing per dag</label><input id="rmin" type="number" min="1" max="120" inputmode="numeric" value="${data.rules.minutes}" style="max-width:140px"><div class="row start"><button class="btn" data-act="saverules">Lagre</button></div><p class="tip">Bare du som eier siden kan endre dette. Barna ser ikke denne boksen når de bruker delingslenken.</p></details>`:''}
-${artReady&&!art?'<p class="note">Egne lister lagres bare på denne enheten.</p>':''}${STORE_OK?`<p class="note">Fremgangen lagres på denne enheten, sammenhengende siden ${esc(new Date(SINCE).toLocaleString('nb-NO',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}.</p>`:''}`}
+${vVoice()}${artReady&&!art?'<p class="note">Egne lister lagres bare på denne enheten.</p>':''}${STORE_OK?`<p class="note">Fremgangen lagres på denne enheten, sammenhengende siden ${esc(new Date(SINCE).toLocaleString('nb-NO',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}.</p>`:''}`}
 
 function vSetup(){return `<h1><span class="hl">Hei!</span></h1><p class="lead">Dette er en glosebok for engelsk. Hva heter du?</p>
 <label class="lbl" for="pname">Navnet ditt</label><input id="pname" autocomplete="off" maxlength="30">
@@ -327,6 +330,7 @@ case 'lock':ui.unlocked=false;ui.adultOpen=false;return render();
 case 'saveprof':{const n=$('#pname2').value.trim(),m=Math.round(+$('#pmin').value);if(!(m>=1&&m<=120))return toast('Velg mellom 1 og 120 minutter');
 if(!prof.pin){const p=$('#ppin').value;if(!/^\d{4}$/.test(p))return toast('Koden må være fire sifre');prof.pin=p}
 prof.name=n;prof.minutes=m;LS.set(K('profile'),prof);ui.unlocked=false;ui.adultOpen=false;saveT();render();return toast('Lagret')}
+case 'tryvoice':return speak('Hello! This is how I sound.');
 case 'showlist':ui.showList=!ui.showList;return render();
 case 'flip':ui.flip=!ui.flip;if(ui.flip&&ui.dir==='no-en')speak(ui.order[ui.i].en);return render();
 case 'next':return next();
@@ -368,6 +372,8 @@ document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='wf')
 if(LS.get(K('bookrun'),null)&&ui.view==='home')ui.view='book';
 if(CFG.generic&&!prof.name&&!prof.skip&&ui.view==='home')ui.view='setup';
 render();
+document.addEventListener('change',e=>{if(e.target.id==='vsel'){LS.set(K('voice'),e.target.value);speak('Hello! This is my voice.')}});
+try{speechSynthesis.onvoiceschanged=()=>{if(ui.view==='home'&&!document.querySelector('#vsel:focus'))render()}}catch(e){}
 artReady=true;
 fetch(CFG.src+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(!d||!Array.isArray(d.lists))return;LS.set(K('cache'),d);applyData(d);LOADED=true;if(['home','read','list'].includes(ui.view)&&!document.querySelector('input:focus,textarea:focus'))render()}).catch(()=>{LOADED=true;if(ui.view==='home')render()});
 }</script></body></html>
