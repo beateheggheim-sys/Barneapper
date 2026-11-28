@@ -1,1 +1,1 @@
-{"name": "Rettskriving", "short_name": "Staving", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fdfeff", "theme_color": "#6d28d9", "icons": [{"src": "../icons/rettskriving.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Rettskriving", "short_name": "Staving", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fdfeff", "theme_color": "#6d28d9", "icons": [{"src": "../icons/rettskriving-v2.png", "sizes": "512x512", "type": "image/png"}]}

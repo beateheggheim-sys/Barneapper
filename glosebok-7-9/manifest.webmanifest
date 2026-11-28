@@ -1,1 +1,1 @@
-{"name": "Gloseboka 7–9 år", "short_name": "Gloser 7–9", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fdfeff", "theme_color": "#2350d0", "icons": [{"src": "../icons/glose.png", "sizes": "512x512", "type": "image/png"}]}
+{"name": "Gloseboka 7–9 år", "short_name": "Gloser 7–9", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fdfeff", "theme_color": "#2350d0", "icons": [{"src": "../icons/glose-en-v2.png", "sizes": "512x512", "type": "image/png"}]}
