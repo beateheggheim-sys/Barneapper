@@ -113,7 +113,7 @@ const TITLE=document.title;
 const FONT='<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">';
 let data;try{data=JSON.parse(document.getElementById('data').textContent)}catch(e){data={lists:[]}}
 data.lists=data.lists||[];data.stories=data.stories||[];
-let LOADED=false;function applyData(d){const mine=(()=>{try{return JSON.parse(localStorage.getItem((data.cfg.pfx||'glose')+'-mine'))||[]}catch(e){return[]}})();data.lists=[...mine,...(d.lists||[])];data.stories=d.stories||[]}
+let LOADED=false;const isFresh=id=>{const m=/^auto-(\d{4}-\d{2}-\d{2})/.exec(id||'');if(!m)return false;const n=new Date(),t=n.getFullYear()+'-'+String(n.getMonth()+1).padStart(2,'0')+'-'+String(n.getDate()).padStart(2,'0');return m[1]===t};function applyData(d){const mine=(()=>{try{return JSON.parse(localStorage.getItem((data.cfg.pfx||'glose')+'-mine'))||[]}catch(e){return[]}})();data.lists=[...mine,...(d.lists||[])];data.stories=d.stories||[]}
 {let c=null;try{c=JSON.parse(localStorage.getItem((data.cfg&&data.cfg.pfx||'glose')+'-cache'))}catch(e){}applyData(c||{lists:[],stories:[]})}
 data.rules=data.rules||{minutes:15};data.cfg=data.cfg||{};
 const CFG=data.cfg,PFX=CFG.pfx||'glose',K=n=>PFX+'-'+n;
@@ -181,7 +181,7 @@ return `<section class="mission"><h2>Dagens oppdrag</h2><p class="tmeta">Gjør b
 function vHome(){return `<h1><span class="hl">${esc(HEAD())}</span></h1><p class="lead">${esc(CFG.lead||'Velg en liste og øv på engelske gloser.')}</p>${STORE_OK?'':'<p class="confirm" style="display:block;margin-bottom:16px"><b>Denne enheten lar ikke siden lagre noe.</b> Navn og fremgang forsvinner når siden lukkes. Åpne lenken i Safari eller Chrome i stedet for fra hjemskjermen.</p>'}
 ${vMission()}
 <h2 class="sec-h">Gloser</h2>
-${!data.lists.length&&!LOADED?'<p class="empty">Henter gloser …</p>':''}<div class="tabs">${data.lists.map((l,k)=>`<button class="tab" style="--c:${COLORS[k%COLORS.length]}" data-open="${esc(l.id)}"><span class="tname">${esc(l.name)}</span><span class="tmeta">${l.words.length} gloser</span>${stars(starCount(best[l.id]||0))}</button>`).join('')}
+${!data.lists.length&&!LOADED?'<p class="empty">Henter gloser …</p>':''}<div class="tabs">${data.lists.map((l,k)=>`<button class="tab" style="--c:${COLORS[k%COLORS.length]}" data-open="${esc(l.id)}"><span class="tname">${esc(l.name)}</span><span class="tmeta">${l.words.length} gloser</span>${stars(starCount(best[l.id]||0))}${isFresh(l.id)&&!best[l.id]?'<span class="pill" style="margin-top:auto">Ny</span>':''}</button>`).join('')}
 <button class="tab new" data-act="newlist"><span class="tname">+ Ny liste</span><span class="tmeta">Legg inn ukas gloser fra skolen</span></button></div>
 <h2 class="sec-h">Lesing</h2>
 <div class="row start"><button class="btn" data-go="read">Åpne e-boka</button><button class="btn ghost" data-go="book">Tidtaker for vanlig bok</button></div>
@@ -248,7 +248,7 @@ function para(s){let out='',last=0;String(s).replace(MK,(m,w,n,i)=>{out+=esc(s.s
 function pages(s){const lim=CFG.pageChars||480,P=[];let cur=[],len=0;for(const p of s.paras){const n=plain(p).length;if(cur.length&&len+n>lim){P.push(cur);cur=[];len=0}cur.push(p);len+=n}if(cur.length)P.push(cur);return P}
 function vRead(){const t=getT();return `${back('home')}<div class="rhead"><h1>E-boka</h1><span class="pill">Lest i dag: ${Math.floor(t.sec/60)} min</span></div>
 <p class="lead">Trykk på de blå ordene for å se hva de betyr på norsk. Tiden teller mens du leser, også når du leser en historie på nytt eller hører den lest høyt.</p>
-<div class="tabs">${data.stories.map((s,k)=>{const wc=wcount(s),rd=t.reads.some(r=>r.kind==='e'&&r.title===s.title);return `<button class="tab" style="--c:${COLORS[(k+2)%COLORS.length]}" data-story="${esc(s.id)}"><span class="tname">${esc(s.title)}</span><span class="tmeta">${wc} ord · ca. ${Math.max(1,Math.round(wc/(CFG.wpm||60)))} min</span>${rd?'<span class="pill" style="margin-top:auto">Lest i dag</span>':''}</button>`}).join('')||'<p class="empty">Ingen tekster ennå.</p>'}</div>
+<div class="tabs">${data.stories.map((s,k)=>{const wc=wcount(s),rd=t.reads.some(r=>r.kind==='e'&&r.title===s.title);return `<button class="tab" style="--c:${COLORS[(k+2)%COLORS.length]}" data-story="${esc(s.id)}"><span class="tname">${esc(s.title)}</span><span class="tmeta">${wc} ord · ca. ${Math.max(1,Math.round(wc/(CFG.wpm||60)))} min</span>${rd?'<span class="pill" style="margin-top:auto">Lest i dag</span>':isFresh(s.id)?'<span class="pill" style="margin-top:auto">Ny</span>':''}</button>`}).join('')||'<p class="empty">Ingen tekster ennå.</p>'}</div>
 ${art?`<details><summary>For voksne: legg til en tekst</summary><label class="lbl" for="stitle">Tittel</label><input id="stitle"><label class="lbl" for="stext">Tekst (tom linje mellom avsnitt)</label><textarea id="stext" style="min-height:200px"></textarea><p class="tip">Vil du at et ord skal kunne trykkes på, skriv [word|ord], for eksempel [brave|modig].</p><button class="btn" data-act="addstory">Legg til</button></details>`:''}`}
 function vStory(){const s=story(),P=pages(s),pg=Math.min(ui.page||0,P.length-1),last=pg===P.length-1,t=getT();
 return `<div class="rhead">${back('read')}<span class="pill" id="rt">Lest i dag: ${fmt(t.sec)} av ${typeof MIN==='function'?MIN():data.rules.minutes} min</span></div><h1>${esc(s.title)}</h1>
@@ -375,5 +375,7 @@ render();
 document.addEventListener('change',e=>{if(e.target.id==='vsel'){LS.set(K('voice'),e.target.value);speak('Hello! This is my voice.')}});
 try{speechSynthesis.onvoiceschanged=()=>{if(ui.view==='home'&&!document.querySelector('#vsel:focus'))render()}}catch(e){}
 artReady=true;
-fetch(CFG.src+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(!d||!Array.isArray(d.lists))return;LS.set(K('cache'),d);applyData(d);LOADED=true;if(['home','read','list'].includes(ui.view)&&!document.querySelector('input:focus,textarea:focus'))render()}).catch(()=>{LOADED=true;if(ui.view==='home')render()});
+let lastFetch=0;function loadData(){lastFetch=Date.now();fetch(CFG.src+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(!d||!Array.isArray(d.lists))return;LS.set(K('cache'),d);applyData(d);LOADED=true;if(['home','read','list'].includes(ui.view)&&!document.querySelector('input:focus,textarea:focus'))render()}).catch(()=>{LOADED=true;if(ui.view==='home')render()});}
+loadData();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&Date.now()-lastFetch>30*60*1000)loadData()});
 }</script></body></html>
