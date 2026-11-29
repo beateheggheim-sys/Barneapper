@@ -1,3 +1,151 @@
 {
- "extra": []
+ "extra": [
+  {
+   "id": "auto-2026-11-29",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjeks",
+       "sjeks",
+       "skjeks"
+      ],
+      [
+       "hjelm",
+       "jelm",
+       "gjelm"
+      ],
+      [
+       "sommer",
+       "somer",
+       "sommmer"
+      ],
+      [
+       "glad",
+       "gla",
+       "glaa"
+      ]
+     ],
+     "og": [
+      [
+       "Det er kaldt ___ mørkt ute.",
+       "og"
+      ],
+      [
+       "Jeg glemte ___ ta med matpakke.",
+       "å"
+      ],
+      [
+       "Hun lærte seg ___ sykle.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "akkurat",
+       "akurat",
+       "akkuratt"
+      ],
+      [
+       "vennlig",
+       "venlig",
+       "vendlig"
+      ],
+      [
+       "skjorte",
+       "sjorte",
+       "kjorte"
+      ],
+      [
+       "matematikk",
+       "matematik",
+       "mattematikk"
+      ]
+     ],
+     "og": [
+      [
+       "Det begynte ___ regne.",
+       "å"
+      ],
+      [
+       "Hun satt ___ leste hele kvelden.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "Vi pleier å bade ___ det er varmt.",
+       "når"
+      ],
+      [
+       "Jeg må gå hjem ___, for det er sent.",
+       "nå"
+      ],
+      [
+       "___ slutter skolen i dag?",
+       "Når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "presentasjon",
+       "presentasion",
+       "presentasjonn"
+      ],
+      [
+       "atmosfære",
+       "atmosfere",
+       "atmossfære"
+      ],
+      [
+       "akvarium",
+       "akkvarium",
+       "akvariumm"
+      ],
+      [
+       "intelligent",
+       "inteligent",
+       "intelligendt"
+      ]
+     ],
+     "dem": [
+      [
+       "Naboene var bortreist, så vi passet katten for ___.",
+       "dem"
+      ],
+      [
+       "___ som vil være med på tur, må melde seg på.",
+       "De"
+      ],
+      [
+       "Hvor lenge har du kjent ___?",
+       "dem"
+      ]
+     ],
+     "sammen": [
+      [
+       "regnjakke",
+       "regn jakke",
+       "regn-jakke"
+      ],
+      [
+       "juleferie",
+       "jule ferie",
+       "jule-ferie"
+      ],
+      [
+       "svømmehall",
+       "svømme hall",
+       "svømme-hall"
+      ]
+     ]
+    }
+   }
+  }
+ ]
 }

@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-11-29",
+   "name": "Dagens gloser: Verktøy (29. november)",
+   "auto": true,
+   "words": [
+    {
+     "no": "hammer",
+     "en": "hammer"
+    },
+    {
+     "no": "spiker",
+     "en": "nail"
+    },
+    {
+     "no": "skrue",
+     "en": "screw"
+    },
+    {
+     "no": "skrutrekker",
+     "en": "screwdriver"
+    },
+    {
+     "no": "sag",
+     "en": "saw"
+    },
+    {
+     "no": "drill",
+     "en": "drill"
+    },
+    {
+     "no": "tang",
+     "en": "pliers"
+    },
+    {
+     "no": "målebånd",
+     "en": "tape measure"
+    },
+    {
+     "no": "lim",
+     "en": "glue"
+    },
+    {
+     "no": "stige",
+     "en": "ladder"
+    },
+    {
+     "no": "tau",
+     "en": "rope"
+    },
+    {
+     "no": "pensel",
+     "en": "brush/paintbrush"
+    },
+    {
+     "no": "bøtte",
+     "en": "bucket"
+    },
+    {
+     "no": "verktøykasse",
+     "en": "toolbox"
+    },
+    {
+     "no": "planke",
+     "en": "plank"
+    }
+   ]
+  },
+  {
    "id": "dyr",
    "name": "Dyr",
    "words": [
@@ -1684,6 +1751,43 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-11-29-1",
+   "title": "The Birdhouse",
+   "auto": true,
+   "paras": [
+    "It is Saturday, and there is snow outside. Nora is eight years old. She is at Grandad's house near the fjord. Grandad has a little red shed full of tools. Nora loves the shed. It smells of wood and old paint.",
+    "“Today we can make something,” says Grandad. “What do you want to make?” Nora looks out of the window. A small bird sits on the fence. It looks cold and [lonely|ensom].",
+    "“A birdhouse!” says Nora. “For the little birds in winter.” Grandad smiles. “Good idea. Let's go to the shed.”",
+    "In the shed, there is a big [toolbox|verktøykasse]. Grandad opens it. Nora sees a hammer, a [saw|sag], a tape measure and a box of [nails|spiker]. There is a pot of glue too.",
+    "First, they [measure|måler] the wood. “Measure two times, cut one time,” says Grandad. Nora holds the tape measure. Grandad draws a line with a pencil.",
+    "Then Grandad cuts the [planks|plankene] with the saw. It is very loud. Nora wears big gloves and a warm hat. She is not scared. She helps Grandad hold the wood.",
+    "Now it is Nora's turn. She takes the hammer and a nail. Bang! Bang! Oops. The nail is [crooked|skjev]. Nora laughs. “Try again,” says Grandad. Bang, bang, bang! This time it is perfect.",
+    "They make four walls, a floor and a roof. Grandad makes a round [hole|hull] in the front with a drill. “This is the door for the birds,” he says.",
+    "Nora paints the birdhouse blue and yellow. She paints a little sun on the roof and a green door. Grandad paints the floor. Oops! He gets paint on his nose. Nora laughs and laughs. It takes a long time, but it looks great.",
+    "Grandad gets the [ladder|stige]. He climbs up and puts the birdhouse in the old apple tree. Nora puts some seeds inside.",
+    "They go inside and drink hot chocolate by the window. They wait and wait. It is very quiet. Nora must not talk. Then a little bird comes. It looks at the hole. It hops in!",
+    "“It likes our house!” says Nora. She feels very [proud|stolt]. Grandad gives her a big hug. “You are a real carpenter now,” he says."
+   ]
+  },
+  {
+   "id": "auto-2026-11-29-2",
+   "title": "The Shy Little Troll",
+   "auto": true,
+   "paras": [
+    "Far up in the mountains, there is a big, quiet forest. In the forest lives a little troll. His name is Tufs. He lives in a cave under an old pine tree. He has a long nose, a long tail and very big feet.",
+    "Tufs is not a scary troll. He is a [shy|sjenert] troll. When people walk in the forest, he hides behind a big stone. He wants to say hello, but he is too shy.",
+    "One morning, Tufs sees a girl on skis. Her name is Ella. She stops by the [path|stien] and looks around. “Oh no,” she says. “I have [lost|mistet] my red mitten!”",
+    "Ella looks in the snow. She looks under the trees. Her hand is very cold. She looks sad. In the end, she skis home with only one mitten.",
+    "Tufs comes out from behind his stone. He looks in the snow too. And there it is! A little red mitten, under a [branch|grein]. Tufs picks it up. It is soft and warm.",
+    "“I must give it back,” he thinks. But he is so shy! His knees [shake|skjelver] when he thinks about it.",
+    "The next day, Ella comes back. Tufs wants to say hello, but he can't. Then he has an idea. He makes a little [snowman|snømann] by the path and puts the red mitten on its head. Then he hides.",
+    "Ella sees the snowman. She sees her red mitten! “Who made this?” she asks. She looks around. She sees a long tail behind the stone. Ella smiles. “Thank you,” she says softly. “You are very kind.”",
+    "Tufs feels warm inside. Slowly, he comes out. “Hello,” he [whispers|hvisker]. Ella is not scared. “Hello! I'm Ella. What's your name?”",
+    "“Tufs,” says the troll. His cheeks are red. Ella gives him a cookie from her bag. Tufs has never had a cookie before. He [tastes|smaker på] it. Mmm!",
+    "Now Ella and Tufs meet every Sunday. They build snowmen and slide down the hill on a [sledge|kjelke]. They have snowball fights and laugh a lot. Tufs is still a little shy with other people. But not with his new friend."
+   ]
+  },
   {
    "id": "max",
    "title": "Max and the Red Ball",
