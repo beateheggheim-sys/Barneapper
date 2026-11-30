@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-11-30",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjøtt",
+       "sjøtt",
+       "kjøt"
+      ],
+      [
+       "hvorfor",
+       "vorfor",
+       "hvorfår"
+      ],
+      [
+       "skjegg",
+       "sjegg",
+       "skjeg"
+      ],
+      [
+       "kveld",
+       "kvell",
+       "kvel"
+      ]
+     ],
+     "og": [
+      [
+       "Bestemor liker ___ strikke.",
+       "å"
+      ],
+      [
+       "Vi bygde en snømann ___ en snøhule.",
+       "og"
+      ],
+      [
+       "Det er morsomt ___ ake.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "kjedelig",
+       "sjedelig",
+       "kjeddelig"
+      ],
+      [
+       "dessuten",
+       "desuten",
+       "dessutten"
+      ],
+      [
+       "nemlig",
+       "nemli",
+       "nemmlig"
+      ],
+      [
+       "umulig",
+       "ummulig",
+       "umuli"
+      ]
+     ],
+     "og": [
+      [
+       "Han lovet ___ rydde rommet sitt.",
+       "å"
+      ],
+      [
+       "Vi satt ved bålet ___ grillet pølser.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "___ har jeg gjort ferdig leksene.",
+       "Nå"
+      ],
+      [
+       "Hun blir alltid glad ___ hun får post.",
+       "når"
+      ],
+      [
+       "Skal vi gå ___ eller senere?",
+       "nå"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "ambulanse",
+       "ambulangse",
+       "ammbulanse"
+      ],
+      [
+       "situasjon",
+       "situasion",
+       "sittuasjon"
+      ],
+      [
+       "konkurranse",
+       "konkuranse",
+       "konkurrance"
+      ],
+      [
+       "tradisjon",
+       "tradision",
+       "tradisjonn"
+      ]
+     ],
+     "dem": [
+      [
+       "___ hadde glemt nøklene sine hjemme.",
+       "De"
+      ],
+      [
+       "Kan du gi ___ beskjed om møtet?",
+       "dem"
+      ],
+      [
+       "Jeg tror ikke ___ har hørt nyheten ennå.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "isbjørn",
+       "is bjørn",
+       "is-bjørn"
+      ],
+      [
+       "vinterjakke",
+       "vinter jakke",
+       "vinter-jakke"
+      ],
+      [
+       "matpakke",
+       "mat pakke",
+       "mat-pakke"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-11-29",
    "auto": true,
    "niva": {

@@ -1,6 +1,93 @@
 {
  "lists": [
   {
+   "id": "auto-2026-11-30",
+   "name": "Dagens gloser: Verdensrommet (30. november)",
+   "auto": true,
+   "words": [
+    {
+     "no": "planet",
+     "en": "planet"
+    },
+    {
+     "no": "astronaut",
+     "en": "astronaut"
+    },
+    {
+     "no": "romskip",
+     "en": "spaceship/spacecraft"
+    },
+    {
+     "no": "rakett",
+     "en": "rocket"
+    },
+    {
+     "no": "bane (rundt en planet eller sol)",
+     "en": "orbit"
+    },
+    {
+     "no": "tyngdekraft",
+     "en": "gravity"
+    },
+    {
+     "no": "teleskop",
+     "en": "telescope"
+    },
+    {
+     "no": "galakse",
+     "en": "galaxy"
+    },
+    {
+     "no": "solsystem",
+     "en": "solar system"
+    },
+    {
+     "no": "komet",
+     "en": "comet"
+    },
+    {
+     "no": "skyte opp",
+     "en": "launch"
+    },
+    {
+     "no": "lande",
+     "en": "land"
+    },
+    {
+     "no": "romvesen",
+     "en": "alien"
+    },
+    {
+     "no": "vektløs",
+     "en": "weightless"
+    },
+    {
+     "no": "krater",
+     "en": "crater"
+    },
+    {
+     "no": "atmosfære",
+     "en": "atmosphere"
+    },
+    {
+     "no": "utforske",
+     "en": "explore"
+    },
+    {
+     "no": "nedtelling",
+     "en": "countdown"
+    },
+    {
+     "no": "satellitt",
+     "en": "satellite"
+    },
+    {
+     "no": "stjernehimmel",
+     "en": "starry sky"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-11-29",
    "name": "Dagens gloser: Campingtur (29. november)",
    "auto": true,
@@ -1747,6 +1834,52 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-11-30-1",
+   "title": "The Night of the Comet",
+   "auto": true,
+   "paras": [
+    "Elias had been waiting for this night for three weeks. Ever since his science teacher had told the class about the comet, he had thought about almost nothing else. According to the news, it would be visible from Norway for only a few nights, and only if the sky was clear.",
+    "The problem was that Elias lived in the middle of Bergen, where it rained more often than not, and where the streetlights made the night sky look orange instead of black. So when his aunt Hanne invited him and his best friend Leah to her cabin in the mountains for the weekend, he almost dropped his phone.",
+    "“Bring warm clothes,” Aunt Hanne said on the phone. “And bring your [patience|tålmodighet]. Comets don't care about our plans.”",
+    "The cabin was small and smelled of firewood and old books. There was no TV and almost no mobile signal, which Leah complained about for exactly ten minutes. After that, she forgot all about it, because Aunt Hanne opened a long wooden box and took out a telescope.",
+    "“It was my father's,” she said, carefully wiping the dust off the lens. “He used to say that looking at the stars made his problems feel smaller.” Elias stared at it. “Does it still work?” he asked. “Let's find out,” said Aunt Hanne.",
+    "But when they went outside after dinner, the sky was full of thick grey clouds. Not a single star was visible. Leah pulled her hat down over her ears. “Maybe the comet is shy,” she said. Elias tried to laugh, but he felt a heavy [disappointment|skuffelse] in his chest.",
+    "They went back inside and played cards by the fire. Aunt Hanne told them about the solar system, and about how the comet had travelled for thousands of years in a huge orbit around the sun. “It's mostly ice and dust,” she explained. “When it gets close to the sun, some of the ice [melts|smelter], and it gets a long, glowing tail.”",
+    "“So it's basically a dirty snowball,” said Leah. “A very old dirty snowball,” Aunt Hanne agreed. “Older than the mountains outside.”",
+    "Elias went to bed early, but he couldn't sleep. He kept getting up to look out of the small window. Clouds. Clouds. More clouds. Some time after midnight, he finally fell asleep.",
+    "Suddenly someone was shaking his shoulder. It was Leah, wearing her jacket over her pyjamas. “Elias! Wake up! The clouds are gone!” she [whispered|hvisket].",
+    "Elias jumped out of bed so fast that he almost tripped over his sleeping bag. Two minutes later, they were standing in the snow outside the cabin with Aunt Hanne, who was holding a [flask|termos] of hot chocolate. Above them, the sky had completely changed. It was black and clear and full of stars – more stars than Elias had ever seen in his life. He could even see the pale band of the Milky Way, our own galaxy, stretching across the sky like a river of light.",
+    "“There,” said Aunt Hanne quietly, pointing towards the mountains in the north-west. At first Elias saw nothing. Then he noticed it: a small, bright spot with a soft, misty tail behind it, like a [brushstroke|penselstrøk] on a dark painting.",
+    "Nobody said anything for a long time. Leah was the first to speak. “It looks like it isn't moving at all,” she said. “It's moving incredibly fast,” said Aunt Hanne. “It's just very, very far away.”",
+    "They took turns looking through the telescope. Through the lens, the comet looked bigger and brighter, and Elias thought he could see the tail [shimmer|glitre]. He tried to take a picture with his phone, but it only showed a black screen with a tiny white dot. “Some things you just have to remember,” Aunt Hanne said, “instead of taking pictures of them.”",
+    "When they finally went back inside, their toes were frozen and their cheeks were red. Leah fell asleep almost at once. Elias lay awake for a while, but this time it was not because he was worried. He was thinking about the comet travelling through the dark for thousands of years, and about how lucky he was to have seen it on the one night it passed by his little corner of the world.",
+    "The next morning, he asked Aunt Hanne if he could borrow the telescope some time. She smiled and shook her head. “No,” she said. “You can keep it. I think my father would have liked that.”"
+   ]
+  },
+  {
+   "id": "auto-2026-11-30-2",
+   "title": "The Wrong Wax",
+   "auto": true,
+   "paras": [
+    "Every year in March, the whole school took part in the big cross-country ski race around the lake. Most of the pupils thought of it as a fun day out, with hot chocolate and buns at the finish line. Mira did not. Mira wanted to win.",
+    "She had been training all winter, going round the [floodlit|opplyst] trail behind the school three evenings a week, even when it was minus fifteen and her eyelashes froze. This year, she was sure, she would finally beat Oskar, who had won the race in her class three years in a row.",
+    "The night before the race, Mira's grandfather offered to wax her skis. “I've waxed skis for sixty years,” he said proudly. “Leave it to me.” Mira was grateful. Waxing was a science, and she always got it wrong.",
+    "The next morning, the weather had changed. During the night, the temperature had risen above zero, and the snow was wet and heavy. Mira clicked her boots into the bindings, took a few steps, and stopped. Her skis didn't [glide|gli]. They stuck to the snow as if they were covered in glue.",
+    "“Grandpa,” she said slowly, “which wax did you use?” Her grandfather looked at the little tin in his hand and went pale. “Oh dear,” he said. “This is the one for really cold snow. And I think I put on… quite a lot.”",
+    "There was no time to fix it. The teacher was already calling everyone to the start line. Mira's stomach turned. Beside her, Oskar was [stretching|tøyde ut] and looking very confident. “Good luck,” he said, and Mira couldn't tell whether he meant it.",
+    "The starting [whistle|fløyte] blew. Everyone shot forward – everyone except Mira, who moved like a person walking through deep mud. Each step made a loud, sticky sound. Klunk. Klunk. Klunk. Some of the younger children who were watching started to giggle.",
+    "By the first corner, she was last. Her face was burning, and not only because of the effort. She thought about giving up. She could just ski back to the start, take off her skis and say she had a stomach ache.",
+    "Then she heard a voice behind her. It was Theo from the class below hers, who had fallen at the start and was now catching up. “Why are you walking?” he asked. “My skis are glued to the snow,” Mira said [miserably|ulykkelig]. Theo looked at her skis and grinned. “Then don't ski,” he said. “Run! My big brother does that when his wax is bad. It looks silly, but it works.”",
+    "Mira had nothing to lose. She started running up the first hill, like a duck in a hurry, pushing hard with her poles. To her surprise, the sticky skis actually helped her uphill: she didn't slide backwards at all. She passed one skier, then two, then five.",
+    "On the flat parts it was harder, and on the downhills it was a disaster. While the others glided down, Mira had to [shuffle|subbe] along step by step. But on every single uphill, she ran, and she kept passing people. The spectators along the track started to cheer for “the running girl”.",
+    "On the last long hill before the finish, she saw a familiar red jacket ahead of her. Oskar. He was tired, and his skis were slipping backwards on the wet snow. Mira gritted her teeth and ran. Klunk, klunk, klunk. Halfway up the hill, she was beside him. At the top, she was in front.",
+    "Then came the final downhill to the finish line. Oskar flew past her like a rocket, and Mira shuffled after him, laughing so much she could hardly breathe. She crossed the line in second place, almost a whole minute ahead of the next skier.",
+    "Her grandfather was waiting at the finish, looking very [sheepish|flau]. “I'm so sorry,” he said. “Next year I'll read the label on the tin.” Mira hugged him. “Don't be sorry, Grandpa. That was the best race I've ever had.”",
+    "Oskar came over with two cups of hot chocolate and handed her one. “I've never seen anyone run up a hill on skis before,” he said. “You were faster than me on every single uphill.” “Next year I'll have the right wax,” Mira said. “Then you'd better watch out.” Oskar laughed. “I'm looking forward to it.”",
+    "And Theo? He came third in his class, and he got a free cinnamon bun from Mira, who told everyone he was the best coach she had ever had."
+   ]
+  },
   {
    "id": "auto-2026-11-29-1",
    "title": "The Tent That Would Not Stand",
