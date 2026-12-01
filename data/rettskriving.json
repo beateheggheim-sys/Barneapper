@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-01",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjenne",
+       "sjenne",
+       "kjene"
+      ],
+      [
+       "skjerf",
+       "sjerf",
+       "skjærf"
+      ],
+      [
+       "hvete",
+       "vete",
+       "hvette"
+      ],
+      [
+       "hoppe",
+       "hope",
+       "hobbe"
+      ]
+     ],
+     "og": [
+      [
+       "Vi pyntet juletreet ___ spiste pepperkaker.",
+       "og"
+      ],
+      [
+       "Det er koselig ___ tenne lys.",
+       "å"
+      ],
+      [
+       "Jeg glemte ___ lukke døren.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "skjønt",
+       "sjønt",
+       "skjønnt"
+      ],
+      [
+       "kjærlighet",
+       "sjærlighet",
+       "kjærlihet"
+      ],
+      [
+       "oppmerksom",
+       "opmerksom",
+       "oppmersom"
+      ],
+      [
+       "hverandre",
+       "verandre",
+       "hverandere"
+      ]
+     ],
+     "og": [
+      [
+       "Han prøvde ___ bære alle posene alene.",
+       "å"
+      ],
+      [
+       "Hun sto i kø ___ ventet tålmodig.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "Mormor ringer alltid ___ hun har bakt.",
+       "når"
+      ],
+      [
+       "___ må vi skynde oss, ellers kommer vi for sent.",
+       "Nå"
+      ],
+      [
+       "Vet du ___ butikken stenger?",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "kvittering",
+       "kvitering",
+       "kvitterring"
+      ],
+      [
+       "eksperiment",
+       "ekssperiment",
+       "eksperimment"
+      ],
+      [
+       "generasjon",
+       "generasion",
+       "jenerasjon"
+      ],
+      [
+       "arrangere",
+       "arangere",
+       "arrangsjere"
+      ]
+     ],
+     "dem": [
+      [
+       "Har du sett ___ nye vottene mine?",
+       "de"
+      ],
+      [
+       "Vi inviterte ___ på julegrøt.",
+       "dem"
+      ],
+      [
+       "___ som har glemt gymtøy, kan låne av skolen.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "pepperkake",
+       "pepper kake",
+       "pepper-kake"
+      ],
+      [
+       "adventskalender",
+       "advents kalender",
+       "advents-kalender"
+      ],
+      [
+       "julenisse",
+       "jule nisse",
+       "jule-nisse"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-11-30",
    "auto": true,
    "niva": {

@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-01",
+   "name": "Dagens gloser: I butikken (1. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "kasse",
+     "en": "checkout/till"
+    },
+    {
+     "no": "kvittering",
+     "en": "receipt"
+    },
+    {
+     "no": "handlekurv",
+     "en": "basket/shopping basket"
+    },
+    {
+     "no": "handlevogn",
+     "en": "trolley/cart"
+    },
+    {
+     "no": "pris",
+     "en": "price"
+    },
+    {
+     "no": "billig",
+     "en": "cheap"
+    },
+    {
+     "no": "dyr (som koster mye)",
+     "en": "expensive"
+    },
+    {
+     "no": "vekslepenger",
+     "en": "change"
+    },
+    {
+     "no": "å betale",
+     "en": "pay"
+    },
+    {
+     "no": "å bytte (en vare)",
+     "en": "exchange"
+    },
+    {
+     "no": "tilbud",
+     "en": "special offer/deal"
+    },
+    {
+     "no": "kø",
+     "en": "queue/line"
+    },
+    {
+     "no": "størrelse",
+     "en": "size"
+    },
+    {
+     "no": "å prøve (klær)",
+     "en": "try on"
+    },
+    {
+     "no": "Hvor mye koster det?",
+     "en": "how much is it/how much does it cost"
+    },
+    {
+     "no": "Kan jeg hjelpe deg?",
+     "en": "can I help you"
+    },
+    {
+     "no": "Jeg bare titter.",
+     "en": "I'm just looking"
+    },
+    {
+     "no": "kontanter",
+     "en": "cash"
+    },
+    {
+     "no": "utsolgt",
+     "en": "sold out"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-11-30",
    "name": "Dagens gloser: Verdensrommet (30. november)",
    "auto": true,
@@ -1834,6 +1917,51 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-01-1",
+   "title": "The Note on the Receipt",
+   "auto": true,
+   "paras": [
+    "The bookshop on the corner of the old street in Bergen was so small that only three people could be inside at the same time. It smelled of dust, old paper and coffee, and Sofie loved it. Every Saturday she spent her pocket money there, because the books were [second-hand|brukte] and cost almost nothing.",
+    "This Saturday it was raining, as usual. Sofie and her best friend Amir shook the water off their jackets and squeezed in through the door. A little bell rang above their heads. Behind the [counter|disken], the owner, a tall woman with grey hair and green glasses, looked up from her crossword.",
+    "“Hello again,” she said. “The new boxes are on the bottom shelf. I haven't even looked through them myself yet.”",
+    "Sofie went straight to the boxes. After a while she found a thick book about sailing ships with a dark blue cover. It was [dusty|støvete], and the corners were soft because it had been read so many times. She paid twenty kroner, and the owner gave her a receipt. “Do you want a bag?” the woman asked. “No thanks,” said Sofie. “It's going straight into my backpack.”",
+    "At home, in the warm kitchen, Sofie opened the book. Something slipped out from between the pages and landed on the table. It was another receipt, but a very old one. The paper was yellow, and the numbers had almost [faded|falmet] away. At the top it said BOKHANDELEN, and the date was 14 March 1989.",
+    "“Amir, look at this,” she said. Amir leaned over the table. On the back of the old receipt someone had written in small, neat [handwriting|håndskrift]: To whoever finds this: the treasure is behind the third book on the highest shelf. Good luck!",
+    "“A treasure!” Amir whispered. “It's probably nothing,” said Sofie, but her heart was beating fast. “It was written more than thirty-five years ago. Anything could have happened since then.” “Then we have to check,” said Amir. “Today. Before somebody else finds it.”",
+    "They ran all the way back through the rain. When the little bell rang again, the owner raised her eyebrows. “Back already? Did you forget something?” Sofie hesitated. She didn't want to tell anyone about the treasure yet. “We just want to look at some books,” she said. “On the top shelf.”",
+    "The owner pointed at an old wooden [ladder|stige] in the corner. “Help yourselves. But be careful.” Amir held the ladder while Sofie climbed up. The highest [shelf|hylle] was full of heavy history books. She counted: one, two, three. Then she pulled out the third book and put her hand into the dark space behind it. Her fingers touched something cold and made of metal.",
+    "It was a small tin box with a picture of a ship on the lid. Sofie climbed down carefully, and they opened it together. Inside there were five glass marbles, a shiny button, a drawing of a cat and a note written in the same handwriting as the receipt: Congratulations! You are now a member of the Secret Book Club. Please put something of your own in the box and hide it again.",
+    "Sofie and Amir looked at each other, [puzzled|forvirret]. Then they heard a laugh behind them. The owner had taken off her glasses and was wiping her eyes. “I can't believe it,” she said. “I wrote that note when I was eleven. My father owned this shop back then. I hid the box, put the receipt in a book and waited and waited. Nobody ever found it, and in the end I forgot all about it.”",
+    "“So you are the Secret Book Club?” asked Amir. “I was the only member,” she said, and she [blushed|rødmet] a little. “It was a very small club.”",
+    "“Not anymore,” said Sofie. She took a [bookmark|bokmerke] out of her backpack. She had made it herself, and there was a drawing of a whale on it. She put it in the tin box next to the drawing of the cat. Amir searched his pockets and found a shiny coin from Sweden, and he put that in too.",
+    "The owner smiled. “Then we need a new note,” she said. She found a pen and a fresh receipt, and the three of them wrote the message together. When they had finished, Sofie climbed up the ladder again and hid the box behind the third book on the highest shelf.",
+    "“Now we wait,” said the owner. “Maybe another thirty-five years.” “That's fine,” said Sofie with a [grin|glis]. “Members of the Secret Book Club are very good at waiting.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-01-2",
+   "title": "The Hat Tower",
+   "auto": true,
+   "paras": [
+    "Class 6B needed money. In the spring they wanted to go on a class trip to a cabin in the mountains, and the cabin was not free. So when the town had its Christmas market on the first weekend of December, Nora, Elias and Mina offered to run a [stall|bod].",
+    "“We'll sell things that nobody can resist,” said Elias. He had a plan, and he had written it in his notebook: Christmas cards drawn by the class, [knitted|strikkede] hats made by Mina's grandmother, and gingerbread biscuits in small paper bags. “It's perfect,” he said. “We'll be rich by lunchtime.”",
+    "On Saturday morning it was minus twelve degrees. The square was full of little wooden huts with lights, and the air smelled of cinnamon and roasted almonds. Their stall was at the very end, next to a man who was selling woollen socks. They put everything out on the table and waited for the [customers|kunder].",
+    "And they waited. People walked past, glanced at the cards and walked on. A lady picked up a hat, said “How lovely!” and put it down again. After one hour they had sold exactly one bag of gingerbread biscuits, and that was to Mina's dad.",
+    "“This is a disaster,” said Elias. His nose was red, and his fingers were so [frozen|frosne] that he could hardly write in his notebook. “Nobody wants to buy anything when they're this cold,” said Mina. “They just want to get warm.”",
+    "Nora looked at the man in the next hut. There was a long [queue|kø] in front of him, and he was selling socks. Thick, warm, boring socks. “Wait a minute,” Nora said slowly. “People aren't buying cards today. They're buying things that keep them warm.” She looked at the pile of hats. Then she pulled one onto her head. It was green with a big white pompom.",
+    "“Elias,” she said. “Put on a hat. Actually, put on three hats.” “Three?” said Elias. “Trust me,” said Nora.",
+    "Two minutes later Elias was standing on a box with three hats on his head, one on top of the other, like a very tall cake. Mina was wearing a red hat with ears like a fox. Nora held up a [sign|skilt] that she had made from a piece of cardboard: COLD EARS? WE CAN HELP!",
+    "“Warm hats!” shouted Elias. “Knitted by a real grandmother! Every hat comes with a free Christmas card!” People stopped. Some of them laughed. A little boy pointed at Elias and said, “Look, Mummy, he's a hat tower!” His mother laughed too, and then she bought two hats, one for each of them.",
+    "After that, it was as if somebody had opened a door. A teenager bought the fox hat. An old man bought a blue one and said it was for his dog, who hated the cold. A tourist bought four hats and asked if she could take a photo of the hat tower. Elias posed proudly.",
+    "Then a man in a long coat held out a five-hundred-kroner note for one hat. Nora stared at it. “Oh no,” she whispered to Mina. “We don't have any [change|vekslepenger].” They had started the day with an empty money box, and now they only had a few coins and one small note.",
+    "“I can help,” said a deep voice. It was the sock man. He leaned over from his hut with a handful of notes. “I've been watching you three for an hour,” he said. “You've [stolen|stjålet] half my customers. The least I can do is give you some change.” He winked, so they knew that he was joking.",
+    "By two o'clock, everything was gone. The hats were [sold out|utsolgt], the gingerbread was sold out, and the very last Christmas card went to the sock man, who said he wanted it for his kitchen wall.",
+    "They sat down behind the table and counted the money with stiff, cold fingers. Elias wrote the number in his notebook and underlined it twice. “That's our [profit|overskudd],” he said. “More than half of what we need for the trip.”",
+    "“There's just one problem,” said Mina. “Grandma will have to knit a lot of new hats before next weekend.” Elias took off his three hats, one by one, and [shrugged|trakk på skuldrene]. “Then we'll have to learn to knit,” he said.",
+    "Nora laughed so hard that her pompom bounced. “You? Knit?” “Why not?” said Elias. “I've already learned how to be a hat tower.”"
+   ]
+  },
   {
    "id": "auto-2026-11-30-1",
    "title": "The Night of the Comet",
