@@ -1,6 +1,93 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-02",
+   "name": "Dagens gloser: Eventyr (2. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "det var en gang",
+     "en": "once upon a time"
+    },
+    {
+     "no": "lykkelig alle sine dager",
+     "en": "happily ever after"
+    },
+    {
+     "no": "slott",
+     "en": "castle"
+    },
+    {
+     "no": "konge",
+     "en": "king"
+    },
+    {
+     "no": "dronning",
+     "en": "queen"
+    },
+    {
+     "no": "prinsesse",
+     "en": "princess"
+    },
+    {
+     "no": "prins",
+     "en": "prince"
+    },
+    {
+     "no": "heks",
+     "en": "witch"
+    },
+    {
+     "no": "trollmann",
+     "en": "wizard"
+    },
+    {
+     "no": "trylleformel",
+     "en": "spell"
+    },
+    {
+     "no": "forbannelse",
+     "en": "curse"
+    },
+    {
+     "no": "skatt",
+     "en": "treasure"
+    },
+    {
+     "no": "kjempe",
+     "en": "giant"
+    },
+    {
+     "no": "ønske",
+     "en": "wish"
+    },
+    {
+     "no": "fortryllet",
+     "en": "enchanted"
+    },
+    {
+     "no": "ridder",
+     "en": "knight"
+    },
+    {
+     "no": "drage",
+     "en": "dragon"
+    },
+    {
+     "no": "kongerike",
+     "en": "kingdom"
+    },
+    {
+     "no": "forsvinne",
+     "en": "disappear/vanish"
+    },
+    {
+     "no": "forvandle seg til",
+     "en": "turn into"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-01",
    "name": "Dagens gloser: I butikken (1. desember)",
    "auto": true,
@@ -1917,6 +2004,50 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-02-1",
+   "title": "The Wizard Who Sneezed",
+   "auto": true,
+   "paras": [
+    "[Once upon a time|Det var en gang], in a small [kingdom|kongerike] between two tall mountains, there lived a young [wizard|trollmann] called Edvin. He was not a very famous wizard. In fact, he was mostly known for one thing: he sneezed a lot.",
+    "Edvin worked as an apprentice for old Master Halvor, who had been the royal wizard for sixty years. Halvor had a long white beard, a pointed hat with stars on it, and a cat called Pepper who slept on top of his books. But that winter, Halvor had gone to visit his sister on the other side of the mountains, and Edvin had been left in charge of the tower.",
+    "“Nothing ever happens in December,” Halvor had said before he left. “Just feed Pepper, dust the books, and whatever you do, don't try the big [spells|trylleformler] on your own.”",
+    "Of course, something happened the very next morning. A messenger knocked on the tower door and said that the [queen|dronningen] wished to see the royal wizard at once. Edvin brushed the cat hair off his cloak, blew his nose and hurried up the hill to the [castle|slottet].",
+    "The queen was standing by the window in the great hall, looking out at the brown fields. “Edvin,” she said, “the winter market opens tomorrow. People are coming from every village in the kingdom to sell candles and cheese and woollen mittens. But look outside! There is not a single snowflake. A winter market without snow is like porridge without butter. Can you fix it?”",
+    "Edvin swallowed. Making snow was definitely one of the big spells. But the queen was looking at him with so much hope that he heard himself say, “Of course, Your Majesty. No problem at all.”",
+    "Back in the tower, he took down Halvor's thickest book and found the right page. The snow spell was long and complicated. It had to be read aloud while the wand was waved in a large circle, and every single word had to be perfect. Edvin practised it three times in a whisper. Pepper watched him from the shelf with a look that seemed to say that this was a terrible idea.",
+    "At sunset, Edvin climbed to the top of the tower. The whole town lay below him, and he could see the market stalls being built in the square. He lifted his wand, took a deep breath and began. “Snowflakes white and snowflakes small, cover the fields and cover the wall, fall from the sky on the …” And then his nose began to [tickle|kile]. “… on the … ah … ah … AH-CHOO!”",
+    "There was a bright flash, a puff of purple smoke, and then something began to fall from the clouds. It was soft. It was white. It was … not snow. Edvin caught one of the falling things and stared at it. It was a sock. A small, white, woolly sock. And thousands more were falling all around him, landing on roofs and trees and on the heads of very surprised people in the square.",
+    "By morning, the whole kingdom was covered in socks. They lay in deep piles along the roads. Children were throwing them at each other and building sock-men in their gardens. Some of the older people whispered that it had to be a [curse|forbannelse]. Edvin hid in the tower with a blanket over his head, waiting for the queen to send for him.",
+    "When the knock finally came, it was not a messenger but the [princess|prinsessen], a girl about his own age with mud on her boots and a sock stuck in her hair. “My mother wants to see you,” she said. Then she grinned. “Don't look so worried. I think it's the funniest thing that has ever happened here.”",
+    "To Edvin's great surprise, the queen was not angry at all. The market had opened, and it was busier than ever before. The traders had stopped selling cheese and started selling socks in pairs, and people had travelled from far away just to see the kingdom where it rained socks. “Everyone will have warm feet this winter,” said the queen. “But I would still like some snow, if you can manage it. Perhaps without sneezing this time?”",
+    "Edvin went back to the tower, and this time he did something clever. He wrote the whole spell on a large piece of paper and asked the princess to come with him. If he felt a sneeze coming, she would hold up the paper, and he could start again from the beginning. Pepper came too, mostly to watch.",
+    "The princess held up the paper. Edvin raised his wand. He read every word slowly and clearly, and when he felt the tickle in his nose, he simply stopped, pinched it and waited until it passed. Then he read the last line. For a moment nothing happened. Then the first real snowflake drifted down and landed on the princess's nose. Within an hour, the socks had [disappeared|forsvunnet] under a thick, white blanket of snow.",
+    "When Master Halvor came home a week later, he found a snowy kingdom, a very proud apprentice and a cat wearing four tiny white socks. He listened to the whole story, stroked his beard and laughed until his hat fell off. “Well,” he said, “every wizard gets a spell wrong one day. Not many of them make the whole kingdom happy while they do it.” From that winter on, people called Edvin the Sock Wizard, and he lived [happily ever after|lykkelig alle sine dager], always with a handkerchief in his pocket."
+   ]
+  },
+  {
+   "id": "auto-2026-12-02-2",
+   "title": "The Last Leg",
+   "auto": true,
+   "paras": [
+    "Sofie had been dreaming about the school [relay|stafett] for weeks. Every December, the three schools in the valley met at the ski stadium below the mountain, and every class sent a team of four skiers. Each skier had to do one lap of the track and then touch the next skier's hand. The winners got a big silver cup and, more importantly, the right to boast about it for a whole year.",
+    "Sofie's team was Magnus, who was fast but always started too quickly, Hedda, who was steady and never gave up, and a new boy called Elias, who had moved to the valley from Bergen in the autumn. Elias was friendly and funny, but he had told them on the first day that he had hardly ever been on skis. “It rains in Bergen,” he had explained. “We have umbrellas, not skis.”",
+    "Their teacher had asked who wanted to ski the last [leg|etappe], and nobody had said anything. In the end, Sofie had put her hand up. She was the best skier in the class, so it made sense. Elias would go third, and if he lost time, she could win it back.",
+    "On the morning of the race, the stadium was full of noise. Parents stood along the track with flags and flasks of hot chocolate, and someone was playing music from a loudspeaker. The snow was perfect, cold and dry, and it squeaked under Sofie's boots. She waxed her skis twice, just to be sure.",
+    "Magnus started, and as usual he shot off like a rocket. For the first half of the lap, he was in the lead. Then he got tired, and two skiers passed him on the hill. Still, he came in third, red in the face and [out of breath|andpusten]. Hedda took over and skied a calm, even lap. When she touched Elias's hand, they were still in third place, only a few seconds behind the others.",
+    "Elias pushed off. He did not look elegant. His arms went one way and his legs went another, and on the first small slope he wobbled so much that half the crowd held their breath. But he stayed on his feet. Sofie stood in the [changeover zone|vekslingsfeltet] with her heart beating fast. She could see Elias far away at the bottom of the big hill, a small figure in a yellow hat.",
+    "Then it happened. Halfway up the hill, one of Elias's ski poles caught on a branch at the side of the track, and with a loud crack it broke in two. Sofie saw him stop and look at the broken pole in his hand. Another skier passed him. Then another. “Oh no,” Hedda whispered. Magnus groaned and covered his face with his hands.",
+    "Sofie expected Elias to give up. Instead, he threw the broken pieces into the snow at the side of the track and kept going with one pole. It looked ridiculous. He pushed with one arm and swung the other around like a windmill. Some of the parents started laughing, but then something strange happened. The laughter turned into cheering. “Come on, Bergen!” somebody shouted. “You can do it!” shouted somebody else. By the time Elias reached the top of the hill, the whole stadium was [cheering|heiet] for the boy in the yellow hat.",
+    "He came into the changeover zone in last place, more than a minute behind the leader. He was covered in snow, and his face was bright red. “Sorry,” he panted as he slapped Sofie's hand. “Sorry, sorry, sorry.” “Don't be,” said Sofie, and she pushed off as hard as she could.",
+    "She had never skied like that before. She did not think about the cup or the other schools. She thought about Elias fighting his way up the hill with one pole, and every time her legs began to burn, she pushed even harder. On the long, flat part of the track, she passed one skier. On the big hill, she passed two more. Her lungs were on fire, but she kept going.",
+    "When she came round the last bend, she could see the finish line. There was only one skier in front of her now, a tall girl in a green jacket from the school across the river. Sofie [gained on|tok innpå] her with every stride. The crowd was screaming. Ten metres to go. Five. They crossed the line side by side, and Sofie threw herself forward so hard that she fell flat on her face in the snow.",
+    "For a long moment, nobody knew who had won. The two judges looked at each other and talked quietly. Then the loudspeaker crackled. “The result of the relay,” said a voice, “is a [dead heat|dødt løp]! Both teams share first place!”",
+    "Sofie was still lying in the snow when Magnus, Hedda and Elias came running over. Elias was the first to reach her. He helped her up, and they all hugged in a big, snowy pile. The girl in the green jacket came over too, smiling and holding out her hand. “Great race,” she said. “See you next year.”",
+    "At the [prize-giving|premieutdelingen], the two teams had to share the silver cup, so they agreed that each school would keep it for six months. When Sofie's team went up to collect it, their teacher pushed Elias to the front. “Me?” he said. “But I was the slowest!” “You were the [bravest|modigste],” said Sofie. “Without you, nobody would have been cheering so loudly.”",
+    "That evening, Elias's mum bought him a new pair of ski poles. He wrote his name on both of them in big black letters, and the next weekend he was back at the stadium, practising on the hill. “Next year,” he told Sofie, “I'm going to do it with two poles. Then nobody will be able to catch us.”"
+   ]
+  },
   {
    "id": "auto-2026-12-01-1",
    "title": "The Note on the Receipt",

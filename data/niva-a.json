@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-02",
+   "name": "Dagens gloser: Insekter og småkryp (2. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "maur",
+     "en": "ant"
+    },
+    {
+     "no": "bie",
+     "en": "bee"
+    },
+    {
+     "no": "sommerfugl",
+     "en": "butterfly"
+    },
+    {
+     "no": "marihøne",
+     "en": "ladybird/ladybug"
+    },
+    {
+     "no": "edderkopp",
+     "en": "spider"
+    },
+    {
+     "no": "meitemark",
+     "en": "worm/earthworm"
+    },
+    {
+     "no": "snegl",
+     "en": "snail"
+    },
+    {
+     "no": "bille",
+     "en": "beetle"
+    },
+    {
+     "no": "flue",
+     "en": "fly"
+    },
+    {
+     "no": "veps",
+     "en": "wasp"
+    },
+    {
+     "no": "larve",
+     "en": "caterpillar"
+    },
+    {
+     "no": "øyenstikker",
+     "en": "dragonfly"
+    },
+    {
+     "no": "gresshoppe",
+     "en": "grasshopper"
+    },
+    {
+     "no": "spindelvev",
+     "en": "spider's web/cobweb"
+    },
+    {
+     "no": "vinge",
+     "en": "wing"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-01",
    "name": "Dagens gloser: Advent og jul (1. desember)",
    "auto": true,
@@ -1881,6 +1948,43 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-02-1",
+   "title": "The Ladybird in December",
+   "auto": true,
+   "paras": [
+    "It is December. Snow is falling outside, and Ida is sitting by the window with a cup of hot cocoa.",
+    "Suddenly she sees something small and red on the [window sill|vinduskarm]. It is a [ladybird|marihøne]! It has seven black [spots|prikker] on its back.",
+    "“Mum!” Ida calls. “Come and look! There is a ladybird in our house!” Mum comes in from the kitchen. She bends down and looks closely. “Oh, how funny,” she says. “Ladybirds like to sleep through the winter. This one must have [woken up|våknet] because our house is so warm.”",
+    "Ida is worried. “Can it go outside?” she asks. Mum shakes her head. “No, it is much too cold out there. It would [freeze|fryse] in the snow.”",
+    "So Ida decides to help. She finds an empty matchbox in a drawer. She puts a little piece of cotton inside, like a soft bed. Then she puts a tiny drop of water on a leaf from the flowerpot and lays the leaf next to the bed.",
+    "Very [carefully|forsiktig], she lets the ladybird walk onto her finger. It tickles! The ladybird opens its [wings|vinger] for a second, and then it closes them again. Ida laughs.",
+    "She puts the ladybird in its new bed. “Good night, little friend,” she whispers. “I will call you Dot.”",
+    "Every day after school, Ida checks on Dot. Most of the time the ladybird is asleep. Sometimes it walks slowly around the box, and once it climbs all the way up to the edge.",
+    "Ida tells her friend Jonas about Dot. Jonas does not believe her. “Ladybirds live in summer,” he says. “Not at Christmas!” So Ida brings the matchbox to school and shows him. Jonas opens his eyes wide. “Wow,” he says. “A Christmas ladybird!”",
+    "The weeks go by. The days get longer, and the snow starts to melt. One morning in April, the sun is shining and the birds are singing.",
+    "Ida takes the matchbox out into the garden. She opens it and holds out her finger. Dot walks to the very tip of it. Then the ladybird opens its wings and [flies away|flyr bort] over the green grass.",
+    "“Goodbye, Dot!” Ida shouts and waves. She feels a little sad, but mostly she feels happy. Her small friend is free again."
+   ]
+  },
+  {
+   "id": "auto-2026-12-02-2",
+   "title": "The Spider Who Wanted to Knit",
+   "auto": true,
+   "paras": [
+    "Grandma Sigrid lives in a red cabin in the mountains. In the corner of her living room, high up under the [ceiling|tak], lives a small grey [spider|edderkopp] called Pip.",
+    "Every evening, Grandma sits in her rocking chair and knits. Click, click, click go the [knitting needles|strikkepinner]. Pip watches her from his corner. He thinks knitting is the most wonderful thing in the world.",
+    "Grandma knits socks and hats and mittens. She knits a long blue scarf for her grandson. Pip looks at his own [web|spindelvev]. It is nice, but it is not a scarf.",
+    "“I want to knit too,” Pip says to himself. “I have eight legs. Grandma only has two hands. I should be very good at it!”",
+    "That night, when Grandma is asleep, Pip climbs down to her [basket|kurv] of wool. He finds a long piece of red [yarn|garn] and tries to hold it with all his legs.",
+    "But it is not easy. The yarn is much too heavy. Pip pulls and pulls. He rolls over. Soon he is [tangled up|viklet inn] in red wool from head to toe. “Oh no,” he says. “I look like a tiny present!”",
+    "In the morning, Grandma finds a strange red ball on the floor. It has eight thin legs sticking out of it. She puts on her glasses and laughs. “Well, well,” she says. “What do we have here?”",
+    "Very gently, she helps Pip out of the wool. “Were you trying to knit?” she asks. Pip cannot talk to people, but he waves one leg. Grandma smiles. “I think you are already a great knitter,” she says. “Look at your web. It is beautiful!”",
+    "Pip looks up at his corner. The morning sun is shining on the web. It [sparkles|glitrer] like silver.",
+    "That day, Grandma gets an idea. She knits a tiny red scarf, no bigger than a [matchstick|fyrstikk]. She hangs it on the edge of Pip's web.",
+    "Now, every evening, Grandma knits in her chair, and Pip spins his web in the corner. Click, click, click go the needles. Spin, spin, spin goes Pip. And when it is cold in the cabin, Pip wears his tiny red scarf."
+   ]
+  },
   {
    "id": "auto-2026-12-01-1",
    "title": "The Empty Sock",

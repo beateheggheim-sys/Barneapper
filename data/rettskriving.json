@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-02",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjeller",
+       "sjeller",
+       "tjeller"
+      ],
+      [
+       "hjerne",
+       "jerne",
+       "hjærne"
+      ],
+      [
+       "sitte",
+       "site",
+       "sitee"
+      ],
+      [
+       "rød",
+       "rø",
+       "rødd"
+      ]
+     ],
+     "og": [
+      [
+       "Pappa liker ___ lage vafler.",
+       "å"
+      ],
+      [
+       "Vi tente lys ___ sang julesanger.",
+       "og"
+      ],
+      [
+       "Hun ble flink til ___ gå på ski.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "kjøleskap",
+       "sjøleskap",
+       "kjøleskapp"
+      ],
+      [
+       "forferdelig",
+       "forfærdelig",
+       "forferdlig"
+      ],
+      [
+       "tilbake",
+       "tillbake",
+       "tilbakke"
+      ],
+      [
+       "skjelve",
+       "sjelve",
+       "skjellve"
+      ]
+     ],
+     "og": [
+      [
+       "Det er deilig ___ komme inn i varmen.",
+       "å"
+      ],
+      [
+       "Hun pakket sekken ___ gikk ut døren.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "Si fra ___ du trenger hjelp.",
+       "når"
+      ],
+      [
+       "___ snøen kommer, tar vi fram akebrettet.",
+       "Når"
+      ],
+      [
+       "Er det middag ___?",
+       "nå"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "eksempel",
+       "ekssempel",
+       "eksemmpel"
+      ],
+      [
+       "kollega",
+       "kolega",
+       "kolegga"
+      ],
+      [
+       "kampanje",
+       "kampanjje",
+       "kampangje"
+      ],
+      [
+       "informasjon",
+       "informasion",
+       "infomasjon"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi møtte ___ på skøytebanen.",
+       "dem"
+      ],
+      [
+       "___ ville ikke gå hjem ennå.",
+       "De"
+      ],
+      [
+       "Bestefar fortalte ___ en spennende historie.",
+       "dem"
+      ]
+     ],
+     "sammen": [
+      [
+       "skøytebane",
+       "skøyte bane",
+       "skøyte-bane"
+      ],
+      [
+       "snøballkrig",
+       "snøball krig",
+       "snøball-krig"
+      ],
+      [
+       "vinterferie",
+       "vinter ferie",
+       "vinter-ferie"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-01",
    "auto": true,
    "niva": {
