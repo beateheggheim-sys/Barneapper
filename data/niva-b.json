@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-03",
+   "name": "Dagens gloser: Motsetninger (3. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "tidlig",
+     "en": "early"
+    },
+    {
+     "no": "sent",
+     "en": "late"
+    },
+    {
+     "no": "tung",
+     "en": "heavy"
+    },
+    {
+     "no": "bred",
+     "en": "wide"
+    },
+    {
+     "no": "smal",
+     "en": "narrow"
+    },
+    {
+     "no": "dyp",
+     "en": "deep"
+    },
+    {
+     "no": "grunn",
+     "en": "shallow"
+    },
+    {
+     "no": "myk",
+     "en": "soft"
+    },
+    {
+     "no": "ru",
+     "en": "rough"
+    },
+    {
+     "no": "tillate",
+     "en": "allow"
+    },
+    {
+     "no": "forby",
+     "en": "forbid/ban"
+    },
+    {
+     "no": "huske",
+     "en": "remember"
+    },
+    {
+     "no": "glemme",
+     "en": "forget"
+    },
+    {
+     "no": "godta",
+     "en": "accept"
+    },
+    {
+     "no": "nekte",
+     "en": "refuse"
+    },
+    {
+     "no": "trekke",
+     "en": "pull"
+    },
+    {
+     "no": "dytte/skyve",
+     "en": "push"
+    },
+    {
+     "no": "offentlig",
+     "en": "public"
+    },
+    {
+     "no": "privat",
+     "en": "private"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-02",
    "name": "Dagens gloser: Eventyr (2. desember)",
    "auto": true,
@@ -2004,6 +2087,50 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-03-1",
+   "title": "The Midnight Piano",
+   "auto": true,
+   "paras": [
+    "Everyone at Lia School knew about the old piano in the gym. It was black and [scratched|oppskrapet], and it had stood in the corner for so long that nobody remembered who had brought it there. The music teacher, Mr Lunde, used it once a year for the Christmas show. The rest of the time it was covered with a heavy grey blanket.",
+    "So when the caretaker, Mrs Holm, told the class that she had heard the piano playing in the middle of the night, everyone went completely silent.",
+    "“It was just after midnight,” she said. “I had come back because I had forgotten my phone in the office. The whole building was dark and locked. And then I heard it. Plink, plonk, plink, from the gym. When I turned on the lights, there was nobody there.”",
+    "Mr Lunde laughed and said that old buildings made all kinds of [creaking|knirkende] noises in winter. But Amir and his best friend Tuva did not laugh. They looked at each other across the classroom, and they both knew what the other was thinking. This was a [mystery|mysterium], and someone had to solve it.",
+    "At break they made a plan. Tuva's mother worked late on Thursdays, and Amir's dad had [volunteered|meldt seg frivillig] to help Mrs Holm put up the Christmas decorations that week. If the two of them offered to help as well, they could stay at school after dark.",
+    "“We'll need a torch,” said Tuva, writing in her notebook. “And biscuits,” said Amir. “Detectives always get hungry.” “Name one detective who eats biscuits.” “Me,” said Amir, and Tuva rolled her eyes.",
+    "On Thursday evening the school felt like a different place. The long corridors were quiet, the windows were black, and the only sound was the hum of the heating pipes. Amir's dad and Mrs Holm hung paper stars in the hall, while Amir and Tuva [pretended|lot som] to sort a box of tinsel.",
+    "At half past seven they heard it. Plink. A pause. Plonk, plonk. Then a strange, wobbly chord, as if someone had sat down on the keys.",
+    "Tuva grabbed Amir's sleeve. Her heart was beating fast, but she was more curious than scared. “Come on,” she whispered. They [tiptoed|listet seg] down the corridor to the gym. The door was open a few centimetres. Amir pushed it slowly and switched on the torch.",
+    "The beam of light moved across the climbing bars, the stack of blue mats, the basketball hoops, and finally the piano. The grey blanket had slipped onto the floor. The lid over the keys was open. And there was nobody on the stool.",
+    "“Hello?” Amir called. His voice [echoed|ga ekko] around the big, empty room. Nothing happened. Then, plink, a high note sounded right in front of them, and something small and grey shot out from between the keys and ran along the top of the piano.",
+    "Tuva burst out laughing. “It's a mouse!” And it was: a tiny field mouse with round ears and a long tail. It stopped on top of the piano, looked at them with shiny black eyes, and then disappeared through a hole in the back.",
+    "Mrs Holm and Amir's dad came running when they heard the laughter. Mrs Holm pulled the piano away from the wall with a [grunt|stønn]. Behind it, on the floor, there was a nest made of paper, wool and what looked like pieces of an old red [mitten|vott]. Next to the nest lay a little pile of sunflower seeds.",
+    "“So that is where the seeds for the bird feeder went,” said Mrs Holm. “The bag is on the windowsill, right above the piano. Every night the little thief runs across the keys to get to it.” She shook her head and smiled. “My midnight pianist.”",
+    "The next day Mrs Holm caught the mouse gently in a box and let it go in the woodshed behind the school, with a handful of seeds and some old wool. Mr Lunde had the piano cleaned and tuned, and at the Christmas show he told the whole story before he started to play. The audience laughed and clapped. And when Amir and Tuva took a [bow|bukk] on the stage, someone in the back row shouted, “Encore for the mouse!”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-03-2",
+   "title": "The Heavy Parcel",
+   "auto": true,
+   "paras": [
+    "On the first Saturday in December, a delivery van stopped outside the yellow house where Nora and her little brother Sander lived. The driver climbed out, opened the back and looked at a large parcel. Then he [frowned|rynket pannen]. “This one is for your grandmother up on the hill,” he said. “But the road up there is too narrow for my van, and it's covered in ice. Can I leave it with you?”",
+    "Mum signed for it, and the driver and Dad carried the box into the hall between them. It was the size of a dishwasher and wrapped in brown paper and a lot of tape. When they put it down, the floor creaked.",
+    "“What's in it?” Sander asked, knocking on the side. “Bricks?” “Gold,” said Nora. “Grandma has secretly become a [pirate|pirat].” “Whatever it is,” said Dad, “Grandma needs it before Monday. She phoned this morning and said it was very important, but she wouldn't tell me why.”",
+    "There was one problem. Dad's car was at the garage, and Mum had to leave for work early the next day. So on Sunday morning, Nora and Sander decided to take the parcel up the hill themselves, on the big wooden sledge.",
+    "Getting the box onto the sledge took ten minutes and a lot of [groaning|stønning]. Dad helped them tie it on with rope. “Remember,” he said, “one of you pulls at the front and one of you pushes at the back. And go slowly on the steep bit by the church. If it starts to slide, let go and jump to the side.” “We know, we know,” said Nora.",
+    "The first part was easy. The road was flat, and the sledge [glided|gled] smoothly over the snow. Sander walked behind and pretended to be a train. Nora pulled the rope over her shoulder and felt strong and important.",
+    "Then they reached the hill. It was steeper than Nora remembered, and the snow had turned into hard, shiny ice. After a few metres, the sledge stopped. Nora pulled until her face was red. Sander pushed until his boots slid backwards. The sledge did not move an inch.",
+    "“This is impossible,” Sander puffed, and sat down in the snow. “Let's go home.” Nora looked up the hill. Grandma's red house was right there at the top. She could see smoke rising from the chimney. “We can't give up now,” she said. “We just need a better [strategy|strategi].”",
+    "She thought about the summer, when they had hiked up a mountain with Dad. The path had not gone straight up. It had gone from side to side, back and forth, so it never got too steep. “We'll [zigzag|gå i sikksakk],” she said. “Like a mountain path. And every time we stop, we park the sledge against the deep snow at the edge, so it can't slide back.”",
+    "It was slow work. Pull, push, turn. Pull, push, turn. Twice the sledge started to slide, and twice the deep snow at the edge caught it. An old man walking his dog stopped to watch. “Good [technique|teknikk],” he said, and gave them a thumbs up. Halfway up, a girl from Nora's class came by on her [kicksled|sparkstøtting] and helped them push for a while.",
+    "At last, with their hats crooked and their cheeks burning, they reached the top. Grandma was standing on the steps in her big green cardigan. When she saw the box, she clapped her hands. “You brought it! Both of you, all the way up the hill? Come in, come in, I've made waffles.”",
+    "Inside, warm and full of waffles, they watched Grandma cut open the parcel with the bread knife. Under the paper there was a wooden crate, and inside the crate there were books. Hundreds of books. Picture books, comics, adventure stories, books about dinosaurs and space and football.",
+    "“Books?” said Sander, sounding a little disappointed. “Not just books,” said Grandma. She pointed out of the window at a small wooden cabinet by the road, with a glass door and a little roof. Nora had seen her build it in the autumn, but she had thought it was a birdhouse. “That's going to be the village's first [public|offentlig] bookshelf,” Grandma said. “Anybody can take a book, and anybody can leave one. It opens tomorrow morning, when the school bus stops right outside.”",
+    "Nora and Sander spent the rest of the afternoon helping Grandma sort the books by age and put them on the shelves. Sander made a sign in big letters: FREE BOOKS, TAKE ONE, LEAVE ONE. Nora wrote a smaller sign underneath: Brought up the hill by sledge.",
+    "On Monday morning, from the window of the school bus, they saw three children and a man in a postman's jacket standing by the little cabinet, choosing books. Sander pressed his nose against the glass. “Next time,” he said, “could Grandma please order something lighter? Like [feathers|fjær]?”"
+   ]
+  },
   {
    "id": "auto-2026-12-02-1",
    "title": "The Wizard Who Sneezed",

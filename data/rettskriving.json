@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-03",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjøre",
+       "sjøre",
+       "kjørre"
+      ],
+      [
+       "skjære",
+       "sjære",
+       "skjærre"
+      ],
+      [
+       "hjørne",
+       "jørne",
+       "gjørne"
+      ],
+      [
+       "tromme",
+       "trome",
+       "trommme"
+      ]
+     ],
+     "og": [
+      [
+       "Lillebror lærer seg ___ telle til ti.",
+       "å"
+      ],
+      [
+       "Vi spiste grøt ___ drakk saft.",
+       "og"
+      ],
+      [
+       "Det er deilig ___ sove lenge på lørdag.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "overraskelse",
+       "overaskelse",
+       "overraskelsse"
+      ],
+      [
+       "forsiktig",
+       "forsikti",
+       "forssiktig"
+      ],
+      [
+       "skjelett",
+       "sjelett",
+       "skjellett"
+      ],
+      [
+       "fortelle",
+       "fortele",
+       "fårtelle"
+      ]
+     ],
+     "og": [
+      [
+       "Hun husket ikke ___ låse sykkelen.",
+       "å"
+      ],
+      [
+       "Vi pakket inn gaver ___ skrev julekort.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "Hva gjør du ___ du kjeder deg?",
+       "når"
+      ],
+      [
+       "___ er det bare tre uker til jul.",
+       "Nå"
+      ],
+      [
+       "___ skal vi pynte juletreet?",
+       "Når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "administrasjon",
+       "adminstrasjon",
+       "administrasion"
+      ],
+      [
+       "miljø",
+       "miljö",
+       "milljø"
+      ],
+      [
+       "millimeter",
+       "milimeter",
+       "millimetter"
+      ],
+      [
+       "kommentar",
+       "komentar",
+       "kommentarr"
+      ]
+     ],
+     "dem": [
+      [
+       "Hvis ___ ringer, kan du si at jeg er ute.",
+       "de"
+      ],
+      [
+       "Bestemor sendte ___ et julekort.",
+       "dem"
+      ],
+      [
+       "___ kom for sent til toget.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "juletre",
+       "jule tre",
+       "jule-tre"
+      ],
+      [
+       "snøfnugg",
+       "snø fnugg",
+       "snø-fnugg"
+      ],
+      [
+       "lysestake",
+       "lyse stake",
+       "lyse-stake"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-02",
    "auto": true,
    "niva": {

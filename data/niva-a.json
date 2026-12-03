@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-03",
+   "name": "Dagens gloser: Musikkinstrumenter (3. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "piano",
+     "en": "piano"
+    },
+    {
+     "no": "gitar",
+     "en": "guitar"
+    },
+    {
+     "no": "fiolin",
+     "en": "violin"
+    },
+    {
+     "no": "trompet",
+     "en": "trumpet"
+    },
+    {
+     "no": "fløyte",
+     "en": "flute"
+    },
+    {
+     "no": "blokkfløyte",
+     "en": "recorder"
+    },
+    {
+     "no": "triangel",
+     "en": "triangle"
+    },
+    {
+     "no": "harpe",
+     "en": "harp"
+    },
+    {
+     "no": "tamburin",
+     "en": "tambourine"
+    },
+    {
+     "no": "sang",
+     "en": "song"
+    },
+    {
+     "no": "konsert",
+     "en": "concert"
+    },
+    {
+     "no": "kor",
+     "en": "choir"
+    },
+    {
+     "no": "musikk",
+     "en": "music"
+    },
+    {
+     "no": "stille",
+     "en": "quiet"
+    },
+    {
+     "no": "bråkete",
+     "en": "noisy"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-02",
    "name": "Dagens gloser: Insekter og småkryp (2. desember)",
    "auto": true,
@@ -1948,6 +2015,44 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-03-1",
+   "title": "The Squeaky Recorder",
+   "auto": true,
+   "paras": [
+    "Sofie is eight years old, and she plays the [recorder|blokkfløyte]. She plays it every day after school. Her dog, Bamse, does not like it very much. When Sofie plays, Bamse hides under the sofa.",
+    "On Friday there is a big [concert|konsert] at school. All the children in class three will play a song together. Sofie is very excited, but she is also a little [nervous|nervøs].",
+    "“What if I play a wrong note?” she asks Mum at breakfast. “Then you just play the next note,” says Mum. “Nobody is perfect. Not even famous musicians.”",
+    "Sofie practises in her bedroom. She practises in the bathroom. She even practises in the garden, where the snow is soft and white. A magpie sits in the tree and listens. It tips its head to one side, as if it is thinking hard.",
+    "But there is one problem. Every time Sofie plays the high note at the end of the song, the recorder makes a terrible [squeak|pip]. It sounds like a mouse with a cold. Sofie's big brother laughs so much that he almost falls off his chair.",
+    "On Thursday evening, Grandpa comes to visit. He listens to the squeak. Then he takes the recorder and looks at it carefully. “Your fingers are fine,” he says. “But you blow too hard. Blow [gently|forsiktig], like you are cooling hot cocoa.”",
+    "Sofie tries again. She blows gently, like on a cup of hot cocoa. The high note comes out round and clear. Bamse even comes out from under the sofa and wags his tail.",
+    "On Friday, the school hall is full. Mums, dads, grandmas and little brothers sit on long rows of chairs. The teacher stands at the front with a [triangle|triangel]. Ding! The song begins.",
+    "Sofie's hands shake a little. She looks at Grandpa in the third row. He pretends to blow on a cup of cocoa. Sofie smiles and plays. The music is soft and [quiet|stille] at first, and then it gets louder and louder.",
+    "Then comes the high note. Sofie blows gently, and it is perfect. But the boy next to her, Jonas, blows much too hard. SQUEAK! Everybody hears it. Jonas turns as red as a tomato.",
+    "After the concert, the [audience|publikum] claps and cheers. Jonas looks down at his shoes. Sofie walks over to him. “Do you want a tip from my grandpa?” she asks. “Pretend you are cooling hot cocoa.”",
+    "Jonas laughs. “That is the strangest music lesson I have ever had,” he says. “But it works,” says Sofie. And at home that evening, Bamse stays on the sofa the whole time she plays."
+   ]
+  },
+  {
+   "id": "auto-2026-12-03-2",
+   "title": "The Mitten Thief",
+   "auto": true,
+   "paras": [
+    "It is a cold morning in December. Emil hangs his wet [mittens|votter] on the clothes line outside to dry. One is red, and one is blue. He lost the other red one last winter.",
+    "After lunch, Emil goes out to get them. The blue mitten is there. But the red mitten is gone! Only the [peg|klesklype] is left on the line.",
+    "“Somebody has stolen my mitten,” says Emil. His little sister Ida puts on her boots. “Then we must find the thief,” she says. “I will be the [detective|detektiv].”",
+    "They look for [clues|spor]. In the fresh snow under the line, there are small footprints. They are not from a cat. They are not from a bird. They go in a long line across the garden, past the shed and towards the fence.",
+    "“Look,” says Ida. “A little piece of red wool!” It hangs on a branch near the fence. Emil picks it up. It is from his mitten.",
+    "The footprints go under the fence and into the garden next door. Mrs Berg lives there. She is old and kind, and she has a new [puppy|valp]. His name is Tass, and he is brown with one white ear.",
+    "Emil and Ida knock on the door. Mrs Berg opens it and smiles. “Come in, come in,” she says. “You are just in time. I have something [strange|rart] to show you.”",
+    "In the living room there is a dog basket next to the stove. In the basket lies Tass, fast asleep. And under his chin there is a whole [pile|haug] of things: a red mitten, a yellow sock, a glove, a woolly hat and a tiny scarf.",
+    "“He takes everything that is soft and warm,” says Mrs Berg. “I think he wants a cosy bed. I did not know whose things they were.” Emil laughs. “The red mitten is mine,” he says.",
+    "Tass wakes up. He looks at the children with big, sleepy eyes. He does not look like a thief at all. He just looks a little [ashamed|skamfull].",
+    "Ida has an idea. “Emil, you only have one red mitten, and it is too small for you anyway. Can Tass keep it?” Emil thinks for a moment. Then he puts the red mitten back in the basket. Tass curls up around it and closes his eyes.",
+    "On the way home, Ida says, “Case closed.” “Good work, detective,” says Emil. And from that day, Mrs Berg hangs a little bag of old socks by her door, just for Tass."
+   ]
+  },
   {
    "id": "auto-2026-12-02-1",
    "title": "The Ladybird in December",
