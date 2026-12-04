@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-04",
+   "name": "Dagens gloser: Havet (4. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "krabbe",
+     "en": "crab"
+    },
+    {
+     "no": "blekksprut",
+     "en": "octopus"
+    },
+    {
+     "no": "hai",
+     "en": "shark"
+    },
+    {
+     "no": "hval",
+     "en": "whale"
+    },
+    {
+     "no": "manet",
+     "en": "jellyfish"
+    },
+    {
+     "no": "sjøstjerne",
+     "en": "starfish"
+    },
+    {
+     "no": "skjell",
+     "en": "shell/seashell"
+    },
+    {
+     "no": "bølge",
+     "en": "wave"
+    },
+    {
+     "no": "fyrtårn",
+     "en": "lighthouse"
+    },
+    {
+     "no": "tang",
+     "en": "seaweed"
+    },
+    {
+     "no": "delfin",
+     "en": "dolphin"
+    },
+    {
+     "no": "sjømann",
+     "en": "sailor"
+    },
+    {
+     "no": "anker",
+     "en": "anchor"
+    },
+    {
+     "no": "garn",
+     "en": "fishing net/net"
+    },
+    {
+     "no": "måke",
+     "en": "seagull/gull"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-03",
    "name": "Dagens gloser: Musikkinstrumenter (3. desember)",
    "auto": true,
@@ -2015,6 +2082,44 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-04-1",
+   "title": "The Lighthouse Cat",
+   "auto": true,
+   "paras": [
+    "On a small island far out in the sea, there is a white [lighthouse|fyrtårn]. An old man called Arne lives there with his cat. The cat is grey and fat, and her name is Pepper.",
+    "Every evening, Arne climbs the stairs to turn on the big lamp. Pepper climbs with him. She likes to sit in the window and look at the [waves|bølger].",
+    "One cold evening in December, the lamp does not work. Arne pushes the button. Nothing happens. He pushes it again. Still nothing.",
+    "“Oh no,” says Arne. “A boat is coming home tonight. The [sailors|sjømenn] need the light to find the way.”",
+    "Arne gets his torch and looks at the wires. He is tired, and his eyes are not so good any more. He tries this, and he tries that. He looks for a long time, but he cannot see what is wrong.",
+    "Pepper jumps down from the window. She sniffs at the wall. Then she starts to [scratch|klore] at a little door near the floor. Scratch, scratch, scratch.",
+    "“What is it, Pepper?” asks Arne. He opens the little door. Inside, he finds a [nest|reir] of paper and wool. A tiny mouse has made a cosy home there, and it has pushed the big [switch|bryter] down!",
+    "Pepper looks at the mouse. The mouse looks at Pepper. Arne holds his breath. But Pepper only yawns. She has eaten a lot of fish today, and she is not hungry. The mouse twitches its little nose and goes back to sleep.",
+    "Arne carefully moves the nest into an old shoe box. Then he pushes the switch up again. Click! The big lamp turns on, and a bright light shines out over the dark sea.",
+    "Far away, a little fishing boat sees the light. The sailors smile. Now they know where the rocks are, and they can sail safely into the [harbour|havn].",
+    "Back in the lighthouse, Arne makes hot cocoa. He gives Pepper an extra piece of fish. The mouse gets a bit of cheese in its new shoe box home.",
+    "“You are not a normal cat,” says Arne. “You are a lighthouse keeper, just like me.” Pepper [purrs|maler]. Outside, the light goes round and round all night, and the little mouse sleeps safely in its box."
+   ]
+  },
+  {
+   "id": "auto-2026-12-04-2",
+   "title": "The Snow Day Race",
+   "auto": true,
+   "paras": [
+    "It is Saturday, and there is fresh snow everywhere. Ella puts on her warm jacket, her hat and her skis. Today is the big ski race at school. Ella's dad has waxed her skis, and her cheeks are already red from the cold.",
+    "Ella is not the fastest girl in her class. Her best friend Noah is not fast either. But they both love to ski, and today they are very [excited|spente].",
+    "At the start, there are many children in colourful hats. Parents stand along the [track|løypa] and ring small bells. “Go, go, go!” they shout.",
+    "Bang! The race begins. Ella pushes hard with her [poles|staver]. Noah is right behind her. They go up a long hill. It is hard work, and soon Ella is [out of breath|andpusten].",
+    "At the top of the hill, Noah stops. One of his skis has come off. It slides down the other side of the hill, all on its own!",
+    "Ella looks back. The other children are going past. If she waits, she will be last. But Noah is her friend, and friends help each other.",
+    "“I will help you!” she calls. Ella skis down the hill after the lonely ski. It goes faster and faster and stops in a big pile of snow. Ella [digs|graver] it out and carries it back up.",
+    "Noah clicks the ski back on. “Thank you,” he says. “But now we are last.” Ella laughs. “Then let us be last together.”",
+    "They ski side by side. They sing silly songs and wave to the parents. A small boy falls in the snow, and they help him up too. Now there are three of them. The boy's name is Sami, and he has lost his hat. Noah gives him his extra one.",
+    "At the [finish line|mållinjen], everybody claps. The three friends cross the line at the same time, with snow in their hair and big smiles on their faces.",
+    "The teacher gives every child a [medal|medalje] and a cup of hot blackcurrant juice. On Ella's medal it says “Well done!”",
+    "On the way home, Noah says, “That was the best race ever.” Ella nods. She feels warm and [proud|stolt] inside. The race was not about being first. It was about being a good friend."
+   ]
+  },
   {
    "id": "auto-2026-12-03-1",
    "title": "The Squeaky Recorder",

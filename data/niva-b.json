@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-04",
+   "name": "Dagens gloser: Bondegården (4. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "låve",
+     "en": "barn"
+    },
+    {
+     "no": "traktor",
+     "en": "tractor"
+    },
+    {
+     "no": "innhøsting",
+     "en": "harvest"
+    },
+    {
+     "no": "avling",
+     "en": "crop"
+    },
+    {
+     "no": "høy",
+     "en": "hay"
+    },
+    {
+     "no": "gjerde",
+     "en": "fence"
+    },
+    {
+     "no": "fôre",
+     "en": "feed"
+    },
+    {
+     "no": "melke",
+     "en": "milk"
+    },
+    {
+     "no": "kalv",
+     "en": "calf"
+    },
+    {
+     "no": "lam",
+     "en": "lamb"
+    },
+    {
+     "no": "geit",
+     "en": "goat"
+    },
+    {
+     "no": "stall",
+     "en": "stable"
+    },
+    {
+     "no": "gjørmete",
+     "en": "muddy"
+    },
+    {
+     "no": "pløye",
+     "en": "plough/plow"
+    },
+    {
+     "no": "fugleskremsel",
+     "en": "scarecrow"
+    },
+    {
+     "no": "hvete",
+     "en": "wheat"
+    },
+    {
+     "no": "hane",
+     "en": "cockerel/rooster"
+    },
+    {
+     "no": "dyrke",
+     "en": "grow"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-03",
    "name": "Dagens gloser: Motsetninger (3. desember)",
    "auto": true,
@@ -2087,6 +2166,49 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-04-1",
+   "title": "The Scarecrow's Scarf",
+   "auto": true,
+   "paras": [
+    "Every year, Ingrid spent the autumn holiday on her aunt's farm outside Lillehammer. She loved everything about it: the smell of [hay|høy] in the old red [barn|låve], the warm, sleepy calves, and the way the mountains turned pink in the evening. But this year, something strange was happening on the farm, and nobody could explain it.",
+    "It started on Monday morning. Aunt Sigrid came into the kitchen, stamping mud off her boots. “Has anybody seen the scarecrow's scarf?” she asked. “It was there yesterday. Now it's gone.”",
+    "Ingrid's cousin Mats, who was eleven and thought he knew everything, shrugged. “The wind probably took it,” he said, without looking up from his porridge. Ingrid was not so sure. There had hardly been any wind at all the night before.",
+    "After breakfast, Ingrid walked out to have a look. The [scarecrow|fugleskremsel] stood where it always stood, in the middle of the empty wheat field, with its straw arms stretched out and its old hat pulled down over its painted face. Around its neck, where the long red scarf usually hung, there was nothing at all. Ingrid looked down. The ground was soft and [muddy|gjørmete], and in the mud there were some small, strange [footprints|fotavtrykk].",
+    "“Mats!” she shouted. “Come and see this!” Mats came over slowly, with his hands in his pockets. When he saw the tracks, though, he crouched down and frowned. “Those aren't from a fox,” he said. “And they're definitely not human. They look like tiny split hearts.”",
+    "On Tuesday, the scarf was back. It was hanging over the fence by the [stable|stall], wet and a bit [chewed|tygget] at one end. But now the scarecrow's hat was missing instead. Aunt Sigrid laughed and said it was the strangest thief she had ever heard of. Ingrid, however, took out a notebook and began to write down clues.",
+    "Clue number one: the thief only came at night or very early in the morning. Clue number two: the thief left little heart-shaped footprints. Clue number three: the thief seemed to like clothes, but not enough to keep them. “Maybe it's a ghost,” Mats suggested with a grin. Ingrid rolled her eyes. “Ghosts don't have feet,” she said. “And they definitely don't chew.”",
+    "That evening, the two cousins made a plan. They would hide in the barn and keep watch until morning. They took sleeping bags, a thermos of hot chocolate and a packet of biscuits, and they made a nest in the hay behind the [tractor|traktor]. From there, they could see the field through a gap in the wall.",
+    "For a long time, nothing happened. The stars came out, and an owl hooted somewhere in the forest. Mats fell asleep and started to snore quietly. Ingrid poked his arm. “You're supposed to be keeping watch,” she whispered. “I am,” he mumbled. “With my eyes closed.”",
+    "Just as the sky was getting light, Ingrid heard something: a soft clip-clop, clip-clop on the frozen ground. She held her breath. A small white shape slipped through a hole under the fence and trotted straight towards the scarecrow. It stood up on its back legs, stretched its neck, and pulled the hat off with its teeth.",
+    "“It's a goat!” Mats gasped, suddenly wide awake. It was Snøfrid, the youngest of Aunt Sigrid's [goats|geiter]. She was only a few months old, and she was famous on the farm for being [curious|nysgjerrig]. Once, she had eaten half of a letter from the bank.",
+    "The cousins crept out of the barn and followed her. Snøfrid didn't eat the hat. Instead, she carried it proudly across the yard and into the stable, where she dropped it in front of a very old, very tired horse called Brunsen. Then she lay down next to him, as if she had brought him a present.",
+    "Suddenly Ingrid understood. Brunsen was getting old, and Aunt Sigrid had said that he felt the cold at night now. “She isn't stealing,” Ingrid said softly. “She's trying to keep him warm.” Mats looked at the chewed scarf hanging over the stable door and, for once, he had nothing clever to say.",
+    "When they told Aunt Sigrid at breakfast, she laughed so much that she had to wipe her eyes. Then she went up to the [attic|loftet] and came down with an old woolly blanket. Together they spread it over Brunsen's back, and Snøfrid sniffed it and looked very satisfied.",
+    "The scarecrow got its scarf and hat back, and the mystery was solved. But before Ingrid closed her notebook, she wrote one last line: Clue number four: sometimes a thief is really just a friend who doesn't know how to ask."
+   ]
+  },
+  {
+   "id": "auto-2026-12-04-2",
+   "title": "The Ice Fishing Contest",
+   "auto": true,
+   "paras": [
+    "Every year, on the first Saturday in March, the whole village of Fjellvik gathered on the frozen lake for the great ice fishing contest. There were prizes for the biggest fish, the smallest fish and the most fish, and everybody took part, from tiny children in snowsuits to great-grandparents on kick sledges.",
+    "Jonas was twelve, and he had never caught a single fish in his life. Not one. Last year he had sat over his hole for five hours and caught nothing but a cold. His little sister Mira, on the other hand, had caught three trout and won a [trophy|pokal] shaped like a golden fish. It stood on the shelf in the living room, where Jonas had to walk past it every single day.",
+    "“This year will be different,” Jonas told his grandfather on the way to the lake. “I've been practising. I've watched videos. I've got a new [fishing rod|fiskestang], and I've learnt how to tie six different [knots|knuter].” Grandpa nodded seriously. “Very good,” he said. “But have you learnt how to be patient?” Jonas didn't answer. Patience was not exactly his favourite thing.",
+    "The lake was enormous and white, and the air was so cold that it hurt to breathe through your nose. Dozens of people were already sitting on small stools and upside-down buckets, each one bent over a round hole in the ice. Grandpa took out his old [ice drill|isbor] and began to turn the handle. It took a long time to get through, because the ice was nearly half a metre thick.",
+    "At last there was a [splash|plask] of dark water. Jonas put a small piece of shrimp on his hook, let the line down into the hole and waited. And waited. And waited some more. Ten minutes passed. Then twenty. His toes started to feel like ice cubes. Beside him, Grandpa drank coffee from a thermos and hummed an old song, looking perfectly happy.",
+    "“Grandpa,” said Jonas after forty minutes, “how do you even know if there are any fish down there?” “You don't,” said Grandpa. “That's the fun part.” Jonas did not think it sounded fun at all.",
+    "Not far away, Mira gave a loud shout. She was pulling up a fat, shiny fish, and a small crowd gathered to admire it. Jonas groaned and stared down into his hole even harder, as if he could make a fish appear just by looking.",
+    "Then, all of a sudden, his line gave a sharp [tug|rykk]. Jonas almost dropped the rod. “Grandpa! Grandpa, I've got something!” “Easy now,” said Grandpa, putting down his coffee. “Don't pull too hard. Let it get tired first.”",
+    "Jonas wound the [reel|snelle] slowly, his heart pounding. Whatever was on the other end was heavy. Really heavy. The rod bent so much that he was afraid it would snap. People began to stop and watch. “It must be a giant!” someone said. “Maybe it's a new record!” said someone else.",
+    "Slowly, slowly, something dark appeared in the hole. Jonas gave one final pull, and out of the water came a boot. A big, old, black rubber boot, full of water and weed.",
+    "For a moment there was complete silence. Then the whole crowd burst out laughing. Jonas's face went bright red, and he wished he could crawl into the hole himself. But then Mira came running over, and she wasn't laughing at him. She was staring at the boot. “Jonas,” she said, “look inside it.”",
+    "Jonas tipped the boot over. Out onto the ice slid a small, very surprised fish, flapping and shining in the winter sun. It had been hiding inside the boot all along.",
+    "The [judges|dommerne] had a long discussion. In the end, they announced that this year there would be a brand-new prize: the Strangest Catch of the Year. Jonas got a certificate and a medal shaped like a boot, and the woman who ran the village shop said she would hang the boot on the wall of the shop, with a [sign|skilt] telling the whole story.",
+    "That night, Jonas put his medal on the shelf next to Mira's golden fish. It looked a bit silly there. But every time he walked past it, he smiled. “Next year,” he told Grandpa, “I'm going to catch a fish without a boot.” Grandpa chuckled. “Next year,” he said, “I'll bring two thermoses. It might take a while.”"
+   ]
+  },
   {
    "id": "auto-2026-12-03-1",
    "title": "The Midnight Piano",

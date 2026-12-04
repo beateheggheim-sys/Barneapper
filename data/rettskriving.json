@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-04",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjøpe",
+       "sjøpe",
+       "kjøppe"
+      ],
+      [
+       "hjul",
+       "jull",
+       "gjul"
+      ],
+      [
+       "trapp",
+       "trap",
+       "tråpp"
+      ],
+      [
+       "blod",
+       "blo",
+       "blodd"
+      ]
+     ],
+     "og": [
+      [
+       "Pappa lærte meg ___ sykle i sommer.",
+       "å"
+      ],
+      [
+       "Vi bakte boller ___ ga dem til naboen.",
+       "og"
+      ],
+      [
+       "Det er vanskelig ___ vente på julaften.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "plutselig",
+       "plutseli",
+       "pluttselig"
+      ],
+      [
+       "allerede",
+       "alerede",
+       "allerde"
+      ],
+      [
+       "hjemmelekse",
+       "jemmelekse",
+       "hjemelekse"
+      ],
+      [
+       "stjerne",
+       "sjerne",
+       "skjerne"
+      ]
+     ],
+     "og": [
+      [
+       "Vi lå i sengen ___ leste til vi sovnet.",
+       "og"
+      ],
+      [
+       "Han glemte ___ slå av lyset.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "Hun blir alltid glad ___ det snør.",
+       "når"
+      ],
+      [
+       "___ må vi gå, ellers kommer vi for sent.",
+       "Nå"
+      ],
+      [
+       "___ åpner butikken i morgen?",
+       "Når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "temperatur",
+       "temparatur",
+       "tempratur"
+      ],
+      [
+       "reparasjon",
+       "reperasjon",
+       "reparasion"
+      ],
+      [
+       "addisjon",
+       "adisjon",
+       "addisjonn"
+      ],
+      [
+       "kollisjon",
+       "kolisjon",
+       "kollison"
+      ]
+     ],
+     "dem": [
+      [
+       "Bestefar inviterte ___ på vafler etter skolen.",
+       "dem"
+      ],
+      [
+       "___ som har glemt gymtøy, må sitte på benken.",
+       "De"
+      ],
+      [
+       "Vet du om ___ har kommet hjem ennå?",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "snøskuffe",
+       "snø skuffe",
+       "snø-skuffe"
+      ],
+      [
+       "fyrtårn",
+       "fyr tårn",
+       "fyr-tårn"
+      ],
+      [
+       "skisko",
+       "ski sko",
+       "ski-sko"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-03",
    "auto": true,
    "niva": {
