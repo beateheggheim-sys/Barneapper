@@ -1,6 +1,93 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-05",
+   "name": "Dagens gloser: Uttrykk (5. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "det pøsregner",
+     "en": "it's raining cats and dogs"
+    },
+    {
+     "no": "lett som en plett",
+     "en": "a piece of cake"
+    },
+    {
+     "no": "svært sjelden",
+     "en": "once in a blue moon"
+    },
+    {
+     "no": "lykke til (før en forestilling)",
+     "en": "break a leg"
+    },
+    {
+     "no": "holde øye med",
+     "en": "keep an eye on"
+    },
+    {
+     "no": "gi opp",
+     "en": "give up"
+    },
+    {
+     "no": "bestemme seg",
+     "en": "make up your mind"
+    },
+    {
+     "no": "ombestemme seg",
+     "en": "change your mind"
+    },
+    {
+     "no": "ta den tiden du trenger",
+     "en": "take your time"
+    },
+    {
+     "no": "med vilje",
+     "en": "on purpose"
+    },
+    {
+     "no": "ved et uhell",
+     "en": "by accident"
+    },
+    {
+     "no": "plutselig",
+     "en": "all of a sudden"
+    },
+    {
+     "no": "ha det travelt",
+     "en": "be in a hurry"
+    },
+    {
+     "no": "gjøre en feil",
+     "en": "make a mistake"
+    },
+    {
+     "no": "følge med",
+     "en": "pay attention"
+    },
+    {
+     "no": "det er opp til deg",
+     "en": "it's up to you"
+    },
+    {
+     "no": "glem det",
+     "en": "never mind"
+    },
+    {
+     "no": "andpusten",
+     "en": "out of breath"
+    },
+    {
+     "no": "utenat",
+     "en": "by heart"
+    },
+    {
+     "no": "i tide",
+     "en": "on time"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-04",
    "name": "Dagens gloser: Bondegården (4. desember)",
    "auto": true,
@@ -2166,6 +2253,50 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-05-1",
+   "title": "The Jar in the Ice",
+   "auto": true,
+   "paras": [
+    "The lake behind Sanna’s cabin had been frozen for two weeks. The day before, Dad had drilled a hole near the shore to measure the ice. “Twenty centimetres,” he had said, looking pleased. “Strong enough for a whole football team.” So on Saturday morning Sanna and her cousin Jonas took their skates and went down to the lake while Dad cleared snow from the path.",
+    "The ice was smooth and dark, almost black, and in some places you could see right through it. Jonas skated in wide circles, showing off. Sanna stayed closer to the shore, where reeds stuck up through the ice like old brown paintbrushes. That was when she noticed something [glinting|som glitret] under the surface.",
+    "“Jonas! Come here!” He came skating over, [out of breath|andpusten]. Together they knelt on the ice and brushed away the thin layer of snow. Frozen into the ice, about a hand’s width down, was a glass jar with a metal lid. Inside it was a rolled-up piece of paper tied with a red ribbon.",
+    "“It’s a message in a bottle,” Jonas said. “Well, a message in a jar.” “But how did it get there?” Sanna asked. “Somebody must have dropped it into the water. Maybe [by accident|ved et uhell], maybe [on purpose|med vilje].” Jonas looked at her with shining eyes. “On purpose,” he said. “This is definitely a mystery.”",
+    "They ran up to the cabin to fetch Dad. He came down with a hammer and an old ice [chisel|meisel], and after twenty minutes of careful work, the jar was free. The lid was rusty, and it took all three of them to [twist|vri] it open. Sanna unrolled the paper very slowly, as if it might turn to dust.",
+    "The handwriting was neat and a little old-fashioned. “To whoever finds this,” she read aloud. “I am eleven years old, and today is the first of March. I am putting this jar in the lake so it will sink when spring comes. Grown-ups say that finding something at the bottom of a lake only happens [once in a blue moon|svært sjelden]. I say it will happen. If you find this, go to the yellow house on the other side of the lake, knock three times and say the password: BLUE MOON. Then you will get your reward. K.” At the bottom, in smaller letters, it said: 1 March 1996.",
+    "Jonas did the maths at once. “That’s thirty years ago! K is forty-one now. She’s probably moved to Australia or something.” “But how can the jar still be here after thirty years?” Sanna asked. Dad scratched his beard. “The water by the reeds is very shallow. Maybe it got stuck there and has been hidden in the reeds every summer and frozen in the ice every winter.” He pointed across the lake. “And there is a yellow house over there. I’ve seen smoke from the chimney every day this week.”",
+    "The children could not [make up their minds|bestemme seg]. Should they go now, or wait until after lunch? Should they really knock, or was that too [rude|frekt]? In the end Dad said, “Take your time and eat something first. A mystery that has waited thirty years can wait one more hour.”",
+    "After lunch they walked along the shore path to the yellow house, with Dad a few steps behind them. The house had blue window frames and a bird feeder full of seeds. Sanna’s heart was beating fast. She raised her hand and knocked three times.",
+    "The door opened, and a woman with curly, grey-streaked hair and a paint-spattered jumper looked out. “Hello?” she said. Sanna swallowed. “Blue moon,” she said in a small voice.",
+    "[All of a sudden|Plutselig] the woman’s face changed completely. Her mouth fell open. Then she put both hands on her cheeks and laughed so loudly that a bird flew off the feeder. “No! You found it? You actually found it?” Jonas held up the jar. “It was stuck in the reeds,” he explained. “In the ice.”",
+    "Her name was Kari, and she had lived in the yellow house all her life. She invited them in, and soon they were all sitting in her warm kitchen with cups of cocoa. “I was so [stubborn|sta] when I was eleven,” Kari said, shaking her head. “My big brother told me it was a silly idea. I said I would never give up. And then I forgot all about it.”",
+    "“But what’s the reward?” Jonas asked, and Dad gave him a look. Kari only smiled. “Wait here,” she said, and disappeared up the stairs. They heard boxes being moved and something heavy falling over. A few minutes later she came back with a dusty tin box.",
+    "Inside were the treasures of an eleven-year-old: a shiny shell, two marbles, a key ring shaped like a fox and a photo of a girl with curly hair standing proudly on the frozen lake, holding a jar. On the back of the photo she had written: “For my finders. I told you so.”",
+    "Sanna and Jonas laughed until their stomachs hurt. Kari let them choose one thing each, and Sanna took the photo. “Pay attention next winter,” Kari said as they left. “I might have to write a new message.” Walking home across the ice in the blue afternoon light, Jonas said, “That was a piece of cake. I bet we find the next one in a week.” Sanna just smiled and [kept an eye on|holdt øye med] the reeds."
+   ]
+  },
+  {
+   "id": "auto-2026-12-05-2",
+   "title": "The Troll Who Forgot His Lines",
+   "auto": true,
+   "paras": [
+    "Every December, class 6B at Solbakken School put on a Christmas play for the whole school, and every December something went wrong. Two years ago a reindeer costume had ripped in half on stage. Last year a cardboard moon had fallen on the head teacher. This year, their teacher Mr Haugen had promised, would be different. The play was called The Troll Who Stole Winter, and it was going to be perfect.",
+    "Amir had the biggest part. He was the troll, and he had forty-two lines to learn [by heart|utenat]. “It’s a piece of cake,” he told his best friend Liv on the first day. Liv was the [narrator|forteller], and she only had to read from a big golden book. “If it’s so easy,” she said, “why are you talking to yourself on the bus every morning?”",
+    "The truth was that Amir had practised every evening for three weeks. He said his lines in the shower, at dinner and to the cat. He knew them forwards and almost backwards. But on the day of the dress [rehearsal|generalprøve], something strange happened. He walked onto the stage, looked out at the empty chairs in the gym, and his head became completely, totally empty.",
+    "“Amir?” Mr Haugen said from the front row. “Your line. ‘Who dares to walk in my forest?’” “Oh. Right. Sorry,” Amir mumbled. “Who dares to … walk … in my … kitchen?” Somebody giggled. Amir’s cheeks turned as red as the troll’s big rubber nose.",
+    "After that, everything went downhill. The snow machine, which was really a fan and a bag of paper snowflakes, blew all the snowflakes into the first row in one big lump. Two of the forest animals walked on stage at the wrong time and bumped into each other. And the curtain, which Sofie was supposed to pull slowly, closed [in a hurry|i full fart] right in the middle of Amir’s big speech, so he was left talking to a wall of red velvet.",
+    "When it was over, nobody said anything for a while. Then Mr Haugen stood up and clapped his hands, just once. “Well,” he said, “at least nobody got a moon on their head.” A few people laughed, but Amir did not. He sat down on the edge of the stage and pulled off his troll ears.",
+    "“I can’t do it,” he said quietly when Liv sat down next to him. “I’m going to [make a mistake|gjøre en feil] in front of the whole school. Everyone will laugh. Maybe Jonathan should be the troll instead. He’s louder than me anyway.” Liv frowned. “Jonathan has a cold and a voice like a squeaky door. And you know every line. You just forgot one.” “I forgot about ten,” said Amir.",
+    "Mr Haugen came over and crouched down in front of them. “Amir, [it’s up to you|det er opp til deg],” he said. “If you really want to give up the part, I won’t be angry. But can I tell you a secret? In the theatre, people say that a terrible dress rehearsal means a wonderful first night.”",
+    "Amir looked at him [suspiciously|mistenksomt]. “Is that true, or are you just saying it?” “It’s true,” Mr Haugen said. “Mostly.” Liv laughed, and even Amir smiled a little. “Okay,” he said slowly. “I’ll do it. But don’t let me [change my mind|ombestemme meg].”",
+    "That evening Liv had an idea. She took a small piece of paper and wrote the first word of each of Amir’s lines on it in tiny letters. The next morning she glued it inside the golden narrator’s book. “If you forget, just look at me,” she said. “I’ll hold the book open on that page. [Pay attention to|Følg med på] the book, and you’ll be fine.”",
+    "The day of the play arrived. The gym was full of pupils, teachers and parents holding their phones high. Behind the curtain, the forest animals were whispering, and Sofie was holding the curtain rope as if it might bite her. Amir’s hands were cold and [shaking|skalv].",
+    "“[Break a leg|Lykke til]!” Liv whispered. Amir stared at her. “What? Why would you say that?” “It’s what actors say. It means good luck.” “It sounds like the opposite of good luck,” Amir muttered, but then the music started, and there was no time to argue.",
+    "He walked onto the stage. He looked out at hundreds of faces, and for one horrible second his head was empty again. Then he looked at Liv. She was standing at the side of the stage with the golden book open, and she gave him a tiny nod. He saw the word in small letters: Who. And the whole line came back to him, loud and clear. “Who dares to walk in my forest?”",
+    "After that, it really was a piece of cake. Amir growled and stomped and stole winter in a big sack. The snow machine worked perfectly. For once, the forest animals came on [on time|i tide]. Even the curtain closed slowly and beautifully at the end, and the applause was so loud that the cardboard moon wobbled above the head teacher’s chair.",
+    "Afterwards, Amir’s mum hugged him so hard that his troll ears fell off. “You didn’t forget a single word!” she said. Amir glanced at Liv, who was hiding the golden book behind her back. “Never mind how,” he said with a grin. “I just had a very good narrator.”"
+   ]
+  },
   {
    "id": "auto-2026-12-04-1",
    "title": "The Scarecrow's Scarf",

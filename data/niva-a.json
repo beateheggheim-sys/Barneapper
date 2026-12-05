@@ -1,6 +1,65 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-05",
+   "name": "Dagens gloser: Vinter og snø (5. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "snøfnugg",
+     "en": "snowflake"
+    },
+    {
+     "no": "snøball",
+     "en": "snowball"
+    },
+    {
+     "no": "istapp",
+     "en": "icicle"
+    },
+    {
+     "no": "skøyter",
+     "en": "skates"
+    },
+    {
+     "no": "frost",
+     "en": "frost"
+    },
+    {
+     "no": "varm sjokolade",
+     "en": "hot chocolate"
+    },
+    {
+     "no": "lue",
+     "en": "woolly hat/beanie"
+    },
+    {
+     "no": "skistav",
+     "en": "ski pole"
+    },
+    {
+     "no": "snøskuffe",
+     "en": "snow shovel"
+    },
+    {
+     "no": "glatt",
+     "en": "slippery"
+    },
+    {
+     "no": "fotspor",
+     "en": "footprints"
+    },
+    {
+     "no": "snøengel",
+     "en": "snow angel"
+    },
+    {
+     "no": "ake",
+     "en": "go sledging/go sledding"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-04",
    "name": "Dagens gloser: Havet (4. desember)",
    "auto": true,
@@ -2082,6 +2141,43 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-05-1",
+   "title": "The Runaway Snowball",
+   "auto": true,
+   "paras": [
+    "It is Saturday morning, and Ingrid looks out of the window. Everything is white! Big, soft [snowflakes|snøfnugg] fall slowly from the grey sky. “Snow!” she shouts. “Come on, Theo!”",
+    "Theo is her little brother. He is five years old, and he loves snow more than ice cream. He puts on his boots, his jacket and his red woolly hat. Ingrid finds her [mittens|votter], and out they go.",
+    "The garden is quiet and cold. Their [footprints|fotspor] are the only marks in the new snow. Ingrid makes a small snowball and [rolls|ruller] it on the ground. It gets bigger and bigger. “Let’s make the biggest snowman in the street,” she says.",
+    "They push the snowball to the top of the little hill behind the house. Now it is as big as Theo. They stop to rest. Theo’s cheeks are pink, and he is very tired. Then he leans on the snowball. Just a little bit.",
+    "The snowball starts to move. “Oh no!” says Ingrid. The snowball rolls down the hill. It rolls past the woodshed. It rolls past the neighbour’s red sledge. It gets bigger and faster all the time.",
+    "Ingrid and Theo run after it, but the road is [slippery|glatt]. Theo falls on his bottom and laughs. Ingrid slides like a penguin. The snowball does not wait for them.",
+    "At the end of the road there is a small bakery. Mr Berg, the baker, is outside with a snow [shovel|skuffe]. He is busy, and he does not see the snowball. Bump! The giant snowball stops right next to him.",
+    "Mr Berg turns around. He looks at the snowball. Then he looks at the two children, red and puffing, at the top of the road. For a second he says nothing. Then he starts to [laugh|le].",
+    "“Well,” he says, “this is the best snowball I have ever seen. It is too big to move, so it must stay here.” He smiles. “But a snowball needs a head, doesn’t it?”",
+    "So they make a snowman together, right in front of the bakery. Theo finds two stones for the eyes. Ingrid finds a stick for the nose. Mr Berg gives the snowman an old white baker’s hat and a long [icicle|istapp] in its hand, like a magic wand.",
+    "Then he takes them inside. They get a cup of [hot chocolate|varm sjokolade] and a warm cinnamon bun each. Slowly their cold fingers and [cheeks|kinn] get warm again.",
+    "All day, people stop outside the bakery to look at the snowman. Many of them come in and buy a bun. “You two are very good for business,” says Mr Berg with a wink. Ingrid and Theo grin. Next Saturday, they want to roll an even bigger one."
+   ]
+  },
+  {
+   "id": "auto-2026-12-05-2",
+   "title": "The Owl in the Woodshed",
+   "auto": true,
+   "paras": [
+    "Emil lives on a small farm near a big forest. Every evening he helps his mum carry [firewood|ved] into the house. It is December, and it is very cold. The snow [crunches|knaser] under his boots.",
+    "One evening Emil opens the door of the woodshed. It is dark inside, so he switches on his torch. Then he stops. Two big yellow eyes are looking at him from the top of the woodpile.",
+    "Emil holds his breath. It is an [owl|ugle]! A big brown owl with a round face. It sits very still. It does not fly away. It just looks at him and blinks, slowly.",
+    "Emil walks back to the house on his toes. “Mum,” he whispers, “there is an owl in the woodshed.” Mum puts on her boots and comes with him. She looks inside and smiles. “It is [resting|hviler],” she says. “Owls hunt at night. Maybe it is tired, or maybe it is too cold outside.”",
+    "“Can we keep it?” asks Emil. Mum shakes her head. “No. It is a wild bird. But it can stay in the woodshed for a while. We must be quiet, and we must not [disturb|forstyrre] it.”",
+    "So the family is very quiet that week. Emil carries the firewood without talking. His little sister Mia stops singing in the yard. Even the dog seems to understand. He walks past the woodshed without barking.",
+    "Every morning Emil [peeks|kikker] in through the small window. Every morning the owl is there. Sometimes it is asleep. Sometimes it turns its head almost all the way round. “How does it do that?” asks Mia. “I don’t know,” says Emil. “I wish I could do that in class.”",
+    "Emil reads about owls in a book from the library. He learns that owls can fly without a sound. Their [feathers|fjær] are so soft that the mice cannot hear them. He tells his whole class about it, and his teacher is very impressed.",
+    "On Friday the weather changes. The wind stops, and the sky is full of stars. That night Emil cannot sleep. He looks out of his window. In the moonlight he sees a big [shadow|skygge] fly over the yard. No sound at all.",
+    "The next morning the woodshed is empty. Emil feels a little sad. But then he sees something on the woodpile. It is a long brown feather with pale stripes.",
+    "Emil puts the feather on the wall above his bed. “It is a thank-you present,” says Mia. Emil smiles. Maybe it is. Every evening, when he carries firewood, he looks up at the dark trees and listens. He never hears the owl. But he likes to think it is out there, [watching over|passer på] the farm."
+   ]
+  },
   {
    "id": "auto-2026-12-04-1",
    "title": "The Lighthouse Cat",

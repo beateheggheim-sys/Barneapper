@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-05",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjempe",
+       "sjempe",
+       "skjempe"
+      ],
+      [
+       "hjemme",
+       "jemme",
+       "hjeme"
+      ],
+      [
+       "sykkel",
+       "sykel",
+       "sykkell"
+      ],
+      [
+       "kald",
+       "kal",
+       "kaldd"
+      ]
+     ],
+     "og": [
+      [
+       "Det er gøy ___ kaste snøball.",
+       "å"
+      ],
+      [
+       "Lillebror fant en fin stein ___ ga den til meg.",
+       "og"
+      ],
+      [
+       "Hunden vår elsker ___ løpe i snøen.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "skjedde",
+       "sjedde",
+       "skedde"
+      ],
+      [
+       "tålmodig",
+       "tålmodi",
+       "tålmoddig"
+      ],
+      [
+       "sikkert",
+       "sikert",
+       "sikkerd"
+      ],
+      [
+       "hvordan",
+       "vordan",
+       "hvorrdan"
+      ]
+     ],
+     "og": [
+      [
+       "Hun hadde ikke tid til ___ spise frokost.",
+       "å"
+      ],
+      [
+       "Vi tente bål ___ stekte pinnebrød.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "___ jeg våkner, er det fortsatt mørkt ute.",
+       "Når"
+      ],
+      [
+       "Hvor er du ___?",
+       "nå"
+      ],
+      [
+       "Ta på deg refleks ___ du går ut i mørket.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "illustrasjon",
+       "ilustrasjon",
+       "illustrasion"
+      ],
+      [
+       "assistent",
+       "asistent",
+       "assistennt"
+      ],
+      [
+       "konsentrasjon",
+       "konsentrajon",
+       "konsentrasion"
+      ],
+      [
+       "aggressiv",
+       "agressiv",
+       "aggresiv"
+      ]
+     ],
+     "dem": [
+      [
+       "Bestemor strikket votter til ___ begge.",
+       "dem"
+      ],
+      [
+       "___ som vil ha mer kakao, kan rekke opp hånden.",
+       "De"
+      ],
+      [
+       "Visste du at ___ skulle flytte?",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "skihopp",
+       "ski hopp",
+       "ski-hopp"
+      ],
+      [
+       "istapp",
+       "is tapp",
+       "is-tapp"
+      ],
+      [
+       "julesang",
+       "jule sang",
+       "jule-sang"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-04",
    "auto": true,
    "niva": {
