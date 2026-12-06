@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-06",
+   "name": "Dagens gloser: Været (6. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "værmelding",
+     "en": "weather forecast"
+    },
+    {
+     "no": "torden",
+     "en": "thunder"
+    },
+    {
+     "no": "lyn",
+     "en": "lightning"
+    },
+    {
+     "no": "bris",
+     "en": "breeze"
+    },
+    {
+     "no": "yr (lett regn)",
+     "en": "drizzle"
+    },
+    {
+     "no": "sludd",
+     "en": "sleet"
+    },
+    {
+     "no": "hagl",
+     "en": "hail"
+    },
+    {
+     "no": "vindkast",
+     "en": "gust of wind/gust"
+    },
+    {
+     "no": "hetebølge",
+     "en": "heatwave"
+    },
+    {
+     "no": "mild",
+     "en": "mild"
+    },
+    {
+     "no": "fuktig",
+     "en": "humid"
+    },
+    {
+     "no": "tåkete",
+     "en": "foggy"
+    },
+    {
+     "no": "kjølig",
+     "en": "chilly"
+    },
+    {
+     "no": "vannpytt",
+     "en": "puddle"
+    },
+    {
+     "no": "paraply",
+     "en": "umbrella"
+    },
+    {
+     "no": "regnbyge",
+     "en": "shower"
+    },
+    {
+     "no": "det klarner opp",
+     "en": "it's clearing up"
+    },
+    {
+     "no": "det øsregner",
+     "en": "it's pouring"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-05",
    "name": "Dagens gloser: Uttrykk (5. desember)",
    "auto": true,
@@ -2253,6 +2332,48 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-06-1",
+   "title": "The Forecast",
+   "auto": true,
+   "paras": [
+    "Every morning at a quarter past eight, the speakers in every classroom at Lia School crackled, and a voice read the news of the day: whose birthday it was, what was for lunch, and who had lost a blue water bottle again. This week, the voice belonged to Sigrid from class 6B, and her job was the weather.",
+    "“It’s easy,” said her friend Amir on Monday, as they sat in the tiny room next to the library with the [microphone|mikrofon] between them. “You just open the app and read what it says. I’ll do the sound effects.” He had brought a plastic bottle full of rice for rain and a metal tray for thunder.",
+    "On Monday, the app said cloudy with a chance of rain, and in Bergen that was almost always true. Sigrid read it out, Amir shook the rice bottle, and somewhere down the hall the first-graders cheered. On Tuesday and Wednesday it was the same. Sigrid began to feel quite [confident|selvsikker].",
+    "Then came Thursday. The whole of 6B was going on a hike up the mountain on Friday, with packed lunches, hot chocolate and a quiz at the top. Everybody wanted to know one thing. “Will it be sunny tomorrow?” asked Ingrid before the [broadcast|sendingen] started. “Please say it will be sunny,” said Leon. “My mum says I don’t need a raincoat if it’s sunny.”",
+    "Sigrid opened the app. A fat yellow sun shone on the screen next to the word Friday. Nineteen per cent chance of rain. She smiled and read it out, and Amir whistled a happy tune into the microphone instead of banging the tray.",
+    "That evening, she visited her grandfather, who lived two streets away in a narrow white house with a view of the [harbour|havnen]. Grandpa had been a fisherman for forty years, and he still checked the sky every evening the way other people checked their phones. He stood by the window with his hands behind his back.",
+    "“Hmm,” he said. “The gulls are flying [inland|innover land], and the mountain is wearing a hat.” Sigrid looked. A thick grey cloud sat on top of the mountain, exactly like a woolly hat. “That means rain,” said Grandpa. “Proper rain. Not tomorrow morning, maybe, but by lunchtime.” “But the app says sunshine,” said Sigrid. Grandpa shrugged. “The app has never been out on a boat.”",
+    "Sigrid lay awake for a long time that night. If she told everyone to bring raincoats and it was sunny, they would laugh at her. If she said nothing and it rained, they would all be [soaked|gjennomvåte]. She thought about Leon and his mum. She thought about the gulls.",
+    "On Friday morning, she sat down in front of the microphone. Her hands were cold. “Good morning, Lia School,” she said. “Here is the weather. The app says it will be sunny today.” She took a deep breath. “But my grandfather says it will rain by lunchtime, and he has been right about the weather for forty years. So, 6B, please bring your raincoats.” Amir looked at her, then slowly picked up the metal tray and gave it a small bang.",
+    "When they met at the bus stop, some of the class were grinning. “Where’s your umbrella, weather girl?” said Leon, pointing at the bright blue sky. But Sigrid noticed that Ingrid had a raincoat in her bag, and so did Amir, and so did their teacher, Mr Hauge.",
+    "The walk up was lovely. The sun was warm, the views were wide, and the hot chocolate tasted even better than usual. Then, just as they unpacked their lunch at the top, a cold wind came around the side of the mountain. The sky turned grey. A fine [drizzle|yr] began to fall, and then, without any more warning, it started pouring.",
+    "Everybody ran to find [shelter|ly] in the small wooden hut near the path. Those with raincoats pulled up their hoods. Leon, who only had a cotton hoodie, stood dripping in the doorway. “OK,” he said, with water running off his nose. “OK. Your grandfather is a genius.”",
+    "Sigrid laughed and handed him the spare raincoat she had packed, just in case. It was pink and far too small, and he looked [ridiculous|latterlig] in it, but he wore it all the way down. Halfway down, the rain stopped as suddenly as it had started. The clouds broke apart, and a rainbow stretched over the city and the harbour below.",
+    "On Monday, before the morning news began, Mr Hauge knocked on the door of the tiny room. “I have a [request|forespørsel] from the whole school,” he said. “Could your grandfather do the forecast next week?” So a week later, an old fisherman sat in front of the microphone, looked out of the window for a long moment, and said: “Good morning. The mountain has no hat today. You can leave your umbrellas at home.” Amir whistled his happy tune, and the whole school cheered."
+   ]
+  },
+  {
+   "id": "auto-2026-12-06-2",
+   "title": "The Cabin Without Wi-Fi",
+   "auto": true,
+   "paras": [
+    "When Theo heard that he was going to spend the first weekend of December at Granny’s cabin with his cousin Nora, the first question he asked was not about skiing or food. “Does it have Wi-Fi?” Mum laughed. “It has a wood stove, a [well|brønn] and a view of the lake,” she said. “That is better than Wi-Fi.” Theo was not so sure.",
+    "The cabin was small and red, with a turf roof and a porch where Granny kept firewood in neat piles. Nora was already there when Theo arrived. She was twelve, one year older than him, and she had brought three books, a sketchbook and a [deck of cards|kortstokk].",
+    "On Saturday the weather changed. The wind howled down the valley, and wet, heavy [sleet|sludd] slapped against the windows. By lunchtime the lights flickered once, twice, and then went out completely. The fridge stopped humming. The radio went silent. “[Power cut|Strømbrudd],” said Granny calmly, as if she were saying “More tea?” She lit two candles and an old [oil lamp|oljelampe].",
+    "Theo checked his phone. No signal. Battery at fourteen per cent. He groaned and fell backwards onto the sofa. “What are we supposed to do now? There is literally nothing to do.” “There is always something to do,” said Granny. “You just have to find it.” She went to the cupboard under the stairs and came back with a dusty box.",
+    "It was an old board game called Mountain Journey. Inside, half the cards were missing, there was only one dice, and the playing pieces had been replaced over the years with a button, a paper clip and a tiny plastic cow. “This game is [hopeless|håpløst],” said Theo. “We can’t even play it properly.” Nora turned the board over and looked at the empty back. Then she opened her sketchbook. “So let’s make our own,” she said.",
+    "At first Theo only helped because there was nothing else to do. But soon he forgot to be bored. They drew a map of the cabin and the land around it on the back of the board: the lake, the woodshed, the outdoor toilet, and the big rock where Granny said a troll had once fallen asleep. Nora drew the pictures. Theo invented the [rules|reglene].",
+    "“If you land on the woodshed, you have to carry firewood and miss a turn,” he said. “If you land on the lake, you get wet feet and go back three squares.” “Unless you have woolly socks,” said Nora. “Then you only go back one.” “Deal.”",
+    "They made challenge cards out of pages from the sketchbook. Some cards were questions, like What is the capital of Iceland? Others were tasks, like Do your best impression of Granny when she can’t find her glasses. Granny heard that one from the kitchen. “I heard that!” she called, but she was laughing.",
+    "By the time it was dark, which in December was very early, the game was finished. They called it Cabin Quest. Granny agreed to play, and the plastic cow became her piece. The rules were [complicated|kompliserte] and changed every few minutes, mostly when Theo was losing, and Nora wrote every new rule in [capital letters|store bokstaver] on a list taped to the wall.",
+    "Granny turned out to be dangerously good at the game. She knew the answer to every question about the old days, she rolled six after six, and when she drew the card that said Sing a song about the weather, she sang a long, wobbly song about sleet that she made up on the spot. Theo laughed so much that he had to lie on the floor. “You’re cheating,” he said. “I am [experienced|erfaren],” said Granny.",
+    "Outside, the storm slowly blew itself out. When Nora went to the window to look, she gasped. “Theo. Come and see.” The sleet had stopped. The clouds had gone. Above the lake, the sky was full of more stars than Theo had ever seen in his life. Without any lights from the cabins or the road, it looked as if somebody had spilt sugar across a black tablecloth.",
+    "They put on their boots and jackets and stood on the porch, breathing small white clouds. The snow on the ground made the whole valley glow. Somewhere far away, an owl hooted. Neither of them said anything for a long time. “OK,” Theo [admitted|innrømmet] at last. “This is better than Wi-Fi.” “I won’t tell your mum you said that,” said Nora. “Thanks.”",
+    "The power came back the next morning with a loud click, and the fridge started humming again as if nothing had happened. Theo’s phone buzzed with eleven messages from his friends. He read them, answered two, and put the phone back in his pocket. “Granny,” he said, “can we have a rematch?”",
+    "When Mum came to pick him up on Sunday afternoon, she found the three of them on the floor around the board, arguing about rule number twenty-seven. “Are you ready to go?” she asked. Theo did not even look up. “Can we stay one more day?” he said. “I’m about to win.” “You are not,” said Granny and Nora at exactly the same time."
+   ]
+  },
   {
    "id": "auto-2026-12-05-1",
    "title": "The Jar in the Ice",

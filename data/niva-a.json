@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-06",
+   "name": "Dagens gloser: Leker og lekeplassen (6. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "leke",
+     "en": "toy"
+    },
+    {
+     "no": "dukke",
+     "en": "doll"
+    },
+    {
+     "no": "kosebamse",
+     "en": "teddy bear"
+    },
+    {
+     "no": "drage",
+     "en": "kite"
+    },
+    {
+     "no": "puslespill",
+     "en": "jigsaw/puzzle"
+    },
+    {
+     "no": "byggeklosser",
+     "en": "building blocks/blocks"
+    },
+    {
+     "no": "huske",
+     "en": "swing"
+    },
+    {
+     "no": "sklie",
+     "en": "slide"
+    },
+    {
+     "no": "sandkasse",
+     "en": "sandpit/sandbox"
+    },
+    {
+     "no": "klinkekuler",
+     "en": "marbles"
+    },
+    {
+     "no": "hoppetau",
+     "en": "skipping rope/jump rope"
+    },
+    {
+     "no": "brettspill",
+     "en": "board game"
+    },
+    {
+     "no": "terning",
+     "en": "dice"
+    },
+    {
+     "no": "klatrestativ",
+     "en": "climbing frame/jungle gym"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-05",
    "name": "Dagens gloser: Vinter og snø (5. desember)",
    "auto": true,
@@ -2141,6 +2204,44 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-06-1",
+   "title": "The Kite on the Roof",
+   "auto": true,
+   "paras": [
+    "It is a windy Saturday in Stavanger. Ella and her little brother Jonas have a new [kite|drage]. It is red and yellow, and it has a long tail with blue bows.",
+    "“Let’s fly it in the park!” says Ella. Dad puts on his jacket, and they walk to the big field behind the school.",
+    "The wind is strong. Ella holds the [string|snor], and Jonas runs with the kite. “Now!” shouts Ella. Jonas lets go, and the kite jumps up into the sky.",
+    "It goes higher and higher. It dances over the trees. A dog stops and looks up. Two old ladies on a [bench|benk] clap their hands. Jonas laughs so much that he falls over in the grass.",
+    "Then a big [gust|vindkast] comes. Whoosh! The string slips out of Ella’s hands. “Oh no!” she cries. The kite flies away over the fence, over the road, and lands on the roof of the yellow house on the corner.",
+    "They run to the yellow house. The kite is stuck on the roof. Its tail [flaps|blafrer] in the wind like a little flag. Dad scratches his head. “That roof is very high,” he says.",
+    "Jonas knocks on the door. An old man opens it. He has a grey beard and a cup of coffee in his hand. “Hello,” says Jonas. “Our kite is on your roof. Sorry!”",
+    "The old man looks up and smiles. “Well, well,” he says. “That is the third kite this year. My roof must be very [popular|populært].”",
+    "He goes into his garage and comes back with a long pole with a hook at the end. He stands on his toes and [reaches|strekker seg] up. Click! The hook catches the string. Slowly, slowly, the kite slides down the roof and into his hands.",
+    "“Here you are,” he says. “Thank you so much!” says Ella. Jonas gives him a big smile. “Do you want to fly it with us?” The old man laughs. “When I was a boy, I had a kite too. It was green, like a frog.”",
+    "So the old man puts on his hat and walks with them to the field. He shows them how to hold the string [tight|stramt] and how to walk backwards when the wind is weak. The kite flies better than ever.",
+    "When they go home, the sky is pink. “Can we come back next Saturday?” asks Jonas. “Of course,” says the old man. “But please, keep the kite away from my roof!”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-06-2",
+   "title": "The Marble Mystery",
+   "auto": true,
+   "paras": [
+    "Mia has a glass jar full of [marbles|klinkekuler]. Some are blue, some are green, and one is gold. The gold one is her favourite. She keeps the jar on the windowsill in her bedroom.",
+    "One morning, Mia counts her marbles. “Twenty-one, twenty-two, twenty-three…” She stops. Yesterday she had twenty-five. Two marbles are [missing|borte].",
+    "“Did you take my marbles?” she asks her big brother Olav. “No,” says Olav. “I am too old for marbles.” He eats his cereal and reads a comic.",
+    "Mia asks Mum. Mum is busy with her laptop. “No, sweetheart. Maybe they rolled under the bed?” Mia looks under the bed. She finds a sock, a [crayon|fargestift] and a lot of dust. But no marbles.",
+    "Mia decides to be a [detective|detektiv]. She takes a notebook and a pencil. She writes: “Who takes marbles? Not Olav. Not Mum. Not the cat. The cat is too lazy.”",
+    "The next day, three more marbles are gone. And the gold one is gone too! Mia is sad. But then she sees something on the windowsill. It is a small black and white [feather|fjær].",
+    "“A [clue|ledetråd]!” she whispers. She looks at the window. It is open, just a little bit, because her room gets very warm.",
+    "Mia hides behind the [curtain|gardin] and waits. She waits and waits. Her legs get tired. Then, flap, flap, flap! A bird lands on the windowsill. It has a long tail and shiny black and white feathers. It is a [magpie|skjære].",
+    "The magpie looks at the jar. It puts its beak inside and picks up a green marble. Then it flies away to the big birch tree in the garden.",
+    "Mia runs outside in her slippers. Olav comes too. He holds the ladder while Dad climbs up into the tree. “There is a nest here!” Dad calls. “And it is full of shiny things!”",
+    "In the nest, there are five marbles, a silver spoon, a bottle cap and Mum’s lost earring. Mum laughs. “So that is where it went!”",
+    "Now Mia closes her window. But every morning she puts an old bottle cap on the bird table for the magpie. “Everybody likes shiny things,” she says. “Even birds.”"
+   ]
+  },
   {
    "id": "auto-2026-12-05-1",
    "title": "The Runaway Snowball",

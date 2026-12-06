@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-06",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "skjell",
+       "sjell",
+       "skjel"
+      ],
+      [
+       "hjort",
+       "jort",
+       "hjordt"
+      ],
+      [
+       "sommerfugl",
+       "somerfugl",
+       "sommerfulg"
+      ],
+      [
+       "sted",
+       "ste",
+       "stedd"
+      ]
+     ],
+     "og": [
+      [
+       "Vi gikk ut ___ lekte i snøen.",
+       "og"
+      ],
+      [
+       "Jeg har lært meg ___ knyte skoene.",
+       "å"
+      ],
+      [
+       "Mormor ___ morfar kommer på søndag.",
+       "og"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "sjelden",
+       "skjelden",
+       "sjeldden"
+      ],
+      [
+       "hverdag",
+       "verdag",
+       "hverrdag"
+      ],
+      [
+       "kjøttkake",
+       "sjøttkake",
+       "kjøtkake"
+      ],
+      [
+       "mellom",
+       "melom",
+       "mellomm"
+      ]
+     ],
+     "og": [
+      [
+       "Han ønsket seg en sykkel ___ en hjelm til jul.",
+       "og"
+      ],
+      [
+       "Er det lov ___ ta med seg kjæledyr?",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "Jeg kommer ___ jeg har spist ferdig.",
+       "når"
+      ],
+      [
+       "___ går bussen, så vi må løpe!",
+       "Nå"
+      ],
+      [
+       "Det er snart jul, og ___ gleder alle seg.",
+       "nå"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "inspirasjon",
+       "inspirasion",
+       "insperasjon"
+      ],
+      [
+       "konferanse",
+       "konferannse",
+       "konferense"
+      ],
+      [
+       "imponerende",
+       "imponnerende",
+       "imponerene"
+      ],
+      [
+       "ambisiøs",
+       "ambisjøs",
+       "ambisiøss"
+      ]
+     ],
+     "dem": [
+      [
+       "Lærerne sa at ___ skulle komme tidlig i morgen.",
+       "de"
+      ],
+      [
+       "Har du fortalt ___ om turen?",
+       "dem"
+      ],
+      [
+       "___ to jentene i parallellklassen vant konkurransen.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "fotballbane",
+       "fotball bane",
+       "fotball-bane"
+      ],
+      [
+       "vinduskarm",
+       "vindus karm",
+       "vindus-karm"
+      ],
+      [
+       "sykkelhjelm",
+       "sykkel hjelm",
+       "sykkel-hjelm"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-05",
    "auto": true,
    "niva": {
