@@ -1,6 +1,81 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-07",
+   "name": "Dagens gloser: Musikk og konsert (7. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "scene",
+     "en": "stage"
+    },
+    {
+     "no": "applaus",
+     "en": "applause"
+    },
+    {
+     "no": "dirigent",
+     "en": "conductor"
+    },
+    {
+     "no": "melodi",
+     "en": "tune/melody"
+    },
+    {
+     "no": "rytme",
+     "en": "rhythm"
+    },
+    {
+     "no": "sangtekst",
+     "en": "lyrics"
+    },
+    {
+     "no": "å opptre",
+     "en": "to perform"
+    },
+    {
+     "no": "å bukke",
+     "en": "to bow"
+    },
+    {
+     "no": "å synge falskt",
+     "en": "to sing out of tune"
+    },
+    {
+     "no": "høyttaler",
+     "en": "loudspeaker/speaker"
+    },
+    {
+     "no": "ekko",
+     "en": "echo"
+    },
+    {
+     "no": "sceneskrekk",
+     "en": "stage fright"
+    },
+    {
+     "no": "refreng",
+     "en": "chorus"
+    },
+    {
+     "no": "ekstranummer",
+     "en": "encore"
+    },
+    {
+     "no": "å klappe",
+     "en": "to clap"
+    },
+    {
+     "no": "generalprøve",
+     "en": "dress rehearsal"
+    },
+    {
+     "no": "noter",
+     "en": "sheet music"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-06",
    "name": "Dagens gloser: Været (6. desember)",
    "auto": true,
@@ -2332,6 +2407,52 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-07-1",
+   "title": "The Choir Without a Conductor",
+   "auto": true,
+   "paras": [
+    "The gym at Holmen School did not look like a gym anymore. Someone had hung paper stars from the basketball hoops, and two hundred folding chairs stood in long rows across the floor. In ten minutes, the Christmas concert would begin, and every chair was already taken.",
+    "Behind the thick blue curtain on the [stage|scenen], twenty-four children in red jumpers were whispering nervously. Ingrid stood in the back row, holding her sheet music so tightly that the paper had started to [crumple|krølle seg].",
+    "“Where is Mr Lunde?” asked her friend Amir, peeking through a gap in the curtain. “He's never late. He's the kind of person who arrives an hour early just to check the chairs.”",
+    "At that moment, Ms Holm, the head teacher, hurried in with her phone in her hand. Her face was pale. “I've just spoken to Mr Lunde,” she said. “The ferry from the island has been [cancelled|innstilt] because of the storm. He can't get here tonight.”",
+    "Twenty-four mouths fell open at the same time. For a few seconds, the only sound was the noise of the audience chatting on the other side of the curtain. “But who's going to [conduct|dirigere] us?” someone asked. “We can't sing without him. We always start at different times!”",
+    "That was true, and everyone knew it. At the last rehearsal, the boys had started the second verse while the girls were still finishing the first, and the whole song had turned into a strange, wobbly [echo|ekko]. Only Mr Lunde's waving hands had saved them.",
+    "Ms Holm looked around at the frightened faces. “Does anyone here know all the songs well enough to lead the others?” she asked. Nobody answered. Then, slowly, Amir turned around and looked straight at Ingrid.",
+    "“Ingrid does,” he said. “She plays the piano. She knows every note. She even corrected Mr Lunde once, remember?” Ingrid felt her cheeks go hot. “That was an accident,” she muttered. “And I can't stand in front of all those people. I'll faint.”",
+    "“You won't have to look at the audience,” said Ms Holm gently. “You'll be facing the choir, with your back to everyone else. Just show them when to start and when to stop. That's all a conductor really does.” She paused. “Well, almost all.”",
+    "Ingrid looked at the twenty-three faces staring at her. They looked even more scared than she felt. Somehow, that made it easier. If they were all going to be terrified together, at least nobody would be terrified alone. “Okay,” she said, and her voice only shook a little. “But you have to watch my hands. Not the audience. Not your parents. My hands.”",
+    "The curtain opened. The lights were so bright that Ingrid could only see the first two rows of the [audience|publikum]. She turned her back to them, took a deep breath and lifted both arms. Twenty-three pairs of eyes followed her hands. She counted silently, one, two, three, and brought her hands down.",
+    "They started together. Every single voice began at exactly the same moment. The first song was slow and soft, and Ingrid moved her hands as if she were stroking a sleepy cat. She could hear the voices growing warmer and braver with every line. The second song was fast, so she bounced on her toes and tapped the [rhythm|rytmen] in the air. Somewhere behind her, people began to clap along.",
+    "Halfway through the third song, Ingrid noticed something strange. She wasn't scared anymore. She was actually enjoying herself. When Amir sang his solo a bit too loudly, she gave him a tiny signal with a flat hand, and he lowered his voice at once. It felt a little like magic.",
+    "When the last note faded, there was a moment of complete silence. Then the [applause|applausen] came like a wave. People stood up from their folding chairs and shouted for more. Ingrid turned around, and for the first time she saw all two hundred faces. She did not faint. Instead, she remembered what Mr Lunde always did, and she gave a small, polite [bow|bukk].",
+    "They sang the first song again as an [encore|ekstranummer]. Afterwards, while everyone was eating gingerbread in the corridor, Ms Holm's phone buzzed. She read the message and laughed. “It's from Mr Lunde,” she said. “Somebody filmed the concert and sent it to him. He says: ‘Excellent work. Maybe I should stay on the island more often.’”",
+    "Ingrid grinned. “Tell him he's not allowed,” she said. “Once was enough.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-07-2",
+   "title": "The Clock That Ran Backwards",
+   "auto": true,
+   "paras": [
+    "Every year in the Christmas holidays, Sander and his cousin Lea spent a week at their grandmother's flat in Trondheim. The flat was old and full of creaking floors, heavy curtains and strange objects from Grandma's travels. But the strangest thing of all was the tall wooden clock in the hallway.",
+    "“That clock is a hundred years old,” Grandma told them on the first evening. “It belonged to my grandfather. It has never been wrong, not once.” She said it with such pride that neither of them dared to point out that the clock was standing a little [crooked|skjevt].",
+    "The next morning, Sander walked past the clock on his way to breakfast and stopped. It said twenty past five. He checked his phone. It was ten to eight. “Grandma,” he called, “your perfect clock is two and a half hours [behind|etter]!”",
+    "Grandma came out of the kitchen with flour on her hands and frowned at the clock. “How odd,” she said. She opened the little glass door, moved the hands to the right time and gave the [pendulum|pendelen] a gentle push. Tick, tock, tick, tock. “There. It must have been tired.”",
+    "But the next morning it happened again. This time the clock showed a quarter to four, even though Grandma's radio was already playing the morning news. And the morning after that, it showed half past two.",
+    "“It's going backwards,” Sander whispered dramatically at breakfast. “Every night, it travels further back in time. Maybe the flat is [haunted|hjemsøkt].”",
+    "Lea rolled her eyes. She was a year younger than Sander but much more sensible, and she had read every detective book in the school library. “Clocks don't travel in time,” she said. “They either work or they stop. If it shows an earlier time, it means it stopped for a while during the night. The question is why.”",
+    "“Then explain why it always stops at a different time,” said Sander. Lea opened her mouth, closed it again and took out a notebook. “I can't,” she admitted. “Not yet. We need [evidence|bevis].”",
+    "They spent the whole day investigating. Lea examined the clock with a magnifying glass and found nothing but dust and one long grey hair stuck to the edge of the glass door. Sander interviewed Grandma, who said she slept like a stone and had heard nothing at all. Then he interviewed Pepper, Grandma's fat grey cat, who said nothing either but looked [suspicious|mistenkelig], as cats usually do.",
+    "“A grey hair,” said Lea thoughtfully, holding it up to the light. “Grandma's hair is white.” They both turned slowly and looked at Pepper. Pepper yawned, stretched and walked away with her tail in the air.",
+    "That evening, they set a [trap|felle]. It was not a real trap, of course, just Sander's old phone, propped up on the shoe rack and pointed at the clock, recording all night. Lea checked that the battery was full. Sander checked that the cat was not watching. Then they went to bed, far too excited to sleep.",
+    "At seven o'clock, they crept into the hallway in their socks. The clock showed ten past one. Sander grabbed the phone, and they sat on the floor together and fast-forwarded through hours of dark, boring video.",
+    "At twelve minutes past one, a grey shape appeared on the screen. Pepper jumped onto the shoe rack and then onto the little shelf beside the clock. With one clever paw, she [hooked|hektet] the glass door open. Then she reached inside, caught the swinging pendulum and held it still, like a goalkeeper catching a ball.",
+    "The ticking stopped. Pepper squeezed herself into the bottom of the clock case, which stood right above a hot radiator, curled up and fell fast asleep. She stayed there until almost six. Then she climbed out, gave her fur a quick wash and strolled off towards the kitchen to wait for breakfast.",
+    "“It was never time travel,” said Lea [triumphantly|triumferende]. “The clock stops whenever Pepper goes to bed, and it only starts again when Grandma pushes the pendulum. That's why it shows a different time every morning.” Sander sighed. “I liked my theory better.”",
+    "When they showed Grandma the video, she laughed so hard that she had to sit down. The next day she put a soft basket on top of the radiator, with an old woollen jumper inside. Pepper sniffed it, climbed in and never touched the clock again. And from then on, Grandma's hundred-year-old clock was exactly on time, even if it was still a little crooked."
+   ]
+  },
   {
    "id": "auto-2026-12-06-1",
    "title": "The Forecast",

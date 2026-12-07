@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-07",
+   "name": "Dagens gloser: Bursdag (7. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "invitasjon",
+     "en": "invitation"
+    },
+    {
+     "no": "gjest",
+     "en": "guest"
+    },
+    {
+     "no": "sløyfe",
+     "en": "bow/ribbon"
+    },
+    {
+     "no": "innpakningspapir",
+     "en": "wrapping paper"
+    },
+    {
+     "no": "festhatt",
+     "en": "party hat"
+    },
+    {
+     "no": "ønske",
+     "en": "wish"
+    },
+    {
+     "no": "konfetti",
+     "en": "confetti"
+    },
+    {
+     "no": "bursdagskort",
+     "en": "birthday card"
+    },
+    {
+     "no": "overraskelse",
+     "en": "surprise"
+    },
+    {
+     "no": "bursdagskake",
+     "en": "birthday cake"
+    },
+    {
+     "no": "gratulerer med dagen",
+     "en": "happy birthday"
+    },
+    {
+     "no": "bursdagsbarn",
+     "en": "birthday girl/birthday boy"
+    },
+    {
+     "no": "kakestykke",
+     "en": "slice of cake/piece of cake"
+    },
+    {
+     "no": "fest",
+     "en": "party"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-06",
    "name": "Dagens gloser: Leker og lekeplassen (6. desember)",
    "auto": true,
@@ -2204,6 +2267,42 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-07-1",
+   "title": "The Birthday Balloon",
+   "auto": true,
+   "paras": [
+    "Today is a special day. It is Mia's birthday, and she is eight years old. She wakes up early and runs into the kitchen in her pyjamas.",
+    "Mum and Dad are waiting there. They sing a song, and Dad plays the guitar. On the table there is a [present|gave] with a yellow [ribbon|sløyfe]. Next to it, a big red [balloon|ballong] is tied to Mia's chair. On the string there is a little card with her name on it.",
+    "“Happy birthday!” says Mum. “Your friends are coming at four o'clock. Then we will have cake.”",
+    "Mia opens the present. It is a pair of new skates. “Thank you!” she shouts, and she gives them both a big hug.",
+    "After breakfast, Mia takes the balloon outside. She wants to show it to her neighbour, old Mr Berg. He lives in the yellow house next door, and he always waves to her from his window. But the wind is strong today. Suddenly the string slips out of her hand.",
+    "“Oh no!” Mia cries. The balloon flies up, up, up. It flies over the fence, over the road and over the little hill behind the school. Mia feels [sad|lei seg]. Now her birthday balloon is gone.",
+    "At four o'clock, the [guests|gjestene] arrive. There are six children, and they all wear funny [party hats|festhatter]. They play games, eat pizza and laugh a lot. Dad puts on some music, and they dance around the living room. But Mia still thinks about her red balloon.",
+    "Then the doorbell rings. Mia opens the door. Outside stands a girl from the other side of the hill. Her name is Sara, and she is holding a red balloon!",
+    "“I found this in our tree,” says Sara. “There is a card on the string. It says Mia, 8 years. Is it yours?” Mia [nods|nikker] happily.",
+    "“Do you want to come in?” asks Mia. “We have cake and ice cream.” Sara smiles. “Yes, please!” She takes off her boots and hangs her jacket next to the other jackets.",
+    "So Mia gets her balloon back, and she gets a new friend too. When Mum lights the [candles|lysene] on the cake, Mia closes her eyes and makes a [wish|ønske]. She wishes that Sara will come to her next birthday as well."
+   ]
+  },
+  {
+   "id": "auto-2026-12-07-2",
+   "title": "The Hedgehog in the Leaves",
+   "auto": true,
+   "paras": [
+    "It is a cold Saturday in December. Jonas and his dad are working in the garden. They want to tidy up before the snow comes. Jonas is wearing his warm hat and his big green gloves.",
+    "Dad has a big [rake|rive], and Jonas has a [wheelbarrow|trillebår]. In the corner of the garden there is a tall pile of brown leaves.",
+    "“Let's take this pile to the compost,” says Dad. Jonas pushes the wheelbarrow over. But then he stops. Something in the pile is moving!",
+    "“Dad! Look!” Jonas whispers. Between the leaves he can see a small brown nose and lots of [spikes|pigger]. It is a hedgehog. It is rolled up like a ball, and it does not move at all.",
+    "Dad kneels down next to Jonas. “Shh,” he says softly. “The hedgehog is [asleep|sover]. Hedgehogs sleep all winter. They make a warm nest in the leaves and wait for spring.”",
+    "“All winter?” asks Jonas. “Doesn't it get hungry?” Dad smiles. “It ate lots of beetles and worms in the autumn. Now it is fat and happy. It will wake up in April.”",
+    "Jonas looks at the little hedgehog. It breathes very slowly. He thinks it looks [cosy|koselig] in its bed of leaves. “It needs a quiet place,” he thinks. “We can't move this pile,” he says. “It is the hedgehog's house.”",
+    "“You are right,” says Dad. So they leave the pile in the corner. They even put more leaves on top, and Jonas finds some old branches to make a little roof.",
+    "Then Jonas has an idea. He runs inside and gets a piece of wood and a [marker|tusj]. He writes on the wood in big letters: QUIET, PLEASE! HEDGEHOG SLEEPING.",
+    "He puts the sign next to the pile. Dad laughs and takes a photo of it. “Now nobody will [disturb|forstyrre] it,” he says.",
+    "All winter, Jonas looks out of the kitchen window at the pile of leaves. The snow covers it like a white [blanket|teppe]. Then, one warm morning in April, he sees a small brown nose come out of the leaves. The hedgehog is awake! It sniffs the air and walks slowly across the grass to look for breakfast."
+   ]
+  },
   {
    "id": "auto-2026-12-06-1",
    "title": "The Kite on the Roof",

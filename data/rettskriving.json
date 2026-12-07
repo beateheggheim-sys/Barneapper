@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-07",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjære",
+       "sjære",
+       "kjærre"
+      ],
+      [
+       "gjerde",
+       "jerde",
+       "gjerrde"
+      ],
+      [
+       "tusen",
+       "tussen",
+       "tusenn"
+      ],
+      [
+       "god",
+       "go",
+       "godd"
+      ]
+     ],
+     "og": [
+      [
+       "Mamma ba meg ___ henge opp jakken.",
+       "å"
+      ],
+      [
+       "Vi laget snølykter ___ satte lys i dem.",
+       "og"
+      ],
+      [
+       "Det er spennende ___ åpne adventskalenderen.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "ordentlig",
+       "ordentli",
+       "orntlig"
+      ],
+      [
+       "etterpå",
+       "etterpo",
+       "eterpå"
+      ],
+      [
+       "svømme",
+       "svømmme",
+       "svøme"
+      ],
+      [
+       "veldig",
+       "vældig",
+       "veldi"
+      ]
+     ],
+     "og": [
+      [
+       "Mormor lærte oss ___ lage lefser.",
+       "å"
+      ],
+      [
+       "Vi pyntet pepperkakene ___ la dem i en boks.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "___ vi kommer fram, skal vi bade.",
+       "Når"
+      ],
+      [
+       "Mamma sier at vi må legge oss ___.",
+       "nå"
+      ],
+      [
+       "Han spurte ___ toget skulle gå.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "entusiastisk",
+       "entusiasstisk",
+       "entusjastisk"
+      ],
+      [
+       "ekspedisjon",
+       "eksspedisjon",
+       "ekspedisjonn"
+      ],
+      [
+       "illusjon",
+       "ilusjon",
+       "illusion"
+      ],
+      [
+       "karriere",
+       "karierre",
+       "kariere"
+      ]
+     ],
+     "dem": [
+      [
+       "Jeg lånte ___ boken min.",
+       "dem"
+      ],
+      [
+       "___ som bor i nabohuset, har fått en valp.",
+       "De"
+      ],
+      [
+       "Lærerne sa at ___ var fornøyde med prosjektet.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "kakaokopp",
+       "kakao kopp",
+       "kakao-kopp"
+      ],
+      [
+       "vaffeljern",
+       "vaffel jern",
+       "vaffel-jern"
+      ],
+      [
+       "lommelykt",
+       "lomme lykt",
+       "lomme-lykt"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-06",
    "auto": true,
    "niva": {
