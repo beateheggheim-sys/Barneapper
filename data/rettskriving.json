@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-08",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "sjiraff",
+       "skjiraff",
+       "kjiraff"
+      ],
+      [
+       "hvisker",
+       "visker",
+       "hvissker"
+      ],
+      [
+       "snill",
+       "snil",
+       "snild"
+      ],
+      [
+       "gjerne",
+       "jerne",
+       "gjærne"
+      ]
+     ],
+     "og": [
+      [
+       "Jeg skal hjelpe mamma med ___ bake.",
+       "å"
+      ],
+      [
+       "Vi tok på oss lue ___ skjerf.",
+       "og"
+      ],
+      [
+       "Det er spennende ___ gå på skøyter.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "skjebne",
+       "sjebne",
+       "skjæbne"
+      ],
+      [
+       "selvsagt",
+       "selsagt",
+       "selvsakt"
+      ],
+      [
+       "oppdage",
+       "opdage",
+       "oppdaage"
+      ],
+      [
+       "fortsatt",
+       "fortsat",
+       "fortssatt"
+      ]
+     ],
+     "og": [
+      [
+       "Vi ble enige om ___ møtes ved skolen.",
+       "å"
+      ],
+      [
+       "Hun tok fram blyanten ___ begynte å tegne.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "Mamma spurte ___ treningen var ferdig.",
+       "når"
+      ],
+      [
+       "___ har det sluttet å snø.",
+       "Nå"
+      ],
+      [
+       "___ lyset blir grønt, kan vi gå over veien.",
+       "Når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "reservasjon",
+       "reservasion",
+       "reserrvasjon"
+      ],
+      [
+       "intervju",
+       "interjvu",
+       "intervjuu"
+      ],
+      [
+       "applaus",
+       "aplaus",
+       "applaws"
+      ],
+      [
+       "kontroll",
+       "kontrol",
+       "konntroll"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi ventet til ___ var ferdige med å spise.",
+       "de"
+      ],
+      [
+       "Treneren ga ___ ros etter kampen.",
+       "dem"
+      ],
+      [
+       "___ som har lest boken, kan fortelle om den.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "vinterdekk",
+       "vinter dekk",
+       "vinter-dekk"
+      ],
+      [
+       "fuglekasse",
+       "fugle kasse",
+       "fugle-kasse"
+      ],
+      [
+       "juleverksted",
+       "jule verksted",
+       "jule-verksted"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-07",
    "auto": true,
    "niva": {

@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-08",
+   "name": "Dagens gloser: Naturen (8. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "mose",
+     "en": "moss"
+    },
+    {
+     "no": "bekk",
+     "en": "stream/brook"
+    },
+    {
+     "no": "foss",
+     "en": "waterfall"
+    },
+    {
+     "no": "furu",
+     "en": "pine/pine tree"
+    },
+    {
+     "no": "gran",
+     "en": "spruce"
+    },
+    {
+     "no": "myr",
+     "en": "bog/marsh"
+    },
+    {
+     "no": "eng",
+     "en": "meadow"
+    },
+    {
+     "no": "grein",
+     "en": "branch"
+    },
+    {
+     "no": "røtter",
+     "en": "roots"
+    },
+    {
+     "no": "fjelltopp",
+     "en": "summit/peak"
+    },
+    {
+     "no": "stup",
+     "en": "cliff"
+    },
+    {
+     "no": "dyrespor",
+     "en": "animal tracks"
+    },
+    {
+     "no": "klatre",
+     "en": "climb"
+    },
+    {
+     "no": "oppdage",
+     "en": "discover"
+    },
+    {
+     "no": "beskytte",
+     "en": "protect"
+    },
+    {
+     "no": "bratt",
+     "en": "steep"
+    },
+    {
+     "no": "fredelig",
+     "en": "peaceful"
+    },
+    {
+     "no": "vill",
+     "en": "wild"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-07",
    "name": "Dagens gloser: Musikk og konsert (7. desember)",
    "auto": true,
@@ -2407,6 +2486,51 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-08-1",
+   "title": "The Tracks That Ended",
+   "auto": true,
+   "paras": [
+    "The snow had fallen all night, and by morning the valley behind Amira's house looked like a clean sheet of paper. Amira pulled on her boots, grabbed her phone and ran next door to knock on Sondre's window.",
+    "“Get up,” she said when his sleepy face appeared behind the glass. “It's the first real snow. If we want to find [tracks|spor], we have to go now, before the wind ruins everything.”",
+    "Sondre groaned, but ten minutes later he was outside, with his jacket zipped up to his nose. The two of them had a project: they were making a book about the wild animals that lived around their village. So far they had a squirrel, two magpies and a very [suspicious|mistenksom] cat, which did not really count. They needed something better, something rare and exciting, something that would make their teacher say “wow”.",
+    "They followed the path down towards the [stream|bekk]. The air was so cold that it hurt to breathe through their noses. Near the old pine tree, Amira suddenly stopped and crouched down.",
+    "“Look,” she whispered. In the snow was a neat line of prints, each one with three long toes pointing forward. The edges were soft and fuzzy, as if the animal had been wearing [slippers|tøfler]. “A bird?” said Sondre. “But birds hop.” “Not this one,” said Amira. “Look, it was walking. One foot in front of the other.”",
+    "They took photos and began to follow the tracks. The prints went around a bush, under a fallen branch and across the frozen stream, where the ice creaked under their boots. Then they led up the [slope|skråning] towards the meadow at the edge of the forest.",
+    "“This is the best thing we've found so far,” said Sondre, who had completely forgotten that he was cold. “Maybe it's a crow?” “Crows don't have fuzzy feet,” said Amira. “And crows don't go for walks in the middle of a field at eight o'clock in the morning.” Sondre had to admit that she was right. Whatever it was, it had walked calmly and slowly, as if it had nowhere special to be.",
+    "They reached the middle of the meadow, and there the tracks simply stopped. There was no hole, no tunnel, no hiding place. The last two prints sat side by side in the snow, and after that there was nothing but smooth, untouched white in every direction.",
+    "Sondre walked in a big circle around the spot. Then he walked in an even bigger circle. “That's [impossible|umulig],” he said. “Animals don't just disappear.” “Unless it could fly,” said Amira, laughing.",
+    "But then she stopped laughing. She knelt down beside the last prints and looked more carefully. On each side of them, very [faint|svak], were long, thin lines in the snow, spread out like a fan. “Wings,” she said. “It walked all the way here, and then it took off.” Sondre sighed. “So we lost it. Great.”",
+    "Just as he turned to go home, the snow beside his left boot exploded. Something white burst up out of the ground, then another, and another, with a loud [whirring|surrende] noise and an angry “kok-kok-kok”. Sondre fell over backwards with his arms in the air. Three white birds shot across the meadow, low and fast, and landed at the edge of the forest.",
+    "For a moment neither of them said anything. Then Amira began to laugh so hard that she had to sit down in the snow. “Your face!” she gasped. “I think you screamed louder than the birds.” “I did not scream,” said Sondre [with dignity|verdig]. “I made a surprised noise.”",
+    "Back home, Amira's grandfather looked at the photos and smiled. “[Willow grouse|lirype],” he said. “In winter they dig themselves into the snow to sleep. It's warmer down there than up in the wind. You walked right on top of their bedroom.”",
+    "“So the one we followed flew away,” said Amira slowly, “but the others were asleep under the snow the whole time we were standing there?” “Until you woke them up,” said Grandpa. “Not very polite of you.”",
+    "That evening they made the new page for their book. At the top, Amira drew three white birds with fuzzy feet. Underneath, Sondre wrote in his best handwriting: Willow grouse. Sleeps in the snow. Very good at hiding. Will [scare|skremme] you if you step on its bed."
+   ]
+  },
+  {
+   "id": "auto-2026-12-08-2",
+   "title": "The Goalkeeper Who Closed His Eyes",
+   "auto": true,
+   "paras": [
+    "Everyone in class 6B agreed that Jonas was the kindest boy in the school, the best at drawing and the only person who could make the caretaker laugh. Everyone also agreed that he was the worst goalkeeper in the history of football.",
+    "It was not that he was slow. It was not that he was small. The problem was much simpler: every time the ball came flying towards him, Jonas closed his eyes. He didn't mean to. His eyes just did it on their own, like a door slamming in the wind.",
+    "Normally this didn't matter, because Jonas never played in goal. But on the Thursday before the Christmas tournament, Hedda, their real goalkeeper, slipped on the icy steps outside the gym and [sprained|forstuet] her wrist. “Three weeks without football,” said the school nurse. The tournament was on Saturday.",
+    "“So, who's going in goal?” asked their coach. Twelve heads turned slowly towards the floor. Nobody wanted it. In the end, Jonas raised his hand, mostly because the silence was so [awkward|pinlig]. “I can try,” he said. “But you all know about my eyes.”",
+    "They knew. They had seen it in PE many times: Jonas standing bravely in the goal, the ball coming closer, his eyes shutting tight, and then the soft, sad sound of the ball hitting the net behind him.",
+    "That evening, Jonas sat in his room with a tennis ball. He threw it against the wall and tried to catch it with his eyes open. Bounce, blink, miss. Bounce, blink, miss. His little sister Tuva watched from the doorway for a while. “Why are you [blinking|blunker] like that?” she asked. “I'm not doing it on purpose,” said Jonas. “My eyes are scared of the ball.”",
+    "Tuva thought about this with the serious face of a seven-year-old. “Then don't look at the ball,” she said. “Look at the person who's kicking it.” Jonas laughed, but later, lying in bed, he kept thinking about it.",
+    "On Friday, during break, he asked his best friend Malik to kick balls at him in the schoolyard. This time he didn't stare at the ball. He watched Malik's foot, his hips and the way his body was leaning. And something strange happened. Before the ball even left the ground, Jonas had a feeling about where it would go. He still blinked, but now he blinked while he was already moving.",
+    "He saved one shot. Then another. Then he missed five in a row and got snow down the back of his neck. “That's progress,” said Malik [generously|raust].",
+    "On Saturday, the sports hall smelled of sweaty socks and waffles. Their first [opponents|motstandere] were a team from the other side of town who wore bright orange shirts and looked about two years older than everyone else. “They're not older,” whispered Malik. “They just eat a lot of porridge.”",
+    "The first half was a [disaster|katastrofe]. The orange team scored three goals, and Jonas was fairly sure he hadn't seen any of them. At half time, he sat on the bench with his face in his hands. “I'm sorry,” he said. “I told you so.”",
+    "The coach [crouched|satte seg på huk] down in front of him. “Jonas, did you watch their feet, like you practised?” Jonas looked up. He had completely forgotten. In all the noise and panic, he had gone straight back to staring at the ball.",
+    "In the second half, he tried again. The number nine from the orange team came running towards him, and this time Jonas didn't look at the ball. He looked at the boy's left shoulder, which dropped just a little, and he threw himself to the right. He felt something hit his gloves, hard. When he opened his eyes, because yes, he had still closed them, the ball was lying in front of him, and his whole team was screaming.",
+    "He saved four more shots in that half: one with his knee, one with his stomach, one with his elbow and one with his bottom, which made the audience cheer louder than anything else all day. Meanwhile, Malik scored twice, and the match ended 3–2 to the orange team.",
+    "They had lost, but nobody in 6B seemed to care. They carried Jonas around the hall on their shoulders as if they had won the [trophy|pokal]. Hedda, with her arm in a [sling|fatle], gave him a thumbs-up with her good hand.",
+    "Afterwards, Tuva came running up to him with waffle all over her chin. “Did you look at the person?” she asked. “I did,” said Jonas. “But I still closed my eyes.” Tuva shrugged. “That's okay,” she said. “As long as you close them in the right direction.”"
+   ]
+  },
   {
    "id": "auto-2026-12-07-1",
    "title": "The Choir Without a Conductor",

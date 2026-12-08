@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-08",
+   "name": "Dagens gloser: Frukt og grønnsaker (8. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "pære",
+     "en": "pear"
+    },
+    {
+     "no": "plomme",
+     "en": "plum"
+    },
+    {
+     "no": "druer",
+     "en": "grapes"
+    },
+    {
+     "no": "kirsebær",
+     "en": "cherry"
+    },
+    {
+     "no": "sitron",
+     "en": "lemon"
+    },
+    {
+     "no": "agurk",
+     "en": "cucumber"
+    },
+    {
+     "no": "tomat",
+     "en": "tomato"
+    },
+    {
+     "no": "løk",
+     "en": "onion"
+    },
+    {
+     "no": "erter",
+     "en": "peas"
+    },
+    {
+     "no": "mais",
+     "en": "sweetcorn/corn"
+    },
+    {
+     "no": "brokkoli",
+     "en": "broccoli"
+    },
+    {
+     "no": "kål",
+     "en": "cabbage"
+    },
+    {
+     "no": "sopp",
+     "en": "mushroom"
+    },
+    {
+     "no": "blåbær",
+     "en": "blueberry"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-07",
    "name": "Dagens gloser: Bursdag (7. desember)",
    "auto": true,
@@ -2267,6 +2330,44 @@
   }
  ],
  "stories": [
+  {
+   "id": "auto-2026-12-08-1",
+   "title": "The Tomato That Would Not Grow",
+   "auto": true,
+   "paras": [
+    "Lia is eight years old. She lives in a yellow house in Bodø. It is December, and it is dark and cold outside.",
+    "One day, Lia gets a small [seed|frø] from her teacher. “Plant it,” says the teacher. “Maybe it will be a [tomato|tomat] one day.”",
+    "Lia puts the seed in a pot with soil. She puts the pot in the kitchen window. Every morning she gives it a little water. Every morning she looks at it for a long time. Nothing happens. One week goes by, and then another week. Still nothing happens.",
+    "“Grow, little seed,” she whispers. “Please grow.” But the soil is still flat and brown.",
+    "Her big brother Even laughs. “Tomatoes don't grow in December,” he says. “They like the sun. There is almost no sun in Bodø now.”",
+    "Lia thinks about this. Then she gets an idea. She takes her old desk lamp and puts it next to the pot. She turns it on, and the pot gets warm and bright. “Here is your sun,” she says. “Now you have no excuse.”",
+    "She also sings to the pot. She sings songs about summer, about red [cherries|kirsebær] and sweet [strawberries|jordbær]. Mum smiles. “That is a lucky plant,” she says. Dad gives the plant a name. He calls it Mr Red, even if it is not red at all.",
+    "After ten days, Lia sees something. A tiny green [sprout|spire] is coming up from the soil! It is as small as an ant, but it is there.",
+    "“It is growing!” Lia shouts. Even comes running. He looks at the sprout for a long time. “Wow,” he says [quietly|stille]. “I was [wrong|feil].”",
+    "The plant grows a little every week. It gets [leaves|blader], and then small yellow flowers. In March, Lia sees a little green ball. In April, the ball is red. Lia shows it to everyone who comes to the house: her friends, her grandma and even the postman.",
+    "Lia picks the tomato. It is very small, as small as a [grape|drue]. She cuts it into four pieces: one for Mum, one for Dad, one for Even and one for herself.",
+    "“This is the best tomato in the world,” says Even. And this time, he is not laughing."
+   ]
+  },
+  {
+   "id": "auto-2026-12-08-2",
+   "title": "The Moose on the Ski Track",
+   "auto": true,
+   "paras": [
+    "It is Saturday, and Oskar and his grandmother are going skiing. The snow is new and white, and the sky is pink. Oskar has new skis. They are blue with white stars, and he is very proud of them.",
+    "“Do you have your [gloves|hansker]?” asks Grandma. “Yes!” says Oskar. “And I have hot chocolate in my bag.”",
+    "They ski into the forest. The ski [track|løype] is long and quiet. Oskar can hear only his skis: swish, swish, swish.",
+    "Then Grandma stops. “Shh,” she says, and she points. In the middle of the track, far ahead of them, stands a big, brown animal. It has long legs and a long face.",
+    "“A [moose|elg]!” whispers Oskar. The moose looks at them. It is chewing on a [branch|grein]. It does not look scared. It looks [sleepy|søvnig].",
+    "“What do we do now?” asks Oskar. “We stay here, and we wait,” says Grandma. “This is his forest. We are only [visitors|besøkende].”",
+    "So they wait. Oskar counts to one hundred. The moose eats a branch. Oskar counts to one hundred again. The moose eats [another|enda en] branch.",
+    "Oskar's toes start to get cold. “Maybe he wants some hot chocolate?” he says. Grandma laughs [softly|lavt]. “No, moose don't drink hot chocolate. But we can.”",
+    "They sit down on a stone at the side of the track. Grandma fills two cups. The chocolate is warm and sweet. The moose looks at them, and they look at the moose. Nobody says a word. A little bird lands in a tree and sings. Oskar thinks it is the quietest and nicest picnic he has ever had.",
+    "At last, the moose turns around. Slowly, it walks away between the trees. Its big feet make deep holes in the snow. Then it is gone.",
+    "“Bye, Mister Moose,” says Oskar. They ski on, and soon they see the holes again, a long [line|rekke] of them across a white field.",
+    "At home, Oskar draws the moose for his mum. “Was it big?” she asks. “Bigger than a car,” says Oskar. Grandma smiles. “Almost,” she says. “But not quite.” Oskar puts the drawing on the fridge. Under it, he writes: My friend in the forest."
+   ]
+  },
   {
    "id": "auto-2026-12-07-1",
    "title": "The Birthday Balloon",
