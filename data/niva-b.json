@@ -1,6 +1,93 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-09",
+   "name": "Dagens gloser: Detektiv og mysterier (9. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "et spor",
+     "en": "a clue"
+    },
+    {
+     "no": "en mistenkt",
+     "en": "a suspect"
+    },
+    {
+     "no": "et vitne",
+     "en": "a witness"
+    },
+    {
+     "no": "bevis",
+     "en": "evidence"
+    },
+    {
+     "no": "å løse",
+     "en": "to solve"
+    },
+    {
+     "no": "å etterforske",
+     "en": "to investigate"
+    },
+    {
+     "no": "et fotavtrykk",
+     "en": "a footprint"
+    },
+    {
+     "no": "et forstørrelsesglass",
+     "en": "a magnifying glass"
+    },
+    {
+     "no": "et fingeravtrykk",
+     "en": "a fingerprint"
+    },
+    {
+     "no": "mystisk",
+     "en": "mysterious"
+    },
+    {
+     "no": "å mistenke",
+     "en": "to suspect"
+    },
+    {
+     "no": "skjult",
+     "en": "hidden"
+    },
+    {
+     "no": "en hemmelighet",
+     "en": "a secret"
+    },
+    {
+     "no": "å lete etter",
+     "en": "to look for/to search for"
+    },
+    {
+     "no": "å undersøke",
+     "en": "to examine"
+    },
+    {
+     "no": "skyldig",
+     "en": "guilty"
+    },
+    {
+     "no": "uskyldig",
+     "en": "innocent"
+    },
+    {
+     "no": "å legge merke til",
+     "en": "to notice"
+    },
+    {
+     "no": "å avsløre",
+     "en": "to reveal"
+    },
+    {
+     "no": "en tyv",
+     "en": "a thief"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-08",
    "name": "Dagens gloser: Naturen (8. desember)",
    "auto": true,
@@ -2487,6 +2574,50 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-09-1",
+   "title": "The Vanishing Crown",
+   "auto": true,
+   "paras": [
+    "Every year on the thirteenth of December, the pupils at Lia School walked through the dark corridors dressed in white, singing and carrying candles. This year, Mira had been chosen to be Lucia. She was going to wear the crown, a ring of green leaves with seven electric candles that had belonged to the school for more than thirty years.",
+    "On the morning of the twelfth, the day before the big event, Mira's teacher, Mr Dahl, came into the classroom looking pale. “I'm afraid I have bad news,” he said. “The Lucia crown has [disappeared|forsvunnet]. It was in the cupboard in the music room yesterday afternoon. This morning, the box was empty.”",
+    "The class went completely silent. Then everybody started talking at once. Mira felt her stomach drop. Without the crown, there would be no Lucia. Her best friend, Sindre, leaned towards her. “Don't worry,” he whispered. “We'll [solve|løse] this. We've read every detective book in the library.”",
+    "During the lunch break, they went to the music room. The door was not locked, which was normal, because the pupils used the room all the time. Sindre took out his grandmother's old [magnifying glass|forstørrelsesglass], which he always carried in his bag, just in case. Mira rolled her eyes, but she was secretly glad he had it.",
+    "“Look,” said Sindre, kneeling by the cupboard. On the floor lay a few tiny pieces of something shiny and gold. “Glitter,” said Mira. “Who uses gold glitter?” “The first graders,” said Sindre. “They've been making Christmas decorations all week.” It was their first [clue|spor].",
+    "Next to the glitter, they found something else: a small, muddy [footprint|fotavtrykk]. It was much smaller than Mira's shoe. “A child,” Sindre said slowly. “A small child with muddy boots.” Mira frowned. “But why would a first grader take the crown? They can't even reach the top shelf.” “Unless,” said Sindre, “somebody helped them.”",
+    "They decided to talk to a [witness|vitne]. The caretaker, Arvid, had stayed at school until late the evening before. He was fixing a radiator in the hallway when they found him. “Did you see anyone near the music room yesterday?” Mira asked. Arvid scratched his beard. “Well, one of the older boys stayed behind to help me carry chairs. He had a little girl with him.”",
+    "“Which boy?” asked Sindre. “Tall fellow. Red hat. Always whistling,” said Arvid. Mira and Sindre looked at each other. There was only one boy at Lia School who always whistled: Jonas from the sixth grade, whose little sister, Ada, was in the first grade.",
+    "Sindre wanted to go straight to Jonas and [accuse|anklage] him. Mira stopped him. “We don't have any [evidence|bevis],” she said. “Glitter and a footprint aren't enough. And maybe he didn't do anything wrong at all.” Sindre sighed. “Fine. But we'll keep an eye on him.”",
+    "After school, they followed Jonas at a distance, not too close, the way detectives did in books. He walked his little sister home, and they both went into a yellow house at the end of Birch Road. Through the kitchen window, Mira could see a warm light. And then she saw something else: seven small lights glowing in a circle.",
+    "“The crown!” whispered Sindre. Before Mira could stop him, he marched up to the door and rang the bell. Jonas opened it. When he saw them, his face turned as red as his hat. “Oh,” he said. “I guess you found out.”",
+    "In the kitchen, Ada was standing on a chair, wearing the crown. It was far too big for her and kept sliding down over one ear. The table was covered in gold glitter, glue and pieces of cardboard. “She was sick for two weeks and missed all the practices, so she can't walk with her class tomorrow,” Jonas explained [quietly|stille]. “She cried every night. So I borrowed the crown, just for one evening, so she could be Lucia at home. I was going to put it back early tomorrow morning. I'm really sorry.”",
+    "Ada looked at Mira with big, worried eyes. “Are you the real Lucia?” she asked. Mira nodded. Ada carefully took off the crown and held it out. “Then you need this. But I made one too.” She pointed to the table, where a cardboard crown lay drying, covered in gold glitter and paper candles.",
+    "Mira looked at the two crowns, and suddenly she had an idea. The next morning, at seven o'clock, all the lights at Lia School were switched off. The door to the dark hall opened, and the singing began. First came Lucia, with seven candles shining in her hair. And right behind her, in a white dress that was a little too long, walked a small girl in a cardboard crown, holding Mira's hand and singing louder than anyone else.",
+    "Mr Dahl never asked where the crown had been. But afterwards, he gave Sindre a [wink|blunk] and said, “I hear there are some excellent detectives at this school.” Sindre grinned and polished his magnifying glass. “Case closed,” he said."
+   ]
+  },
+  {
+   "id": "auto-2026-12-09-2",
+   "title": "Waiting for the Green Sky",
+   "auto": true,
+   "paras": [
+    "Lea had lived in Bergen all her life, and in Bergen it mostly rained. So when her parents told her that she was going to spend the first week of the Christmas holidays with her grandfather in Tromsø, she had only one wish: to see the northern lights.",
+    "“Grandpa says they look like green curtains [dancing|som danser] across the sky,” she told her friend Emil on the phone before she left. “I'm going to take the best photo in the world.” Emil was not [impressed|imponert]. “My cousin went to Tromsø and saw nothing but clouds,” he said. “For a whole week.”",
+    "Grandpa met her at the airport. He was wearing a huge fur hat and a smile that was even bigger. It was only two o'clock in the afternoon, but it was already dark. “Welcome to the polar night,” he said. “The sun is on holiday until the middle of January.”",
+    "That first evening, Lea stood in the garden for an hour with her camera. The sky was full of thick, grey clouds. Nothing happened. The second evening was the same. On the third evening, it snowed so much that she could hardly see the fence. “Be [patient|tålmodig],” Grandpa said, handing her a cup of hot blackcurrant juice. “The sky does what it wants. It doesn't care about our plans.”",
+    "On the fourth day, Grandpa looked at an app on his phone, then at the sky, and then at the app again. “Tonight,” he said [mysteriously|hemmelighetsfullt]. “But not here. Too many streetlights. Put on your warmest clothes.”",
+    "They drove out of town, along a narrow road between white mountains, until there were no more houses. Grandpa parked the car by a frozen lake. When Lea stepped out, the cold bit her cheeks. It was so quiet that she could hear her own heartbeat. The clouds had gone, and the sky was full of stars, more stars than she had ever seen in her life.",
+    "They waited. And waited. Grandpa poured coffee for himself and hot chocolate for Lea from a big thermos. He told her about the winters when he was a boy, when the snow was so deep that he had to climb out of the window to get to school. Lea was not sure she [believed|trodde på] him, but she liked the story anyway.",
+    "After an hour, her toes were frozen, and her camera battery was nearly dead because of the cold. “Maybe Emil was right,” she said quietly. “Maybe it won't come.” Grandpa didn't answer. He was looking at something behind her. “Turn around,” he said. “Slowly.”",
+    "Lea turned. At first she thought it was a thin cloud, a pale stripe low over the mountains. Then the stripe began to glow. It grew brighter and greener, and suddenly it was moving, [waving|bølget] across the sky like a giant ribbon in the wind. Pink edges appeared at the bottom, flickering and fading and coming back again.",
+    "Lea forgot all about her camera. She forgot her cold toes. She just stood there with her mouth open, staring upwards. “It's dancing,” she whispered. “It really is dancing.” Grandpa put his arm around her shoulders. “Your grandmother always said that the lights were the sky [celebrating|som feiret] something,” he said. “She never told me what.”",
+    "After a few minutes, Lea remembered the photo. She lifted the camera with shaking fingers and pressed the button. The screen showed a dark, messy picture with a green smudge in the corner. She pressed again. The camera beeped twice and switched off. The battery was dead.",
+    "“Oh no,” said Lea. “Now nobody will believe me.” Grandpa laughed. “Some things are better in your head than on a screen,” he said. “Close your eyes.” Lea closed her eyes. She could still see it: the green ribbon, the pink edges, the stars behind. “Now you'll remember it forever,” said Grandpa. “No battery needed.”",
+    "The lights danced for almost an hour. When they finally faded, the lake was dark again, and the only sound was the [crunch|knasingen] of their boots in the snow as they walked back to the car.",
+    "Back in Bergen after the holidays, Emil asked to see the photo. Lea showed him the dark picture with the green smudge. “That's it?” he said. “That could be anything. That could be a [blurry|uskarp] pickle.” Lea just smiled. She didn't need to [convince|overbevise] him. She had seen the sky dance, and she knew exactly what it looked like.",
+    "And the next winter, when Grandpa asked if she wanted to come again, she said yes before he had finished the question. This time, she packed three extra batteries and a pair of much warmer socks."
+   ]
+  },
+  {
    "id": "auto-2026-12-08-1",
    "title": "The Tracks That Ended",
    "auto": true,
@@ -2883,52 +3014,6 @@
     "Her grandfather was waiting at the finish, looking very [sheepish|flau]. “I'm so sorry,” he said. “Next year I'll read the label on the tin.” Mira hugged him. “Don't be sorry, Grandpa. That was the best race I've ever had.”",
     "Oskar came over with two cups of hot chocolate and handed her one. “I've never seen anyone run up a hill on skis before,” he said. “You were faster than me on every single uphill.” “Next year I'll have the right wax,” Mira said. “Then you'd better watch out.” Oskar laughed. “I'm looking forward to it.”",
     "And Theo? He came third in his class, and he got a free cinnamon bun from Mira, who told everyone he was the best coach she had ever had."
-   ]
-  },
-  {
-   "id": "auto-2026-11-29-1",
-   "title": "The Tent That Would Not Stand",
-   "auto": true,
-   "paras": [
-    "Jonas had been looking forward to the camping trip for weeks. He and his two best friends, Amira and Sondre, were finally allowed to sleep in a tent by the lake – well, almost by themselves. Sondre's older sister, Ingrid, was eighteen and had promised their parents she would come along. She had brought a hammock, a thick book and a big bag of cinnamon buns.",
-    "They walked for two hours along a narrow path through the forest. The rucksacks were heavy, and the mosquitoes were hungry, but nobody complained. Sondre talked about football the whole way, and Amira counted every bird she saw. When they reached the little lake, the sun was already low, and the water was as still as glass. They could see the [reflection|speilbilde] of every tree.",
-    "“This is the perfect [campsite|leirplass],” said Amira, dropping her bag on a flat piece of grass. “Let's put up the tent before it gets dark.”",
-    "Jonas opened the tent bag proudly. It was his dad's old tent, green and a little dusty, and he had practised pitching it in the garden twice. He tipped everything out onto the grass: the tent, the pegs, the ropes … and nothing else.",
-    "“Where are the [poles|teltstengene]?” asked Sondre.",
-    "Jonas stared at the empty bag. He shook it. He turned it inside out. Then he remembered, with a horrible feeling in his stomach, exactly where the poles were: leaning against the garage wall at home, where he had left them after practising. His face went hot.",
-    "“I'm so sorry,” he said quietly. “I forgot them. Now we'll have to walk all the way back.”",
-    "Ingrid looked up from her hammock and [sighed|sukket]. Then she smiled. “Nobody is walking anywhere. It's almost dark. We'll just have to be creative instead.”",
-    "For a moment nobody said anything. Then Amira jumped up. “We have rope, right? And there are lots of trees. What if we tie a rope between two trees and hang the tent over it, like a roof?” “That could actually work,” said Sondre. “And we can use sticks instead of poles at the ends.”",
-    "They got to work. Sondre and Jonas collected long, straight sticks, while Amira tied the rope tightly between two pine trees. Ingrid showed them how to make a knot that would not slip. Twice the whole thing collapsed, and once Jonas got completely wrapped up in the tent and had to be rescued, which made everyone laugh so hard that Amira got hiccups. But they kept trying, [patiently|tålmodig], one stick at a time. It was much harder than it looked.",
-    "When the last peg was in, they stepped back and looked at their work. The tent was [lopsided|skjev]. One side was much lower than the other, and it looked a bit like a sleeping dragon. But it was standing. Ingrid threw a [tarp|presenning] over the top, just in case it rained.",
-    "“It's the most beautiful tent I've ever seen,” said Jonas, and he meant it. Amira took a photo of it with Ingrid's phone, so they would never forget it.",
-    "Later, they sat around a small campfire. The dry firewood [crackled|knitret], and sparks flew up into the dark sky. They roasted sausages on sticks and ate Ingrid's cinnamon buns until they were completely full. Above them, more and more stars appeared, until the whole sky was sparkling.",
-    "“You know what?” said Sondre. “I'm glad you forgot the poles. Building our own tent was way more fun than just putting one up.”",
-    "Jonas wasn't sure he agreed, but he felt much better. Before they went to bed, they put out the fire carefully with water from the lake, the way Ingrid had taught them. Then they crawled into their sleeping bags. The tent sagged a little, and a root poked Jonas in the back all night, but [fortunately|heldigvis] it didn't rain.",
-    "In the morning, he woke up to the sound of birds and the smell of hot chocolate on Ingrid's little stove. He crawled out of the crooked tent, looked at the shining lake and decided that it had been the best night of the whole summer. And when he got home, the very first thing he did was put the tent poles back in the bag."
-   ]
-  },
-  {
-   "id": "auto-2026-11-29-2",
-   "title": "The Footprints in the Snow",
-   "auto": true,
-   "paras": [
-    "The first time Mia saw the footprints, she thought nothing of it. It was a Monday in December, and snow had fallen silently during the night, covering the garden in Tromsø with a thick white blanket. Small footprints led from the gate, across the lawn, and stopped by the old woodshed behind the house.",
-    "On Tuesday, the footprints were there again. On Wednesday too. They were always the same: small boots with a zigzag pattern, going to the shed and back to the gate. Nothing was missing, and nothing was broken. It was a real mystery.",
-    "“Maybe it's an elf,” said her little brother Leo at breakfast, his mouth full of porridge. “Elves have small feet.”",
-    "“Elves aren't real,” said Mia, although she wasn't completely sure. She decided to [investigate|etterforske]. After school, she borrowed her mum's tape measure and measured the footprints carefully. They were twenty-two centimetres long – far too small for an adult, but too big for Leo.",
-    "She wrote everything down in a notebook: the time she found the prints, the size, the pattern. Then she opened the woodshed. Inside, it smelled of birch and old leaves. Everything looked normal, except for one thing. In the corner, behind the stack of firewood, there was a small cardboard box lined with an old wool jumper. Next to it stood a [bowl|skål] with a few drops of milk in it.",
-    "“Someone has been feeding something,” Mia whispered to herself.",
-    "That evening, she made a plan. She would get up before everyone else and hide behind the curtains in the living room, where she had a perfect view of the garden. She set her alarm for half past five and went to bed early, which made her mum very [suspicious|mistenksom].",
-    "When the alarm rang, it was still [pitch dark|bekmørkt] outside. In Tromsø in December, the sun doesn't rise at all – it's the polar night. But the streetlights and the snow made the garden glow softly blue. Mia wrapped herself in a blanket and waited. Ten minutes passed. Twenty. Her eyes were getting heavy.",
-    "Then the gate [creaked|knirket]. A small figure in a red jacket and a woolly hat walked quickly across the garden, carrying a bag. Mia pressed her nose against the window. She knew that jacket! It belonged to Sofie, the quiet girl who had moved into the yellow house across the street in the autumn. Sofie was in the class below Mia, and they had hardly ever spoken.",
-    "Mia pulled her boots and coat on over her pyjamas and tiptoed outside. The cold bit her cheeks. She walked slowly to the shed and looked in through the open door. Sofie was [kneeling|satt på kne] by the box. In it, [curled up|krøllet sammen] in the jumper, was a tiny grey kitten with white paws. Sofie was giving it little pieces of fish from a plastic container.",
-    "“Hi,” said Mia softly, so she wouldn't [startle|skremme] them.",
-    "Sofie spun around, her face bright red. “I'm sorry!” she said. “I found her by the road two weeks ago. She was so cold. I can't take her home, because my dad is [allergic|allergisk] to cats. Your shed was the only warm place I could think of. I didn't mean to sneak around.”",
-    "Mia knelt down next to her. The kitten looked up at them with big yellow eyes and gave a tiny, squeaky meow. “She's beautiful,” said Mia. “But she can't live in a shed all winter. It's minus twelve out here.”",
-    "“I know,” said Sofie, and her voice shook a little. “But I didn't know what else to do.” Mia thought about it for a moment. Then she smiled. “I think I know someone who can help.”",
-    "That afternoon, the two girls knocked on the kitchen door together and told Mia's parents the whole story. Mum and Dad looked at each other for a long time. Then Dad laughed and said that the house had felt a bit too quiet lately anyway. The kitten moved into a basket by the warm stove that same evening, and Leo insisted on naming her Elf.",
-    "Sofie came to visit every single day after school, and by Christmas, she and Mia had become best friends. The footprints in the snow never stopped – but now they went straight to the front door."
    ]
   },
   {

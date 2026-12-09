@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-09",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjeledress",
+       "sjeledress",
+       "skjeledress"
+      ],
+      [
+       "hvalross",
+       "valross",
+       "hvalros"
+      ],
+      [
+       "gjemsel",
+       "jemsel",
+       "gjemmsel"
+      ],
+      [
+       "middag",
+       "midag",
+       "mirdag"
+      ]
+     ],
+     "og": [
+      [
+       "Bestemor ba oss ___ hente ved til peisen.",
+       "å"
+      ],
+      [
+       "Vi kjøpte appelsiner ___ klementiner.",
+       "og"
+      ],
+      [
+       "Det er gøy ___ lage snøengler.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "umiddelbart",
+       "umidelbart",
+       "umiddelbarrt"
+      ],
+      [
+       "kjedsommelig",
+       "sjedsommelig",
+       "kjedsomelig"
+      ],
+      [
+       "gjenstand",
+       "jenstand",
+       "gjennstand"
+      ],
+      [
+       "gjennomsnitt",
+       "jennomsnitt",
+       "gjennomsnit"
+      ]
+     ],
+     "og": [
+      [
+       "Hun lukket øynene ___ ønsket seg noe.",
+       "og"
+      ],
+      [
+       "Det er ikke lett ___ stå på ett ben.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "Jeg vet ikke ___ julekonserten begynner.",
+       "når"
+      ],
+      [
+       "___ har vi øvd nok.",
+       "Nå"
+      ],
+      [
+       "___ du er ferdig, kan du hjelpe meg?",
+       "Når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "obligatorisk",
+       "obligatorrisk",
+       "oblikatorisk"
+      ],
+      [
+       "elektrisitet",
+       "elektrisitett",
+       "elecktrisitet"
+      ],
+      [
+       "perspektiv",
+       "perspektif",
+       "perrspektiv"
+      ],
+      [
+       "representant",
+       "reprensentant",
+       "representannt"
+      ]
+     ],
+     "dem": [
+      [
+       "Jeg skrev julekort til ___ alle.",
+       "dem"
+      ],
+      [
+       "___ hadde pyntet hele klasserommet.",
+       "De"
+      ],
+      [
+       "Hvem er det ___ snakker om?",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "nordlys",
+       "nord lys",
+       "nord-lys"
+      ],
+      [
+       "luciatog",
+       "lucia tog",
+       "lucia-tog"
+      ],
+      [
+       "kakeboks",
+       "kake boks",
+       "kake-boks"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-08",
    "auto": true,
    "niva": {
