@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-10",
+   "name": "Dagens gloser: På kjøkkenet (10. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "skje",
+     "en": "spoon"
+    },
+    {
+     "no": "gaffel",
+     "en": "fork"
+    },
+    {
+     "no": "kniv",
+     "en": "knife"
+    },
+    {
+     "no": "tallerken",
+     "en": "plate"
+    },
+    {
+     "no": "kopp",
+     "en": "cup"
+    },
+    {
+     "no": "glass",
+     "en": "glass"
+    },
+    {
+     "no": "bolle",
+     "en": "bowl"
+    },
+    {
+     "no": "kjele",
+     "en": "saucepan/pot"
+    },
+    {
+     "no": "stekepanne",
+     "en": "frying pan"
+    },
+    {
+     "no": "ovn",
+     "en": "oven"
+    },
+    {
+     "no": "vannkoker",
+     "en": "kettle"
+    },
+    {
+     "no": "serviett",
+     "en": "napkin"
+    },
+    {
+     "no": "mugge",
+     "en": "jug"
+    },
+    {
+     "no": "oppvaskmaskin",
+     "en": "dishwasher"
+    },
+    {
+     "no": "komfyr",
+     "en": "cooker/stove"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-09",
    "name": "Dagens gloser: Verdensrommet (9. desember)",
    "auto": true,
@@ -2398,6 +2465,42 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-10-1",
+   "title": "The Wobbly Pancake Tower",
+   "auto": true,
+   "paras": [
+    "It is Saturday morning, and Nora wakes up early. The house is quiet. Mum and Dad are still asleep. Nora has a big idea. “I will make breakfast for everyone,” she whispers.",
+    "She tiptoes down to the [kitchen|kjøkkenet]. Her little brother Jonas is already there. He is sitting on the floor with his teddy bear. “What are you doing?” he asks. “I am making pancakes,” says Nora. “Can I help?” asks Jonas. “Yes, but we must be very quiet.”",
+    "Nora takes out a big [bowl|bolle]. She puts in [flour|mel], milk and two eggs. Jonas stirs with a wooden [spoon|skje]. He stirs very fast. Some flour lands on his nose. Some lands on the teddy bear. “Oops,” says Jonas, and they both giggle.",
+    "Nora knows that she must not use the [cooker|komfyren] alone. That is the rule. So she goes upstairs and wakes up Grandma, who is visiting for the weekend. Grandma puts on her glasses and smiles. “Pancakes? What a wonderful idea!”",
+    "Grandma heats the [frying pan|stekepannen]. Nora pours the batter from a [jug|mugge]. Sssss! The first pancake is round and golden. The second pancake looks like a cloud. The third one looks like a dog with long ears.",
+    "“Let's build a tower,” says Jonas. He puts the pancakes on top of each other on a big [plate|tallerken]. Five pancakes. Eight pancakes. Twelve pancakes! The tower is very tall now. It starts to [wobble|vakle].",
+    "“Careful!” says Grandma. Jonas holds the plate with both hands. He walks very slowly to the table. One step. Two steps. Three steps. The tower leans to the left, so Jonas leans to the right. The tower leans to the right, so Jonas leans to the left.",
+    "Just then, the door opens. Mum and Dad come in, still in their pyjamas. “What is that lovely smell?” asks Dad. Jonas turns around to say good morning. The tower wobbles one last time, and the top pancake slides off.",
+    "It flies through the air. It lands right on Dad's head, like a warm, soft hat. Everybody is quiet for a second. Then Dad starts to laugh. Mum laughs too. Grandma laughs so much that she has to sit down.",
+    "“This is the best hat I have ever had,” says Dad. He takes the pancake and eats it in three big bites. Then everybody sits down at the table. They eat pancakes with jam and sugar until they are completely [full|mette].",
+    "After breakfast, Nora and Jonas do the washing-up. Mum says that they can make breakfast again next Saturday. “But maybe,” she says with a wink, “we can build a smaller tower next time.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-10-2",
+   "title": "The Squirrel at the Window",
+   "auto": true,
+   "paras": [
+    "Ingrid lived in a red house at the edge of the forest. Every winter, she put out food for the birds. She hung a [bird feeder|fuglebrett] outside the kitchen window and filled it with seeds.",
+    "One cold morning, Ingrid looked out of the window. The feeder was empty! Yesterday it was full of seeds. “Who ate all the food?” she asked. Her dad shrugged. “Maybe the birds were very hungry,” he said.",
+    "Ingrid filled the feeder again. Then she sat by the window with a cup of hot chocolate and waited. She wanted to solve the [mystery|mysteriet].",
+    "First, a small blue bird came. It took one seed and flew away. Then two [sparrows|spurver] came. They hopped around and ate a little. That was not much.",
+    "Then something red jumped onto the feeder. It had a long, [fluffy|lodden] tail and small, pointy ears. It was a [squirrel|ekorn]! The squirrel sat in the middle of the feeder and filled its [cheeks|kinn] with seeds. Its face got rounder and rounder.",
+    "Ingrid laughed so much that she almost spilled her hot chocolate. “So you are the thief!” she said. The squirrel looked at her through the glass. Then it jumped down and ran to a tall pine tree.",
+    "“Where is it going?” Ingrid wondered. She put on her boots and her coat and went outside. The snow went crunch, crunch under her feet. She followed the tiny footprints to the tree.",
+    "At the bottom of the tree, there was a little hole between the [roots|røttene]. Ingrid bent down and looked. Inside the hole, there was a big pile of seeds, nuts and even a dried mushroom. The squirrel had a secret [pantry|matbod]!",
+    "“You are not a thief,” said Ingrid. “You are just getting ready for the long winter.” She did not take any of the seeds. She walked quietly back to the house.",
+    "That afternoon, Ingrid and her dad built a second feeder. This one was only for the squirrel. They filled it with nuts and hung it on the pine tree.",
+    "The next morning, the birds had their feeder, and the squirrel had its own. Everybody was happy. And every day after that, Ingrid sat by the window and watched her new friend with the fluffy tail."
+   ]
+  },
+  {
    "id": "auto-2026-12-09-1",
    "title": "The Cardboard Rocket",
    "auto": true,
@@ -2733,44 +2836,6 @@
     "They put the pieces on a big plate, like rocks on a mountain. Then they put white sugar on top. It looks just like snow. Leo makes a little polar bear out of [marzipan|marsipan] and puts it inside the cave.",
     "When Mum comes to pick Leo up, she stops in the door. “What is that?” she asks. “It is a polar bear cave,” Leo says [proudly|stolt].",
     "“It is the best gingerbread house we have ever made,” says Grandpa. Then he [winks|blunker] at Leo. “And the only one.”"
-   ]
-  },
-  {
-   "id": "auto-2026-11-30-1",
-   "title": "The Seal Who Loved Hats",
-   "auto": true,
-   "paras": [
-    "It is a cold morning in a small town by the sea. A big red and yellow [tent|telt] stands in the park. Flags are flying on the top, and happy music is playing. The circus has come to town!",
-    "Ida is eight years old. She has a [ticket|billett] in her pocket. “I can't wait,” she says to her dad. “I want to see the clown!”",
-    "Inside the tent, it smells of [popcorn|popkorn]. Ida and her dad find two seats in the front row. All the seats are full of excited children. A man in a tall black hat walks into the ring. He is the ringmaster. “Welcome, everyone!” he shouts.",
-    "First comes a [juggler|sjonglør]. She throws five balls up in the air and catches them all. Then two acrobats fly high on the [trapeze|trapes]. They let go, turn in the air and catch each other's hands. Ida holds her breath.",
-    "Then a [drum|tromme] starts to play. Boom, boom, boom! A small grey seal comes into the ring. Her name is Bella. She can balance a ball on her nose.",
-    "But then Bella sees the ringmaster's tall hat. She claps her flippers. She jumps up and takes the hat!",
-    "“Hey! Come back!” the ringmaster shouts. Bella slides across the floor with the hat on her head. Everyone laughs. The clown runs after her, but he falls over his big shoes. His red nose falls off and rolls across the floor.",
-    "Bella stops right in front of Ida. She looks at Ida with big, dark eyes. Then she puts the hat on Ida's head.",
-    "“Bella likes you,” the ringmaster says with a smile. “Will you help us with a [trick|triks]?”",
-    "Ida is a little scared, but she nods. She holds up a red [balloon|ballong]. Bella throws the ball with her nose, and pop! The balloon bursts. Everyone claps and cheers.",
-    "After the show, Ida gets to say goodbye to Bella. The seal gives her a wet kiss on the cheek. “Yuck!” Ida laughs. “But thank you, Bella.”",
-    "On the way home, Ida has a big smile on her face. “Dad,” she says, “when I grow up, I want to work in a circus.” Dad laughs. “Only if you don't steal hats,” he says."
-   ]
-  },
-  {
-   "id": "auto-2026-11-30-2",
-   "title": "The Missing Carrot",
-   "auto": true,
-   "paras": [
-    "It is the first day of snow. Emil and his little sister Sara run out into the garden. The snow is soft and white. Everything looks new and clean, and the trees are white too.",
-    "“Let's build a snowman!” says Sara. They roll three big snowballs. Emil puts one on top of the other. The snowman is almost as tall as Dad.",
-    "Sara finds two black stones for the eyes. Emil gets a long orange carrot from the kitchen. He puts it in the middle of the face. Sara gives the snowman her old red scarf. “Now he has a nose,” Emil says.",
-    "The next morning, Emil looks out of the window. The snowman is still there. But his nose is gone! “Sara!” he calls. “Someone has taken the carrot!”",
-    "The children put on their boots and run outside. They look around the snowman. “Look,” says Emil. “[Footprints|fotspor]!” There are small prints in the snow. They go from the snowman to the [fence|gjerde].",
-    "“Is it a [thief|tyv]?” asks Sara. Emil shakes his head. “The prints are too small for a person. Let's [follow|følge] them.”",
-    "They follow the prints along the fence, past the old apple tree and behind the shed. Then the prints stop under a big [bush|busk]. Around the bush, the prints go round and round. It looks like the animal has been dancing.",
-    "Emil and Sara are very quiet. They [kneel|kneler] down in the snow and look under the bush. Two long ears move. A pair of brown eyes looks back at them.",
-    "It is a hare! It is white like the snow, and its [whiskers|værhår] go up and down. It is eating the last little piece of the carrot. Crunch, crunch, crunch.",
-    "“So you are the thief,” Emil whispers. Sara giggles. “Poor hare. It is winter, and it is hungry.”",
-    "The children run back to the house. Mum laughs when she hears the story, and she gives them two more carrots. One carrot is for the snowman's new nose. The other carrot they put under the bush.",
-    "The next morning, the snowman still has his nose. And under the bush, the other carrot is gone. Emil smiles. “Now everyone is happy,” he says."
    ]
   },
   {

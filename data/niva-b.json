@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-10",
+   "name": "Dagens gloser: Havet og sjøliv (10. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "tidevann / flo og fjære",
+     "en": "tide"
+    },
+    {
+     "no": "bølge",
+     "en": "wave"
+    },
+    {
+     "no": "fyrtårn",
+     "en": "lighthouse"
+    },
+    {
+     "no": "skipsvrak",
+     "en": "shipwreck"
+    },
+    {
+     "no": "å dykke",
+     "en": "to dive"
+    },
+    {
+     "no": "å synke",
+     "en": "to sink"
+    },
+    {
+     "no": "å flyte",
+     "en": "to float"
+    },
+    {
+     "no": "havn",
+     "en": "harbour/harbor"
+    },
+    {
+     "no": "mannskap",
+     "en": "crew"
+    },
+    {
+     "no": "kaptein",
+     "en": "captain"
+    },
+    {
+     "no": "redningsvest",
+     "en": "life jacket"
+    },
+    {
+     "no": "sjøsyk",
+     "en": "seasick"
+    },
+    {
+     "no": "dekk (på en båt)",
+     "en": "deck"
+    },
+    {
+     "no": "anker",
+     "en": "anchor"
+    },
+    {
+     "no": "havstrøm",
+     "en": "ocean current"
+    },
+    {
+     "no": "å ro",
+     "en": "to row"
+    },
+    {
+     "no": "seil",
+     "en": "sail"
+    },
+    {
+     "no": "brygge",
+     "en": "pier/jetty"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-09",
    "name": "Dagens gloser: Detektiv og mysterier (9. desember)",
    "auto": true,
@@ -2574,6 +2653,51 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-10-1",
+   "title": "The Bottle at Low Tide",
+   "auto": true,
+   "paras": [
+    "The [tide|tidevannet] was lower than Sigrid had ever seen it. Rocks that were usually hidden now stood out of the water like the backs of sleeping whales, covered in slippery seaweed. Her grandfather had told her that this only happened a few times a year, when the moon pulled the sea further away than normal.",
+    "“Come on,” said her cousin Magnus, who was already halfway across the beach. “If we hurry, we can walk all the way out to the lighthouse.” Sigrid zipped up her jacket. The wind smelled of salt and cold. She had lived in the little fishing village her whole life, but she had never been out to the lighthouse without a boat.",
+    "They jumped from stone to stone. Crabs [scuttled|pilte] sideways into the cracks, and once Magnus slipped and got one boot full of icy water. He complained loudly for about a minute, then forgot all about it, because Sigrid had stopped and was pointing at something stuck between two rocks.",
+    "It was a bottle. Not a plastic one, but an old, thick bottle made of green glass, with a cork pushed hard into the top. Inside, they could see a rolled-up piece of paper.",
+    "“A message in a bottle,” whispered Magnus. “That's not real. That only happens in films.” “Well, it's happening now,” said Sigrid. She picked it up carefully. The glass was scratched and [cloudy|uklart], as if it had been rolling around on the sea floor for a very long time.",
+    "They sat down on a dry rock at the foot of the lighthouse. It took them ages to get the cork out, but finally Magnus managed to pull it loose with his teeth, which Sigrid thought was disgusting. She shook out the paper and unrolled it. The ink had faded, but most of the words could still be read.",
+    "“To whoever finds this,” Sigrid read aloud. “My name is Edvard, and I am eleven years old. Today I went out in my grandfather's boat for the first time without him. I was very [seasick|sjøsyk], but I did not tell anyone. I am writing this in the [harbour|havna] in Vika. If you find this bottle, please tell me how far it travelled.” At the bottom there was a date. It was from more than fifty years ago.",
+    "Magnus let out a long whistle. “Fifty years! He's not eleven anymore. He must be a grandfather himself.” “If he still lives in Vika,” said Sigrid. Vika was the next village along the coast, about twenty minutes away by car. Sigrid felt a strange, fizzy feeling in her stomach, the kind she usually got before a football match.",
+    "They hurried back before the tide turned. By the time they reached the beach, the water was already creeping back over the rocks they had walked on. Sigrid looked back at the lighthouse, standing alone in the sea again, and was glad they had not stayed out there any longer.",
+    "At home, Grandad was sitting in the kitchen mending a fishing net. Sigrid put the bottle and the letter on the table in front of him. He read the letter slowly, his eyebrows climbing higher and higher. Then he took off his glasses. “Edvard,” he said. “Edvard Lunde. I went to school with him. He became a [captain|kaptein] on one of the big ferries.”",
+    "“Does he still live in Vika?” asked Magnus. Grandad nodded. “In the yellow house down by the boats. I see him at the shop sometimes. We talk about the weather and complain about the price of coffee.” He chuckled. “I never knew he was seasick as a boy.”",
+    "The next morning, Grandad drove them to Vika. Sigrid held the bottle on her lap the whole way. The yellow house was easy to find. An old man with a white beard was outside, painting a small wooden rowing boat. He looked up in surprise when three people walked up his path, one of them holding a green bottle.",
+    "Sigrid did not know how to begin, so she just held it out. The old man stared at it. Then he put down his brush, wiped his hands on his trousers and took the bottle with both hands. For a long moment, he said nothing at all. “I threw this from the end of the [pier|brygga],” he said finally, in a quiet voice. “I was sure it would go all the way to America.”",
+    "“It went about four kilometres,” said Magnus. Sigrid poked him with her elbow, but the old man burst out laughing. He laughed so hard that he had to sit down on the edge of his boat. “Four kilometres in fifty years! That's even slower than my old ferry.”",
+    "He invited them inside for waffles. He showed them pictures of the ships he had sailed on and told stories about storms, a cheerful [crew|mannskap] and a parrot that once lived on board. When it was time to go, he gave Sigrid a new letter, folded and sealed in an envelope. “For the next person,” he said with a wink. “Maybe this time it'll reach America.”",
+    "That evening, Sigrid and Magnus stood at the end of the pier in their own village and threw the bottle as far as they could. It bobbed on the dark water, [floated|fløt] for a moment in the beam from the lighthouse, and then drifted slowly out to sea."
+   ]
+  },
+  {
+   "id": "auto-2026-12-10-2",
+   "title": "The Saffron Bun Disaster",
+   "auto": true,
+   "paras": [
+    "Every year on the thirteenth of December, the sixth graders at Bakkeli School walked through the dark corridors in long white gowns, carrying candles and singing the Lucia song. And every year, the sixth graders also baked the saffron buns that were handed out afterwards. This year it was Aksel's class, and Aksel had been given the most important job of all: he was in charge of the buns.",
+    "“It's easy,” said Ms Berg, their teacher, handing him a recipe. “Flour, milk, butter, sugar, yeast and saffron. You just have to [measure|måle] carefully.” Aksel nodded confidently. He had watched his dad bake bread lots of times. How hard could it be?",
+    "On the afternoon of the twelfth, Aksel and his two best friends, Leah and Jonas, met in the school kitchen. They put on aprons and washed their hands. Leah read out the recipe while Jonas weighed the flour. Aksel was in charge of the saffron, which came in a tiny packet no bigger than a stamp.",
+    "“Is that all?” said Jonas, looking at the packet. “That won't make anything yellow.” “It says one packet,” said Leah. “But we're making a triple batch,” said Aksel. “So we need three packets.” He searched the cupboard. There were no more packets of saffron. But there was a big jar of something bright yellow with a label that said “[Turmeric|Gurkemeie]”.",
+    "“That's basically the same thing,” said Aksel. “It's yellow, isn't it?” Leah looked [doubtful|tvilende]. “I'm not sure that's how spices work.” But Aksel had already unscrewed the lid. He tipped in one spoonful, then another, and then, just to be safe, a third.",
+    "The [dough|deigen] turned the colour of a traffic light. Not the yellow one – it was more orange than that. Jonas leaned over the bowl and sniffed. “It smells like my uncle's curry,” he said. “Is that bad?” asked Aksel. “It depends,” said Jonas. “Do you like curry in your buns?”",
+    "They shaped the dough into little S-shapes with a raisin in each curl, just like the picture. When they took the first tray out of the oven, the whole kitchen went quiet. The buns were enormous, shiny and so bright that they almost seemed to [glow|gløde]. Leah took a photo. “They look amazing,” she admitted. “Like tiny suns.”",
+    "Then Jonas took a bite. He chewed slowly. His eyes began to water. “Well?” said Aksel. Jonas swallowed. “They're… interesting,” he said in a high voice, and drank a whole glass of water without stopping.",
+    "Aksel tried one himself. It was not sweet at all. It tasted warm and earthy and a little bit like soup. He sat down heavily on a chair. “Tomorrow,” he said, “the whole school is going to eat these. The parents are coming. The headteacher is coming. Everyone is going to know that I [ruined|ødela] Lucia.”",
+    "“Not necessarily,” said Leah. She had that look on her face that meant she was planning something. “We still have time. The shop doesn't close until eight.” Jonas checked his phone. “It's twenty past six.” “Then we'd better hurry,” said Leah, already pulling off her apron.",
+    "They ran all the way to the shop through the snow. The woman at the checkout raised her eyebrows when three out-of-breath kids put three packets of saffron, two bags of flour and a block of butter on the counter and began counting coins from their pockets. They were exactly four kroner short. Without a word, the woman paid the rest herself. “Lucia tomorrow?” she asked, smiling. They nodded. “I remember those days,” she said.",
+    "Back in the school kitchen, they started again from the beginning. This time Leah read every line of the recipe twice, and nobody was allowed to add anything that was not on the list. It was almost ten o'clock when the last tray came out of the oven, golden, soft and smelling exactly the way Lucia buns should smell. When Aksel's dad came to pick them up, he found all three of them asleep on the bench by the door, covered in flour.",
+    "The next morning, the corridors were dark and the candles flickered as the [procession|opptoget] moved slowly through the school. The song echoed off the walls. Afterwards, everyone crowded into the hall, and the buns disappeared in minutes. The headteacher had three. Ms Berg said they were the best she had tasted in twenty years.",
+    "But that was not the end of the turmeric buns. Aksel had not had the heart to throw them away, so he had put them in a box with a sign: “Experimental buns – for the [adventurous|eventyrlystne] only.” By lunchtime the box was empty. It turned out that quite a lot of people liked curry in their buns, especially the teachers.",
+    "Ms Berg found Aksel in the corridor afterwards. “I heard about your little [experiment|eksperiment],” she said. Aksel felt his cheeks go hot. “Next year,” she went on, “I think we might have to make two kinds. Ordinary ones and yours.” She winked. “Just remember to label them.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-09-1",
    "title": "The Vanishing Crown",
    "auto": true,
@@ -2968,52 +3092,6 @@
     "They sat down behind the table and counted the money with stiff, cold fingers. Elias wrote the number in his notebook and underlined it twice. “That's our [profit|overskudd],” he said. “More than half of what we need for the trip.”",
     "“There's just one problem,” said Mina. “Grandma will have to knit a lot of new hats before next weekend.” Elias took off his three hats, one by one, and [shrugged|trakk på skuldrene]. “Then we'll have to learn to knit,” he said.",
     "Nora laughed so hard that her pompom bounced. “You? Knit?” “Why not?” said Elias. “I've already learned how to be a hat tower.”"
-   ]
-  },
-  {
-   "id": "auto-2026-11-30-1",
-   "title": "The Night of the Comet",
-   "auto": true,
-   "paras": [
-    "Elias had been waiting for this night for three weeks. Ever since his science teacher had told the class about the comet, he had thought about almost nothing else. According to the news, it would be visible from Norway for only a few nights, and only if the sky was clear.",
-    "The problem was that Elias lived in the middle of Bergen, where it rained more often than not, and where the streetlights made the night sky look orange instead of black. So when his aunt Hanne invited him and his best friend Leah to her cabin in the mountains for the weekend, he almost dropped his phone.",
-    "“Bring warm clothes,” Aunt Hanne said on the phone. “And bring your [patience|tålmodighet]. Comets don't care about our plans.”",
-    "The cabin was small and smelled of firewood and old books. There was no TV and almost no mobile signal, which Leah complained about for exactly ten minutes. After that, she forgot all about it, because Aunt Hanne opened a long wooden box and took out a telescope.",
-    "“It was my father's,” she said, carefully wiping the dust off the lens. “He used to say that looking at the stars made his problems feel smaller.” Elias stared at it. “Does it still work?” he asked. “Let's find out,” said Aunt Hanne.",
-    "But when they went outside after dinner, the sky was full of thick grey clouds. Not a single star was visible. Leah pulled her hat down over her ears. “Maybe the comet is shy,” she said. Elias tried to laugh, but he felt a heavy [disappointment|skuffelse] in his chest.",
-    "They went back inside and played cards by the fire. Aunt Hanne told them about the solar system, and about how the comet had travelled for thousands of years in a huge orbit around the sun. “It's mostly ice and dust,” she explained. “When it gets close to the sun, some of the ice [melts|smelter], and it gets a long, glowing tail.”",
-    "“So it's basically a dirty snowball,” said Leah. “A very old dirty snowball,” Aunt Hanne agreed. “Older than the mountains outside.”",
-    "Elias went to bed early, but he couldn't sleep. He kept getting up to look out of the small window. Clouds. Clouds. More clouds. Some time after midnight, he finally fell asleep.",
-    "Suddenly someone was shaking his shoulder. It was Leah, wearing her jacket over her pyjamas. “Elias! Wake up! The clouds are gone!” she [whispered|hvisket].",
-    "Elias jumped out of bed so fast that he almost tripped over his sleeping bag. Two minutes later, they were standing in the snow outside the cabin with Aunt Hanne, who was holding a [flask|termos] of hot chocolate. Above them, the sky had completely changed. It was black and clear and full of stars – more stars than Elias had ever seen in his life. He could even see the pale band of the Milky Way, our own galaxy, stretching across the sky like a river of light.",
-    "“There,” said Aunt Hanne quietly, pointing towards the mountains in the north-west. At first Elias saw nothing. Then he noticed it: a small, bright spot with a soft, misty tail behind it, like a [brushstroke|penselstrøk] on a dark painting.",
-    "Nobody said anything for a long time. Leah was the first to speak. “It looks like it isn't moving at all,” she said. “It's moving incredibly fast,” said Aunt Hanne. “It's just very, very far away.”",
-    "They took turns looking through the telescope. Through the lens, the comet looked bigger and brighter, and Elias thought he could see the tail [shimmer|glitre]. He tried to take a picture with his phone, but it only showed a black screen with a tiny white dot. “Some things you just have to remember,” Aunt Hanne said, “instead of taking pictures of them.”",
-    "When they finally went back inside, their toes were frozen and their cheeks were red. Leah fell asleep almost at once. Elias lay awake for a while, but this time it was not because he was worried. He was thinking about the comet travelling through the dark for thousands of years, and about how lucky he was to have seen it on the one night it passed by his little corner of the world.",
-    "The next morning, he asked Aunt Hanne if he could borrow the telescope some time. She smiled and shook her head. “No,” she said. “You can keep it. I think my father would have liked that.”"
-   ]
-  },
-  {
-   "id": "auto-2026-11-30-2",
-   "title": "The Wrong Wax",
-   "auto": true,
-   "paras": [
-    "Every year in March, the whole school took part in the big cross-country ski race around the lake. Most of the pupils thought of it as a fun day out, with hot chocolate and buns at the finish line. Mira did not. Mira wanted to win.",
-    "She had been training all winter, going round the [floodlit|opplyst] trail behind the school three evenings a week, even when it was minus fifteen and her eyelashes froze. This year, she was sure, she would finally beat Oskar, who had won the race in her class three years in a row.",
-    "The night before the race, Mira's grandfather offered to wax her skis. “I've waxed skis for sixty years,” he said proudly. “Leave it to me.” Mira was grateful. Waxing was a science, and she always got it wrong.",
-    "The next morning, the weather had changed. During the night, the temperature had risen above zero, and the snow was wet and heavy. Mira clicked her boots into the bindings, took a few steps, and stopped. Her skis didn't [glide|gli]. They stuck to the snow as if they were covered in glue.",
-    "“Grandpa,” she said slowly, “which wax did you use?” Her grandfather looked at the little tin in his hand and went pale. “Oh dear,” he said. “This is the one for really cold snow. And I think I put on… quite a lot.”",
-    "There was no time to fix it. The teacher was already calling everyone to the start line. Mira's stomach turned. Beside her, Oskar was [stretching|tøyde ut] and looking very confident. “Good luck,” he said, and Mira couldn't tell whether he meant it.",
-    "The starting [whistle|fløyte] blew. Everyone shot forward – everyone except Mira, who moved like a person walking through deep mud. Each step made a loud, sticky sound. Klunk. Klunk. Klunk. Some of the younger children who were watching started to giggle.",
-    "By the first corner, she was last. Her face was burning, and not only because of the effort. She thought about giving up. She could just ski back to the start, take off her skis and say she had a stomach ache.",
-    "Then she heard a voice behind her. It was Theo from the class below hers, who had fallen at the start and was now catching up. “Why are you walking?” he asked. “My skis are glued to the snow,” Mira said [miserably|ulykkelig]. Theo looked at her skis and grinned. “Then don't ski,” he said. “Run! My big brother does that when his wax is bad. It looks silly, but it works.”",
-    "Mira had nothing to lose. She started running up the first hill, like a duck in a hurry, pushing hard with her poles. To her surprise, the sticky skis actually helped her uphill: she didn't slide backwards at all. She passed one skier, then two, then five.",
-    "On the flat parts it was harder, and on the downhills it was a disaster. While the others glided down, Mira had to [shuffle|subbe] along step by step. But on every single uphill, she ran, and she kept passing people. The spectators along the track started to cheer for “the running girl”.",
-    "On the last long hill before the finish, she saw a familiar red jacket ahead of her. Oskar. He was tired, and his skis were slipping backwards on the wet snow. Mira gritted her teeth and ran. Klunk, klunk, klunk. Halfway up the hill, she was beside him. At the top, she was in front.",
-    "Then came the final downhill to the finish line. Oskar flew past her like a rocket, and Mira shuffled after him, laughing so much she could hardly breathe. She crossed the line in second place, almost a whole minute ahead of the next skier.",
-    "Her grandfather was waiting at the finish, looking very [sheepish|flau]. “I'm so sorry,” he said. “Next year I'll read the label on the tin.” Mira hugged him. “Don't be sorry, Grandpa. That was the best race I've ever had.”",
-    "Oskar came over with two cups of hot chocolate and handed her one. “I've never seen anyone run up a hill on skis before,” he said. “You were faster than me on every single uphill.” “Next year I'll have the right wax,” Mira said. “Then you'd better watch out.” Oskar laughed. “I'm looking forward to it.”",
-    "And Theo? He came third in his class, and he got a free cinnamon bun from Mira, who told everyone he was the best coach she had ever had."
    ]
   },
   {

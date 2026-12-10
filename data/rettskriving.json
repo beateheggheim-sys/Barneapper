@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-10",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "valp",
+       "hvalp",
+       "vallp"
+      ],
+      [
+       "skjold",
+       "sjold",
+       "kjold"
+      ],
+      [
+       "gjørme",
+       "jørme",
+       "hjørme"
+      ],
+      [
+       "vann",
+       "van",
+       "vannd"
+      ]
+     ],
+     "og": [
+      [
+       "Lillesøster er flink til ___ tegne.",
+       "å"
+      ],
+      [
+       "Vi kjøpte mandariner ___ nøtter.",
+       "og"
+      ],
+      [
+       "Hunden logret ___ hoppet opp på meg.",
+       "og"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "vennskap",
+       "venskap",
+       "vennskapp"
+      ],
+      [
+       "forhåpentligvis",
+       "forhåpentlivis",
+       "forhåpenligvis"
+      ],
+      [
+       "unnskyld",
+       "unskyld",
+       "unnskylld"
+      ],
+      [
+       "oppskrift",
+       "opskrift",
+       "oppsgrift"
+      ]
+     ],
+     "og": [
+      [
+       "Det er hyggelig ___ få julekort i posten.",
+       "å"
+      ],
+      [
+       "Hun lyttet ___ nikket.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "Vet du ___ luciatoget går?",
+       "når"
+      ],
+      [
+       "___ må du slå av skjermen.",
+       "Nå"
+      ],
+      [
+       "___ klokken ringer, går vi inn.",
+       "Når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "professor",
+       "proffessor",
+       "profesor"
+      ],
+      [
+       "tilgjengelig",
+       "tilgjenglig",
+       "tilgjengeli"
+      ],
+      [
+       "ressurs",
+       "resurs",
+       "resssurs"
+      ],
+      [
+       "kvalifisert",
+       "kvalifissert",
+       "kvallifisert"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi spurte ___ om veien.",
+       "dem"
+      ],
+      [
+       "___ fleste elevene gledet seg til juleavslutningen.",
+       "De"
+      ],
+      [
+       "Jeg håper ___ liker gaven.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "pinnebrød",
+       "pinne brød",
+       "pinne-brød"
+      ],
+      [
+       "gymsal",
+       "gym sal",
+       "gym-sal"
+      ],
+      [
+       "dørklokke",
+       "dør klokke",
+       "dør-klokke"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-09",
    "auto": true,
    "niva": {
