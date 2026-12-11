@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-11",
+   "name": "Dagens gloser: I butikken (11. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "penger",
+     "en": "money"
+    },
+    {
+     "no": "mynt",
+     "en": "coin"
+    },
+    {
+     "no": "lommebok",
+     "en": "wallet"
+    },
+    {
+     "no": "handlevogn",
+     "en": "trolley/cart"
+    },
+    {
+     "no": "handlekurv",
+     "en": "basket"
+    },
+    {
+     "no": "pris",
+     "en": "price"
+    },
+    {
+     "no": "billig",
+     "en": "cheap"
+    },
+    {
+     "no": "dyr (koster mye)",
+     "en": "expensive"
+    },
+    {
+     "no": "kasse",
+     "en": "till/checkout"
+    },
+    {
+     "no": "kø",
+     "en": "queue/line"
+    },
+    {
+     "no": "kvittering",
+     "en": "receipt"
+    },
+    {
+     "no": "hylle",
+     "en": "shelf"
+    },
+    {
+     "no": "flaske",
+     "en": "bottle"
+    },
+    {
+     "no": "pose",
+     "en": "bag"
+    },
+    {
+     "no": "eske",
+     "en": "box"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-10",
    "name": "Dagens gloser: På kjøkkenet (10. desember)",
    "auto": true,
@@ -2465,6 +2532,41 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-11-1",
+   "title": "The Lost Wallet",
+   "auto": true,
+   "paras": [
+    "On Saturday morning, Ella and her grandma go to the shop. It is cold, and the snow crunches under their boots. Grandma has a long shopping list in her coat pocket.",
+    "Inside the shop, Ella pushes the [trolley|handlevogn]. She loves pushing the trolley. It is like driving a small car. “Not too fast!” says Grandma, but she is smiling.",
+    "They put bread, milk, apples and a big [bottle|flaske] of juice in the trolley. Ella finds a box of raisins on a low [shelf|hylle]. “Can we buy this?” she asks. “Yes,” says Grandma. “It is [cheap|billig] today.”",
+    "Then Ella sees something on the floor next to the bananas. It is brown and a little bit old. It is a [wallet|lommebok]! She picks it up. It is heavy. There are [coins|mynter] and a library card inside.",
+    "“Someone has lost it,” says Ella. “They must be very sad.” Grandma nods. “What should we do?” she asks. Ella thinks hard. Then she says, “We can look for the owner!”",
+    "They walk slowly around the shop. A man is looking under the bread shelf. A woman is looking in her bag. But they are not looking for a wallet. The man has lost his glasses, and the woman has lost her shopping list. Ella helps the man first. His glasses are on top of his head!",
+    "At last, they go to the [checkout|kasse]. There is a long [queue|kø]. At the front, an old man is standing with a bag of potatoes. He pats his coat. He pats his trousers. He looks [worried|bekymret].",
+    "“Excuse me,” says Ella. “Is this your wallet?” The old man turns around. His face lights up like a candle. “Yes! Oh, thank you! I have had this wallet for forty years. My wife gave it to me.”",
+    "He pays for his potatoes and gets a long [receipt|kvittering]. Then he takes a little paper bag out of his pocket. Inside are three toffees. “For an [honest|ærlig] girl,” he says, and he gives Ella one. He gives Grandma one too.",
+    "On the way home, Ella eats her toffee very slowly. “Grandma,” she says, “that was the best shopping trip ever.” Grandma laughs and squeezes her hand. “Yes,” she says. “And we did not even forget the milk.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-11-2",
+   "title": "The Wobbly Skates",
+   "auto": true,
+   "paras": [
+    "Noah is seven years old, and he has new skates. They are blue and shiny, and they have a red stripe on the side. There is only one problem. Noah cannot skate.",
+    "The lake behind the school is [frozen|frosset]. Every afternoon, children glide across the ice. They spin and race and laugh. Noah stands at the [edge|kanten] and watches them.",
+    "“Come on!” calls his big sister, Maja. She skates in a big circle around him. “It is easy!” But it does not look easy to Noah. It looks very, very [wobbly|ustøtt].",
+    "On Monday, Noah takes one step onto the ice. His legs go left and right. Whoops! He sits down hard. His bottom is cold and wet. Some children [giggle|fniser], and his cheeks turn red.",
+    "On Tuesday, Maja brings an old kitchen chair. “Hold on to this,” she says. “Push it in front of you.” Noah holds the chair and pushes. Slowly, slowly, he moves forward. He does not fall!",
+    "On Wednesday, he pushes the chair a little faster. On Thursday, he only holds it with one hand. “You are getting better,” says Maja. Noah feels a little bit [proud|stolt].",
+    "Then, on Friday, a small girl falls down next to him. She is crying, and she rubs her knee. “I can’t do it,” she [sniffs|snufser]. “I always fall.”",
+    "Noah knows that feeling. He lets go of the chair and pushes it over to her. “Do you want to borrow my chair?” he asks. The girl [nods|nikker]. She holds the chair, and Noah skates next to her, very slowly.",
+    "Suddenly, Maja shouts, “Noah! Look at you! You are skating without the chair!” Noah looks down at his feet. It is true. He is [gliding|glir] across the ice all by himself.",
+    "He wobbles a little bit. But he does not fall. He does one slow, [careful|forsiktig] circle, and then another one. The small girl claps her hands.",
+    "That evening, Noah drinks hot chocolate in the kitchen. His legs are tired, but his smile is huge. “Tomorrow,” he says, “I will help that girl again. Soon she can skate without the chair too.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-10-1",
    "title": "The Wobbly Pancake Tower",
    "auto": true,
@@ -2798,44 +2900,6 @@
     "Pip looks up at his corner. The morning sun is shining on the web. It [sparkles|glitrer] like silver.",
     "That day, Grandma gets an idea. She knits a tiny red scarf, no bigger than a [matchstick|fyrstikk]. She hangs it on the edge of Pip's web.",
     "Now, every evening, Grandma knits in her chair, and Pip spins his web in the corner. Click, click, click go the needles. Spin, spin, spin goes Pip. And when it is cold in the cabin, Pip wears his tiny red scarf."
-   ]
-  },
-  {
-   "id": "auto-2026-12-01-1",
-   "title": "The Empty Sock",
-   "auto": true,
-   "paras": [
-    "It is the first of December. Ella wakes up early. She jumps out of bed and runs into the living room in her pyjamas.",
-    "On the wall there is a long [string|snor]. Twenty-four little socks [hang|henger] on it. Mum made this Advent calendar herself. Every sock has a number, and in every sock there is a small surprise.",
-    "Ella looks for sock number one. It is red with a white star. She puts her hand inside. But the sock is [empty|tom]!",
-    "“Mum!” Ella calls. “Sock number one is empty!” Mum comes out of the kitchen with a cup of coffee. “Empty?” she says. “That is strange. I put a little gift in it last night.”",
-    "Ella wants to find the gift. Today she is a detective. She looks at the floor under the string. There she sees a little piece of red [wool|ull]. That is a [clue|spor]!",
-    "She looks behind the sofa. Nothing. She looks under the table. Only an old pencil and a lot of dust. Then she sees more red wool by the door to her little brother's room.",
-    "Her little brother, Jonas, is still asleep. He is snoring softly. “Jonas did not take it,” Ella [whispers|hvisker]. “He sleeps like a stone.”",
-    "But there is one more bed in the room. It is the basket of Pus, the family cat. Ella tiptoes over. Pus is curled up like a ball. Under her head is a red sock with a white star. She is using it as a [pillow|pute].",
-    "“Pus!” Ella laughs. “You are the [thief|tyv]!” The cat opens one eye and yawns. She does not look sorry at all.",
-    "Ella lifts the cat's head very gently. Inside the sock there is a tiny wooden [gnome|nisse] with a red hat and a long white beard. Ella holds it in her hand and smiles.",
-    "At breakfast, Ella tells everybody the story. Dad laughs so much that he spills his juice. Jonas wants to see the gnome again and again. “Tomorrow,” says Mum, “we must hang the calendar higher.”",
-    "“No,” says Ella, and she [smiles|smiler]. “Tomorrow we must make an Advent calendar for Pus too.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-01-2",
-   "title": "Grandpa's Gingerbread House",
-   "auto": true,
-   "paras": [
-    "It is Saturday, and it is snowing outside. Leo is at Grandpa's house. Grandpa has a big plan. “Today,” he says, “we are going to build a gingerbread house!”",
-    "Grandpa puts on a white apron. Leo finds the [rolling pin|kjevle]. They mix flour, sugar, butter and spices in a big bowl. Soon the whole kitchen smells of Christmas.",
-    "Leo rolls out the [dough|deig]. It must be thin and flat. Grandpa cuts out four walls and two pieces for the roof. Then they bake the pieces in the oven. After ten minutes, they are golden brown.",
-    "Now comes the hard part. They must put the house together. Grandpa mixes sugar and a little water and makes thick white [icing|glasur]. “This is our glue,” he says.",
-    "Leo holds up two walls. Grandpa puts icing on the corners. The walls stand! Leo holds up the other two walls. They stand too! “We are real [builders|byggmestere]!” says Grandpa.",
-    "Then they put on the roof. First one side, then the other side. They let go very slowly. They hold their [breath|pust] and wait.",
-    "Crack! The roof slides down. One wall falls over. Then the next wall falls, and the next. In two seconds, the gingerbread house is just a big gingerbread [mess|rot] on the table.",
-    "Leo looks at Grandpa. Grandpa looks at Leo. Then they both start to laugh. They laugh so much that Grandpa has to sit down on a chair and wipe his eyes.",
-    "“Maybe it is not a house,” says Leo. “Maybe it is a cave. A cave in the snow for a [polar bear|isbjørn].” Grandpa thinks this is a very good idea.",
-    "They put the pieces on a big plate, like rocks on a mountain. Then they put white sugar on top. It looks just like snow. Leo makes a little polar bear out of [marzipan|marsipan] and puts it inside the cave.",
-    "When Mum comes to pick Leo up, she stops in the door. “What is that?” she asks. “It is a polar bear cave,” Leo says [proudly|stolt].",
-    "“It is the best gingerbread house we have ever made,” says Grandpa. Then he [winks|blunker] at Leo. “And the only one.”"
    ]
   },
   {

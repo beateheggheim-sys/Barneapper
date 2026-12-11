@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-11",
+   "name": "Dagens gloser: Bygge og reparere (11. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "å bygge",
+     "en": "to build"
+    },
+    {
+     "no": "å reparere/fikse",
+     "en": "to repair/to fix"
+    },
+    {
+     "no": "å måle",
+     "en": "to measure"
+    },
+    {
+     "no": "en hammer",
+     "en": "a hammer"
+    },
+    {
+     "no": "en skrutrekker",
+     "en": "a screwdriver"
+    },
+    {
+     "no": "en spiker",
+     "en": "a nail"
+    },
+    {
+     "no": "en skrue",
+     "en": "a screw"
+    },
+    {
+     "no": "en stige",
+     "en": "a ladder"
+    },
+    {
+     "no": "en verktøykasse",
+     "en": "a toolbox"
+    },
+    {
+     "no": "et målebånd",
+     "en": "a tape measure"
+    },
+    {
+     "no": "sandpapir",
+     "en": "sandpaper"
+    },
+    {
+     "no": "lim",
+     "en": "glue"
+    },
+    {
+     "no": "en arbeidsbenk",
+     "en": "a workbench"
+    },
+    {
+     "no": "løs",
+     "en": "loose"
+    },
+    {
+     "no": "ødelagt",
+     "en": "broken"
+    },
+    {
+     "no": "forsiktig",
+     "en": "careful"
+    },
+    {
+     "no": "vernebriller",
+     "en": "safety goggles"
+    },
+    {
+     "no": "stødig",
+     "en": "steady"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-10",
    "name": "Dagens gloser: Havet og sjøliv (10. desember)",
    "auto": true,
@@ -2653,6 +2732,49 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-11-1",
+   "title": "The Treehouse Plan",
+   "auto": true,
+   "paras": [
+    "Sander and Amira had been best friends since kindergarten, and for almost as long they had dreamed of building a treehouse. Every summer they talked about it, and every summer something got in the way: a broken arm, a trip abroad, a summer so rainy that the garden turned into a swamp. But this autumn holiday, Sander’s grandfather finally said yes.",
+    "“The old apple tree is strong enough,” Grandpa Torleif said, patting its thick [trunk|stamme]. “It has survived sixty winters. I think it can survive two eleven-year-olds. But first, I want to see a plan.”",
+    "That evening, the two friends sat at the kitchen table with paper and pencils. Sander drew fast. His treehouse had three floors, a tower with a flag, a slide and a secret tunnel. Amira drew slowly and carefully. Her treehouse was one wide platform with a roof, a window and a [railing|rekkverk] all the way around.",
+    "“Yours is boring,” said Sander. “Yours is impossible,” said Amira. “Where are we going to find wood for three floors? And how does a tunnel even work in a tree?” Sander [frowned|rynket pannen]. He did not have an answer to the tunnel question, so he folded his arms and said nothing at all.",
+    "The next morning, Grandpa studied both drawings for a long time. Then he laughed. “Sander, you have the best ideas. Amira, you have the best [sketch|skisse]. A good builder needs both.” He put the two drawings side by side on the workbench. “What if we start with Amira’s platform, and then add one or two things from Sander’s?”",
+    "They argued about which things it should be for almost an hour. In the end they agreed on the flag, and on a [rope ladder|taustige] instead of ordinary steps. It was only a small [compromise|kompromiss], but it was a start.",
+    "Grandpa took out his old toolbox. It smelled of oil and sawdust. “Rule number one,” he said, holding up a yellow tape measure. “Measure twice, cut once.” Amira wrote it on the back of her sketch. Sander rolled his eyes, but later he would remember it.",
+    "For three days they worked in the garden. Amira measured every plank. Sander carried wood, held the ladder and hammered nails – usually into the wood, and once into his own thumbnail. Grandpa did all the sawing, because that was rule number two. They wore safety goggles that made them look like giant insects, and they burst out laughing every time they looked at each other.",
+    "On the third afternoon, Sander got impatient. The last plank for the floor needed to be cut, and he did not want to wait while Amira measured it again. “It looks right,” he [muttered|mumlet], and he drew a quick pencil line himself. Grandpa cut where the line was. But when they lifted the plank into place, it was ten centimetres too short. Now there was a gap in the floor, big enough for a foot to slip through.",
+    "Sander’s face went red. He waited for Amira to say, “I told you so.” But she only looked at the gap, tilted her head and said, “We could turn it into a [hatch|luke].” “A what?” “A little door in the floor, for the rope ladder. Then you climb up through the floor instead of over the edge. It’s almost like your secret tunnel.”",
+    "Sander stared at her. Then he grinned. “That’s actually brilliant.” Grandpa found two small hinges at the bottom of the toolbox, and by dinner time the treehouse had a hatch that opened and closed with a satisfying click. It was a little [crooked|skjev], but it worked perfectly.",
+    "On the last day of the holiday, they hung up the rope ladder and tied the flag to the highest branch. Sander had painted it himself: a red apple on a blue background. Amira had insisted that the treehouse should have a name, so above the window they nailed a small sign that said THE APPLE HOUSE.",
+    "When everything was finished, Grandpa climbed up to inspect it. He bounced once, very carefully, in the middle of the floor. Nothing moved. Nothing creaked. “Very [sturdy|solid],” he announced, and both children cheered so loudly that the neighbour’s cat ran under the hedge.",
+    "That evening, they sat in the treehouse with blankets and a thermos of hot cocoa while the sky turned pink behind the mountains. “Next year,” said Sander, “we can build the second floor.” Amira laughed. “Only if you measure twice.” “Measure twice, cut once,” said Sander. And this time, he did not roll his eyes."
+   ]
+  },
+  {
+   "id": "auto-2026-12-11-2",
+   "title": "The Night the Lights Went Out",
+   "auto": true,
+   "paras": [
+    "The storm had been coming all day. By four o’clock, the sky over the fjord was the colour of wet stone, and the wind was throwing sleet against the windows of the yellow house where Elias lived with his mum, his little brother Ola and their grandmother.",
+    "Elias did not care much about the weather. He cared about the online football tournament that started at seven. He had practised for weeks. His controller was charged, his snacks were ready, and his best friend Jonas was waiting in the team chat.",
+    "At ten to seven, the lights [flickered|blafret]. Once. Twice. Then the whole house went dark. The fridge stopped humming. The screen in the living room turned black. Outside, the wind [howled|hylte] around the corners of the house.",
+    "“[Power cut|Strømbrudd],” said Mum calmly, as if she had been expecting it. “Ola, stay where you are. I’ll find the torch.” “Nooo!” Elias moaned into the darkness. “The tournament! This is the worst night of my entire life.” “I doubt it,” said Grandma from her armchair. Elias could hear that she was smiling.",
+    "Mum found the torch in the kitchen drawer, and soon there were candles on the table, on the windowsill and on top of the piano. The living room looked completely different in [candlelight|levende lys]. The shadows were long and soft, and Grandma’s knitting needles glittered like tiny silver swords.",
+    "Elias checked his phone. The [battery|batteri] was at eleven percent, and there was no internet anyway. He sent one message to Jonas – “power cut, sorry” – and then switched the phone off to save what was left. He threw himself onto the sofa with a sigh so loud that Ola giggled.",
+    "“When I was your age,” Grandma began. Elias rolled his eyes. “Please don’t say you didn’t have electricity.” “Oh, we had electricity,” said Grandma. “We just didn’t have it very often. Every time there was a storm, the whole island went dark. And do you know what we did?” “Sat in the dark and were bored?” “We played cards. And I was the champion.”",
+    "Mum laughed. “She’s not joking. She beat me every Christmas until I was fifteen.” Grandma opened the drawer of the little table beside her chair and pulled out an old deck of cards held together with a rubber band. “Well?” she said. “Is anyone brave enough?”",
+    "First they played a simple game that Ola already knew. Then Grandma taught them a game she called Storm, which she claimed she had invented herself in 1961. Nobody could check if that was true. It involved a lot of slapping the table and shouting, and Ola laughed so much that he got hiccups.",
+    "Around eight o’clock, someone knocked on the door. It was Mr Haugen from next door, wearing a [headlamp|hodelykt] and carrying a large pot. “I cooked on our old [wood-burning stove|vedovn],” he explained, “and I made far too much fish soup. I thought you might be hungry.” Mum invited him in, and soon he was sitting at the table too, losing at Storm with a very serious face.",
+    "The soup was hot and salty and delicious. The wind kept howling, but inside it felt as if the house had become a small, warm boat in the middle of a wild sea. The old wooden walls [creaked|knirket] now and then, and every time they did, Ola whispered, “What was that?” and Grandma whispered back, “Just the house laughing at my last card.”",
+    "Elias was surprised to notice that he had not thought about the tournament for almost two hours. He was too busy trying to work out how Grandma always seemed to know which cards he was holding. “Are you cheating?” he asked at last. Grandma looked shocked. “I’m eighty-one,” she said. “I don’t need to cheat. I just pay attention.”",
+    "At a quarter to eleven, Ola fell asleep on the sofa with his head on Mr Haugen’s coat. Mr Haugen gently moved Ola onto a cushion, took his pot and his headlamp, and went home through the sleet. The candles had burned down to short [stubs|stumper].",
+    "And then, with a sudden click and a hum, the power came back. Every light in the house switched on at once. The fridge started humming again. The screen in the living room glowed blue. It was so bright that everyone [squinted|myste].",
+    "Mum stood up to blow out the candles. Elias looked at the bright screen for a moment. Then he walked over, turned off the big ceiling light and sat back down at the table. “One more round of Storm?” he asked. Grandma’s eyes [twinkled|glitret]. “I thought you would never ask.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-10-1",
    "title": "The Bottle at Low Tide",
    "auto": true,
@@ -3047,51 +3169,6 @@
     "Sofie was still lying in the snow when Magnus, Hedda and Elias came running over. Elias was the first to reach her. He helped her up, and they all hugged in a big, snowy pile. The girl in the green jacket came over too, smiling and holding out her hand. “Great race,” she said. “See you next year.”",
     "At the [prize-giving|premieutdelingen], the two teams had to share the silver cup, so they agreed that each school would keep it for six months. When Sofie's team went up to collect it, their teacher pushed Elias to the front. “Me?” he said. “But I was the slowest!” “You were the [bravest|modigste],” said Sofie. “Without you, nobody would have been cheering so loudly.”",
     "That evening, Elias's mum bought him a new pair of ski poles. He wrote his name on both of them in big black letters, and the next weekend he was back at the stadium, practising on the hill. “Next year,” he told Sofie, “I'm going to do it with two poles. Then nobody will be able to catch us.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-01-1",
-   "title": "The Note on the Receipt",
-   "auto": true,
-   "paras": [
-    "The bookshop on the corner of the old street in Bergen was so small that only three people could be inside at the same time. It smelled of dust, old paper and coffee, and Sofie loved it. Every Saturday she spent her pocket money there, because the books were [second-hand|brukte] and cost almost nothing.",
-    "This Saturday it was raining, as usual. Sofie and her best friend Amir shook the water off their jackets and squeezed in through the door. A little bell rang above their heads. Behind the [counter|disken], the owner, a tall woman with grey hair and green glasses, looked up from her crossword.",
-    "“Hello again,” she said. “The new boxes are on the bottom shelf. I haven't even looked through them myself yet.”",
-    "Sofie went straight to the boxes. After a while she found a thick book about sailing ships with a dark blue cover. It was [dusty|støvete], and the corners were soft because it had been read so many times. She paid twenty kroner, and the owner gave her a receipt. “Do you want a bag?” the woman asked. “No thanks,” said Sofie. “It's going straight into my backpack.”",
-    "At home, in the warm kitchen, Sofie opened the book. Something slipped out from between the pages and landed on the table. It was another receipt, but a very old one. The paper was yellow, and the numbers had almost [faded|falmet] away. At the top it said BOKHANDELEN, and the date was 14 March 1989.",
-    "“Amir, look at this,” she said. Amir leaned over the table. On the back of the old receipt someone had written in small, neat [handwriting|håndskrift]: To whoever finds this: the treasure is behind the third book on the highest shelf. Good luck!",
-    "“A treasure!” Amir whispered. “It's probably nothing,” said Sofie, but her heart was beating fast. “It was written more than thirty-five years ago. Anything could have happened since then.” “Then we have to check,” said Amir. “Today. Before somebody else finds it.”",
-    "They ran all the way back through the rain. When the little bell rang again, the owner raised her eyebrows. “Back already? Did you forget something?” Sofie hesitated. She didn't want to tell anyone about the treasure yet. “We just want to look at some books,” she said. “On the top shelf.”",
-    "The owner pointed at an old wooden [ladder|stige] in the corner. “Help yourselves. But be careful.” Amir held the ladder while Sofie climbed up. The highest [shelf|hylle] was full of heavy history books. She counted: one, two, three. Then she pulled out the third book and put her hand into the dark space behind it. Her fingers touched something cold and made of metal.",
-    "It was a small tin box with a picture of a ship on the lid. Sofie climbed down carefully, and they opened it together. Inside there were five glass marbles, a shiny button, a drawing of a cat and a note written in the same handwriting as the receipt: Congratulations! You are now a member of the Secret Book Club. Please put something of your own in the box and hide it again.",
-    "Sofie and Amir looked at each other, [puzzled|forvirret]. Then they heard a laugh behind them. The owner had taken off her glasses and was wiping her eyes. “I can't believe it,” she said. “I wrote that note when I was eleven. My father owned this shop back then. I hid the box, put the receipt in a book and waited and waited. Nobody ever found it, and in the end I forgot all about it.”",
-    "“So you are the Secret Book Club?” asked Amir. “I was the only member,” she said, and she [blushed|rødmet] a little. “It was a very small club.”",
-    "“Not anymore,” said Sofie. She took a [bookmark|bokmerke] out of her backpack. She had made it herself, and there was a drawing of a whale on it. She put it in the tin box next to the drawing of the cat. Amir searched his pockets and found a shiny coin from Sweden, and he put that in too.",
-    "The owner smiled. “Then we need a new note,” she said. She found a pen and a fresh receipt, and the three of them wrote the message together. When they had finished, Sofie climbed up the ladder again and hid the box behind the third book on the highest shelf.",
-    "“Now we wait,” said the owner. “Maybe another thirty-five years.” “That's fine,” said Sofie with a [grin|glis]. “Members of the Secret Book Club are very good at waiting.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-01-2",
-   "title": "The Hat Tower",
-   "auto": true,
-   "paras": [
-    "Class 6B needed money. In the spring they wanted to go on a class trip to a cabin in the mountains, and the cabin was not free. So when the town had its Christmas market on the first weekend of December, Nora, Elias and Mina offered to run a [stall|bod].",
-    "“We'll sell things that nobody can resist,” said Elias. He had a plan, and he had written it in his notebook: Christmas cards drawn by the class, [knitted|strikkede] hats made by Mina's grandmother, and gingerbread biscuits in small paper bags. “It's perfect,” he said. “We'll be rich by lunchtime.”",
-    "On Saturday morning it was minus twelve degrees. The square was full of little wooden huts with lights, and the air smelled of cinnamon and roasted almonds. Their stall was at the very end, next to a man who was selling woollen socks. They put everything out on the table and waited for the [customers|kunder].",
-    "And they waited. People walked past, glanced at the cards and walked on. A lady picked up a hat, said “How lovely!” and put it down again. After one hour they had sold exactly one bag of gingerbread biscuits, and that was to Mina's dad.",
-    "“This is a disaster,” said Elias. His nose was red, and his fingers were so [frozen|frosne] that he could hardly write in his notebook. “Nobody wants to buy anything when they're this cold,” said Mina. “They just want to get warm.”",
-    "Nora looked at the man in the next hut. There was a long [queue|kø] in front of him, and he was selling socks. Thick, warm, boring socks. “Wait a minute,” Nora said slowly. “People aren't buying cards today. They're buying things that keep them warm.” She looked at the pile of hats. Then she pulled one onto her head. It was green with a big white pompom.",
-    "“Elias,” she said. “Put on a hat. Actually, put on three hats.” “Three?” said Elias. “Trust me,” said Nora.",
-    "Two minutes later Elias was standing on a box with three hats on his head, one on top of the other, like a very tall cake. Mina was wearing a red hat with ears like a fox. Nora held up a [sign|skilt] that she had made from a piece of cardboard: COLD EARS? WE CAN HELP!",
-    "“Warm hats!” shouted Elias. “Knitted by a real grandmother! Every hat comes with a free Christmas card!” People stopped. Some of them laughed. A little boy pointed at Elias and said, “Look, Mummy, he's a hat tower!” His mother laughed too, and then she bought two hats, one for each of them.",
-    "After that, it was as if somebody had opened a door. A teenager bought the fox hat. An old man bought a blue one and said it was for his dog, who hated the cold. A tourist bought four hats and asked if she could take a photo of the hat tower. Elias posed proudly.",
-    "Then a man in a long coat held out a five-hundred-kroner note for one hat. Nora stared at it. “Oh no,” she whispered to Mina. “We don't have any [change|vekslepenger].” They had started the day with an empty money box, and now they only had a few coins and one small note.",
-    "“I can help,” said a deep voice. It was the sock man. He leaned over from his hut with a handful of notes. “I've been watching you three for an hour,” he said. “You've [stolen|stjålet] half my customers. The least I can do is give you some change.” He winked, so they knew that he was joking.",
-    "By two o'clock, everything was gone. The hats were [sold out|utsolgt], the gingerbread was sold out, and the very last Christmas card went to the sock man, who said he wanted it for his kitchen wall.",
-    "They sat down behind the table and counted the money with stiff, cold fingers. Elias wrote the number in his notebook and underlined it twice. “That's our [profit|overskudd],” he said. “More than half of what we need for the trip.”",
-    "“There's just one problem,” said Mina. “Grandma will have to knit a lot of new hats before next weekend.” Elias took off his three hats, one by one, and [shrugged|trakk på skuldrene]. “Then we'll have to learn to knit,” he said.",
-    "Nora laughed so hard that her pompom bounced. “You? Knit?” “Why not?” said Elias. “I've already learned how to be a hat tower.”"
    ]
   },
   {

@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-11",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "skjule",
+       "sjule",
+       "kjule"
+      ],
+      [
+       "hvitløk",
+       "vitløk",
+       "hvittløk"
+      ],
+      [
+       "fjell",
+       "fjel",
+       "fjæll"
+      ],
+      [
+       "kjøpesenter",
+       "sjøpesenter",
+       "kjøpesentter"
+      ]
+     ],
+     "og": [
+      [
+       "Vi gikk i butikken ___ kjøpte melk.",
+       "og"
+      ],
+      [
+       "Lillesøster øver på ___ skrive navnet sitt.",
+       "å"
+      ],
+      [
+       "Det er fint ___ få brev fra mormor.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "vanligvis",
+       "vanlivis",
+       "vanligviss"
+      ],
+      [
+       "hjelpsom",
+       "jelpsom",
+       "hjelpsomm"
+      ],
+      [
+       "sikkerhet",
+       "sikerhet",
+       "sikkerhett"
+      ],
+      [
+       "tirsdag",
+       "tisdag",
+       "tirsdagg"
+      ]
+     ],
+     "og": [
+      [
+       "Hun hentet en kurv ___ fylte den med epler.",
+       "og"
+      ],
+      [
+       "Det var vanskelig ___ velge en gave.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ vi har handlet, skal vi spise is.",
+       "Når"
+      ],
+      [
+       "Bussen kommer ___.",
+       "nå"
+      ],
+      [
+       "Kan du si fra ___ middagen er klar?",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "konstruksjon",
+       "konstruskjon",
+       "konstrukson"
+      ],
+      [
+       "mekaniker",
+       "mekkaniker",
+       "mekanikker"
+      ],
+      [
+       "sjanse",
+       "skjanse",
+       "sjangse"
+      ],
+      [
+       "kvalitet",
+       "kvallitet",
+       "kvalitett"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi lånte en stige av naboene og leverte den tilbake til ___ i dag.",
+       "dem"
+      ],
+      [
+       "Jeg lurer på om ___ har husket billettene.",
+       "de"
+      ],
+      [
+       "___ kom hjem fra ferien i går kveld.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "arbeidsbenk",
+       "arbeids benk",
+       "arbeids-benk"
+      ],
+      [
+       "handlevogn",
+       "handle vogn",
+       "handle-vogn"
+      ],
+      [
+       "verktøykasse",
+       "verktøy kasse",
+       "verktøy-kasse"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-10",
    "auto": true,
    "niva": {
