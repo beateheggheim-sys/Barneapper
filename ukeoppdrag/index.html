@@ -115,7 +115,8 @@ const SESS={main:[
 const LV=[[0,'Hjelper'],[400,'Flink hjelper'],[1000,'Ryddemester'],[2000,'Superhjelper'],[3500,'Husets helt'],[5000,'Kaptein'],[7500,'Familiens MVP'],[11000,'Legende']];
 const DEF_REW=[{n:'30 min ekstra skjermtid',c:150},{n:'Velge middag',c:200},{n:'Være oppe 30 min lenger i helga',c:300},{n:'Tur eller kino med mamma/pappa',c:1000}];
 const DEFP={bed:10,teeth:10,clothes:10,bag:10,sportsbag:15,shoes:5,homework:25,table:15,clear:15,dishes:20,cook:25,tidy:50,fold:30,vacuum:40,trash:25,sink:25,plants:15,kind:20,read:20};
-const PV=k=>(S.pts&&S.pts[k]!=null)?S.pts[k]:(DEFP[k]||10);
+const OWNP=20;
+const PV=k=>(S.pts&&S.pts[k]!=null)?S.pts[k]:EX[k]?(DEFP[k]||10):OWNP;
 const TARGET=()=>S.target||1000;
 const X=k=>EX[k]||(S&&S.tasks&&S.tasks[k])||{n:'Oppgave',h:'',t:'1 gang',u:null};
 const dkey=t=>{const d=new Date(t);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
@@ -185,7 +186,7 @@ function build(){
  $('app').innerHTML=`<button class="btn sec" id="back">← Tilbake</button><div class="card"><h2>Lag eget oppdrag</h2>
  <label for="cn">Navn på oppdraget</label><input id="cn" maxlength="30" style="width:100%" placeholder="F.eks. Hjelpe til i hagen">
  <label for="nt">Skriv en egen oppgave</label><div class="row"><input id="nt" maxlength="40" autocomplete="off" placeholder="F.eks. Gå tur med hunden" style="flex:1"><button class="btn sec" id="addt">Legg til</button></div>
- <p class="muted">Trykk på oppgavene som skal være med. Egne oppgaver gir 10 poeng til en voksen endrer det under Innstillinger.</p><div id="pl"></div>
+ <p class="muted">Trykk på oppgavene som skal være med. Egne oppgaver gir ${OWNP} poeng til en voksen endrer det under Innstillinger.</p><div id="pl"></div>
  <button class="btn full" id="svc">Lagre oppdrag</button></div>`;
  const draw=()=>{const T=S.tasks||{},own=Object.keys(T).sort((a,b)=>T[a].n.localeCompare(T[b].n,'no')),std=Object.keys(EX).sort((a,b)=>EX[a].n.localeCompare(EX[b].n,'no'));
   $('pl').innerHTML=own.concat(std).map(k=>{const e=X(k),i=pick.indexOf(k),mine=!EX[k];return `<div class="ex"><button class="chk ${i>=0?'on':''}" data-k="${k}" aria-label="Velg ${esc(e.n)}">${i>=0?i+1:''}</button><div><b>${esc(e.n)}</b>${e.h?`<p>${esc(e.h)}</p>`:''}<div class="goal">${mine?'Egen oppgave · +'+PV(k)+' poeng':esc(e.t)}</div>${mine?`<button class="btn sec" data-rm="${k}" style="margin-top:6px;min-height:36px;padding:4px 12px;font-size:14px">Fjern oppgaven</button>`:''}</div></div>`}).join('');
