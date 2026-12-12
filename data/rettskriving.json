@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-12",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "jakke",
+       "jake",
+       "gjakke"
+      ],
+      [
+       "hvilken",
+       "vilken",
+       "hvilkken"
+      ],
+      [
+       "kjæledyr",
+       "sjæledyr",
+       "kjæledir"
+      ],
+      [
+       "deilig",
+       "deili",
+       "dejlig"
+      ]
+     ],
+     "og": [
+      [
+       "Jeg gleder meg til ___ se pepperkakebyen.",
+       "å"
+      ],
+      [
+       "Pappa kjøpte ribbe ___ pinnekjøtt.",
+       "og"
+      ],
+      [
+       "Det er lurt ___ kle seg godt når det er kaldt.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "nettopp",
+       "nettop",
+       "netopp"
+      ],
+      [
+       "ganske",
+       "gangske",
+       "gansje"
+      ],
+      [
+       "skuffet",
+       "skufet",
+       "sjuffet"
+      ],
+      [
+       "innimellom",
+       "inimellom",
+       "innimelom"
+      ]
+     ],
+     "og": [
+      [
+       "Hun tok på seg skøytene ___ gikk ut på isen.",
+       "og"
+      ],
+      [
+       "Det er ikke så lett ___ pakke inn en ball.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "Er du klar ___?",
+       "nå"
+      ],
+      [
+       "Vi skal bake lussekatter ___ vi kommer hjem.",
+       "når"
+      ],
+      [
+       "___ vi har spist, skal vi gå tur med hunden.",
+       "Når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "ambisjon",
+       "ambisjonn",
+       "ambision"
+      ],
+      [
+       "passasjer",
+       "pasasjer",
+       "passasjerr"
+      ],
+      [
+       "reaksjon",
+       "reaksjonn",
+       "reakksjon"
+      ],
+      [
+       "sjarmerende",
+       "skjarmerende",
+       "sjarrmerende"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi takket ___ for den fine gaven.",
+       "dem"
+      ],
+      [
+       "Har ___ pyntet juletreet ennå?",
+       "de"
+      ],
+      [
+       "Kan du hjelpe ___ med å bære julegavene?",
+       "dem"
+      ]
+     ],
+     "sammen": [
+      [
+       "kirkeklokke",
+       "kirke klokke",
+       "kirke-klokke"
+      ],
+      [
+       "skolekjøkken",
+       "skole kjøkken",
+       "skole-kjøkken"
+      ],
+      [
+       "ullgenser",
+       "ull genser",
+       "ull-genser"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-11",
    "auto": true,
    "niva": {

@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-12",
+   "name": "Dagens gloser: Bondegården (12. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "geit",
+     "en": "goat"
+    },
+    {
+     "no": "låve",
+     "en": "barn"
+    },
+    {
+     "no": "traktor",
+     "en": "tractor"
+    },
+    {
+     "no": "høy",
+     "en": "hay"
+    },
+    {
+     "no": "gjerde",
+     "en": "fence"
+    },
+    {
+     "no": "esel",
+     "en": "donkey"
+    },
+    {
+     "no": "kalv",
+     "en": "calf"
+    },
+    {
+     "no": "lam",
+     "en": "lamb"
+    },
+    {
+     "no": "gås",
+     "en": "goose"
+    },
+    {
+     "no": "jorde",
+     "en": "field"
+    },
+    {
+     "no": "hane",
+     "en": "cockerel/rooster"
+    },
+    {
+     "no": "føll",
+     "en": "foal"
+    },
+    {
+     "no": "kattunge",
+     "en": "kitten"
+    },
+    {
+     "no": "valp",
+     "en": "puppy"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-11",
    "name": "Dagens gloser: I butikken (11. desember)",
    "auto": true,
@@ -2532,6 +2595,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-12-1",
+   "title": "The Goat on the Trampoline",
+   "auto": true,
+   "paras": [
+    "Ida lives on a small farm in Norway. There is a red [barn|låve], a green [tractor|traktor] and a lot of animals.",
+    "Ida has a cow, two pigs, three hens and one [goat|geit]. The goat is called Bjørnar. Bjørnar is white and brown, and he has a little beard.",
+    "Bjørnar is not like the other animals. The cow eats [hay|høy] all day. The pigs sleep in the mud. But Bjørnar wants to jump. He jumps on boxes. He jumps on rocks. One day he even jumps on the roof of the doghouse.",
+    "“That goat is crazy,” says Dad, and he laughs.",
+    "In the summer, Ida gets a big trampoline for her birthday. It is round and blue, and it has a net around it. Ida jumps and jumps. She can almost touch the sky.",
+    "Bjørnar looks at the trampoline over the [fence|gjerde]. His eyes are big. He wants to jump too!",
+    "The next morning, Ida hears a strange sound. Boing. Boing. Boing. She runs to the window. Bjørnar is on the trampoline! He jumps up and down, and his ears flap in the wind. He looks very [proud|stolt].",
+    "“Bjørnar! How did you get out?” Ida shouts. She runs outside in her pyjamas. The gate is open. Somebody forgot to close it.",
+    "Dad comes out with a cup of coffee. He stops and stares. Then Mum comes out. Then Ida’s little brother comes out. Soon the whole family is standing in the grass, watching the goat.",
+    "“He is a better jumper than you,” says her brother. Ida laughs. “Maybe he can be in a [circus|sirkus]!”",
+    "Dad shakes his head. “Goats do not belong on trampolines,” he says. But Bjørnar does not want to come down. Every time Dad tries to [catch|fange] him, he jumps away.",
+    "In the end, Ida has an idea. She gets an apple from the kitchen and holds it up. Bjørnar stops jumping. He looks at the apple. Then he climbs down carefully and eats it in two big bites. Now Dad builds a higher fence. But on Sundays, when nobody is looking, Ida lets Bjørnar jump for five minutes. It is their little [secret|hemmelighet]."
+   ]
+  },
+  {
+   "id": "auto-2026-12-12-2",
+   "title": "The Snowflake Who Wanted to Land",
+   "auto": true,
+   "paras": [
+    "High up in a grey cloud, there are millions of snowflakes. They are all small and white, and they all look the same. But one little snowflake is different. Her name is Flikka, and she is very [curious|nysgjerrig].",
+    "“Where are we going?” Flikka asks. “Down,” says an old snowflake. “Everybody goes down. That is what snowflakes do.” “But where down?” asks Flikka. The old snowflake does not know.",
+    "Then the cloud opens, and they all start to fall. Flikka falls slowly. She turns and dances in the [wind|vinden]. Below her she can see a white world with dark trees, small houses and a long, frozen lake.",
+    "“I want to land somewhere special,” Flikka thinks. “Not just on the ground with everybody else.”",
+    "First she sees a [chimney|pipe] with smoke coming out of it. “Too warm!” she says, and she floats away. Then she sees a dog in a garden. The dog is barking and jumping. “Too wild!” she says.",
+    "Next she sees a big snowman with a carrot nose. Lots of snowflakes are landing on his hat. “Too [crowded|overfylt]!” says Flikka.",
+    "The wind blows her over a farm and past a church. She is getting tired now, and she is getting closer and closer to the ground. “Oh no,” she whispers. “I have not found my special place.”",
+    "Just then, a door opens. A little boy runs out of a yellow house. He is wearing a red hat and big blue mittens. He stops in the middle of the garden and holds out his hand. “Look, Mum!” he shouts. “I am catching snow!”",
+    "Flikka falls slowly, slowly, and lands on the boy’s blue mitten. The boy holds very still. He looks at her with big eyes.",
+    "“Mum, come and see! It is a star!” he says. His mum comes out and bends down. “It is a snowflake,” she says. “Every snowflake has six points. And no two snowflakes are the same.”",
+    "“Not the same?” says the boy. “So this one is [unique|unik]?” “Yes,” says his mum. “There is no other snowflake like her in the whole world.”",
+    "Flikka feels warm inside, even though she is made of ice. She is not just one of millions. She is special, and somebody has [noticed|lagt merke til] her. The boy blows gently, and Flikka flies one last time, down into the soft snow by the door. There she sleeps, happy, until [spring|våren]."
+   ]
+  },
+  {
    "id": "auto-2026-12-11-1",
    "title": "The Lost Wallet",
    "auto": true,
@@ -2863,43 +2964,6 @@
     "Tass wakes up. He looks at the children with big, sleepy eyes. He does not look like a thief at all. He just looks a little [ashamed|skamfull].",
     "Ida has an idea. “Emil, you only have one red mitten, and it is too small for you anyway. Can Tass keep it?” Emil thinks for a moment. Then he puts the red mitten back in the basket. Tass curls up around it and closes his eyes.",
     "On the way home, Ida says, “Case closed.” “Good work, detective,” says Emil. And from that day, Mrs Berg hangs a little bag of old socks by her door, just for Tass."
-   ]
-  },
-  {
-   "id": "auto-2026-12-02-1",
-   "title": "The Ladybird in December",
-   "auto": true,
-   "paras": [
-    "It is December. Snow is falling outside, and Ida is sitting by the window with a cup of hot cocoa.",
-    "Suddenly she sees something small and red on the [window sill|vinduskarm]. It is a [ladybird|marihøne]! It has seven black [spots|prikker] on its back.",
-    "“Mum!” Ida calls. “Come and look! There is a ladybird in our house!” Mum comes in from the kitchen. She bends down and looks closely. “Oh, how funny,” she says. “Ladybirds like to sleep through the winter. This one must have [woken up|våknet] because our house is so warm.”",
-    "Ida is worried. “Can it go outside?” she asks. Mum shakes her head. “No, it is much too cold out there. It would [freeze|fryse] in the snow.”",
-    "So Ida decides to help. She finds an empty matchbox in a drawer. She puts a little piece of cotton inside, like a soft bed. Then she puts a tiny drop of water on a leaf from the flowerpot and lays the leaf next to the bed.",
-    "Very [carefully|forsiktig], she lets the ladybird walk onto her finger. It tickles! The ladybird opens its [wings|vinger] for a second, and then it closes them again. Ida laughs.",
-    "She puts the ladybird in its new bed. “Good night, little friend,” she whispers. “I will call you Dot.”",
-    "Every day after school, Ida checks on Dot. Most of the time the ladybird is asleep. Sometimes it walks slowly around the box, and once it climbs all the way up to the edge.",
-    "Ida tells her friend Jonas about Dot. Jonas does not believe her. “Ladybirds live in summer,” he says. “Not at Christmas!” So Ida brings the matchbox to school and shows him. Jonas opens his eyes wide. “Wow,” he says. “A Christmas ladybird!”",
-    "The weeks go by. The days get longer, and the snow starts to melt. One morning in April, the sun is shining and the birds are singing.",
-    "Ida takes the matchbox out into the garden. She opens it and holds out her finger. Dot walks to the very tip of it. Then the ladybird opens its wings and [flies away|flyr bort] over the green grass.",
-    "“Goodbye, Dot!” Ida shouts and waves. She feels a little sad, but mostly she feels happy. Her small friend is free again."
-   ]
-  },
-  {
-   "id": "auto-2026-12-02-2",
-   "title": "The Spider Who Wanted to Knit",
-   "auto": true,
-   "paras": [
-    "Grandma Sigrid lives in a red cabin in the mountains. In the corner of her living room, high up under the [ceiling|tak], lives a small grey [spider|edderkopp] called Pip.",
-    "Every evening, Grandma sits in her rocking chair and knits. Click, click, click go the [knitting needles|strikkepinner]. Pip watches her from his corner. He thinks knitting is the most wonderful thing in the world.",
-    "Grandma knits socks and hats and mittens. She knits a long blue scarf for her grandson. Pip looks at his own [web|spindelvev]. It is nice, but it is not a scarf.",
-    "“I want to knit too,” Pip says to himself. “I have eight legs. Grandma only has two hands. I should be very good at it!”",
-    "That night, when Grandma is asleep, Pip climbs down to her [basket|kurv] of wool. He finds a long piece of red [yarn|garn] and tries to hold it with all his legs.",
-    "But it is not easy. The yarn is much too heavy. Pip pulls and pulls. He rolls over. Soon he is [tangled up|viklet inn] in red wool from head to toe. “Oh no,” he says. “I look like a tiny present!”",
-    "In the morning, Grandma finds a strange red ball on the floor. It has eight thin legs sticking out of it. She puts on her glasses and laughs. “Well, well,” she says. “What do we have here?”",
-    "Very gently, she helps Pip out of the wool. “Were you trying to knit?” she asks. Pip cannot talk to people, but he waves one leg. Grandma smiles. “I think you are already a great knitter,” she says. “Look at your web. It is beautiful!”",
-    "Pip looks up at his corner. The morning sun is shining on the web. It [sparkles|glitrer] like silver.",
-    "That day, Grandma gets an idea. She knits a tiny red scarf, no bigger than a [matchstick|fyrstikk]. She hangs it on the edge of Pip's web.",
-    "Now, every evening, Grandma knits in her chair, and Pip spins his web in the corner. Click, click, click go the needles. Spin, spin, spin goes Pip. And when it is cold in the cabin, Pip wears his tiny red scarf."
    ]
   },
   {

@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-12",
+   "name": "Dagens gloser: Museum og kunst (12. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "museum",
+     "en": "museum"
+    },
+    {
+     "no": "utstilling",
+     "en": "exhibition"
+    },
+    {
+     "no": "maleri",
+     "en": "painting"
+    },
+    {
+     "no": "portrett",
+     "en": "portrait"
+    },
+    {
+     "no": "skulptur",
+     "en": "sculpture"
+    },
+    {
+     "no": "skisse",
+     "en": "sketch"
+    },
+    {
+     "no": "lerret",
+     "en": "canvas"
+    },
+    {
+     "no": "galleri",
+     "en": "gallery"
+    },
+    {
+     "no": "landskap",
+     "en": "landscape"
+    },
+    {
+     "no": "ramme",
+     "en": "frame"
+    },
+    {
+     "no": "statue",
+     "en": "statue"
+    },
+    {
+     "no": "berømt",
+     "en": "famous"
+    },
+    {
+     "no": "verdifull",
+     "en": "valuable"
+    },
+    {
+     "no": "skjør",
+     "en": "fragile"
+    },
+    {
+     "no": "inngang",
+     "en": "entrance"
+    },
+    {
+     "no": "utgang",
+     "en": "exit"
+    },
+    {
+     "no": "skjelett",
+     "en": "skeleton"
+    },
+    {
+     "no": "å beundre",
+     "en": "to admire"
+    },
+    {
+     "no": "å forestille seg",
+     "en": "to imagine"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-11",
    "name": "Dagens gloser: Bygge og reparere (11. desember)",
    "auto": true,
@@ -2732,6 +2815,50 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-12-1",
+   "title": "The Dog in the Painting",
+   "auto": true,
+   "paras": [
+    "Every year in December, Sofie’s class went on a trip to the art museum in Bergen. Most of her classmates thought it was boring, but Sofie loved it. She liked the quiet rooms, the creaking wooden floors and the paintings that seemed to look back at you.",
+    "This year, the class was visiting an [exhibition|utstilling] of old Norwegian paintings. There were stormy seas, snowy mountains and farms in the evening light. But Sofie walked straight to her favourite painting, the one she had visited every year since she was six.",
+    "It was a [portrait|portrett] of a girl in a blue dress, sitting on a wooden bench in a garden. The girl had a serious face and a red ribbon in her hair. Behind her there was an apple tree, and at her feet there was an empty patch of grass. Sofie had always thought the painting looked a little lonely.",
+    "Today, however, something was different. Sofie stopped so suddenly that her friend Jonas walked into her. “Ow! What are you doing?” he asked. Sofie pointed at the painting. “Look,” she [whispered|hvisket]. “There’s a dog.”",
+    "Jonas looked. Sure enough, at the girl’s feet, where Sofie remembered only grass, sat a small brown dog with floppy ears. It was looking up at the girl as if it were waiting for a treat. “So what?” said Jonas. “It’s a painting with a dog in it.” “No,” said Sofie. “Last year there was no dog. I’m absolutely sure.”",
+    "Jonas raised his eyebrows. “Maybe you remember wrong.” But Sofie took out her phone and scrolled back through her photos. She always took a picture of the girl in the blue dress. There it was, from last December: the bench, the apple tree, the red ribbon and the empty grass. No dog.",
+    "Jonas [stared|stirret] at the phone, then at the painting, then at the phone again. “Okay,” he said slowly. “That is weird.” Now he was interested too. They leaned closer. The colours looked brighter than in the photo, and the gold [frame|ramme] was shinier. Even the girl’s face looked less grey.",
+    "“Maybe someone swapped it,” Jonas whispered. “Maybe this is a fake, and the real one has been stolen!” Sofie frowned. A thief who stole a painting and then added a dog to the copy? That didn’t make much sense. Still, she wrote everything down in her [notebook|notatbok]: the brighter colours, the shiny frame, the dog.",
+    "They decided to ask someone. In the corner of the room stood a [security guard|vakt] with grey hair and a friendly face. Sofie showed him the two photos. The guard smiled as if he had been waiting for this question all morning. “You have sharp eyes,” he said. “Most people walk right past. Come with me.”",
+    "He led them through a door marked Staff Only and down a narrow corridor. At the end was a bright room that smelled of paint and something sharp, like lemons. A woman in a white coat was bending over a painting with a tiny brush and a magnifying glass. “This is Ingrid,” said the guard. “She is our [restorer|konservator]. She takes care of the old paintings and repairs them when they are damaged.”",
+    "Ingrid listened to the story and laughed. “Ah, the dog! Yes, that was my doing. Or, well, the dog was always there. I just found him.” Sofie and Jonas looked at each other. “Found him?”",
+    "Ingrid explained that old paintings are often covered with [varnish|ferniss], a clear [layer|lag] that protects the paint. Over many years the varnish turns yellow and dirty. Sometimes, long ago, people also painted over parts of a picture they did not like. “When I cleaned this painting in the autumn,” she said, “I removed the old varnish. Underneath, there was some extra paint in the grass. Very carefully, I took it away, and there he was. A little brown dog, hidden for more than a hundred years.”",
+    "“But why would anyone paint over a dog?” Jonas asked. Ingrid shrugged. “Nobody knows for sure. Perhaps the person who bought the painting did not like dogs. Perhaps the artist changed his mind. But we found a letter in the museum [archives|arkiv] where the artist wrote about his daughter and her puppy, Kvikk. We think this is them.”",
+    "Sofie thought about the girl in the blue dress, sitting alone on her bench year after year, while her dog was hidden under a layer of paint. Now they were together again. Back in the exhibition room, she took a new photo for her collection. The girl still had a serious face, but somehow she didn’t look lonely anymore.",
+    "On the bus home, Jonas was unusually quiet. Then he said, “Next year, can I come with you to look at the paintings again?” Sofie grinned. “Only if you bring your sharp eyes,” she said."
+   ]
+  },
+  {
+   "id": "auto-2026-12-12-2",
+   "title": "The Backyard Rink",
+   "auto": true,
+   "paras": [
+    "For three winters in a row, Emil had asked his parents the same question: “Can we make an ice rink in the garden?” And for three winters in a row, the answer had been the same: “Maybe next year.” This year, Emil decided not to ask. He was eleven now, and he had a plan.",
+    "The plan was written on a piece of paper stuck to his bedroom wall. It said: 1. Find a flat place. 2. Stamp the snow hard. 3. Add water. 4. Wait. 5. Skate. It looked easy. Emil’s older sister Mia read it and laughed. “You forgot step six,” she said. “Fall on your bottom.”",
+    "The only flat place in the garden was the old vegetable patch behind the garage. On Saturday morning, Emil put on his boots and started stamping. It took much longer than he had expected. After half an hour, his legs [ached|verket] and he had only flattened a tiny square. That was when his neighbour Amir looked over the fence. “What are you doing?” Amir asked. “Some kind of dance?”",
+    "Emil explained the plan. Amir looked [skeptical|skeptisk] at first, but then he climbed over the fence. “Two pairs of feet are faster than one,” he said. Soon Amir’s little sister Leila came out too, and then the twins from the yellow house at the end of the road. By lunchtime, five children were marching back and forth across the vegetable patch like a strange little army.",
+    "Next, they built low walls of snow around the edges, so the water would not run away. Emil called them the [boards|vant], like the ones around a real hockey rink. They were not very straight. One side was much taller than the other, and one corner looked like a sleeping polar bear. “It doesn’t matter,” said Leila. “It has character.”",
+    "Then came the water. Emil’s dad was not very happy about lending them the garden [hose|hageslange], because it was supposed to stay in the garage until spring. “If it freezes and breaks, you are buying a new one,” he warned. Emil promised to be careful. They pushed the hose out through the kitchen window and turned on the tap.",
+    "The first evening was a disaster. They poured far too much water at once. It soaked into the snow and made a grey, slushy mess, like a giant bowl of porridge. The next morning it had frozen into hard, [bumpy|humpete] lumps. Amir tried to walk across it and fell over twice. “Step six!” Mia called from the window, and she laughed so hard that she had to sit down.",
+    "Emil felt like giving up. He stood in the kitchen, staring out at the lumpy ice, until his grandfather, who was visiting for the weekend, came and stood beside him. “Do you know the secret to good ice?” Grandpa asked. Emil shook his head. “[Patience|Tålmodighet],” said Grandpa. “Thin layers, one at a time. And you only add more water when the last layer is frozen solid.”",
+    "Grandpa had made rinks when he was a boy in Røros, where the winters were even colder than in Trondheim. That afternoon he came outside in his old wool coat and showed them how to spray the water gently, like rain, instead of pouring it. “Not a waterfall,” he kept saying. “Just a light shower.”",
+    "So every evening that week, after homework and dinner, the five of them met behind the garage. They took turns holding the hose while the others shovelled away new snow. It was so cold that their eyebrows turned white. Between sessions they kept the hose in the warm hallway, which made Emil’s mum [grumble|klage] about puddles on the floor.",
+    "Slowly, layer by layer, the ice became smoother. On Wednesday it was still a bit rough. On Thursday you could slide across it in your boots. On Friday evening, Emil knelt down and looked along the surface with his cheek almost touching the ice. It was as flat and shiny as a mirror, and the stars were reflected in it.",
+    "On Saturday morning, everybody arrived with their skates. Even Mia came out, although she pretended she was only there to watch. The rink was small, and the polar bear corner was a little dangerous, but it was theirs. They played tag, raced from one end to the other and tried to skate backwards. Leila invented a game called Penguin, which mostly involved falling over on purpose.",
+    "In the afternoon, Emil’s dad came out with a flask of hot chocolate and a bag of cinnamon buns. He stood at the edge of the rink for a long time, watching. Then he went into the garage and came back with a pair of very old hockey skates. “I haven’t worn these for twenty years,” he said. “Don’t laugh.”",
+    "Of course, they laughed. Emil’s dad [wobbled|vaklet] like a newborn calf, waved his arms in circles and finally sat down with a thump in the middle of the ice. Mia laughed so much that she slipped and sat down right next to him. “Step six!” Emil shouted, and this time everybody laughed together, even Mia.",
+    "That night, Emil crossed out the old plan on his bedroom wall and wrote a new one underneath. It had only one step: 1. Do it again next winter, with the whole [neighbourhood|nabolaget]."
+   ]
+  },
+  {
    "id": "auto-2026-12-11-1",
    "title": "The Treehouse Plan",
    "auto": true,
@@ -3125,50 +3252,6 @@
     "“Books?” said Sander, sounding a little disappointed. “Not just books,” said Grandma. She pointed out of the window at a small wooden cabinet by the road, with a glass door and a little roof. Nora had seen her build it in the autumn, but she had thought it was a birdhouse. “That's going to be the village's first [public|offentlig] bookshelf,” Grandma said. “Anybody can take a book, and anybody can leave one. It opens tomorrow morning, when the school bus stops right outside.”",
     "Nora and Sander spent the rest of the afternoon helping Grandma sort the books by age and put them on the shelves. Sander made a sign in big letters: FREE BOOKS, TAKE ONE, LEAVE ONE. Nora wrote a smaller sign underneath: Brought up the hill by sledge.",
     "On Monday morning, from the window of the school bus, they saw three children and a man in a postman's jacket standing by the little cabinet, choosing books. Sander pressed his nose against the glass. “Next time,” he said, “could Grandma please order something lighter? Like [feathers|fjær]?”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-02-1",
-   "title": "The Wizard Who Sneezed",
-   "auto": true,
-   "paras": [
-    "[Once upon a time|Det var en gang], in a small [kingdom|kongerike] between two tall mountains, there lived a young [wizard|trollmann] called Edvin. He was not a very famous wizard. In fact, he was mostly known for one thing: he sneezed a lot.",
-    "Edvin worked as an apprentice for old Master Halvor, who had been the royal wizard for sixty years. Halvor had a long white beard, a pointed hat with stars on it, and a cat called Pepper who slept on top of his books. But that winter, Halvor had gone to visit his sister on the other side of the mountains, and Edvin had been left in charge of the tower.",
-    "“Nothing ever happens in December,” Halvor had said before he left. “Just feed Pepper, dust the books, and whatever you do, don't try the big [spells|trylleformler] on your own.”",
-    "Of course, something happened the very next morning. A messenger knocked on the tower door and said that the [queen|dronningen] wished to see the royal wizard at once. Edvin brushed the cat hair off his cloak, blew his nose and hurried up the hill to the [castle|slottet].",
-    "The queen was standing by the window in the great hall, looking out at the brown fields. “Edvin,” she said, “the winter market opens tomorrow. People are coming from every village in the kingdom to sell candles and cheese and woollen mittens. But look outside! There is not a single snowflake. A winter market without snow is like porridge without butter. Can you fix it?”",
-    "Edvin swallowed. Making snow was definitely one of the big spells. But the queen was looking at him with so much hope that he heard himself say, “Of course, Your Majesty. No problem at all.”",
-    "Back in the tower, he took down Halvor's thickest book and found the right page. The snow spell was long and complicated. It had to be read aloud while the wand was waved in a large circle, and every single word had to be perfect. Edvin practised it three times in a whisper. Pepper watched him from the shelf with a look that seemed to say that this was a terrible idea.",
-    "At sunset, Edvin climbed to the top of the tower. The whole town lay below him, and he could see the market stalls being built in the square. He lifted his wand, took a deep breath and began. “Snowflakes white and snowflakes small, cover the fields and cover the wall, fall from the sky on the …” And then his nose began to [tickle|kile]. “… on the … ah … ah … AH-CHOO!”",
-    "There was a bright flash, a puff of purple smoke, and then something began to fall from the clouds. It was soft. It was white. It was … not snow. Edvin caught one of the falling things and stared at it. It was a sock. A small, white, woolly sock. And thousands more were falling all around him, landing on roofs and trees and on the heads of very surprised people in the square.",
-    "By morning, the whole kingdom was covered in socks. They lay in deep piles along the roads. Children were throwing them at each other and building sock-men in their gardens. Some of the older people whispered that it had to be a [curse|forbannelse]. Edvin hid in the tower with a blanket over his head, waiting for the queen to send for him.",
-    "When the knock finally came, it was not a messenger but the [princess|prinsessen], a girl about his own age with mud on her boots and a sock stuck in her hair. “My mother wants to see you,” she said. Then she grinned. “Don't look so worried. I think it's the funniest thing that has ever happened here.”",
-    "To Edvin's great surprise, the queen was not angry at all. The market had opened, and it was busier than ever before. The traders had stopped selling cheese and started selling socks in pairs, and people had travelled from far away just to see the kingdom where it rained socks. “Everyone will have warm feet this winter,” said the queen. “But I would still like some snow, if you can manage it. Perhaps without sneezing this time?”",
-    "Edvin went back to the tower, and this time he did something clever. He wrote the whole spell on a large piece of paper and asked the princess to come with him. If he felt a sneeze coming, she would hold up the paper, and he could start again from the beginning. Pepper came too, mostly to watch.",
-    "The princess held up the paper. Edvin raised his wand. He read every word slowly and clearly, and when he felt the tickle in his nose, he simply stopped, pinched it and waited until it passed. Then he read the last line. For a moment nothing happened. Then the first real snowflake drifted down and landed on the princess's nose. Within an hour, the socks had [disappeared|forsvunnet] under a thick, white blanket of snow.",
-    "When Master Halvor came home a week later, he found a snowy kingdom, a very proud apprentice and a cat wearing four tiny white socks. He listened to the whole story, stroked his beard and laughed until his hat fell off. “Well,” he said, “every wizard gets a spell wrong one day. Not many of them make the whole kingdom happy while they do it.” From that winter on, people called Edvin the Sock Wizard, and he lived [happily ever after|lykkelig alle sine dager], always with a handkerchief in his pocket."
-   ]
-  },
-  {
-   "id": "auto-2026-12-02-2",
-   "title": "The Last Leg",
-   "auto": true,
-   "paras": [
-    "Sofie had been dreaming about the school [relay|stafett] for weeks. Every December, the three schools in the valley met at the ski stadium below the mountain, and every class sent a team of four skiers. Each skier had to do one lap of the track and then touch the next skier's hand. The winners got a big silver cup and, more importantly, the right to boast about it for a whole year.",
-    "Sofie's team was Magnus, who was fast but always started too quickly, Hedda, who was steady and never gave up, and a new boy called Elias, who had moved to the valley from Bergen in the autumn. Elias was friendly and funny, but he had told them on the first day that he had hardly ever been on skis. “It rains in Bergen,” he had explained. “We have umbrellas, not skis.”",
-    "Their teacher had asked who wanted to ski the last [leg|etappe], and nobody had said anything. In the end, Sofie had put her hand up. She was the best skier in the class, so it made sense. Elias would go third, and if he lost time, she could win it back.",
-    "On the morning of the race, the stadium was full of noise. Parents stood along the track with flags and flasks of hot chocolate, and someone was playing music from a loudspeaker. The snow was perfect, cold and dry, and it squeaked under Sofie's boots. She waxed her skis twice, just to be sure.",
-    "Magnus started, and as usual he shot off like a rocket. For the first half of the lap, he was in the lead. Then he got tired, and two skiers passed him on the hill. Still, he came in third, red in the face and [out of breath|andpusten]. Hedda took over and skied a calm, even lap. When she touched Elias's hand, they were still in third place, only a few seconds behind the others.",
-    "Elias pushed off. He did not look elegant. His arms went one way and his legs went another, and on the first small slope he wobbled so much that half the crowd held their breath. But he stayed on his feet. Sofie stood in the [changeover zone|vekslingsfeltet] with her heart beating fast. She could see Elias far away at the bottom of the big hill, a small figure in a yellow hat.",
-    "Then it happened. Halfway up the hill, one of Elias's ski poles caught on a branch at the side of the track, and with a loud crack it broke in two. Sofie saw him stop and look at the broken pole in his hand. Another skier passed him. Then another. “Oh no,” Hedda whispered. Magnus groaned and covered his face with his hands.",
-    "Sofie expected Elias to give up. Instead, he threw the broken pieces into the snow at the side of the track and kept going with one pole. It looked ridiculous. He pushed with one arm and swung the other around like a windmill. Some of the parents started laughing, but then something strange happened. The laughter turned into cheering. “Come on, Bergen!” somebody shouted. “You can do it!” shouted somebody else. By the time Elias reached the top of the hill, the whole stadium was [cheering|heiet] for the boy in the yellow hat.",
-    "He came into the changeover zone in last place, more than a minute behind the leader. He was covered in snow, and his face was bright red. “Sorry,” he panted as he slapped Sofie's hand. “Sorry, sorry, sorry.” “Don't be,” said Sofie, and she pushed off as hard as she could.",
-    "She had never skied like that before. She did not think about the cup or the other schools. She thought about Elias fighting his way up the hill with one pole, and every time her legs began to burn, she pushed even harder. On the long, flat part of the track, she passed one skier. On the big hill, she passed two more. Her lungs were on fire, but she kept going.",
-    "When she came round the last bend, she could see the finish line. There was only one skier in front of her now, a tall girl in a green jacket from the school across the river. Sofie [gained on|tok innpå] her with every stride. The crowd was screaming. Ten metres to go. Five. They crossed the line side by side, and Sofie threw herself forward so hard that she fell flat on her face in the snow.",
-    "For a long moment, nobody knew who had won. The two judges looked at each other and talked quietly. Then the loudspeaker crackled. “The result of the relay,” said a voice, “is a [dead heat|dødt løp]! Both teams share first place!”",
-    "Sofie was still lying in the snow when Magnus, Hedda and Elias came running over. Elias was the first to reach her. He helped her up, and they all hugged in a big, snowy pile. The girl in the green jacket came over too, smiling and holding out her hand. “Great race,” she said. “See you next year.”",
-    "At the [prize-giving|premieutdelingen], the two teams had to share the silver cup, so they agreed that each school would keep it for six months. When Sofie's team went up to collect it, their teacher pushed Elias to the front. “Me?” he said. “But I was the slowest!” “You were the [bravest|modigste],” said Sofie. “Without you, nobody would have been cheering so loudly.”",
-    "That evening, Elias's mum bought him a new pair of ski poles. He wrote his name on both of them in big black letters, and the next weekend he was back at the stadium, practising on the hill. “Next year,” he told Sofie, “I'm going to do it with two poles. Then nobody will be able to catch us.”"
    ]
   },
   {
