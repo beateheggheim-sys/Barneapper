@@ -66,7 +66,7 @@ label{font-weight:600;display:block;margin:10px 0 4px}
 .modal.show{display:flex}.modal .card{max-width:420px;width:100%;max-height:85vh;overflow:auto}
 @media(prefers-reduced-motion:reduce){.meter i,.toast{transition:none}}
 </style>
-<script>window.goatcounter={path:function(p){try{var s=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;return s?p.replace(/\/$/,'')+' (hjemskjerm)':p}catch(e){return p}}}</script><script data-goatcounter="https://barneapper.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
+<script>window.goatcounter={path:function(p){p=p.replace(/\?.*$/,'');try{var s=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;return s?p.replace(/\/$/,'')+' (hjemskjerm)':p}catch(e){return p}}}</script><script data-goatcounter="https://barneapper.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
 <body>
 <main class="wrap" id="app"></main>
 <nav class="tabs" id="tabs" hidden>
@@ -135,8 +135,8 @@ const earned=()=>S.log.reduce((a,l)=>a+l.p,0);
 const spent=()=>S.spent.reduce((a,r)=>a+r.c,0);
 function level(p){let i=0;LV.forEach((l,k)=>{if(p>=l[0])i=k});return i}
 function wk(d){d=new Date(d);d.setHours(0,0,0,0);d.setDate(d.getDate()+3-(d.getDay()+6)%7);const w1=new Date(d.getFullYear(),0,4);return d.getFullYear()*100+1+Math.round(((d-w1)/864e5-3+(w1.getDay()+6)%7)/7)}
-function weekCount(k){return S.log.filter(l=>wk(l.t)===k).length}
-function weekPts(k){return S.log.filter(l=>wk(l.t)===k).reduce((a,l)=>a+l.p,0)}
+function weekCount(k){return S.log.filter(l=>wk(l.t)===k&&!l.adj).length}
+function weekPts(k){return S.log.filter(l=>wk(l.t)===k&&(!l.adj||l.wk)).reduce((a,l)=>a+l.p,0)}
 function streak(){let n=0,t=Date.now();if(weekPts(wk(t))>=TARGET())n=1;t-=7*864e5;while(weekPts(wk(t))>=TARGET()){n++;t-=7*864e5}return n}
 function setup(){
  $('tabs').hidden=true;
@@ -175,12 +175,14 @@ function home(){
  if(!cats.includes(filt))filt='Alle';
  const shown=list.filter(s=>filt==='Alle'||s.c===filt);
  const last=id=>{const l=S.log.filter(x=>x.s===id).pop();return l?'Sist: '+new Date(l.t).toLocaleDateString('no-NO',{day:'numeric',month:'short'}):'Ikke prøvd ennå'};
- $('app').innerHTML=(STORE_OK?'':`<div class="card" style="border-color:var(--red)">${storeLine()}</div>`)+board()+`<h2 style="margin-top:22px">Velg oppdrag</h2><div class="chips">${cats.map(c=>`<button class="chip ${c===filt?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>`+
+ const needBk=S.log.length&&Date.now()-(S.bk||SINCE||0)>7*864e5;
+ $('app').innerHTML=(STORE_OK?'':`<div class="card" style="border-color:var(--red)">${storeLine()}</div>`)+(needBk?`<div class="card" style="border-color:var(--red)"><b>Ta sikkerhetskopi</b><p class="muted" style="margin:4px 0 10px">Hvis appen slettes, forsvinner poengene. Kopier koden og send den til mamma eller pappa.</p><button class="btn" id="hbk">Kopier sikkerhetskode</button></div>`:'')+board()+`<h2 style="margin-top:22px">Velg oppdrag</h2><div class="chips">${cats.map(c=>`<button class="chip ${c===filt?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>`+
  shown.map(s=>`<div class="card"><button class="sess" data-s="${esc(s.id)}"><div><span class="tag">${esc(s.c)} · ${s.ex.length} oppgaver · ${last(s.id)}</span><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p></div><span class="btn" aria-hidden="true">Start</span></button></div>`).join('')+
  `<button class="btn sec full" id="mk">+ Lag eget oppdrag</button><p class="muted" style="margin-top:14px">Hver oppgave gir poeng én gang om dagen, og store jobber gir mer. Ukemålet starter på nytt hver mandag. Vær ærlig når du krysser av: en voksen godkjenner premiene.</p>`;
  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filt=b.dataset.c;home()});
  document.querySelectorAll('.sess').forEach(b=>b.onclick=()=>{cur=list.find(s=>s.id===b.dataset.s);done={};vals={};go('sess')});
  $('mk').onclick=()=>{pick=[];editing=null;go('build')};
+ const hb=$('hbk');if(hb)hb.onclick=()=>{S.bk=Date.now();save();copy(btoa(unescape(encodeURIComponent(JSON.stringify(S)))),'Kopiert! Send koden til mamma eller pappa.');home()};
 }
 function build(){
  $('app').innerHTML=`<button class="btn sec" id="back">← Tilbake</button><div class="card"><h2>${editing?'Endre oppdrag':'Lag eget oppdrag'}</h2>
@@ -233,9 +235,9 @@ function rec(){
 }
 function log(){
  const l=S.log.slice().reverse();
- $('app').innerHTML=`<div class="card"><h2>Logg</h2>`+(l.length?l.map(x=>`<div class="log"><b>${esc(x.n)}</b> <span class="tag">+${x.p} p</span><br><small>${new Date(x.t).toLocaleString('no-NO',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})} · ${x.ex.length} oppgaver${Object.keys(x.res).length?' · '+Object.entries(x.res).map(([k,v])=>`${esc(X(k).n)} ${v}`).join(', '):''}</small></div>`).join(''):'<p class="muted">Ingen oppdrag ennå. Velg et oppdrag på Hjem!</p>')+
+ $('app').innerHTML=`<div class="card"><h2>Logg</h2>`+(l.length?l.map(x=>`<div class="log"><b>${esc(x.n)}</b> <span class="tag">${x.p<0?'−'+(-x.p):'+'+x.p} p</span><br><small>${new Date(x.t).toLocaleString('no-NO',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})} · ${x.adj?'justert av voksen':x.ex.length+' oppgaver'}${Object.keys(x.res).length?' · '+Object.entries(x.res).map(([k,v])=>`${esc(X(k).n)} ${v}`).join(', '):''}</small></div>`).join(''):'<p class="muted">Ingen oppdrag ennå. Velg et oppdrag på Hjem!</p>')+
  `</div><button class="btn full" id="share">Kopier ukesrapport til mamma/pappa</button>`;
- $('share').onclick=()=>{const k=wk(Date.now()),w=S.log.filter(x=>wk(x.t)===k);
+ $('share').onclick=()=>{const k=wk(Date.now()),w=S.log.filter(x=>wk(x.t)===k&&!x.adj);
   const txt=`${S.name} – ukeoppdrag denne uka: ${w.length} oppdrag (${w.map(x=>x.n).join(', ')||'ingen'}), ${weekPts(k)} av ${TARGET()} poeng. ${earned()} poeng totalt, nivå ${LV[level(earned())][1]}, ${streak()} uker på rad.`+(Object.keys(S.pr).length?' Rekorder: '+Object.entries(S.pr).map(([k,v])=>`${X(k).n} ${v} ${X(k).u}`).join(', ')+'.':'');
   copy(txt,'Kopiert! Lim inn i en melding.')};
 }
@@ -253,7 +255,7 @@ function set(){
  <label for="nm">Navn</label><input id="nm" maxlength="20" value="${esc(S.name)}" style="width:100%">
  <button class="btn full" id="sv">Lagre</button></div>
  <div class="card"><h3>For voksne</h3><p class="muted">PIN brukes til å godkjenne premier og endre premier, poeng per oppgave og ukemålet (nå ${TARGET()} poeng).</p>
- <button class="btn sec" id="pin">${S.pin?'Endre PIN':'Sett PIN'}</button> <button class="btn sec" id="rw">Endre premier</button> <button class="btn sec" id="pv">Poeng og ukemål</button></div>
+ <button class="btn sec" id="pin">${S.pin?'Endre PIN':'Sett PIN'}</button> <button class="btn sec" id="rw">Endre premier</button> <button class="btn sec" id="pv">Poeng og ukemål</button> <button class="btn sec" id="adj">Juster poeng</button></div>
  ${S.hidden.length?`<div class="card"><h3>Skjulte oppdrag</h3>${S.hidden.map(id=>{const o=SESS.main.find(x=>x.id===id);return o?`<div class="reward"><b>${esc((S.edits[id]||o).n)}</b><button class="btn sec" data-un="${id}">Vis igjen</button></div>`:''}).join('')}</div>`:''}
  <div class="card"><h3>Sikkerhetskopi</h3><p class="muted">${storeLine()} Slettes nettleserdata, forsvinner det. Kopier koden av og til og send den til mamma eller pappa, så kan alt hentes tilbake.</p>
  <button class="btn sec" id="bk">Kopier sikkerhetskode</button> <button class="btn sec" id="rs">Gjenopprett</button></div>`;
@@ -266,7 +268,12 @@ function set(){
  $('pv').onclick=()=>{const ed=()=>modal(`<h3>Poeng og ukemål</h3><label for="tg">Ukemål (poeng per uke)</label><input id="tg" type="number" inputmode="numeric" min="10" max="100000" value="${TARGET()}"><p class="muted" style="margin:10px 0 4px">Poeng per oppgave (gis én gang per dag):</p>${Object.keys(EX).concat(Object.keys(S.tasks||{})).map(k=>`<div class="row" style="justify-content:space-between;padding:4px 0"><span>${esc(X(k).n)}${EX[k]?'':' <small class="muted">(egen)</small>'}</span><input type="number" inputmode="numeric" min="0" max="1000" data-pk="${k}" value="${PV(k)}" style="width:90px"></div>`).join('')}<div class="row" style="margin-top:12px"><button class="btn" id="ok">Lagre</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
    const t=parseInt($('tg').value);if(!(t>=10)){toast('Ukemålet må være minst 10');return false}S.target=t;S.pts=S.pts||{};document.querySelectorAll('[data-pk]').forEach(i=>{const v=parseInt(i.value);if(v>=0)S.pts[i.dataset.pk]=v});save();toast('Poeng lagret');go('set')});
   S.pin?pinDlg('Skriv PIN for å endre poeng',ed):toast('Sett PIN først')};
- $('bk').onclick=()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify(S)))),'Sikkerhetskode kopiert');
+ $('adj').onclick=()=>{const ed=()=>modal(`<h3>Juster poeng</h3><p class="muted">Legg til poeng, for eksempel fra en app som ble slettet. Bruk minus for å trekke fra. Det vises i loggen.</p><label for="ap">Poeng</label><input id="ap" type="number" inputmode="numeric" placeholder="F.eks. 850"><label for="aw">Forklaring</label><input id="aw" maxlength="60" style="width:100%" value="Overført fra gammel app"><label style="font-weight:400;display:flex;gap:10px;align-items:center;margin-top:12px"><input type="checkbox" id="ak" style="min-height:0;width:22px;height:22px"> Telle med i ukemålet denne uka</label><div class="row" style="margin-top:12px"><button class="btn" id="ok">Lagre</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
+   const v=parseInt($('ap').value),w=$('aw').value.trim()||'Justering';if(!v||Math.abs(v)>100000){toast('Skriv et antall poeng');return false}
+   if(v<0&&earned()-spent()+v<0){toast('Så mange poeng er det ikke å trekke fra');return false}
+   S.log.push({t:Date.now(),s:'adj',n:w,ex:[],res:{},p:v,adj:true,wk:$('ak').checked});save();toast((v>0?'+':'')+v+' poeng lagt inn');go('set')});
+  S.pin?pinDlg('Skriv PIN for å justere poeng',ed):toast('Sett PIN først')};
+ $('bk').onclick=()=>{S.bk=Date.now();save();copy(btoa(unescape(encodeURIComponent(JSON.stringify(S)))),'Sikkerhetskode kopiert')};
  $('rs').onclick=restoreDlg;
  document.querySelectorAll('[data-un]').forEach(b=>b.onclick=()=>{S.hidden=S.hidden.filter(x=>x!==b.dataset.un);save();go('set');toast('Oppdraget vises igjen')});
 }
@@ -279,6 +286,11 @@ function restoreDlg(){modal(`<h3>Gjenopprett</h3><p class="muted">Lim inn sikker
  try{const d=JSON.parse(decodeURIComponent(escape(atob($('rc').value.trim()))));if(!d.name||!Array.isArray(d.log))throw 0;d.rewards=d.rewards||DEF_REW.slice();d.spent=d.spent||[];d.pr=d.pr||{};d.goal=d.goal||3;d.custom=d.custom||[];d.tasks=d.tasks||{};d.edits=d.edits||{};d.hidden=d.hidden||[];d.age='main';S=d;save();toast('Gjenopprettet!');setTimeout(()=>go('home'),50)}catch(e){toast('Ugyldig kode');return false}})}
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>go(b.dataset.v));
 render();
+const sig=d=>[...d.querySelectorAll('style,script:not([src])')].map(e=>e.textContent).join('|');
+const MINE=sig(document);let lastChk=0;
+function checkUpdate(){if(Date.now()-lastChk<6e4||!navigator.onLine)return;lastChk=Date.now();
+ fetch(location.pathname+'?v='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.text():null).then(t=>{if(!t)return;const d=new DOMParser().parseFromString(t,'text/html');if(sig(d)!==MINE&&!$('upd')){const u=document.createElement('button');u.id='upd';u.className='btn';u.textContent='Ny versjon – trykk for å oppdatere';u.style.cssText='position:fixed;top:max(10px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:8;box-shadow:0 8px 30px #0005;width:min(92vw,360px)';u.onclick=()=>location.replace(location.pathname+'?v='+Date.now());document.body.appendChild(u)}}).catch(()=>{})}
+checkUpdate();document.addEventListener('visibilitychange',()=>{if(!document.hidden)checkUpdate()});
 }
 </script>
 </body>
