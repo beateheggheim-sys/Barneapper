@@ -178,10 +178,21 @@ function home(){
  const needBk=S.log.length&&Date.now()-(S.bk||SINCE||0)>7*864e5;
  $('app').innerHTML=(STORE_OK?'':`<div class="card" style="border-color:var(--red)">${storeLine()}</div>`)+(needBk?`<div class="card" style="border-color:var(--red)"><b>Ta sikkerhetskopi</b><p class="muted" style="margin:4px 0 10px">Hvis appen slettes, forsvinner poengene. Kopier koden og send den til mamma eller pappa.</p><button class="btn" id="hbk">Kopier sikkerhetskode</button></div>`:'')+board()+`<h2 style="margin-top:22px">Velg oppdrag</h2><div class="chips">${cats.map(c=>`<button class="chip ${c===filt?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>`+
  shown.map(s=>`<div class="card"><button class="sess" data-s="${esc(s.id)}"><div><span class="tag">${esc(s.c)} · ${s.ex.length} oppgaver · ${last(s.id)}</span><h3>${esc(s.n)}</h3><p>${esc(s.d)}</p></div><span class="btn" aria-hidden="true">Start</span></button></div>`).join('')+
- `<button class="btn sec full" id="mk">+ Lag eget oppdrag</button><p class="muted" style="margin-top:14px">Hver oppgave gir poeng én gang om dagen, og store jobber gir mer. Ukemålet starter på nytt hver mandag. Vær ærlig når du krysser av: en voksen godkjenner premiene.</p>`;
+ `<button class="btn sec full" id="mt">+ Legg til én oppgave</button><button class="btn sec full" id="mk" style="margin-top:8px">+ Lag eget oppdrag</button><p class="muted" style="margin-top:14px">Hver oppgave gir poeng én gang om dagen, og store jobber gir mer. Ukemålet starter på nytt hver mandag. Vær ærlig når du krysser av: en voksen godkjenner premiene.</p>`;
  document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{filt=b.dataset.c;home()});
  document.querySelectorAll('.sess').forEach(b=>b.onclick=()=>{cur=list.find(s=>s.id===b.dataset.s);done={};vals={};go('sess')});
  $('mk').onclick=()=>{pick=[];editing=null;go('build')};
+ $('mt').onclick=()=>{const L=allSess(),has=L.some(o=>o.id==='c-egne');
+  modal(`<h3>Legg til én oppgave</h3><label for="tn">Hva er oppgaven?</label><input id="tn" maxlength="40" autocomplete="off" style="width:100%" placeholder="F.eks. Gå tur med hunden"><label for="to">Hvor skal den ligge?</label><select id="to" style="width:100%">${has?'':'<option value="c-egne">Egne oppgaver (ny liste)</option>'}${L.map(o=>`<option value="${esc(o.id)}">${esc(o.n)}</option>`).join('')}</select><p class="muted" style="margin-top:8px">Gir ${OWNP} poeng én gang om dagen.</p><div class="row" style="margin-top:12px"><button class="btn" id="ok">Legg til</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
+   const n=$('tn').value.trim().replace(/\s+/g,' ');if(!n){toast('Skriv hva oppgaven er');return false}
+   const all=Object.keys(EX).concat(Object.keys(S.tasks)),hit=all.find(k=>X(k).n.toLowerCase()===n.toLowerCase());
+   const k=hit||('t'+Date.now());if(!hit)S.tasks[k]={n,h:'',t:'1 gang',u:null};
+   const to=$('to').value;let dest;
+   if(to==='c-egne'&&!has){dest={id:'c-egne',c:'Egne oppdrag',n:'Egne oppgaver',d:'Oppgaver jeg har lagt til selv.',ex:[]};S.custom.push(dest)}
+   else if(to[0]==='c'){dest=S.custom.find(o=>o.id===to)}
+   else{const o=L.find(x=>x.id===to);S.edits[to]={n:o.n,ex:o.ex.slice()};dest=S.edits[to]}
+   if(dest.ex.includes(k)){toast('Den oppgaven ligger der allerede');return false}
+   dest.ex.push(k);save();filt='Alle';home();toast(`«${n}» er lagt til`)})};
  const hb=$('hbk');if(hb)hb.onclick=()=>{S.bk=Date.now();save();copy(btoa(unescape(encodeURIComponent(JSON.stringify(S)))),'Kopiert! Send koden til mamma eller pappa.');home()};
 }
 function build(){
