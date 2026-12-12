@@ -117,11 +117,12 @@ const DEF_REW=[{n:'30 min ekstra skjermtid',c:150},{n:'Velge middag',c:200},{n:'
 const DEFP={bed:10,teeth:10,clothes:10,bag:10,sportsbag:15,shoes:5,homework:25,table:15,clear:15,dishes:20,cook:25,tidy:50,fold:30,vacuum:40,trash:25,sink:25,plants:15,kind:20,read:20};
 const PV=k=>(S.pts&&S.pts[k]!=null)?S.pts[k]:(DEFP[k]||10);
 const TARGET=()=>S.target||1000;
+const X=k=>EX[k]||(S&&S.tasks&&S.tasks[k])||{n:'Oppgave',h:'',t:'1 gang',u:null};
 const dkey=t=>{const d=new Date(t);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 const doneToday=()=>new Set(S.log.filter(l=>dkey(l.t)===dkey(Date.now())).flatMap(l=>l.ex));
 let STORE_OK=true,SINCE=null;try{localStorage.setItem(KEY+'-t','1');localStorage.removeItem(KEY+'-t');SINCE=+localStorage.getItem(KEY+'-since')||null;if(!SINCE){SINCE=Date.now();localStorage.setItem(KEY+'-since',String(SINCE))}}catch(e){STORE_OK=false}
 let S=load();
-if(S){S.age='main';if(!S.custom)S.custom=[];if(!S.rewards)S.rewards=DEF_REW.slice();if(!S.spent)S.spent=[];if(!S.pr)S.pr={};}
+if(S){S.age='main';if(!S.custom)S.custom=[];if(!S.rewards)S.rewards=DEF_REW.slice();if(!S.spent)S.spent=[];if(!S.pr)S.pr={};if(!S.tasks)S.tasks={};S.custom.forEach(c=>{if(c.c==='Egne økter'){c.c='Egne oppdrag';if(c.d==='Min egen økt.')c.d='Mitt eget oppdrag.'}});}
 let view='home',cur=null,done={},vals={};
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||null}catch(e){return null}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){toast('Kunne ikke lagre på denne enheten')}}
@@ -145,7 +146,7 @@ function setup(){
  <button class="btn full" id="go">Start</button>
  <p class="muted" style="margin-top:14px">Har du en sikkerhetskode fra før? <button class="btn sec" id="rest" style="margin-top:6px">Gjenopprett</button></p></div>`;
  $('go').onclick=()=>{const n=$('nm').value.trim();if(!n){toast('Skriv navnet ditt');return}
-  S={name:n,age:'main',log:[],pr:{},spent:[],rewards:DEF_REW.slice(),pin:null,goal:3,custom:[]};save();go('home')};
+  S={name:n,age:'main',log:[],pr:{},spent:[],rewards:DEF_REW.slice(),pin:null,goal:3,custom:[],tasks:{}};save();go('home')};
  $('rest').onclick=restoreDlg;
 }
 function go(v){view=v;render()}
@@ -181,21 +182,29 @@ function home(){
  $('mk').onclick=()=>{pick=[];go('build')};
 }
 function build(){
- const ks=Object.keys(EX).filter(k=>S.age==='ungdom'||!JNO.includes(k)).sort((a,b)=>EX[a].n.localeCompare(EX[b].n,'no'));
  $('app').innerHTML=`<button class="btn sec" id="back">← Tilbake</button><div class="card"><h2>Lag eget oppdrag</h2>
- <label for="cn">Navn på oppdraget</label><input id="cn" maxlength="30" style="width:100%" placeholder="F.eks. Min favorittøkt">
- <p class="muted">Trykk på oppgavene som skal være med.</p><div id="pl"></div>
+ <label for="cn">Navn på oppdraget</label><input id="cn" maxlength="30" style="width:100%" placeholder="F.eks. Hjelpe til i hagen">
+ <label for="nt">Skriv en egen oppgave</label><div class="row"><input id="nt" maxlength="40" autocomplete="off" placeholder="F.eks. Gå tur med hunden" style="flex:1"><button class="btn sec" id="addt">Legg til</button></div>
+ <p class="muted">Trykk på oppgavene som skal være med. Egne oppgaver gir 10 poeng til en voksen endrer det under Innstillinger.</p><div id="pl"></div>
  <button class="btn full" id="svc">Lagre oppdrag</button></div>`;
- const draw=()=>{$('pl').innerHTML=ks.map(k=>{const i=pick.indexOf(k);return `<div class="ex"><button class="chk ${i>=0?'on':''}" data-k="${k}" aria-label="Velg ${EX[k].n}">${i>=0?i+1:''}</button><div><b>${EX[k].n}</b><p>${EX[k].h}</p><div class="goal">${EX[k].t}</div></div></div>`}).join('');
-  document.querySelectorAll('#pl .chk').forEach(c=>c.onclick=()=>{const k=c.dataset.k,i=pick.indexOf(k);i>=0?pick.splice(i,1):pick.push(k);const y=scrollY;draw();scrollTo(0,y)})};
+ const draw=()=>{const T=S.tasks||{},own=Object.keys(T).sort((a,b)=>T[a].n.localeCompare(T[b].n,'no')),std=Object.keys(EX).sort((a,b)=>EX[a].n.localeCompare(EX[b].n,'no'));
+  $('pl').innerHTML=own.concat(std).map(k=>{const e=X(k),i=pick.indexOf(k),mine=!EX[k];return `<div class="ex"><button class="chk ${i>=0?'on':''}" data-k="${k}" aria-label="Velg ${esc(e.n)}">${i>=0?i+1:''}</button><div><b>${esc(e.n)}</b>${e.h?`<p>${esc(e.h)}</p>`:''}<div class="goal">${mine?'Egen oppgave · +'+PV(k)+' poeng':esc(e.t)}</div>${mine?`<button class="btn sec" data-rm="${k}" style="margin-top:6px;min-height:36px;padding:4px 12px;font-size:14px">Fjern oppgaven</button>`:''}</div></div>`}).join('');
+  document.querySelectorAll('#pl .chk').forEach(c=>c.onclick=()=>{const k=c.dataset.k,i=pick.indexOf(k);i>=0?pick.splice(i,1):pick.push(k);const y=scrollY;draw();scrollTo(0,y)});
+  document.querySelectorAll('#pl [data-rm]').forEach(b=>b.onclick=()=>{const k=b.dataset.rm,n=S.tasks[k].n;modal(`<h3>Fjerne «${esc(n)}»?</h3><p class="muted">Oppgaven blir borte fra alle egne oppdrag. Poeng du allerede har fått, beholdes.</p><div class="row" style="margin-top:12px"><button class="btn" id="ok">Fjern</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
+   delete S.tasks[k];pick=pick.filter(x=>x!==k);S.custom.forEach(c=>c.ex=c.ex.filter(x=>x!==k));S.custom=S.custom.filter(c=>c.ex.length);save();const y=scrollY;draw();scrollTo(0,y);toast('Oppgaven er fjernet')})})};
+ const add=()=>{const n=$('nt').value.trim().replace(/\s+/g,' ');if(!n){toast('Skriv hva oppgaven er');return}
+  const all=Object.keys(EX).concat(Object.keys(S.tasks||{})),hit=all.find(k=>X(k).n.toLowerCase()===n.toLowerCase());
+  let k=hit;if(!k){k='t'+Date.now();S.tasks=S.tasks||{};S.tasks[k]={n,h:'',t:'1 gang',u:null};save()}
+  if(!pick.includes(k))pick.push(k);$('nt').value='';draw();toast(hit?'Den finnes allerede, og er valgt':'Oppgaven er lagt til')};
  draw();
+ $('addt').onclick=add;$('nt').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();add()}};
  $('back').onclick=()=>go('home');
- $('svc').onclick=()=>{const n=$('cn').value.trim();if(!n){toast('Gi oppdraget et navn');return}if(pick.length<2){toast('Velg minst 2 oppgaver');return}
-  S.custom=S.custom||[];S.custom.push({id:'c'+Date.now(),c:'Egne økter',n,d:'Min egen økt.',ex:pick.slice()});save();filt='Egne økter';go('home');toast('Oppdraget er lagret!')};
+ $('svc').onclick=()=>{const n=$('cn').value.trim();if(!n){toast('Gi oppdraget et navn');return}if(!pick.length){toast('Velg minst 1 oppgave');return}
+  S.custom=S.custom||[];S.custom.push({id:'c'+Date.now(),c:'Egne oppdrag',n,d:'Mitt eget oppdrag.',ex:pick.slice()});save();filt='Egne oppdrag';go('home');toast('Oppdraget er lagret!')};
 }
 function sess(){
  $('app').innerHTML=`<button class="btn sec" id="back">← Tilbake</button><div class="card"><span class="tag">Dagens oppdrag</span><h2>${esc(cur.n)}</h2><p class="muted">${esc(cur.d)}</p>`+
- (dt=>cur.ex.map(k=>{const e=EX[k],b=S.pr[k],g=dt.has(k);return `<div class="ex" ${g?'style="opacity:.55"':''}><button class="chk ${done[k]||g?'on':''}" data-k="${k}" ${g?'disabled':''} aria-label="Ferdig med ${e.n}">${done[k]||g?'✓':''}</button><div><b>${e.n}</b><p>${e.h}</p><div class="goal">${e.t} · +${PV(k)} poeng${g?' · gjort i dag':''}</div>${e.u?`<div class="row" style="margin-top:8px"><input type="number" inputmode="numeric" min="0" data-v="${k}" placeholder="${e.u}" value="${vals[k]??''}" aria-label="Resultat ${e.n}"><span class="muted">${e.u}${b!=null?` · rekord ${b}`:''}</span></div>`:''}</div></div>`}).join(''))(doneToday())+
+ (dt=>cur.ex.map(k=>{const e=X(k),b=S.pr[k],g=dt.has(k);return `<div class="ex" ${g?'style="opacity:.55"':''}><button class="chk ${done[k]||g?'on':''}" data-k="${k}" ${g?'disabled':''} aria-label="Ferdig med ${esc(e.n)}">${done[k]||g?'✓':''}</button><div><b>${esc(e.n)}</b>${e.h?`<p>${esc(e.h)}</p>`:''}<div class="goal">${esc(e.t)} · +${PV(k)} poeng${g?' · gjort i dag':''}</div>${e.u?`<div class="row" style="margin-top:8px"><input type="number" inputmode="numeric" min="0" data-v="${k}" placeholder="${e.u}" value="${vals[k]??''}" aria-label="Resultat ${e.n}"><span class="muted">${e.u}${b!=null?` · rekord ${b}`:''}</span></div>`:''}</div></div>`}).join(''))(doneToday())+
  `<button class="btn full" id="fin">Ferdig – gi meg poeng</button>${cur.id[0]==='c'?'<button class="btn sec full" id="del">Slett dette oppdraget</button>':''}</div>`;
  $('back').onclick=()=>go('home');
  document.querySelectorAll('.chk:not([disabled])').forEach(c=>c.onclick=()=>{done[c.dataset.k]=!done[c.dataset.k];c.classList.toggle('on');c.textContent=done[c.dataset.k]?'✓':''});
@@ -219,10 +228,10 @@ function rec(){
 }
 function log(){
  const l=S.log.slice().reverse();
- $('app').innerHTML=`<div class="card"><h2>Logg</h2>`+(l.length?l.map(x=>`<div class="log"><b>${esc(x.n)}</b> <span class="tag">+${x.p} p</span><br><small>${new Date(x.t).toLocaleString('no-NO',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})} · ${x.ex.length} oppgaver${Object.keys(x.res).length?' · '+Object.entries(x.res).map(([k,v])=>`${EX[k].n} ${v}`).join(', '):''}</small></div>`).join(''):'<p class="muted">Ingen oppdrag ennå. Velg et oppdrag på Hjem!</p>')+
+ $('app').innerHTML=`<div class="card"><h2>Logg</h2>`+(l.length?l.map(x=>`<div class="log"><b>${esc(x.n)}</b> <span class="tag">+${x.p} p</span><br><small>${new Date(x.t).toLocaleString('no-NO',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})} · ${x.ex.length} oppgaver${Object.keys(x.res).length?' · '+Object.entries(x.res).map(([k,v])=>`${esc(X(k).n)} ${v}`).join(', '):''}</small></div>`).join(''):'<p class="muted">Ingen oppdrag ennå. Velg et oppdrag på Hjem!</p>')+
  `</div><button class="btn full" id="share">Kopier ukesrapport til mamma/pappa</button>`;
  $('share').onclick=()=>{const k=wk(Date.now()),w=S.log.filter(x=>wk(x.t)===k);
-  const txt=`${S.name} – ukeoppdrag denne uka: ${w.length} oppdrag (${w.map(x=>x.n).join(', ')||'ingen'}), ${weekPts(k)} av ${TARGET()} poeng. ${earned()} poeng totalt, nivå ${LV[level(earned())][1]}, ${streak()} uker på rad.`+(Object.keys(S.pr).length?' Rekorder: '+Object.entries(S.pr).map(([k,v])=>`${EX[k].n} ${v} ${EX[k].u}`).join(', ')+'.':'');
+  const txt=`${S.name} – ukeoppdrag denne uka: ${w.length} oppdrag (${w.map(x=>x.n).join(', ')||'ingen'}), ${weekPts(k)} av ${TARGET()} poeng. ${earned()} poeng totalt, nivå ${LV[level(earned())][1]}, ${streak()} uker på rad.`+(Object.keys(S.pr).length?' Rekorder: '+Object.entries(S.pr).map(([k,v])=>`${X(k).n} ${v} ${X(k).u}`).join(', ')+'.':'');
   copy(txt,'Kopiert! Lim inn i en melding.')};
 }
 function shop(){
@@ -248,7 +257,7 @@ function set(){
  $('rw').onclick=()=>{const ed=()=>modal(`<h3>Premier</h3><p class="muted">Én premie per linje: navn og antall poeng. For eksempel «Ukelønn 1000» eller «30 min skjermtid; 150».</p><textarea id="rt">${esc(S.rewards.map(r=>r.n+' '+r.c).join('\n'))}</textarea><div class="row" style="margin-top:12px"><button class="btn" id="ok">Lagre</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
    const r=$('rt').value.split('\n').map(l=>{const m=l.trim().match(/^(.*?)[\s;:,=\-–—]*(\d+)\s*(p|poeng)?\.?$/i);return m&&m[1].trim()?{n:m[1].trim().replace(/[;:,=\-–—]+$/,'').trim().slice(0,60),c:parseInt(m[2])}:null}).filter(x=>x&&x.c>0);if(!r.length){toast('Skriv navn og poeng, for eksempel «Ukelønn 1000»');return false}const skip=$('rt').value.split('\n').filter(l=>l.trim()).length-r.length;S.rewards=r;save();toast(skip>0?`Lagret ${r.length}. ${skip} linje(r) manglet poeng og ble hoppet over`:'Premier lagret')});
   S.pin?pinDlg('Skriv PIN for å endre premier',ed):toast('Sett PIN først')};
- $('pv').onclick=()=>{const ed=()=>modal(`<h3>Poeng og ukemål</h3><label for="tg">Ukemål (poeng per uke)</label><input id="tg" type="number" inputmode="numeric" min="10" max="100000" value="${TARGET()}"><p class="muted" style="margin:10px 0 4px">Poeng per oppgave (gis én gang per dag):</p>${Object.keys(EX).map(k=>`<div class="row" style="justify-content:space-between;padding:4px 0"><span>${EX[k].n}</span><input type="number" inputmode="numeric" min="0" max="1000" data-pk="${k}" value="${PV(k)}" style="width:90px"></div>`).join('')}<div class="row" style="margin-top:12px"><button class="btn" id="ok">Lagre</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
+ $('pv').onclick=()=>{const ed=()=>modal(`<h3>Poeng og ukemål</h3><label for="tg">Ukemål (poeng per uke)</label><input id="tg" type="number" inputmode="numeric" min="10" max="100000" value="${TARGET()}"><p class="muted" style="margin:10px 0 4px">Poeng per oppgave (gis én gang per dag):</p>${Object.keys(EX).concat(Object.keys(S.tasks||{})).map(k=>`<div class="row" style="justify-content:space-between;padding:4px 0"><span>${esc(X(k).n)}${EX[k]?'':' <small class="muted">(egen)</small>'}</span><input type="number" inputmode="numeric" min="0" max="1000" data-pk="${k}" value="${PV(k)}" style="width:90px"></div>`).join('')}<div class="row" style="margin-top:12px"><button class="btn" id="ok">Lagre</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
    const t=parseInt($('tg').value);if(!(t>=10)){toast('Ukemålet må være minst 10');return false}S.target=t;S.pts=S.pts||{};document.querySelectorAll('[data-pk]').forEach(i=>{const v=parseInt(i.value);if(v>=0)S.pts[i.dataset.pk]=v});save();toast('Poeng lagret');go('set')});
   S.pin?pinDlg('Skriv PIN for å endre poeng',ed):toast('Sett PIN først')};
  $('bk').onclick=()=>copy(btoa(unescape(encodeURIComponent(JSON.stringify(S)))),'Sikkerhetskode kopiert');
@@ -260,7 +269,7 @@ function modal(html,onOk){$('mbody').innerHTML=html;$('modal').classList.add('sh
 function close(){$('modal').classList.remove('show')}
 function pinDlg(title,onOk){modal(`<h3>${esc(title)}</h3><input id="pp" type="password" inputmode="numeric" maxlength="4" placeholder="PIN" style="width:100%;margin-top:10px"><div class="row" style="margin-top:12px"><button class="btn" id="ok">OK</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{if($('pp').value!==S.pin){toast('Feil PIN');return false}close();setTimeout(onOk,50);return false})}
 function restoreDlg(){modal(`<h3>Gjenopprett</h3><p class="muted">Lim inn sikkerhetskoden. Det som ligger her nå blir erstattet.</p><textarea id="rc"></textarea><div class="row" style="margin-top:12px"><button class="btn" id="ok">Gjenopprett</button><button class="btn sec" id="cx">Avbryt</button></div>`,()=>{
- try{const d=JSON.parse(decodeURIComponent(escape(atob($('rc').value.trim()))));if(!d.name||!Array.isArray(d.log))throw 0;d.rewards=d.rewards||DEF_REW.slice();d.spent=d.spent||[];d.pr=d.pr||{};d.goal=d.goal||3;d.custom=d.custom||[];d.age='main';S=d;save();toast('Gjenopprettet!');setTimeout(()=>go('home'),50)}catch(e){toast('Ugyldig kode');return false}})}
+ try{const d=JSON.parse(decodeURIComponent(escape(atob($('rc').value.trim()))));if(!d.name||!Array.isArray(d.log))throw 0;d.rewards=d.rewards||DEF_REW.slice();d.spent=d.spent||[];d.pr=d.pr||{};d.goal=d.goal||3;d.custom=d.custom||[];d.tasks=d.tasks||{};d.age='main';S=d;save();toast('Gjenopprettet!');setTimeout(()=>go('home'),50)}catch(e){toast('Ugyldig kode');return false}})}
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>go(b.dataset.v));
 render();
 }
