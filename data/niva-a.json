@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-13",
+   "name": "Dagens gloser: Hos legen (13. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "syk",
+     "en": "ill/sick"
+    },
+    {
+     "no": "medisin",
+     "en": "medicine"
+    },
+    {
+     "no": "plaster",
+     "en": "plaster/band-aid"
+    },
+    {
+     "no": "termometer",
+     "en": "thermometer"
+    },
+    {
+     "no": "feber",
+     "en": "fever"
+    },
+    {
+     "no": "hoste",
+     "en": "cough"
+    },
+    {
+     "no": "nyse",
+     "en": "sneeze"
+    },
+    {
+     "no": "ambulanse",
+     "en": "ambulance"
+    },
+    {
+     "no": "bandasje",
+     "en": "bandage"
+    },
+    {
+     "no": "krykker",
+     "en": "crutches"
+    },
+    {
+     "no": "tablett",
+     "en": "pill/tablet"
+    },
+    {
+     "no": "venterom",
+     "en": "waiting room"
+    },
+    {
+     "no": "frisk",
+     "en": "well/healthy"
+    },
+    {
+     "no": "hodepine",
+     "en": "headache"
+    },
+    {
+     "no": "vondt i magen",
+     "en": "stomach ache/tummy ache"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-12",
    "name": "Dagens gloser: Bondegården (12. desember)",
    "auto": true,
@@ -840,73 +907,6 @@
     {
      "no": "tiger",
      "en": "tiger"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-11-29",
-   "name": "Dagens gloser: Verktøy (29. november)",
-   "auto": true,
-   "words": [
-    {
-     "no": "hammer",
-     "en": "hammer"
-    },
-    {
-     "no": "spiker",
-     "en": "nail"
-    },
-    {
-     "no": "skrue",
-     "en": "screw"
-    },
-    {
-     "no": "skrutrekker",
-     "en": "screwdriver"
-    },
-    {
-     "no": "sag",
-     "en": "saw"
-    },
-    {
-     "no": "drill",
-     "en": "drill"
-    },
-    {
-     "no": "tang",
-     "en": "pliers"
-    },
-    {
-     "no": "målebånd",
-     "en": "tape measure"
-    },
-    {
-     "no": "lim",
-     "en": "glue"
-    },
-    {
-     "no": "stige",
-     "en": "ladder"
-    },
-    {
-     "no": "tau",
-     "en": "rope"
-    },
-    {
-     "no": "pensel",
-     "en": "brush/paintbrush"
-    },
-    {
-     "no": "bøtte",
-     "en": "bucket"
-    },
-    {
-     "no": "verktøykasse",
-     "en": "toolbox"
-    },
-    {
-     "no": "planke",
-     "en": "plank"
     }
    ]
   },
@@ -2595,6 +2595,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-13-1",
+   "title": "Teddy Has a Cough",
+   "auto": true,
+   "paras": [
+    "Sofie is seven years old, and she has a teddy bear called Bamse. Bamse is old and soft, and one of his ears is a little bit loose.",
+    "One morning Sofie wakes up and hears a funny sound. “Khh-khh!” It is not Mum. It is not her little brother. It is Bamse! Well, Sofie thinks it is Bamse.",
+    "“Oh no,” says Sofie. “Bamse has a [cough|hoste].” She puts her hand on his head. “And he is very warm. I think he has a [fever|feber].”",
+    "Sofie runs to the kitchen. “Mum! Bamse is [ill|syk]! We have to go to the doctor.” Mum smiles. “Then you must be the doctor today,” she says.",
+    "Sofie gets an old white shirt from Dad. It is much too big, but that is fine. Now she looks like a real doctor. She makes a sign for her door: DOCTOR SOFIE. Then she puts two chairs in the hall. That is the [waiting room|venterom].",
+    "Her little brother, Emil, comes with his toy dog. “My dog hurt his paw,” he says. “Please sit in the waiting room,” says Sofie. “The doctor is busy.”",
+    "First Sofie looks at Bamse. She looks in his ears. She looks in his mouth. “Say aah,” she says. Then she takes a pencil and holds it under his arm. It is her [thermometer|termometer]. “Oh dear. Thirty-nine degrees,” she says.",
+    "Bamse needs [medicine|medisin]. Sofie gives him a spoon of pretend juice. Then she puts a small [bandage|bandasje] around his loose ear, so it does not fall off. “Now you must rest,” she says, and she tucks him into bed.",
+    "Next is Emil’s dog. Sofie looks at the paw very [carefully|forsiktig]. She finds a plaster in the bathroom and puts it on the paw. Emil claps. “Thank you, Doctor Sofie!”",
+    "Then Dad comes in. He coughs and holds his back. “Doctor, I have a terrible [headache|hodepine], and my back hurts, and I am very, very hungry,” he says.",
+    "Sofie looks at him. She listens to his tummy. It makes a loud noise. “Hmm,” she says. “I know what you need. You need pancakes. Lots of pancakes.”",
+    "Dad laughs. “That is the best medicine I have ever heard of.” So that afternoon everyone eats pancakes, even Bamse. And after that, he does not cough once."
+   ]
+  },
+  {
+   "id": "auto-2026-12-13-2",
+   "title": "The Star in the Snow",
+   "auto": true,
+   "paras": [
+    "It is a cold, clear night in December. Jonas cannot sleep. He looks out of his window. The sky is full of stars, and the snow in the garden is white and [sparkly|glitrende].",
+    "Suddenly something falls from the sky. It is small and bright, like a tiny lamp. It lands in the snow, right next to the [shed|boden]. Plopp!",
+    "Jonas puts on his boots, and he puts his jacket on over his pyjamas. Very [quietly|stille], he opens the back door and walks out into the garden.",
+    "In the snow there is a little star. It has five points, and it is [glowing|lyser]. But it is also crying. “Hello,” says Jonas softly. “Are you OK?”",
+    "“I fell down,” says the star in a thin voice. “I was playing tag with the other stars, and I [slipped|skled]. Now I cannot get home. I am too small to fly so high.”",
+    "Jonas thinks hard. How do you help a star get back to the sky? He cannot throw it. That is too far. He cannot use a ladder. That is too short.",
+    "Then he has an idea. “Wait here,” he says. He runs inside and comes back with his kite. It is red, with a long tail. Dad made it for him last summer.",
+    "“[Hold on tight|Hold godt fast],” says Jonas. The star holds on to the kite with all five points. Jonas runs across the garden. The wind is strong tonight, and the kite goes up, up, up. Jonas lets out more and more [string|snor].",
+    "The kite flies higher than the trees, higher than the church, [higher|høyere] than the clouds. At last Jonas cannot see it. He can only feel a small pull on the string. Then the pull stops, and slowly the kite comes back down. The star is not there.",
+    "Jonas looks up. Right above his house, a new little star is [twinkling|blinker]. It blinks once, twice, three times. Jonas is sure it is saying thank you.",
+    "He goes back to bed with cold toes and a warm heart. In the morning he tells Mum and Dad. “A star? In our garden?” says Dad. “That was a nice dream.”",
+    "But that night, and every night after, the little star above the house twinkles three times when Jonas says good night. And that is not a dream."
+   ]
+  },
+  {
    "id": "auto-2026-12-12-1",
    "title": "The Goat on the Trampoline",
    "auto": true,
@@ -2926,44 +2964,6 @@
     "At the [finish line|mållinjen], everybody claps. The three friends cross the line at the same time, with snow in their hair and big smiles on their faces.",
     "The teacher gives every child a [medal|medalje] and a cup of hot blackcurrant juice. On Ella's medal it says “Well done!”",
     "On the way home, Noah says, “That was the best race ever.” Ella nods. She feels warm and [proud|stolt] inside. The race was not about being first. It was about being a good friend."
-   ]
-  },
-  {
-   "id": "auto-2026-12-03-1",
-   "title": "The Squeaky Recorder",
-   "auto": true,
-   "paras": [
-    "Sofie is eight years old, and she plays the [recorder|blokkfløyte]. She plays it every day after school. Her dog, Bamse, does not like it very much. When Sofie plays, Bamse hides under the sofa.",
-    "On Friday there is a big [concert|konsert] at school. All the children in class three will play a song together. Sofie is very excited, but she is also a little [nervous|nervøs].",
-    "“What if I play a wrong note?” she asks Mum at breakfast. “Then you just play the next note,” says Mum. “Nobody is perfect. Not even famous musicians.”",
-    "Sofie practises in her bedroom. She practises in the bathroom. She even practises in the garden, where the snow is soft and white. A magpie sits in the tree and listens. It tips its head to one side, as if it is thinking hard.",
-    "But there is one problem. Every time Sofie plays the high note at the end of the song, the recorder makes a terrible [squeak|pip]. It sounds like a mouse with a cold. Sofie's big brother laughs so much that he almost falls off his chair.",
-    "On Thursday evening, Grandpa comes to visit. He listens to the squeak. Then he takes the recorder and looks at it carefully. “Your fingers are fine,” he says. “But you blow too hard. Blow [gently|forsiktig], like you are cooling hot cocoa.”",
-    "Sofie tries again. She blows gently, like on a cup of hot cocoa. The high note comes out round and clear. Bamse even comes out from under the sofa and wags his tail.",
-    "On Friday, the school hall is full. Mums, dads, grandmas and little brothers sit on long rows of chairs. The teacher stands at the front with a [triangle|triangel]. Ding! The song begins.",
-    "Sofie's hands shake a little. She looks at Grandpa in the third row. He pretends to blow on a cup of cocoa. Sofie smiles and plays. The music is soft and [quiet|stille] at first, and then it gets louder and louder.",
-    "Then comes the high note. Sofie blows gently, and it is perfect. But the boy next to her, Jonas, blows much too hard. SQUEAK! Everybody hears it. Jonas turns as red as a tomato.",
-    "After the concert, the [audience|publikum] claps and cheers. Jonas looks down at his shoes. Sofie walks over to him. “Do you want a tip from my grandpa?” she asks. “Pretend you are cooling hot cocoa.”",
-    "Jonas laughs. “That is the strangest music lesson I have ever had,” he says. “But it works,” says Sofie. And at home that evening, Bamse stays on the sofa the whole time she plays."
-   ]
-  },
-  {
-   "id": "auto-2026-12-03-2",
-   "title": "The Mitten Thief",
-   "auto": true,
-   "paras": [
-    "It is a cold morning in December. Emil hangs his wet [mittens|votter] on the clothes line outside to dry. One is red, and one is blue. He lost the other red one last winter.",
-    "After lunch, Emil goes out to get them. The blue mitten is there. But the red mitten is gone! Only the [peg|klesklype] is left on the line.",
-    "“Somebody has stolen my mitten,” says Emil. His little sister Ida puts on her boots. “Then we must find the thief,” she says. “I will be the [detective|detektiv].”",
-    "They look for [clues|spor]. In the fresh snow under the line, there are small footprints. They are not from a cat. They are not from a bird. They go in a long line across the garden, past the shed and towards the fence.",
-    "“Look,” says Ida. “A little piece of red wool!” It hangs on a branch near the fence. Emil picks it up. It is from his mitten.",
-    "The footprints go under the fence and into the garden next door. Mrs Berg lives there. She is old and kind, and she has a new [puppy|valp]. His name is Tass, and he is brown with one white ear.",
-    "Emil and Ida knock on the door. Mrs Berg opens it and smiles. “Come in, come in,” she says. “You are just in time. I have something [strange|rart] to show you.”",
-    "In the living room there is a dog basket next to the stove. In the basket lies Tass, fast asleep. And under his chin there is a whole [pile|haug] of things: a red mitten, a yellow sock, a glove, a woolly hat and a tiny scarf.",
-    "“He takes everything that is soft and warm,” says Mrs Berg. “I think he wants a cosy bed. I did not know whose things they were.” Emil laughs. “The red mitten is mine,” he says.",
-    "Tass wakes up. He looks at the children with big, sleepy eyes. He does not look like a thief at all. He just looks a little [ashamed|skamfull].",
-    "Ida has an idea. “Emil, you only have one red mitten, and it is too small for you anyway. Can Tass keep it?” Emil thinks for a moment. Then he puts the red mitten back in the basket. Tass curls up around it and closes his eyes.",
-    "On the way home, Ida says, “Case closed.” “Good work, detective,” says Emil. And from that day, Mrs Berg hangs a little bag of old socks by her door, just for Tass."
    ]
   },
   {

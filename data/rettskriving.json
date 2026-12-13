@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-13",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "hval",
+       "val",
+       "hvall"
+      ],
+      [
+       "hjemmesko",
+       "jemmesko",
+       "hjemesko"
+      ],
+      [
+       "kjelke",
+       "sjelke",
+       "kjelk"
+      ],
+      [
+       "sand",
+       "san",
+       "sannd"
+      ]
+     ],
+     "og": [
+      [
+       "Vi var hos legen for ___ sjekke øret.",
+       "å"
+      ],
+      [
+       "Han hostet ___ nøs hele natten.",
+       "og"
+      ],
+      [
+       "Det er godt ___ hvile når man er syk.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "skikkelig",
+       "sjikkelig",
+       "skikelig"
+      ],
+      [
+       "sannhet",
+       "sanhet",
+       "sannheit"
+      ],
+      [
+       "hjemlengsel",
+       "jemlengsel",
+       "hjemlenksel"
+      ],
+      [
+       "forkjølet",
+       "forsjølet",
+       "forkjøllet"
+      ]
+     ],
+     "og": [
+      [
+       "Hun lå i sengen ___ hadde feber.",
+       "og"
+      ],
+      [
+       "Legen ba meg ___ gape høyt.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ du er frisk igjen, kan du gå på skolen.",
+       "Når"
+      ],
+      [
+       "Vi må dra til legen ___ med en gang.",
+       "nå"
+      ],
+      [
+       "___ har feberen gått ned.",
+       "Nå"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "konsultasjon",
+       "konsultasion",
+       "konsulltasjon"
+      ],
+      [
+       "resepsjon",
+       "resepsion",
+       "ressepsjon"
+      ],
+      [
+       "allergi",
+       "alergi",
+       "allergie"
+      ],
+      [
+       "symptom",
+       "symtom",
+       "sympthom"
+      ]
+     ],
+     "dem": [
+      [
+       "Sykepleieren ga ___ hvert sitt plaster.",
+       "dem"
+      ],
+      [
+       "___ måtte vente lenge på legevakten.",
+       "De"
+      ],
+      [
+       "Vet du om ___ har blitt friske?",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "legekontor",
+       "lege kontor",
+       "lege-kontor"
+      ],
+      [
+       "venterom",
+       "vente rom",
+       "vente-rom"
+      ],
+      [
+       "tannlege",
+       "tann lege",
+       "tann-lege"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-12",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "matpakke",
        "mat pakke",
        "mat-pakke"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-11-29",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjeks",
-       "sjeks",
-       "skjeks"
-      ],
-      [
-       "hjelm",
-       "jelm",
-       "gjelm"
-      ],
-      [
-       "sommer",
-       "somer",
-       "sommmer"
-      ],
-      [
-       "glad",
-       "gla",
-       "glaa"
-      ]
-     ],
-     "og": [
-      [
-       "Det er kaldt ___ mørkt ute.",
-       "og"
-      ],
-      [
-       "Jeg glemte ___ ta med matpakke.",
-       "å"
-      ],
-      [
-       "Hun lærte seg ___ sykle.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "akkurat",
-       "akurat",
-       "akkuratt"
-      ],
-      [
-       "vennlig",
-       "venlig",
-       "vendlig"
-      ],
-      [
-       "skjorte",
-       "sjorte",
-       "kjorte"
-      ],
-      [
-       "matematikk",
-       "matematik",
-       "mattematikk"
-      ]
-     ],
-     "og": [
-      [
-       "Det begynte ___ regne.",
-       "å"
-      ],
-      [
-       "Hun satt ___ leste hele kvelden.",
-       "og"
-      ]
-     ],
-     "naar": [
-      [
-       "Vi pleier å bade ___ det er varmt.",
-       "når"
-      ],
-      [
-       "Jeg må gå hjem ___, for det er sent.",
-       "nå"
-      ],
-      [
-       "___ slutter skolen i dag?",
-       "Når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "presentasjon",
-       "presentasion",
-       "presentasjonn"
-      ],
-      [
-       "atmosfære",
-       "atmosfere",
-       "atmossfære"
-      ],
-      [
-       "akvarium",
-       "akkvarium",
-       "akvariumm"
-      ],
-      [
-       "intelligent",
-       "inteligent",
-       "intelligendt"
-      ]
-     ],
-     "dem": [
-      [
-       "Naboene var bortreist, så vi passet katten for ___.",
-       "dem"
-      ],
-      [
-       "___ som vil være med på tur, må melde seg på.",
-       "De"
-      ],
-      [
-       "Hvor lenge har du kjent ___?",
-       "dem"
-      ]
-     ],
-     "sammen": [
-      [
-       "regnjakke",
-       "regn jakke",
-       "regn-jakke"
-      ],
-      [
-       "juleferie",
-       "jule ferie",
-       "jule-ferie"
-      ],
-      [
-       "svømmehall",
-       "svømme hall",
-       "svømme-hall"
       ]
      ]
     }
