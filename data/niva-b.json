@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-14",
+   "name": "Dagens gloser: Campingtur og friluftsliv (14. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "telt",
+     "en": "tent"
+    },
+    {
+     "no": "sovepose",
+     "en": "sleeping bag"
+    },
+    {
+     "no": "liggeunderlag",
+     "en": "sleeping mat/sleeping pad"
+    },
+    {
+     "no": "å slå opp teltet",
+     "en": "to pitch the tent/to put up the tent"
+    },
+    {
+     "no": "bål",
+     "en": "campfire/bonfire"
+    },
+    {
+     "no": "å tenne bål",
+     "en": "to light a fire"
+    },
+    {
+     "no": "å slukke bålet",
+     "en": "to put out the fire"
+    },
+    {
+     "no": "ved",
+     "en": "firewood"
+    },
+    {
+     "no": "fyrstikker",
+     "en": "matches"
+    },
+    {
+     "no": "lommelykt",
+     "en": "torch/flashlight"
+    },
+    {
+     "no": "kompass",
+     "en": "compass"
+    },
+    {
+     "no": "ryggsekk",
+     "en": "rucksack/backpack"
+    },
+    {
+     "no": "fjellstøvler",
+     "en": "hiking boots"
+    },
+    {
+     "no": "sti",
+     "en": "path/trail"
+    },
+    {
+     "no": "å gå seg vill",
+     "en": "to get lost"
+    },
+    {
+     "no": "mygg",
+     "en": "mosquito"
+    },
+    {
+     "no": "myggmiddel",
+     "en": "insect repellent"
+    },
+    {
+     "no": "vanntett",
+     "en": "waterproof"
+    },
+    {
+     "no": "lommekniv",
+     "en": "penknife/pocket knife"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-13",
    "name": "Dagens gloser: Vennskap og samarbeid (13. desember)",
    "auto": true,
@@ -1056,93 +1139,6 @@
     {
      "no": "utsolgt",
      "en": "sold out"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-11-30",
-   "name": "Dagens gloser: Verdensrommet (30. november)",
-   "auto": true,
-   "words": [
-    {
-     "no": "planet",
-     "en": "planet"
-    },
-    {
-     "no": "astronaut",
-     "en": "astronaut"
-    },
-    {
-     "no": "romskip",
-     "en": "spaceship/spacecraft"
-    },
-    {
-     "no": "rakett",
-     "en": "rocket"
-    },
-    {
-     "no": "bane (rundt en planet eller sol)",
-     "en": "orbit"
-    },
-    {
-     "no": "tyngdekraft",
-     "en": "gravity"
-    },
-    {
-     "no": "teleskop",
-     "en": "telescope"
-    },
-    {
-     "no": "galakse",
-     "en": "galaxy"
-    },
-    {
-     "no": "solsystem",
-     "en": "solar system"
-    },
-    {
-     "no": "komet",
-     "en": "comet"
-    },
-    {
-     "no": "skyte opp",
-     "en": "launch"
-    },
-    {
-     "no": "lande",
-     "en": "land"
-    },
-    {
-     "no": "romvesen",
-     "en": "alien"
-    },
-    {
-     "no": "vektløs",
-     "en": "weightless"
-    },
-    {
-     "no": "krater",
-     "en": "crater"
-    },
-    {
-     "no": "atmosfære",
-     "en": "atmosphere"
-    },
-    {
-     "no": "utforske",
-     "en": "explore"
-    },
-    {
-     "no": "nedtelling",
-     "en": "countdown"
-    },
-    {
-     "no": "satellitt",
-     "en": "satellite"
-    },
-    {
-     "no": "stjernehimmel",
-     "en": "starry sky"
     }
    ]
   },
@@ -2815,6 +2811,47 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-14-1",
+   "title": "The Tent That Would Not Stand",
+   "auto": true,
+   "paras": [
+    "Jonas had been looking forward to the camping trip for weeks. He and his best friend Amira were going to sleep in a tent by Lake Svarttjern, a small lake an hour’s walk from the nearest road. Jonas’s dad was coming too, but he had promised to sleep in his own tent and let them do everything themselves.",
+    "“Everything?” Amira had asked. “Everything,” Dad had said with a grin. “You will [pitch the tent|slå opp teltet], light the fire and cook the food. I am only there in case of bears.” “There are no bears here,” Jonas said. “Exactly,” said Dad. “So I will have a very relaxing trip.”",
+    "On Saturday morning they packed their [rucksacks|ryggsekker]. Jonas checked the list three times: sleeping bags, sleeping mats, a [torch|lommelykt], matches, sausages, bread, marshmallows and a big bag of dry socks. Amira added a pack of cards and a small notebook. “For writing down important discoveries,” she explained.",
+    "The walk through the forest was beautiful. The [path|sti] went up and down between tall pine trees, and the ground was soft with moss. They saw a squirrel, three mushrooms that Dad said they should definitely not eat, and a woodpecker knocking on a tree like a tiny carpenter. When they finally reached the lake, the water was completely still, like a mirror.",
+    "“Perfect,” said Amira. “Let’s put up the tent before we do anything else.” Jonas opened the tent bag and poured everything out on the grass. There were poles, pegs, ropes and a big piece of green fabric. There were no [instructions|bruksanvisning].",
+    "“How hard can it be?” Jonas said. Twenty minutes later, they knew the answer. The tent looked like a sad green [blob|klump]. Every time they pushed one pole into place, another one jumped out. Once, the whole tent fell down on top of Amira, and all Jonas could see was a moving pile of fabric that said, “Get me out of here!”",
+    "Dad sat on a rock nearby and ate an apple. He did not say a word, but his shoulders were shaking. “Are you laughing?” Jonas asked [suspiciously|mistenksomt]. “Me? No,” said Dad. “I just have something in my throat.”",
+    "Amira crawled out and sat down on the grass. Her hair was full of pine needles. “OK,” she said. “Let’s stop and think. We are going too fast.” She opened her notebook and started to draw. She drew the poles, the fabric and the little plastic clips. Then she counted. “Two long poles and one short one. The long ones must cross in the middle, like an X. The short one goes over the door.”",
+    "Jonas looked at the drawing. “You are a [genius|geni],” he said. “I know,” said Amira. They tried again, slowly this time. Jonas held the poles while Amira clicked the clips into place, one by one. Then they pushed the pegs into the ground and pulled the ropes tight. The tent stood up. It did not lean to one side. It did not fall down. It looked exactly like a tent.",
+    "“Ta-da!” they shouted together. Dad clapped. “Very good. And only one hour and twelve minutes,” he said, looking at his watch. “That must be a new record.” “A record for the slowest tent ever?” asked Jonas. “No,” said Dad. “A record for the best [teamwork|samarbeid] I have seen all year.”",
+    "After that, everything felt easy. They collected dry [firewood|ved] and made a small fire on the flat rocks by the water. Amira lit it with the very first match, and Jonas was so impressed that he almost dropped the sausages. They grilled the sausages on sticks and ate them with bread. Then they toasted marshmallows until they were golden brown, and a few until they were completely black.",
+    "When the sun went down, the lake turned pink and then dark blue. A bird called somewhere far away. Jonas and Amira crawled into their sleeping bags and played cards with the torch hanging from the roof of the tent. Outside, they could hear Dad snoring in his own tent. “Do you think he is scaring away the bears?” Amira whispered. “There are no bears here,” Jonas whispered back. “Exactly,” said Amira, and they both giggled until their stomachs hurt.",
+    "Before they fell asleep, Amira opened her notebook and wrote down one last important discovery: “A tent is easy to put up if you have a good friend and you don’t hurry.” Jonas read it, nodded and switched off the torch."
+   ]
+  },
+  {
+   "id": "auto-2026-12-14-2",
+   "title": "The Voice in the Old Radio",
+   "auto": true,
+   "paras": [
+    "The attic in Grandma’s house smelled of dust, old books and something sweet that Lea could never name. She was eleven, and she had spent every Christmas holiday of her life in this house in Røros, but she had never been allowed up here alone. This year, Grandma had finally given her the key. “Find the box of Christmas decorations,” she had said. “And don’t fall through the floor.”",
+    "Lea did not find the decorations. Instead, behind a [pile|bunke] of old curtains, she found a wooden radio. It was as big as a microwave, with two round knobs, a small window with numbers behind the glass, and a [faded|falmet] label that said: Property of A. Holm.",
+    "She carried it carefully down the stairs. “Grandma, look what I found!” Grandma was rolling out dough for Christmas biscuits. When she saw the radio, she stopped. For a moment she said nothing at all. Then she wiped her hands on her apron and smiled a strange, quiet smile. “That was your grandfather’s,” she said. “He used to sit with it every Sunday evening. I didn’t know it was still up there.”",
+    "“Does it work?” Lea asked. “I have no idea,” said Grandma. “Try it.” Lea found a socket and plugged it in. Nothing happened. Then, slowly, a little orange light began to glow behind the glass, and the radio started to [hiss|suse]. Lea turned one of the knobs. The hissing changed into [whistles|plystring], then into a man speaking German, then into music, then back to hissing.",
+    "She kept turning, very slowly, and suddenly she heard something different: short and long beeps, like a secret code. Beep, beep-beep, beeeep. “What is that?” she asked. Grandma came closer and listened with her head on one side. “That,” she said, “is Morse code. Your grandfather knew it by heart. He talked to people all over the world with dots and dashes.”",
+    "Lea grabbed a pencil and wrote down the beeps as dots and dashes. The same pattern came again and again, as if someone was calling. Grandma found an old notebook in a drawer, full of her husband’s neat handwriting. On the first page was the whole Morse alphabet. Together they [decoded|tydet] the message, letter by letter.",
+    "The first letters made no sense. “C-Q,” Lea read. “C-Q, C-Q. Is that a word?” “It means ‘calling anyone’,” said Grandma. “And the letters and numbers after it are a [call sign|kallesignal]. Every radio amateur has one. It is like a name, but on the air.”",
+    "Lea turned the pages of Grandpa’s notebook. On almost every page there were call signs and short notes: Germany, rainy. Iceland, good fishing. Italy, his daughter got married today. Then, on the very last page, she found the same call sign as in the message. It was underlined twice, and next to it Grandpa had written: Eivind, Tynset. Best friend on the air.",
+    "“Eivind!” Grandma laughed and put her hand over her mouth. “Oh, I remember him. They talked every Sunday for thirty years, but they only met once. Your grandfather always said that Eivind was the most [patient|tålmodig] man in Norway.”",
+    "“But Grandpa has been gone for five years,” Lea said. “Why is someone still calling him?” Grandma was quiet for a moment. “Maybe someone doesn’t know,” she said softly. “Or maybe someone is just hoping.”",
+    "Lea looked at the radio. Next to the knobs there was a small black key, like a tiny lever. She had seen it in the notebook. It was the [transmitter|sender]. “Can we answer?” she asked. Grandma hesitated. Then she pulled a chair up next to Lea’s. “I have my own licence too, you know,” she said. “Your grandfather made me take the exam, a long time ago. Let’s see if I remember how.”",
+    "Letter by letter, with Lea reading from the alphabet and Grandma tapping the key, they sent a short message: This is Holm’s radio. Grandma and granddaughter here. Merry Christmas. It took them nearly ten minutes. Then they waited. The radio hissed. Lea held her breath.",
+    "Then the beeps came back, fast and happy, so fast that Lea could hardly write them down. When they had decoded them, Grandma had tears in her eyes, but she was smiling. The message said: Merry Christmas to you both. I have called every Sunday for five years. Thank you for answering.",
+    "Lea and Grandma never found the box of Christmas decorations that day. They forgot all about it. Instead, they spent the whole evening at the kitchen table with the old radio, two cups of cocoa and a [stranger|fremmed] who was not really a stranger at all. And when the biscuits finally came out of the oven, they were a little bit burnt, but nobody minded."
+   ]
+  },
+  {
    "id": "auto-2026-12-13-1",
    "title": "The Group Project",
    "auto": true,
@@ -3210,49 +3247,6 @@
     "He walked onto the stage. He looked out at hundreds of faces, and for one horrible second his head was empty again. Then he looked at Liv. She was standing at the side of the stage with the golden book open, and she gave him a tiny nod. He saw the word in small letters: Who. And the whole line came back to him, loud and clear. “Who dares to walk in my forest?”",
     "After that, it really was a piece of cake. Amir growled and stomped and stole winter in a big sack. The snow machine worked perfectly. For once, the forest animals came on [on time|i tide]. Even the curtain closed slowly and beautifully at the end, and the applause was so loud that the cardboard moon wobbled above the head teacher’s chair.",
     "Afterwards, Amir’s mum hugged him so hard that his troll ears fell off. “You didn’t forget a single word!” she said. Amir glanced at Liv, who was hiding the golden book behind her back. “Never mind how,” he said with a grin. “I just had a very good narrator.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-04-1",
-   "title": "The Scarecrow's Scarf",
-   "auto": true,
-   "paras": [
-    "Every year, Ingrid spent the autumn holiday on her aunt's farm outside Lillehammer. She loved everything about it: the smell of [hay|høy] in the old red [barn|låve], the warm, sleepy calves, and the way the mountains turned pink in the evening. But this year, something strange was happening on the farm, and nobody could explain it.",
-    "It started on Monday morning. Aunt Sigrid came into the kitchen, stamping mud off her boots. “Has anybody seen the scarecrow's scarf?” she asked. “It was there yesterday. Now it's gone.”",
-    "Ingrid's cousin Mats, who was eleven and thought he knew everything, shrugged. “The wind probably took it,” he said, without looking up from his porridge. Ingrid was not so sure. There had hardly been any wind at all the night before.",
-    "After breakfast, Ingrid walked out to have a look. The [scarecrow|fugleskremsel] stood where it always stood, in the middle of the empty wheat field, with its straw arms stretched out and its old hat pulled down over its painted face. Around its neck, where the long red scarf usually hung, there was nothing at all. Ingrid looked down. The ground was soft and [muddy|gjørmete], and in the mud there were some small, strange [footprints|fotavtrykk].",
-    "“Mats!” she shouted. “Come and see this!” Mats came over slowly, with his hands in his pockets. When he saw the tracks, though, he crouched down and frowned. “Those aren't from a fox,” he said. “And they're definitely not human. They look like tiny split hearts.”",
-    "On Tuesday, the scarf was back. It was hanging over the fence by the [stable|stall], wet and a bit [chewed|tygget] at one end. But now the scarecrow's hat was missing instead. Aunt Sigrid laughed and said it was the strangest thief she had ever heard of. Ingrid, however, took out a notebook and began to write down clues.",
-    "Clue number one: the thief only came at night or very early in the morning. Clue number two: the thief left little heart-shaped footprints. Clue number three: the thief seemed to like clothes, but not enough to keep them. “Maybe it's a ghost,” Mats suggested with a grin. Ingrid rolled her eyes. “Ghosts don't have feet,” she said. “And they definitely don't chew.”",
-    "That evening, the two cousins made a plan. They would hide in the barn and keep watch until morning. They took sleeping bags, a thermos of hot chocolate and a packet of biscuits, and they made a nest in the hay behind the [tractor|traktor]. From there, they could see the field through a gap in the wall.",
-    "For a long time, nothing happened. The stars came out, and an owl hooted somewhere in the forest. Mats fell asleep and started to snore quietly. Ingrid poked his arm. “You're supposed to be keeping watch,” she whispered. “I am,” he mumbled. “With my eyes closed.”",
-    "Just as the sky was getting light, Ingrid heard something: a soft clip-clop, clip-clop on the frozen ground. She held her breath. A small white shape slipped through a hole under the fence and trotted straight towards the scarecrow. It stood up on its back legs, stretched its neck, and pulled the hat off with its teeth.",
-    "“It's a goat!” Mats gasped, suddenly wide awake. It was Snøfrid, the youngest of Aunt Sigrid's [goats|geiter]. She was only a few months old, and she was famous on the farm for being [curious|nysgjerrig]. Once, she had eaten half of a letter from the bank.",
-    "The cousins crept out of the barn and followed her. Snøfrid didn't eat the hat. Instead, she carried it proudly across the yard and into the stable, where she dropped it in front of a very old, very tired horse called Brunsen. Then she lay down next to him, as if she had brought him a present.",
-    "Suddenly Ingrid understood. Brunsen was getting old, and Aunt Sigrid had said that he felt the cold at night now. “She isn't stealing,” Ingrid said softly. “She's trying to keep him warm.” Mats looked at the chewed scarf hanging over the stable door and, for once, he had nothing clever to say.",
-    "When they told Aunt Sigrid at breakfast, she laughed so much that she had to wipe her eyes. Then she went up to the [attic|loftet] and came down with an old woolly blanket. Together they spread it over Brunsen's back, and Snøfrid sniffed it and looked very satisfied.",
-    "The scarecrow got its scarf and hat back, and the mystery was solved. But before Ingrid closed her notebook, she wrote one last line: Clue number four: sometimes a thief is really just a friend who doesn't know how to ask."
-   ]
-  },
-  {
-   "id": "auto-2026-12-04-2",
-   "title": "The Ice Fishing Contest",
-   "auto": true,
-   "paras": [
-    "Every year, on the first Saturday in March, the whole village of Fjellvik gathered on the frozen lake for the great ice fishing contest. There were prizes for the biggest fish, the smallest fish and the most fish, and everybody took part, from tiny children in snowsuits to great-grandparents on kick sledges.",
-    "Jonas was twelve, and he had never caught a single fish in his life. Not one. Last year he had sat over his hole for five hours and caught nothing but a cold. His little sister Mira, on the other hand, had caught three trout and won a [trophy|pokal] shaped like a golden fish. It stood on the shelf in the living room, where Jonas had to walk past it every single day.",
-    "“This year will be different,” Jonas told his grandfather on the way to the lake. “I've been practising. I've watched videos. I've got a new [fishing rod|fiskestang], and I've learnt how to tie six different [knots|knuter].” Grandpa nodded seriously. “Very good,” he said. “But have you learnt how to be patient?” Jonas didn't answer. Patience was not exactly his favourite thing.",
-    "The lake was enormous and white, and the air was so cold that it hurt to breathe through your nose. Dozens of people were already sitting on small stools and upside-down buckets, each one bent over a round hole in the ice. Grandpa took out his old [ice drill|isbor] and began to turn the handle. It took a long time to get through, because the ice was nearly half a metre thick.",
-    "At last there was a [splash|plask] of dark water. Jonas put a small piece of shrimp on his hook, let the line down into the hole and waited. And waited. And waited some more. Ten minutes passed. Then twenty. His toes started to feel like ice cubes. Beside him, Grandpa drank coffee from a thermos and hummed an old song, looking perfectly happy.",
-    "“Grandpa,” said Jonas after forty minutes, “how do you even know if there are any fish down there?” “You don't,” said Grandpa. “That's the fun part.” Jonas did not think it sounded fun at all.",
-    "Not far away, Mira gave a loud shout. She was pulling up a fat, shiny fish, and a small crowd gathered to admire it. Jonas groaned and stared down into his hole even harder, as if he could make a fish appear just by looking.",
-    "Then, all of a sudden, his line gave a sharp [tug|rykk]. Jonas almost dropped the rod. “Grandpa! Grandpa, I've got something!” “Easy now,” said Grandpa, putting down his coffee. “Don't pull too hard. Let it get tired first.”",
-    "Jonas wound the [reel|snelle] slowly, his heart pounding. Whatever was on the other end was heavy. Really heavy. The rod bent so much that he was afraid it would snap. People began to stop and watch. “It must be a giant!” someone said. “Maybe it's a new record!” said someone else.",
-    "Slowly, slowly, something dark appeared in the hole. Jonas gave one final pull, and out of the water came a boot. A big, old, black rubber boot, full of water and weed.",
-    "For a moment there was complete silence. Then the whole crowd burst out laughing. Jonas's face went bright red, and he wished he could crawl into the hole himself. But then Mira came running over, and she wasn't laughing at him. She was staring at the boot. “Jonas,” she said, “look inside it.”",
-    "Jonas tipped the boot over. Out onto the ice slid a small, very surprised fish, flapping and shining in the winter sun. It had been hiding inside the boot all along.",
-    "The [judges|dommerne] had a long discussion. In the end, they announced that this year there would be a brand-new prize: the Strangest Catch of the Year. Jonas got a certificate and a medal shaped like a boot, and the woman who ran the village shop said she would hang the boot on the wall of the shop, with a [sign|skilt] telling the whole story.",
-    "That night, Jonas put his medal on the shelf next to Mira's golden fish. It looked a bit silly there. But every time he walked past it, he smiled. “Next year,” he told Grandpa, “I'm going to catch a fish without a boot.” Grandpa chuckled. “Next year,” he said, “I'll bring two thermoses. It might take a while.”"
    ]
   },
   {

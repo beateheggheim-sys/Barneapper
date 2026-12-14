@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-14",
+   "name": "Dagens gloser: Verktøy (14. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "hammer",
+     "en": "hammer"
+    },
+    {
+     "no": "sag",
+     "en": "saw"
+    },
+    {
+     "no": "spiker",
+     "en": "nail"
+    },
+    {
+     "no": "skrue",
+     "en": "screw"
+    },
+    {
+     "no": "skrutrekker",
+     "en": "screwdriver"
+    },
+    {
+     "no": "drill",
+     "en": "drill"
+    },
+    {
+     "no": "stige",
+     "en": "ladder"
+    },
+    {
+     "no": "lim",
+     "en": "glue"
+    },
+    {
+     "no": "teip",
+     "en": "tape"
+    },
+    {
+     "no": "skiftenøkkel",
+     "en": "spanner/wrench"
+    },
+    {
+     "no": "pensel",
+     "en": "paintbrush"
+    },
+    {
+     "no": "verktøykasse",
+     "en": "toolbox"
+    },
+    {
+     "no": "målebånd",
+     "en": "tape measure"
+    },
+    {
+     "no": "bøtte",
+     "en": "bucket"
+    },
+    {
+     "no": "tang",
+     "en": "pliers"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-13",
    "name": "Dagens gloser: Hos legen (13. desember)",
    "auto": true,
@@ -844,69 +911,6 @@
     {
      "no": "julesang",
      "en": "Christmas carol/carol"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-11-30",
-   "name": "Dagens gloser: Sirkus (30. november)",
-   "auto": true,
-   "words": [
-    {
-     "no": "klovn",
-     "en": "clown"
-    },
-    {
-     "no": "sjonglør",
-     "en": "juggler"
-    },
-    {
-     "no": "akrobat",
-     "en": "acrobat"
-    },
-    {
-     "no": "tryllekunstner",
-     "en": "magician"
-    },
-    {
-     "no": "telt",
-     "en": "tent"
-    },
-    {
-     "no": "billett",
-     "en": "ticket"
-    },
-    {
-     "no": "ballong",
-     "en": "balloon"
-    },
-    {
-     "no": "popkorn",
-     "en": "popcorn"
-    },
-    {
-     "no": "triks",
-     "en": "trick"
-    },
-    {
-     "no": "sel",
-     "en": "seal"
-    },
-    {
-     "no": "tromme",
-     "en": "drum"
-    },
-    {
-     "no": "trapes",
-     "en": "trapeze"
-    },
-    {
-     "no": "sirkusdirektør",
-     "en": "ringmaster"
-    },
-    {
-     "no": "tiger",
-     "en": "tiger"
     }
    ]
   },
@@ -2595,6 +2599,42 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-14-1",
+   "title": "Grandpa’s Wobbly Birdhouse",
+   "auto": true,
+   "paras": [
+    "It is a cold Saturday in December. Ella and Grandpa are in the garage. It is snowing outside, but the garage is warm. Grandpa has a big red [toolbox|verktøykasse] on the table.",
+    "“Today we will make a birdhouse,” Grandpa says. “The little birds need a warm home in the winter.” Ella claps her hands. She loves birds. Every morning she gives them bread crumbs on the kitchen windowsill.",
+    "First, Grandpa takes out a long piece of wood. He draws a line with his pencil. Then he uses the [saw|sag]. Back and forth, back and forth. Sawdust falls on the floor like yellow snow.",
+    "“Can I help?” Ella asks. “Of course,” says Grandpa. He gives her a small [hammer|hammer] and a box of [nails|spiker]. “Hold the nail like this. Then hit it gently.”",
+    "Bang! Bang! Ella hits the nail. Bang! Oops. She hits her thumb instead. “Ouch!” she says. Grandpa smiles kindly and blows on her thumb. “That happens to everyone. Even to me.”",
+    "They put the walls together. They put on a little roof. Grandpa makes a round hole in the front, so the birds can get in. Ella paints the birdhouse blue with a [paintbrush|pensel]. She paints a yellow sun on the door.",
+    "But when they put the birdhouse on the table, it moves. It goes left. It goes right. It is [wobbly|vaklete].",
+    "“Oh no,” says Ella. “The birds will feel seasick!” Grandpa looks under the birdhouse. One side is shorter than the other. “We can fix it,” he says. He finds a small piece of wood and some [glue|lim].",
+    "Now the birdhouse stands still. Grandpa gets the [ladder|stige], and together they go out into the garden. Grandpa climbs up and hangs the birdhouse in the old apple tree. Ella holds the ladder. She is very [careful|forsiktig].",
+    "Then they go inside and drink hot chocolate by the window. They wait and wait. At last, a small bird with a blue cap flies to the tree. It looks at the birdhouse. Then it hops inside.",
+    "“Look, Grandpa!” Ella whispers. “It likes our house!” Grandpa smiles. “It is a little wobbly, maybe. But it is made with love.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-14-2",
+   "title": "The Cat Who Wanted to Ski",
+   "auto": true,
+   "paras": [
+    "Mons is a big orange cat. He lives in a yellow house in the mountains with a girl called Nora and her family.",
+    "Every winter, the family goes skiing. They put on warm clothes, take their skis and go out into the white snow. Mons sits in the window and watches them. He feels [jealous|sjalu].",
+    "“Why can’t I ski too?” he thinks. “I have four legs. That is two more than Nora! I am fast, I am strong, and I am very good at jumping. I would be a great skier.”",
+    "One morning, Mons has an idea. He finds two [wooden spoons|tresleiver] in the kitchen. He puts one under his front paws and one under his back paws. It is not easy. The spoons keep rolling away. But at last he stands on them. Then he waits by the door.",
+    "When Nora opens the door, Mons runs out. Well, he tries to run. The spoons [slide|glir] in all directions. His front legs go left. His back legs go right. Plop! He lands on his tummy in the snow.",
+    "Nora laughs so much that she falls over too. “Mons! What are you doing?” Mons looks at her with a [serious|alvorlig] face. He is not laughing. Skiing is very important.",
+    "Nora picks him up and brushes the snow off his [whiskers|værhår]. “Poor Mons. You really want to come with us, don’t you?”",
+    "Then Nora has an idea too. She runs to the shed and comes back with a small sled and a soft blanket. She puts the blanket on the sled and Mons on the blanket.",
+    "“Now you can come skiing,” she says. She ties a rope to the sled and pulls it behind her. Mons sits like a king. His ears [flap|blafrer] in the wind.",
+    "They ski down a small hill. The sled goes fast. Mons closes his eyes and [purrs|maler]. This is the best day of his life.",
+    "When they come home, Mons is tired and happy. He eats a big bowl of fish and then sleeps by the [fireplace|peis] all afternoon. In his dreams, he wins a big ski race, and everybody [cheers|jubler] for the fastest cat in Norway."
+   ]
+  },
+  {
    "id": "auto-2026-12-13-1",
    "title": "Teddy Has a Cough",
    "auto": true,
@@ -2926,44 +2966,6 @@
     "On Friday the weather changes. The wind stops, and the sky is full of stars. That night Emil cannot sleep. He looks out of his window. In the moonlight he sees a big [shadow|skygge] fly over the yard. No sound at all.",
     "The next morning the woodshed is empty. Emil feels a little sad. But then he sees something on the woodpile. It is a long brown feather with pale stripes.",
     "Emil puts the feather on the wall above his bed. “It is a thank-you present,” says Mia. Emil smiles. Maybe it is. Every evening, when he carries firewood, he looks up at the dark trees and listens. He never hears the owl. But he likes to think it is out there, [watching over|passer på] the farm."
-   ]
-  },
-  {
-   "id": "auto-2026-12-04-1",
-   "title": "The Lighthouse Cat",
-   "auto": true,
-   "paras": [
-    "On a small island far out in the sea, there is a white [lighthouse|fyrtårn]. An old man called Arne lives there with his cat. The cat is grey and fat, and her name is Pepper.",
-    "Every evening, Arne climbs the stairs to turn on the big lamp. Pepper climbs with him. She likes to sit in the window and look at the [waves|bølger].",
-    "One cold evening in December, the lamp does not work. Arne pushes the button. Nothing happens. He pushes it again. Still nothing.",
-    "“Oh no,” says Arne. “A boat is coming home tonight. The [sailors|sjømenn] need the light to find the way.”",
-    "Arne gets his torch and looks at the wires. He is tired, and his eyes are not so good any more. He tries this, and he tries that. He looks for a long time, but he cannot see what is wrong.",
-    "Pepper jumps down from the window. She sniffs at the wall. Then she starts to [scratch|klore] at a little door near the floor. Scratch, scratch, scratch.",
-    "“What is it, Pepper?” asks Arne. He opens the little door. Inside, he finds a [nest|reir] of paper and wool. A tiny mouse has made a cosy home there, and it has pushed the big [switch|bryter] down!",
-    "Pepper looks at the mouse. The mouse looks at Pepper. Arne holds his breath. But Pepper only yawns. She has eaten a lot of fish today, and she is not hungry. The mouse twitches its little nose and goes back to sleep.",
-    "Arne carefully moves the nest into an old shoe box. Then he pushes the switch up again. Click! The big lamp turns on, and a bright light shines out over the dark sea.",
-    "Far away, a little fishing boat sees the light. The sailors smile. Now they know where the rocks are, and they can sail safely into the [harbour|havn].",
-    "Back in the lighthouse, Arne makes hot cocoa. He gives Pepper an extra piece of fish. The mouse gets a bit of cheese in its new shoe box home.",
-    "“You are not a normal cat,” says Arne. “You are a lighthouse keeper, just like me.” Pepper [purrs|maler]. Outside, the light goes round and round all night, and the little mouse sleeps safely in its box."
-   ]
-  },
-  {
-   "id": "auto-2026-12-04-2",
-   "title": "The Snow Day Race",
-   "auto": true,
-   "paras": [
-    "It is Saturday, and there is fresh snow everywhere. Ella puts on her warm jacket, her hat and her skis. Today is the big ski race at school. Ella's dad has waxed her skis, and her cheeks are already red from the cold.",
-    "Ella is not the fastest girl in her class. Her best friend Noah is not fast either. But they both love to ski, and today they are very [excited|spente].",
-    "At the start, there are many children in colourful hats. Parents stand along the [track|løypa] and ring small bells. “Go, go, go!” they shout.",
-    "Bang! The race begins. Ella pushes hard with her [poles|staver]. Noah is right behind her. They go up a long hill. It is hard work, and soon Ella is [out of breath|andpusten].",
-    "At the top of the hill, Noah stops. One of his skis has come off. It slides down the other side of the hill, all on its own!",
-    "Ella looks back. The other children are going past. If she waits, she will be last. But Noah is her friend, and friends help each other.",
-    "“I will help you!” she calls. Ella skis down the hill after the lonely ski. It goes faster and faster and stops in a big pile of snow. Ella [digs|graver] it out and carries it back up.",
-    "Noah clicks the ski back on. “Thank you,” he says. “But now we are last.” Ella laughs. “Then let us be last together.”",
-    "They ski side by side. They sing silly songs and wave to the parents. A small boy falls in the snow, and they help him up too. Now there are three of them. The boy's name is Sami, and he has lost his hat. Noah gives him his extra one.",
-    "At the [finish line|mållinjen], everybody claps. The three friends cross the line at the same time, with snow in their hair and big smiles on their faces.",
-    "The teacher gives every child a [medal|medalje] and a cup of hot blackcurrant juice. On Ella's medal it says “Well done!”",
-    "On the way home, Noah says, “That was the best race ever.” Ella nods. She feels warm and [proud|stolt] inside. The race was not about being first. It was about being a good friend."
    ]
   },
   {
