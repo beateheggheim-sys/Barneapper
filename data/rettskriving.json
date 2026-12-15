@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-15",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjeks",
+       "sjeks",
+       "kjæks"
+      ],
+      [
+       "skjerm",
+       "sjerm",
+       "kjerm"
+      ],
+      [
+       "kjedelig",
+       "sjedelig",
+       "kjedeli"
+      ],
+      [
+       "skjegg",
+       "sjegg",
+       "skjeg"
+      ]
+     ],
+     "og": [
+      [
+       "Klovnen prøvde ___ balansere på en stor ball.",
+       "å"
+      ],
+      [
+       "Vi kjøpte popkorn ___ saft i pausen.",
+       "og"
+      ],
+      [
+       "Det er gøy ___ se på akrobatene.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "vennlig",
+       "venlig",
+       "vennli"
+      ],
+      [
+       "tydelig",
+       "tydeli",
+       "tyddelig"
+      ],
+      [
+       "hvass",
+       "vass",
+       "hvas"
+      ],
+      [
+       "allikevel",
+       "alikevel",
+       "allikkevel"
+      ]
+     ],
+     "og": [
+      [
+       "Astronautene spiste middag ___ så på jorda gjennom vinduet.",
+       "og"
+      ],
+      [
+       "Det må være rart ___ sove uten tyngdekraft.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ raketten skytes opp, rister hele bakken.",
+       "Når"
+      ],
+      [
+       "Jeg vet ikke ___ kometen kommer tilbake.",
+       "når"
+      ],
+      [
+       "Vi ser stjernene godt ___ som det er helt mørkt.",
+       "nå"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "atmosfære",
+       "atmosfere",
+       "athmosfære"
+      ],
+      [
+       "tradisjon",
+       "tradision",
+       "traddisjon"
+      ],
+      [
+       "observasjon",
+       "observasion",
+       "obsservasjon"
+      ],
+      [
+       "intensjon",
+       "intension",
+       "inntensjon"
+      ]
+     ],
+     "dem": [
+      [
+       "Romsonden sendte bilder, og forskerne studerte ___ i mange uker.",
+       "dem"
+      ],
+      [
+       "Astronautene fortalte at ___ savnet familiene sine.",
+       "de"
+      ],
+      [
+       "___ som vil se oppskytingen, må møte opp tidlig.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "romskip",
+       "rom skip",
+       "rom-skip"
+      ],
+      [
+       "stjernehimmel",
+       "stjerne himmel",
+       "stjerne-himmel"
+      ],
+      [
+       "julemarked",
+       "jule marked",
+       "jule-marked"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-14",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "vinterferie",
        "vinter ferie",
        "vinter-ferie"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-01",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjenne",
-       "sjenne",
-       "kjene"
-      ],
-      [
-       "skjerf",
-       "sjerf",
-       "skjærf"
-      ],
-      [
-       "hvete",
-       "vete",
-       "hvette"
-      ],
-      [
-       "hoppe",
-       "hope",
-       "hobbe"
-      ]
-     ],
-     "og": [
-      [
-       "Vi pyntet juletreet ___ spiste pepperkaker.",
-       "og"
-      ],
-      [
-       "Det er koselig ___ tenne lys.",
-       "å"
-      ],
-      [
-       "Jeg glemte ___ lukke døren.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "skjønt",
-       "sjønt",
-       "skjønnt"
-      ],
-      [
-       "kjærlighet",
-       "sjærlighet",
-       "kjærlihet"
-      ],
-      [
-       "oppmerksom",
-       "opmerksom",
-       "oppmersom"
-      ],
-      [
-       "hverandre",
-       "verandre",
-       "hverandere"
-      ]
-     ],
-     "og": [
-      [
-       "Han prøvde ___ bære alle posene alene.",
-       "å"
-      ],
-      [
-       "Hun sto i kø ___ ventet tålmodig.",
-       "og"
-      ]
-     ],
-     "naar": [
-      [
-       "Mormor ringer alltid ___ hun har bakt.",
-       "når"
-      ],
-      [
-       "___ må vi skynde oss, ellers kommer vi for sent.",
-       "Nå"
-      ],
-      [
-       "Vet du ___ butikken stenger?",
-       "når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "kvittering",
-       "kvitering",
-       "kvitterring"
-      ],
-      [
-       "eksperiment",
-       "ekssperiment",
-       "eksperimment"
-      ],
-      [
-       "generasjon",
-       "generasion",
-       "jenerasjon"
-      ],
-      [
-       "arrangere",
-       "arangere",
-       "arrangsjere"
-      ]
-     ],
-     "dem": [
-      [
-       "Har du sett ___ nye vottene mine?",
-       "de"
-      ],
-      [
-       "Vi inviterte ___ på julegrøt.",
-       "dem"
-      ],
-      [
-       "___ som har glemt gymtøy, kan låne av skolen.",
-       "De"
-      ]
-     ],
-     "sammen": [
-      [
-       "pepperkake",
-       "pepper kake",
-       "pepper-kake"
-      ],
-      [
-       "adventskalender",
-       "advents kalender",
-       "advents-kalender"
-      ],
-      [
-       "julenisse",
-       "jule nisse",
-       "jule-nisse"
       ]
      ]
     }
