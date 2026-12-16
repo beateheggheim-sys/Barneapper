@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-16",
+   "name": "Dagens gloser: Penger og handling (16. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "å ha råd til",
+     "en": "to afford"
+    },
+    {
+     "no": "å låne bort",
+     "en": "to lend"
+    },
+    {
+     "no": "å låne (av noen)",
+     "en": "to borrow"
+    },
+    {
+     "no": "å spare opp",
+     "en": "to save up"
+    },
+    {
+     "no": "å bruke penger",
+     "en": "to spend money"
+    },
+    {
+     "no": "kvittering",
+     "en": "receipt"
+    },
+    {
+     "no": "vekslepenger",
+     "en": "change"
+    },
+    {
+     "no": "kontanter",
+     "en": "cash"
+    },
+    {
+     "no": "kunde",
+     "en": "customer"
+    },
+    {
+     "no": "prislapp",
+     "en": "price tag"
+    },
+    {
+     "no": "et kupp",
+     "en": "a bargain"
+    },
+    {
+     "no": "å betale",
+     "en": "to pay"
+    },
+    {
+     "no": "billig",
+     "en": "cheap"
+    },
+    {
+     "no": "dyr",
+     "en": "expensive"
+    },
+    {
+     "no": "lommebok",
+     "en": "wallet"
+    },
+    {
+     "no": "mynt",
+     "en": "coin"
+    },
+    {
+     "no": "å få pengene tilbake",
+     "en": "to get a refund"
+    },
+    {
+     "no": "utsalg",
+     "en": "sale"
+    },
+    {
+     "no": "sparegris",
+     "en": "piggy bank"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-15",
    "name": "Dagens gloser: Verdensrommet og romfart (15. desember)",
    "auto": true,
@@ -1048,93 +1131,6 @@
     {
      "no": "privat",
      "en": "private"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-02",
-   "name": "Dagens gloser: Eventyr (2. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "det var en gang",
-     "en": "once upon a time"
-    },
-    {
-     "no": "lykkelig alle sine dager",
-     "en": "happily ever after"
-    },
-    {
-     "no": "slott",
-     "en": "castle"
-    },
-    {
-     "no": "konge",
-     "en": "king"
-    },
-    {
-     "no": "dronning",
-     "en": "queen"
-    },
-    {
-     "no": "prinsesse",
-     "en": "princess"
-    },
-    {
-     "no": "prins",
-     "en": "prince"
-    },
-    {
-     "no": "heks",
-     "en": "witch"
-    },
-    {
-     "no": "trollmann",
-     "en": "wizard"
-    },
-    {
-     "no": "trylleformel",
-     "en": "spell"
-    },
-    {
-     "no": "forbannelse",
-     "en": "curse"
-    },
-    {
-     "no": "skatt",
-     "en": "treasure"
-    },
-    {
-     "no": "kjempe",
-     "en": "giant"
-    },
-    {
-     "no": "ønske",
-     "en": "wish"
-    },
-    {
-     "no": "fortryllet",
-     "en": "enchanted"
-    },
-    {
-     "no": "ridder",
-     "en": "knight"
-    },
-    {
-     "no": "drage",
-     "en": "dragon"
-    },
-    {
-     "no": "kongerike",
-     "en": "kingdom"
-    },
-    {
-     "no": "forsvinne",
-     "en": "disappear/vanish"
-    },
-    {
-     "no": "forvandle seg til",
-     "en": "turn into"
     }
    ]
   },
@@ -2807,6 +2803,50 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-16-1",
+   "title": "The Piggy Bank Plan",
+   "auto": true,
+   "paras": [
+    "Ida had exactly two hundred and twelve kroner in her piggy bank. She knew this because she had counted it four times on Sunday evening, spreading the coins out on her bedroom floor in neat little piles. The problem was that the blue teapot in the window of the little shop on the corner cost three hundred and forty-nine.",
+    "It was not just any teapot. It was round and fat, painted with tiny white flowers, and it looked exactly like the one Grandma had dropped on the kitchen floor last spring. Grandma had laughed and said it did not matter, but Ida had seen her face when she swept up the pieces. It had been a [wedding present|bryllupsgave], fifty years old.",
+    "“I need a hundred and thirty-seven kroner,” Ida announced at breakfast on Monday. “In twelve days.” Her older brother Magnus looked up from his cereal. “What for?” “It’s a secret.” “Then I can’t help you,” he said. Mum was more [helpful|hjelpsom]. “You could earn some,” she suggested. “The car hasn’t been washed since October.”",
+    "So Ida made a list. Washing the car: fifty kroner. Walking old Mr. Berg’s dog every afternoon for a week: sixty kroner. Taking the empty bottles from the garage back to the shop: whatever the machine gave her. She [underlined|understreket] the total twice. If everything went to plan, she could [afford|ha råd til] the teapot.",
+    "Washing the car in December turned out to be a terrible idea. The water froze on the windows almost as fast as she sprayed it, and by the end her fingers were so cold she could hardly hold the sponge. But Dad paid her the fifty kroner anyway, and added a cup of hot chocolate for [bravery|tapperhet].",
+    "Walking Mr. Berg’s dog was easier. The dog was called Pølse, and he was short and round and very slow. He stopped to sniff every lamppost and every single snowball. Some days they only got halfway around the block. Still, Mr. Berg paid her on Friday, and he said, “Pølse has never been happier.”",
+    "The bottles gave her thirty-four kroner. Ida counted again. Two hundred and twelve, plus fifty, plus sixty, plus thirty-four: three hundred and fifty-six. She had done it, with seven kroner to spare! She was so pleased that she spent the seven kroner on a bag of sweets on the way home.",
+    "The next afternoon, she ran all the way to the shop. A little bell rang above the door as she pushed it open. Then she stopped. The teapot was still in the window, but now there was a new [price tag|prislapp] hanging from its handle. Three hundred and ninety-nine kroner.",
+    "“The price went up?” Ida asked. Her voice came out smaller than she wanted. “I’m afraid so,” said the woman behind the counter. “The new delivery was more expensive. I’m sorry.” Ida walked home slowly. She was fifty kroner short. Without those sweets, she would only have been forty-three kroner short, which did not make her feel any better.",
+    "That evening, Magnus knocked on her door. He had noticed, he said, that she was walking around with a face like a rainy Monday. Ida [sighed|sukket] and told him everything. When she finished, Magnus was quiet for a moment. “Grandma’s teapot,” he said finally. “The one with the flowers?” Ida nodded.",
+    "“There’s a flea market at the church hall on Saturday,” Magnus said. “People sell all sorts of things there. Dishes, books, ugly lamps. You might find a [bargain|kupp].” It sounded like a long shot, but it was better than nothing.",
+    "On Saturday morning, the church hall was full of tables and noise and the smell of waffles. Ida and Magnus walked past boxes of records, old skis, knitted sweaters and more ugly lamps than Ida had ever seen. She was beginning to lose hope when Magnus suddenly grabbed her [sleeve|erme].",
+    "On a table in the corner, between a stack of old comics and a box of [mismatched|umake] spoons, stood a round, fat teapot covered in tiny white flowers. It had a small chip on the lid, but otherwise it was perfect. A paper label said: 120 kr.",
+    "Ida held it as carefully as if it were made of soap bubbles. The man behind the table smiled. “That one has been waiting a long time for someone,” he said, and wrapped it in three layers of newspaper. On the way out, Ida bought two waffles, one for herself and one for Magnus, because he had earned it.",
+    "On Christmas Eve, Grandma opened the parcel and went completely still. She turned the teapot slowly in her hands, and her eyes became a little [watery|fuktige]. “Where on earth did you find this?” she whispered. Ida grinned. “It’s a long story. It involves a frozen car, a very slow dog and a lot of bottles.” “Then you had better tell me all of it,” said Grandma, “over a cup of tea.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-16-2",
+   "title": "The Lights on the Frozen Lake",
+   "auto": true,
+   "paras": [
+    "The first time Emil saw the lights, he thought he was dreaming. It was the second night of the Christmas holiday, and he and his cousin Nora were sleeping in the little room under the roof of Grandpa’s cabin in Telemark. Emil had woken up thirsty, and when he went to the window, he saw them: two small yellow lights moving slowly across the frozen lake.",
+    "“Nora,” he whispered. “Wake up.” Nora groaned and pulled the duvet over her head. “It’s the middle of the night.” “Exactly. Come and look.” She came, mostly to make him stop talking. Then she saw the lights too. They were [gliding|gled] in a wide circle. Then they stopped, wobbled, and went out.",
+    "“Fishermen?” Nora suggested. “At two o’clock in the morning? In minus fifteen?” Emil shook his head. “Nobody goes fishing in circles.” They watched for a long time, but the lights did not come back. In the end they went back to bed, and Emil lay awake listening to the old house [creak|knirke] in the cold.",
+    "At breakfast, they told Grandpa. He was frying eggs and didn’t turn around. “Lights on the lake,” he said. “Well, well. Perhaps the northern lights came down for a closer look.” “Grandpa,” said Nora, “we’re eleven, not five.” Grandpa laughed, but he did not say anything else, and Emil was sure he had a strange [twinkle|glimt] in his eye.",
+    "After breakfast, they put on their warmest clothes and walked down to the lake. The wind had blown the snow off the ice in many places, and the surface was smooth and grey like glass. It did not take them long to find the [traces|sporene].",
+    "There were long, thin lines scratched into the ice. They curved and crossed each other, looped around in big, shaky circles and sometimes ended in a messy patch, as if someone had fallen over. “Skates,” said Nora, kneeling down. “Someone has been skating here.” “At night? In the dark? Why?” Nora shrugged. “That’s the mystery, isn’t it?”",
+    "They followed the lines across the ice. Most of them stayed close to the shore, near a red cabin with a [porch|veranda] full of firewood. That was where Mrs. Haugen lived. She was Grandpa’s neighbour, and she was at least eighty years old. She knitted, she baked enormous cakes, and she walked with a stick. She did not look like someone who went skating in the middle of the night.",
+    "That evening, they sat at the window wrapped in blankets, with a [flask|termos] of hot chocolate between them. Nora fell asleep at half past eleven. Emil fell asleep at a quarter to twelve. But at half past one, Nora woke up with her nose against the cold glass, and there they were again: two yellow lights, moving across the lake.",
+    "This time they did not wait. They pulled on boots and jackets over their pyjamas, crept down the stairs and slipped out of the door. The snow squeaked under their feet. The air was so cold that it made their noses [sting|svi]. Above them, the sky was full of stars.",
+    "As they came closer, they saw that the lights were two old lanterns standing on the ice. Between them, moving very slowly, was a small figure in a long coat and a woolly hat. The figure took three careful steps on a pair of old-fashioned skates, wobbled, waved its arms, and sat down on the ice with a soft bump.",
+    "“Mrs. Haugen?” said Emil. It was Mrs. Haugen, and she did not look hurt at all. She looked embarrassed. “Oh dear,” she said. “I’ve been caught.” The children helped her up. “What are you doing out here?” Nora asked.",
+    "Mrs. Haugen brushed the snow off her knees. “When I was a girl, I was the best skater in the whole valley. But I haven’t been on skates for sixty years. My great-grandchildren are coming on the twenty-third, and they have asked me to skate with them. I didn’t want them to see me fall. So I’ve been practising at night, when nobody is watching.”",
+    "“Somebody was watching,” said a voice behind them. It was Grandpa, holding a third lantern. “I’ve seen you out here every night this week, Ingrid,” he said [gently|mildt]. “I was wondering when you would ask for help.” So that explained the twinkle!",
+    "After that, nobody went skating alone. Every evening, Grandpa, Emil and Nora joined Mrs. Haugen on the ice. Emil held one of her arms and Nora held the other, and night by night she stopped wobbling. By the sixth evening, she did a small, careful spin, and Nora cheered so loudly that a dog started barking on the other side of the lake.",
+    "On the twenty-third of December, Emil and Nora watched from the shore as Mrs. Haugen glided across the lake with three small children holding her hands. Nobody fell, except the smallest one, who landed in a [snowdrift|snøfonn] and thought it was the best thing that had ever happened. “Well,” said Grandpa, “I suppose that mystery is solved.” “Not quite,” said Nora. “Why didn’t you just tell us?” Grandpa smiled. “Because some secrets are not mine to tell.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-15-1",
    "title": "The Balloon at the Edge of Space",
    "auto": true,
@@ -3199,48 +3239,6 @@
     "The ticking stopped. Pepper squeezed herself into the bottom of the clock case, which stood right above a hot radiator, curled up and fell fast asleep. She stayed there until almost six. Then she climbed out, gave her fur a quick wash and strolled off towards the kitchen to wait for breakfast.",
     "“It was never time travel,” said Lea [triumphantly|triumferende]. “The clock stops whenever Pepper goes to bed, and it only starts again when Grandma pushes the pendulum. That's why it shows a different time every morning.” Sander sighed. “I liked my theory better.”",
     "When they showed Grandma the video, she laughed so hard that she had to sit down. The next day she put a soft basket on top of the radiator, with an old woollen jumper inside. Pepper sniffed it, climbed in and never touched the clock again. And from then on, Grandma's hundred-year-old clock was exactly on time, even if it was still a little crooked."
-   ]
-  },
-  {
-   "id": "auto-2026-12-06-1",
-   "title": "The Forecast",
-   "auto": true,
-   "paras": [
-    "Every morning at a quarter past eight, the speakers in every classroom at Lia School crackled, and a voice read the news of the day: whose birthday it was, what was for lunch, and who had lost a blue water bottle again. This week, the voice belonged to Sigrid from class 6B, and her job was the weather.",
-    "“It’s easy,” said her friend Amir on Monday, as they sat in the tiny room next to the library with the [microphone|mikrofon] between them. “You just open the app and read what it says. I’ll do the sound effects.” He had brought a plastic bottle full of rice for rain and a metal tray for thunder.",
-    "On Monday, the app said cloudy with a chance of rain, and in Bergen that was almost always true. Sigrid read it out, Amir shook the rice bottle, and somewhere down the hall the first-graders cheered. On Tuesday and Wednesday it was the same. Sigrid began to feel quite [confident|selvsikker].",
-    "Then came Thursday. The whole of 6B was going on a hike up the mountain on Friday, with packed lunches, hot chocolate and a quiz at the top. Everybody wanted to know one thing. “Will it be sunny tomorrow?” asked Ingrid before the [broadcast|sendingen] started. “Please say it will be sunny,” said Leon. “My mum says I don’t need a raincoat if it’s sunny.”",
-    "Sigrid opened the app. A fat yellow sun shone on the screen next to the word Friday. Nineteen per cent chance of rain. She smiled and read it out, and Amir whistled a happy tune into the microphone instead of banging the tray.",
-    "That evening, she visited her grandfather, who lived two streets away in a narrow white house with a view of the [harbour|havnen]. Grandpa had been a fisherman for forty years, and he still checked the sky every evening the way other people checked their phones. He stood by the window with his hands behind his back.",
-    "“Hmm,” he said. “The gulls are flying [inland|innover land], and the mountain is wearing a hat.” Sigrid looked. A thick grey cloud sat on top of the mountain, exactly like a woolly hat. “That means rain,” said Grandpa. “Proper rain. Not tomorrow morning, maybe, but by lunchtime.” “But the app says sunshine,” said Sigrid. Grandpa shrugged. “The app has never been out on a boat.”",
-    "Sigrid lay awake for a long time that night. If she told everyone to bring raincoats and it was sunny, they would laugh at her. If she said nothing and it rained, they would all be [soaked|gjennomvåte]. She thought about Leon and his mum. She thought about the gulls.",
-    "On Friday morning, she sat down in front of the microphone. Her hands were cold. “Good morning, Lia School,” she said. “Here is the weather. The app says it will be sunny today.” She took a deep breath. “But my grandfather says it will rain by lunchtime, and he has been right about the weather for forty years. So, 6B, please bring your raincoats.” Amir looked at her, then slowly picked up the metal tray and gave it a small bang.",
-    "When they met at the bus stop, some of the class were grinning. “Where’s your umbrella, weather girl?” said Leon, pointing at the bright blue sky. But Sigrid noticed that Ingrid had a raincoat in her bag, and so did Amir, and so did their teacher, Mr Hauge.",
-    "The walk up was lovely. The sun was warm, the views were wide, and the hot chocolate tasted even better than usual. Then, just as they unpacked their lunch at the top, a cold wind came around the side of the mountain. The sky turned grey. A fine [drizzle|yr] began to fall, and then, without any more warning, it started pouring.",
-    "Everybody ran to find [shelter|ly] in the small wooden hut near the path. Those with raincoats pulled up their hoods. Leon, who only had a cotton hoodie, stood dripping in the doorway. “OK,” he said, with water running off his nose. “OK. Your grandfather is a genius.”",
-    "Sigrid laughed and handed him the spare raincoat she had packed, just in case. It was pink and far too small, and he looked [ridiculous|latterlig] in it, but he wore it all the way down. Halfway down, the rain stopped as suddenly as it had started. The clouds broke apart, and a rainbow stretched over the city and the harbour below.",
-    "On Monday, before the morning news began, Mr Hauge knocked on the door of the tiny room. “I have a [request|forespørsel] from the whole school,” he said. “Could your grandfather do the forecast next week?” So a week later, an old fisherman sat in front of the microphone, looked out of the window for a long moment, and said: “Good morning. The mountain has no hat today. You can leave your umbrellas at home.” Amir whistled his happy tune, and the whole school cheered."
-   ]
-  },
-  {
-   "id": "auto-2026-12-06-2",
-   "title": "The Cabin Without Wi-Fi",
-   "auto": true,
-   "paras": [
-    "When Theo heard that he was going to spend the first weekend of December at Granny’s cabin with his cousin Nora, the first question he asked was not about skiing or food. “Does it have Wi-Fi?” Mum laughed. “It has a wood stove, a [well|brønn] and a view of the lake,” she said. “That is better than Wi-Fi.” Theo was not so sure.",
-    "The cabin was small and red, with a turf roof and a porch where Granny kept firewood in neat piles. Nora was already there when Theo arrived. She was twelve, one year older than him, and she had brought three books, a sketchbook and a [deck of cards|kortstokk].",
-    "On Saturday the weather changed. The wind howled down the valley, and wet, heavy [sleet|sludd] slapped against the windows. By lunchtime the lights flickered once, twice, and then went out completely. The fridge stopped humming. The radio went silent. “[Power cut|Strømbrudd],” said Granny calmly, as if she were saying “More tea?” She lit two candles and an old [oil lamp|oljelampe].",
-    "Theo checked his phone. No signal. Battery at fourteen per cent. He groaned and fell backwards onto the sofa. “What are we supposed to do now? There is literally nothing to do.” “There is always something to do,” said Granny. “You just have to find it.” She went to the cupboard under the stairs and came back with a dusty box.",
-    "It was an old board game called Mountain Journey. Inside, half the cards were missing, there was only one dice, and the playing pieces had been replaced over the years with a button, a paper clip and a tiny plastic cow. “This game is [hopeless|håpløst],” said Theo. “We can’t even play it properly.” Nora turned the board over and looked at the empty back. Then she opened her sketchbook. “So let’s make our own,” she said.",
-    "At first Theo only helped because there was nothing else to do. But soon he forgot to be bored. They drew a map of the cabin and the land around it on the back of the board: the lake, the woodshed, the outdoor toilet, and the big rock where Granny said a troll had once fallen asleep. Nora drew the pictures. Theo invented the [rules|reglene].",
-    "“If you land on the woodshed, you have to carry firewood and miss a turn,” he said. “If you land on the lake, you get wet feet and go back three squares.” “Unless you have woolly socks,” said Nora. “Then you only go back one.” “Deal.”",
-    "They made challenge cards out of pages from the sketchbook. Some cards were questions, like What is the capital of Iceland? Others were tasks, like Do your best impression of Granny when she can’t find her glasses. Granny heard that one from the kitchen. “I heard that!” she called, but she was laughing.",
-    "By the time it was dark, which in December was very early, the game was finished. They called it Cabin Quest. Granny agreed to play, and the plastic cow became her piece. The rules were [complicated|kompliserte] and changed every few minutes, mostly when Theo was losing, and Nora wrote every new rule in [capital letters|store bokstaver] on a list taped to the wall.",
-    "Granny turned out to be dangerously good at the game. She knew the answer to every question about the old days, she rolled six after six, and when she drew the card that said Sing a song about the weather, she sang a long, wobbly song about sleet that she made up on the spot. Theo laughed so much that he had to lie on the floor. “You’re cheating,” he said. “I am [experienced|erfaren],” said Granny.",
-    "Outside, the storm slowly blew itself out. When Nora went to the window to look, she gasped. “Theo. Come and see.” The sleet had stopped. The clouds had gone. Above the lake, the sky was full of more stars than Theo had ever seen in his life. Without any lights from the cabins or the road, it looked as if somebody had spilt sugar across a black tablecloth.",
-    "They put on their boots and jackets and stood on the porch, breathing small white clouds. The snow on the ground made the whole valley glow. Somewhere far away, an owl hooted. Neither of them said anything for a long time. “OK,” Theo [admitted|innrømmet] at last. “This is better than Wi-Fi.” “I won’t tell your mum you said that,” said Nora. “Thanks.”",
-    "The power came back the next morning with a loud click, and the fridge started humming again as if nothing had happened. Theo’s phone buzzed with eleven messages from his friends. He read them, answered two, and put the phone back in his pocket. “Granny,” he said, “can we have a rematch?”",
-    "When Mum came to pick him up on Sunday afternoon, she found the three of them on the floor around the board, arguing about rule number twenty-seven. “Are you ready to go?” she asked. Theo did not even look up. “Can we stay one more day?” he said. “I’m about to win.” “You are not,” said Granny and Nora at exactly the same time."
    ]
   },
   {

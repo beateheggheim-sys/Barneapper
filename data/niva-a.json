@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-16",
+   "name": "Dagens gloser: Jul (16. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "juletre",
+     "en": "Christmas tree"
+    },
+    {
+     "no": "engel",
+     "en": "angel"
+    },
+    {
+     "no": "lys",
+     "en": "candle"
+    },
+    {
+     "no": "julestrømpe",
+     "en": "Christmas stocking/stocking"
+    },
+    {
+     "no": "reinsdyr",
+     "en": "reindeer"
+    },
+    {
+     "no": "slede",
+     "en": "sleigh"
+    },
+    {
+     "no": "pepperkake",
+     "en": "gingerbread biscuit/gingerbread cookie"
+    },
+    {
+     "no": "pipe",
+     "en": "chimney"
+    },
+    {
+     "no": "bjelle",
+     "en": "bell"
+    },
+    {
+     "no": "julenisse",
+     "en": "Father Christmas/Santa Claus"
+    },
+    {
+     "no": "snømann",
+     "en": "snowman"
+    },
+    {
+     "no": "julekule",
+     "en": "bauble/Christmas ornament"
+    },
+    {
+     "no": "krans",
+     "en": "wreath"
+    },
+    {
+     "no": "julaften",
+     "en": "Christmas Eve"
+    },
+    {
+     "no": "nisselue",
+     "en": "Santa hat"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-15",
    "name": "Dagens gloser: Sirkus (15. desember)",
    "auto": true,
@@ -840,73 +907,6 @@
     {
      "no": "bråkete",
      "en": "noisy"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-02",
-   "name": "Dagens gloser: Insekter og småkryp (2. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "maur",
-     "en": "ant"
-    },
-    {
-     "no": "bie",
-     "en": "bee"
-    },
-    {
-     "no": "sommerfugl",
-     "en": "butterfly"
-    },
-    {
-     "no": "marihøne",
-     "en": "ladybird/ladybug"
-    },
-    {
-     "no": "edderkopp",
-     "en": "spider"
-    },
-    {
-     "no": "meitemark",
-     "en": "worm/earthworm"
-    },
-    {
-     "no": "snegl",
-     "en": "snail"
-    },
-    {
-     "no": "bille",
-     "en": "beetle"
-    },
-    {
-     "no": "flue",
-     "en": "fly"
-    },
-    {
-     "no": "veps",
-     "en": "wasp"
-    },
-    {
-     "no": "larve",
-     "en": "caterpillar"
-    },
-    {
-     "no": "øyenstikker",
-     "en": "dragonfly"
-    },
-    {
-     "no": "gresshoppe",
-     "en": "grasshopper"
-    },
-    {
-     "no": "spindelvev",
-     "en": "spider's web/cobweb"
-    },
-    {
-     "no": "vinge",
-     "en": "wing"
     }
    ]
   },
@@ -2595,6 +2595,42 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-16-1",
+   "title": "The Gingerbread Village",
+   "auto": true,
+   "paras": [
+    "It is three days before Christmas. Ella and her little brother Jon are in the kitchen with Dad. The kitchen smells of [ginger|ingefær] and sugar. Today they will make a gingerbread village!",
+    "Dad rolls out the dough on the table. Ella cuts out walls and roofs. Jon cuts out a reindeer and a little star. “Can I eat this one?” he asks. “Not yet,” says Dad. “First we build.”",
+    "The pieces go into the oven. Soon the whole house smells warm and sweet. When the pieces come out, they are brown and [crispy|sprø]. They must cool down on the table.",
+    "Then the building begins. Ella uses white [icing|melisglasur] as glue. She puts two walls together. Then she puts on the roof. The first house stands! It has a little [chimney|pipe] and a red door.",
+    "Jon makes a church with a tall tower. He puts small sweets on the roof. Dad makes a shop with a window made of sugar. Ella makes a tiny bakery. “A bakery in a gingerbread village,” laughs Dad. “That is funny.”",
+    "In the evening, there are six houses on a big plate. There is snow made of sugar, and a road made of [crumbs|smuler]. The reindeer stands in the middle of the village. It is the most beautiful village they have ever seen.",
+    "But the next morning, Ella gets a shock. The roof on the church is gone! There are only crumbs on the plate. “Who did this?” she asks.",
+    "Dad looks at the cat. The cat looks at the window. Jon looks at the floor. His cheeks are very red, and there is white icing on his chin.",
+    "“Jon?” says Ella. Jon [sighs|sukker]. “I only wanted to taste one little piece,” he says. “And then one more. The roof was so good.”",
+    "Ella wants to be angry, but she starts to [giggle|fnise] instead. Dad giggles too. “Well,” he says, “every village needs a [builder|byggmester]. Jon, you can make a new roof.”",
+    "So Jon makes a new roof, and this time he does not eat a single crumb. Well, maybe just one. On Christmas Eve, the gingerbread village shines in the candlelight, and everyone agrees that the church is the best house of all."
+   ]
+  },
+  {
+   "id": "auto-2026-12-16-2",
+   "title": "The Reindeer at the Bus Stop",
+   "auto": true,
+   "paras": [
+    "In a small town far up in the north of Norway, it is dark almost all day in December. The [streetlights|gatelys] are on in the morning, and they are on in the afternoon.",
+    "Every morning, Sara waits for the school bus with her friend Ole. They stand at the bus stop and stamp their feet to keep warm. Their [breath|pust] makes little white clouds in the air.",
+    "One morning, there is someone new at the bus stop. He is big and brown. He has a thick coat and long [antlers|gevir]. It is a reindeer!",
+    "The reindeer stands very still under the sign. He looks at the road, just like Sara and Ole. “I think he is waiting for the bus,” whispers Ole. Sara giggles. “Reindeer do not take the bus,” she says.",
+    "The bus comes around the corner. The driver opens the door and stares. “Good morning,” she says slowly. “Do you have a ticket?” The reindeer [sniffs|snuser på] the door. Then he walks away into the snow.",
+    "The next morning, the reindeer is back. And the morning after that. Every day he stands at the bus stop, and every day he walks away when the bus comes. The children at school give him a name. They call him Ruben.",
+    "“Why does Ruben come to the bus stop?” asks Sara at dinner. Grandpa smiles. He has lived in the north all his life. “Look at the ground under the sign,” he says. “I think you will find the [reason|grunnen] there.”",
+    "The next day, Sara and Ole look. The snow under the sign is not very deep, because the wind blows it away. Under the thin snow there is something grey and green. It is [lichen|lav], and reindeer love to eat it in winter!",
+    "“He is not waiting for the bus,” laughs Ole. “He is waiting for breakfast!” “And the bus [scares|skremmer] him away every day,” says Sara. “Poor Ruben.”",
+    "So the children make a plan. On Saturday, they [shovel|måker] the snow away from a big patch of lichen behind the bus stop, far from the road. Grandpa helps them.",
+    "On Monday morning, Ruben is there. But he is not under the sign. He is behind the bus stop, eating his breakfast in peace. When the bus comes, he does not even look up. Sara and Ole wave to him from the window, and Ruben [chews|tygger] and chews."
+   ]
+  },
+  {
    "id": "auto-2026-12-15-1",
    "title": "The Juggler’s Missing Ball",
    "auto": true,
@@ -2922,44 +2958,6 @@
     "Then Jonas has an idea. He runs inside and gets a piece of wood and a [marker|tusj]. He writes on the wood in big letters: QUIET, PLEASE! HEDGEHOG SLEEPING.",
     "He puts the sign next to the pile. Dad laughs and takes a photo of it. “Now nobody will [disturb|forstyrre] it,” he says.",
     "All winter, Jonas looks out of the kitchen window at the pile of leaves. The snow covers it like a white [blanket|teppe]. Then, one warm morning in April, he sees a small brown nose come out of the leaves. The hedgehog is awake! It sniffs the air and walks slowly across the grass to look for breakfast."
-   ]
-  },
-  {
-   "id": "auto-2026-12-06-1",
-   "title": "The Kite on the Roof",
-   "auto": true,
-   "paras": [
-    "It is a windy Saturday in Stavanger. Ella and her little brother Jonas have a new [kite|drage]. It is red and yellow, and it has a long tail with blue bows.",
-    "“Let’s fly it in the park!” says Ella. Dad puts on his jacket, and they walk to the big field behind the school.",
-    "The wind is strong. Ella holds the [string|snor], and Jonas runs with the kite. “Now!” shouts Ella. Jonas lets go, and the kite jumps up into the sky.",
-    "It goes higher and higher. It dances over the trees. A dog stops and looks up. Two old ladies on a [bench|benk] clap their hands. Jonas laughs so much that he falls over in the grass.",
-    "Then a big [gust|vindkast] comes. Whoosh! The string slips out of Ella’s hands. “Oh no!” she cries. The kite flies away over the fence, over the road, and lands on the roof of the yellow house on the corner.",
-    "They run to the yellow house. The kite is stuck on the roof. Its tail [flaps|blafrer] in the wind like a little flag. Dad scratches his head. “That roof is very high,” he says.",
-    "Jonas knocks on the door. An old man opens it. He has a grey beard and a cup of coffee in his hand. “Hello,” says Jonas. “Our kite is on your roof. Sorry!”",
-    "The old man looks up and smiles. “Well, well,” he says. “That is the third kite this year. My roof must be very [popular|populært].”",
-    "He goes into his garage and comes back with a long pole with a hook at the end. He stands on his toes and [reaches|strekker seg] up. Click! The hook catches the string. Slowly, slowly, the kite slides down the roof and into his hands.",
-    "“Here you are,” he says. “Thank you so much!” says Ella. Jonas gives him a big smile. “Do you want to fly it with us?” The old man laughs. “When I was a boy, I had a kite too. It was green, like a frog.”",
-    "So the old man puts on his hat and walks with them to the field. He shows them how to hold the string [tight|stramt] and how to walk backwards when the wind is weak. The kite flies better than ever.",
-    "When they go home, the sky is pink. “Can we come back next Saturday?” asks Jonas. “Of course,” says the old man. “But please, keep the kite away from my roof!”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-06-2",
-   "title": "The Marble Mystery",
-   "auto": true,
-   "paras": [
-    "Mia has a glass jar full of [marbles|klinkekuler]. Some are blue, some are green, and one is gold. The gold one is her favourite. She keeps the jar on the windowsill in her bedroom.",
-    "One morning, Mia counts her marbles. “Twenty-one, twenty-two, twenty-three…” She stops. Yesterday she had twenty-five. Two marbles are [missing|borte].",
-    "“Did you take my marbles?” she asks her big brother Olav. “No,” says Olav. “I am too old for marbles.” He eats his cereal and reads a comic.",
-    "Mia asks Mum. Mum is busy with her laptop. “No, sweetheart. Maybe they rolled under the bed?” Mia looks under the bed. She finds a sock, a [crayon|fargestift] and a lot of dust. But no marbles.",
-    "Mia decides to be a [detective|detektiv]. She takes a notebook and a pencil. She writes: “Who takes marbles? Not Olav. Not Mum. Not the cat. The cat is too lazy.”",
-    "The next day, three more marbles are gone. And the gold one is gone too! Mia is sad. But then she sees something on the windowsill. It is a small black and white [feather|fjær].",
-    "“A [clue|ledetråd]!” she whispers. She looks at the window. It is open, just a little bit, because her room gets very warm.",
-    "Mia hides behind the [curtain|gardin] and waits. She waits and waits. Her legs get tired. Then, flap, flap, flap! A bird lands on the windowsill. It has a long tail and shiny black and white feathers. It is a [magpie|skjære].",
-    "The magpie looks at the jar. It puts its beak inside and picks up a green marble. Then it flies away to the big birch tree in the garden.",
-    "Mia runs outside in her slippers. Olav comes too. He holds the ladder while Dad climbs up into the tree. “There is a nest here!” Dad calls. “And it is full of shiny things!”",
-    "In the nest, there are five marbles, a silver spoon, a bottle cap and Mum’s lost earring. Mum laughs. “So that is where it went!”",
-    "Now Mia closes her window. But every morning she puts an old bottle cap on the bird table for the magpie. “Everybody likes shiny things,” she says. “Even birds.”"
    ]
   },
   {
