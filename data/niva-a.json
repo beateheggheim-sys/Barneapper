@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-17",
+   "name": "Dagens gloser: Eventyr (17. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "slott",
+     "en": "castle"
+    },
+    {
+     "no": "konge",
+     "en": "king"
+    },
+    {
+     "no": "dronning",
+     "en": "queen"
+    },
+    {
+     "no": "prins",
+     "en": "prince"
+    },
+    {
+     "no": "prinsesse",
+     "en": "princess"
+    },
+    {
+     "no": "drage",
+     "en": "dragon"
+    },
+    {
+     "no": "troll",
+     "en": "troll"
+    },
+    {
+     "no": "heks",
+     "en": "witch"
+    },
+    {
+     "no": "kjempe",
+     "en": "giant"
+    },
+    {
+     "no": "sverd",
+     "en": "sword"
+    },
+    {
+     "no": "krone",
+     "en": "crown"
+    },
+    {
+     "no": "tryllestav",
+     "en": "magic wand"
+    },
+    {
+     "no": "skatt",
+     "en": "treasure"
+    },
+    {
+     "no": "tårn",
+     "en": "tower"
+    },
+    {
+     "no": "frosk",
+     "en": "frog"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-16",
    "name": "Dagens gloser: Jul (16. desember)",
    "auto": true,
@@ -840,73 +907,6 @@
     {
      "no": "måke",
      "en": "seagull/gull"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-03",
-   "name": "Dagens gloser: Musikkinstrumenter (3. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "piano",
-     "en": "piano"
-    },
-    {
-     "no": "gitar",
-     "en": "guitar"
-    },
-    {
-     "no": "fiolin",
-     "en": "violin"
-    },
-    {
-     "no": "trompet",
-     "en": "trumpet"
-    },
-    {
-     "no": "fløyte",
-     "en": "flute"
-    },
-    {
-     "no": "blokkfløyte",
-     "en": "recorder"
-    },
-    {
-     "no": "triangel",
-     "en": "triangle"
-    },
-    {
-     "no": "harpe",
-     "en": "harp"
-    },
-    {
-     "no": "tamburin",
-     "en": "tambourine"
-    },
-    {
-     "no": "sang",
-     "en": "song"
-    },
-    {
-     "no": "konsert",
-     "en": "concert"
-    },
-    {
-     "no": "kor",
-     "en": "choir"
-    },
-    {
-     "no": "musikk",
-     "en": "music"
-    },
-    {
-     "no": "stille",
-     "en": "quiet"
-    },
-    {
-     "no": "bråkete",
-     "en": "noisy"
     }
    ]
   },
@@ -2595,6 +2595,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-17-1",
+   "title": "The Princess and the Broken Bridge",
+   "auto": true,
+   "paras": [
+    "Princess Tilda lives in a small [castle|slott] on a hill. The castle has one tall [tower|tårn] and a big red door.",
+    "Tilda does not like to sit still. She likes to build things. She has a hammer, a saw and a box of nails under her bed. Last week she made a little house for the birds in the garden.",
+    "One morning, the [king|konge] looks out of the window. “Oh no!” he says. “The bridge over the river is broken!”",
+    "The bridge is very old. In the night, a strong wind came, and now there is a big hole in the middle. The farmers cannot cross the river. The children cannot go to school. Even the baker cannot bring his bread to the market.",
+    "“We must send for a [knight|ridder],” says the [queen|dronning]. “A knight is brave. A knight can fix it.” But the knight is far away. He is on holiday by the sea.",
+    "Tilda gets her toolbox. “I can fix it,” she says. The king smiles. “But you are a princess,” he says. “Princesses can use hammers too,” says Tilda, and off she goes.",
+    "Down by the river, she meets a [frog|frosk] on a stone. “Can I help?” asks the frog. “You are very small,” says Tilda. “Small is good,” says the frog. “I can swim under the bridge and hold the boards.”",
+    "Then a [giant|kjempe] comes walking over the hill. He is very tall and a little shy. “I can carry the heavy [planks|planker],” he says softly.",
+    "All day they work together. The giant carries the planks. The frog holds them still. Tilda uses her hammer. Bang, bang, bang! When they are hungry, they eat bread and apples on the grass. Then they go back to work.",
+    "In the evening, the bridge is ready. It is strong and [steady|stødig]. The farmers cross with their cows. The children cross with their school bags. Everybody cheers.",
+    "The king takes off his [crown|krone] and puts it on Tilda’s head for a moment. “You are the best builder in the kingdom,” he says.",
+    "Tilda smiles and shakes her head. “No,” she says. “We are the best builders. All three of us.” And the frog and the giant smile too."
+   ]
+  },
+  {
+   "id": "auto-2026-12-17-2",
+   "title": "The Hat on the Ferry",
+   "auto": true,
+   "paras": [
+    "It is Saturday. Jonas and his grandma are taking the [ferry|ferje] to the island. They are going to visit Aunt Mari. She lives in a little red house near the sea, and she always has a cake ready.",
+    "Jonas has a new woolly hat. It is green with a big white [pompom|dusk] on top. He loves it very much. Grandma made it for him, and he wears it every single day, even inside.",
+    "On the ferry, it is windy. Jonas and Grandma stand on the [deck|dekk] and look at the sea. The waves are grey, and a seagull flies next to the boat.",
+    "After a while, Jonas is cold. They go inside and drink hot chocolate by the window. Jonas takes off his hat and puts it on the seat next to him.",
+    "Soon the ferry stops at the island. Jonas and Grandma walk off. On the [pier|brygge], Jonas feels the cold wind on his ears. He touches his head. “My hat!” he cries. “It is gone!”",
+    "They turn around, but the ferry is already leaving. Jonas is sad. “It was my favourite hat,” he says quietly. He pulls up his jacket so it covers his cold ears.",
+    "Grandma gives him a hug. “We can ask the [captain|kaptein] on the way home,” she says. “Maybe somebody found it.”",
+    "They have a nice day with Aunt Mari. They eat waffles and walk on the beach. They find shells and a long piece of seaweed. But Jonas thinks about his hat all the time. Who has it now? Is it still on the seat? Or did somebody take it home?",
+    "In the afternoon, they go back to the pier. The ferry comes in. On the deck, the captain stands and waves at them. Something green is [flapping|blafrer] on his head.",
+    "It is Jonas’s hat! It is much too small for the captain. “Is this yours?” he laughs. “I found it on a seat. I wore it all day, so it would not get lost.”",
+    "Jonas and Grandma laugh so much that they have to sit down. Jonas puts his hat back on. It is warm, and it [smells|lukter] a little bit of coffee.",
+    "“Thank you!” says Jonas. Next time, he thinks, I will keep my hat in my [pocket|lomme]."
+   ]
+  },
+  {
    "id": "auto-2026-12-16-1",
    "title": "The Gingerbread Village",
    "auto": true,
@@ -2922,42 +2960,6 @@
     "At last, the moose turns around. Slowly, it walks away between the trees. Its big feet make deep holes in the snow. Then it is gone.",
     "“Bye, Mister Moose,” says Oskar. They ski on, and soon they see the holes again, a long [line|rekke] of them across a white field.",
     "At home, Oskar draws the moose for his mum. “Was it big?” she asks. “Bigger than a car,” says Oskar. Grandma smiles. “Almost,” she says. “But not quite.” Oskar puts the drawing on the fridge. Under it, he writes: My friend in the forest."
-   ]
-  },
-  {
-   "id": "auto-2026-12-07-1",
-   "title": "The Birthday Balloon",
-   "auto": true,
-   "paras": [
-    "Today is a special day. It is Mia's birthday, and she is eight years old. She wakes up early and runs into the kitchen in her pyjamas.",
-    "Mum and Dad are waiting there. They sing a song, and Dad plays the guitar. On the table there is a [present|gave] with a yellow [ribbon|sløyfe]. Next to it, a big red [balloon|ballong] is tied to Mia's chair. On the string there is a little card with her name on it.",
-    "“Happy birthday!” says Mum. “Your friends are coming at four o'clock. Then we will have cake.”",
-    "Mia opens the present. It is a pair of new skates. “Thank you!” she shouts, and she gives them both a big hug.",
-    "After breakfast, Mia takes the balloon outside. She wants to show it to her neighbour, old Mr Berg. He lives in the yellow house next door, and he always waves to her from his window. But the wind is strong today. Suddenly the string slips out of her hand.",
-    "“Oh no!” Mia cries. The balloon flies up, up, up. It flies over the fence, over the road and over the little hill behind the school. Mia feels [sad|lei seg]. Now her birthday balloon is gone.",
-    "At four o'clock, the [guests|gjestene] arrive. There are six children, and they all wear funny [party hats|festhatter]. They play games, eat pizza and laugh a lot. Dad puts on some music, and they dance around the living room. But Mia still thinks about her red balloon.",
-    "Then the doorbell rings. Mia opens the door. Outside stands a girl from the other side of the hill. Her name is Sara, and she is holding a red balloon!",
-    "“I found this in our tree,” says Sara. “There is a card on the string. It says Mia, 8 years. Is it yours?” Mia [nods|nikker] happily.",
-    "“Do you want to come in?” asks Mia. “We have cake and ice cream.” Sara smiles. “Yes, please!” She takes off her boots and hangs her jacket next to the other jackets.",
-    "So Mia gets her balloon back, and she gets a new friend too. When Mum lights the [candles|lysene] on the cake, Mia closes her eyes and makes a [wish|ønske]. She wishes that Sara will come to her next birthday as well."
-   ]
-  },
-  {
-   "id": "auto-2026-12-07-2",
-   "title": "The Hedgehog in the Leaves",
-   "auto": true,
-   "paras": [
-    "It is a cold Saturday in December. Jonas and his dad are working in the garden. They want to tidy up before the snow comes. Jonas is wearing his warm hat and his big green gloves.",
-    "Dad has a big [rake|rive], and Jonas has a [wheelbarrow|trillebår]. In the corner of the garden there is a tall pile of brown leaves.",
-    "“Let's take this pile to the compost,” says Dad. Jonas pushes the wheelbarrow over. But then he stops. Something in the pile is moving!",
-    "“Dad! Look!” Jonas whispers. Between the leaves he can see a small brown nose and lots of [spikes|pigger]. It is a hedgehog. It is rolled up like a ball, and it does not move at all.",
-    "Dad kneels down next to Jonas. “Shh,” he says softly. “The hedgehog is [asleep|sover]. Hedgehogs sleep all winter. They make a warm nest in the leaves and wait for spring.”",
-    "“All winter?” asks Jonas. “Doesn't it get hungry?” Dad smiles. “It ate lots of beetles and worms in the autumn. Now it is fat and happy. It will wake up in April.”",
-    "Jonas looks at the little hedgehog. It breathes very slowly. He thinks it looks [cosy|koselig] in its bed of leaves. “It needs a quiet place,” he thinks. “We can't move this pile,” he says. “It is the hedgehog's house.”",
-    "“You are right,” says Dad. So they leave the pile in the corner. They even put more leaves on top, and Jonas finds some old branches to make a little roof.",
-    "Then Jonas has an idea. He runs inside and gets a piece of wood and a [marker|tusj]. He writes on the wood in big letters: QUIET, PLEASE! HEDGEHOG SLEEPING.",
-    "He puts the sign next to the pile. Dad laughs and takes a photo of it. “Now nobody will [disturb|forstyrre] it,” he says.",
-    "All winter, Jonas looks out of the kitchen window at the pile of leaves. The snow covers it like a white [blanket|teppe]. Then, one warm morning in April, he sees a small brown nose come out of the leaves. The hedgehog is awake! It sniffs the air and walks slowly across the grass to look for breakfast."
    ]
   },
   {

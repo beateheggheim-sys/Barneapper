@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-17",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjeller",
+       "sjeller",
+       "kjeler"
+      ],
+      [
+       "hvete",
+       "vete",
+       "hvette"
+      ],
+      [
+       "kveld",
+       "kvell",
+       "kvel"
+      ],
+      [
+       "sokker",
+       "soker",
+       "sokre"
+      ]
+     ],
+     "og": [
+      [
+       "Prinsessen ___ dragen ble gode venner.",
+       "og"
+      ],
+      [
+       "Det er koselig ___ høre eventyr før leggetid.",
+       "å"
+      ],
+      [
+       "Vi trenger ikke ___ skynde oss i dag.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "umulig",
+       "ummulig",
+       "umullig"
+      ],
+      [
+       "gjenkjenne",
+       "jenkjenne",
+       "gjenkjene"
+      ],
+      [
+       "fjernkontroll",
+       "fjernkontrol",
+       "fjenkontroll"
+      ],
+      [
+       "ansvarlig",
+       "ansvarli",
+       "ansvalig"
+      ]
+     ],
+     "og": [
+      [
+       "Ridderen klatret opp i tårnet ___ åpnet vinduet.",
+       "og"
+      ],
+      [
+       "Det er ikke lett ___ gå på ski i oppoverbakke.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "Vet du ___ skøytebanen åpner?",
+       "når"
+      ],
+      [
+       "Vi har ventet lenge, men ___ er pakken her.",
+       "nå"
+      ],
+      [
+       "Lillebror ler alltid ___ katten jager halen sin.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "eksempel",
+       "eksemmpel",
+       "egsempel"
+      ],
+      [
+       "fenomen",
+       "fenomenn",
+       "phenomen"
+      ],
+      [
+       "vitenskapelig",
+       "vitenskapeli",
+       "vittenskapelig"
+      ],
+      [
+       "kollektiv",
+       "kolektiv",
+       "kollektif"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi ville ikke vekke ___, så vi listet oss forbi.",
+       "dem"
+      ],
+      [
+       "___ hadde øvd på juleforestillingen i flere uker.",
+       "De"
+      ],
+      [
+       "Læreren lurte på om ___ hadde glemt replikkene sine.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "skiløype",
+       "ski løype",
+       "ski-løype"
+      ],
+      [
+       "teaterstykke",
+       "teater stykke",
+       "teater-stykke"
+      ],
+      [
+       "skøytebane",
+       "skøyte bane",
+       "skøyte-bane"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-16",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "skisko",
        "ski sko",
        "ski-sko"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-03",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjøre",
-       "sjøre",
-       "kjørre"
-      ],
-      [
-       "skjære",
-       "sjære",
-       "skjærre"
-      ],
-      [
-       "hjørne",
-       "jørne",
-       "gjørne"
-      ],
-      [
-       "tromme",
-       "trome",
-       "trommme"
-      ]
-     ],
-     "og": [
-      [
-       "Lillebror lærer seg ___ telle til ti.",
-       "å"
-      ],
-      [
-       "Vi spiste grøt ___ drakk saft.",
-       "og"
-      ],
-      [
-       "Det er deilig ___ sove lenge på lørdag.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "overraskelse",
-       "overaskelse",
-       "overraskelsse"
-      ],
-      [
-       "forsiktig",
-       "forsikti",
-       "forssiktig"
-      ],
-      [
-       "skjelett",
-       "sjelett",
-       "skjellett"
-      ],
-      [
-       "fortelle",
-       "fortele",
-       "fårtelle"
-      ]
-     ],
-     "og": [
-      [
-       "Hun husket ikke ___ låse sykkelen.",
-       "å"
-      ],
-      [
-       "Vi pakket inn gaver ___ skrev julekort.",
-       "og"
-      ]
-     ],
-     "naar": [
-      [
-       "Hva gjør du ___ du kjeder deg?",
-       "når"
-      ],
-      [
-       "___ er det bare tre uker til jul.",
-       "Nå"
-      ],
-      [
-       "___ skal vi pynte juletreet?",
-       "Når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "administrasjon",
-       "adminstrasjon",
-       "administrasion"
-      ],
-      [
-       "miljø",
-       "miljö",
-       "milljø"
-      ],
-      [
-       "millimeter",
-       "milimeter",
-       "millimetter"
-      ],
-      [
-       "kommentar",
-       "komentar",
-       "kommentarr"
-      ]
-     ],
-     "dem": [
-      [
-       "Hvis ___ ringer, kan du si at jeg er ute.",
-       "de"
-      ],
-      [
-       "Bestemor sendte ___ et julekort.",
-       "dem"
-      ],
-      [
-       "___ kom for sent til toget.",
-       "De"
-      ]
-     ],
-     "sammen": [
-      [
-       "juletre",
-       "jule tre",
-       "jule-tre"
-      ],
-      [
-       "snøfnugg",
-       "snø fnugg",
-       "snø-fnugg"
-      ],
-      [
-       "lysestake",
-       "lyse stake",
-       "lyse-stake"
       ]
      ]
     }

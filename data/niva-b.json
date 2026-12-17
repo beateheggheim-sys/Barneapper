@@ -1,6 +1,93 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-17",
+   "name": "Dagens gloser: Bevegelse og kroppsspråk (17. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "å bøye",
+     "en": "to bend"
+    },
+    {
+     "no": "å strekke seg",
+     "en": "to stretch"
+    },
+    {
+     "no": "å knele",
+     "en": "to kneel"
+    },
+    {
+     "no": "å krype",
+     "en": "to crawl"
+    },
+    {
+     "no": "å balansere",
+     "en": "to balance"
+    },
+    {
+     "no": "å løfte",
+     "en": "to lift"
+    },
+    {
+     "no": "å kaste",
+     "en": "to throw"
+    },
+    {
+     "no": "å fange",
+     "en": "to catch"
+    },
+    {
+     "no": "å sparke",
+     "en": "to kick"
+    },
+    {
+     "no": "å skli",
+     "en": "to slip"
+    },
+    {
+     "no": "å snuble",
+     "en": "to trip"
+    },
+    {
+     "no": "å snike seg",
+     "en": "to sneak"
+    },
+    {
+     "no": "å liste seg",
+     "en": "to tiptoe"
+    },
+    {
+     "no": "å nikke",
+     "en": "to nod"
+    },
+    {
+     "no": "å trekke på skuldrene",
+     "en": "to shrug"
+    },
+    {
+     "no": "å blunke",
+     "en": "to wink"
+    },
+    {
+     "no": "å hviske",
+     "en": "to whisper"
+    },
+    {
+     "no": "å rope",
+     "en": "to shout"
+    },
+    {
+     "no": "å rynke pannen",
+     "en": "to frown"
+    },
+    {
+     "no": "å fnise",
+     "en": "to giggle"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-16",
    "name": "Dagens gloser: Penger og handling (16. desember)",
    "auto": true,
@@ -1048,89 +1135,6 @@
     {
      "no": "dyrke",
      "en": "grow"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-03",
-   "name": "Dagens gloser: Motsetninger (3. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "tidlig",
-     "en": "early"
-    },
-    {
-     "no": "sent",
-     "en": "late"
-    },
-    {
-     "no": "tung",
-     "en": "heavy"
-    },
-    {
-     "no": "bred",
-     "en": "wide"
-    },
-    {
-     "no": "smal",
-     "en": "narrow"
-    },
-    {
-     "no": "dyp",
-     "en": "deep"
-    },
-    {
-     "no": "grunn",
-     "en": "shallow"
-    },
-    {
-     "no": "myk",
-     "en": "soft"
-    },
-    {
-     "no": "ru",
-     "en": "rough"
-    },
-    {
-     "no": "tillate",
-     "en": "allow"
-    },
-    {
-     "no": "forby",
-     "en": "forbid/ban"
-    },
-    {
-     "no": "huske",
-     "en": "remember"
-    },
-    {
-     "no": "glemme",
-     "en": "forget"
-    },
-    {
-     "no": "godta",
-     "en": "accept"
-    },
-    {
-     "no": "nekte",
-     "en": "refuse"
-    },
-    {
-     "no": "trekke",
-     "en": "pull"
-    },
-    {
-     "no": "dytte/skyve",
-     "en": "push"
-    },
-    {
-     "no": "offentlig",
-     "en": "public"
-    },
-    {
-     "no": "privat",
-     "en": "private"
     }
    ]
   },
@@ -2803,6 +2807,52 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-17-1",
+   "title": "The Wrong Track on Ski Day",
+   "auto": true,
+   "paras": [
+    "Every December, the whole school at Lia went up to the forest for Ski Day. There were hot dogs, a bonfire and a race for every class. Oskar had been looking forward to it for weeks, mostly because of the hot dogs.",
+    "He was not the fastest skier in 6B. He was not the slowest either. He was, as his teacher kindly put it, “a skier with his own style.” Oskar’s own style mostly involved falling over in interesting ways.",
+    "“Remember,” said Ms Berg at the start line, “follow the red [ribbons|bånd]. Red ribbons all the way. If you see blue ribbons, that is the long track for the older pupils. Do not follow the blue ones.”",
+    "Oskar [nodded|nikket]. Red. Easy. He [bent|bøyde] his knees, gripped his poles and waited for the whistle.",
+    "When it blew, twenty-four skiers shot forward at once. Poles clicked, skis hissed, and somebody behind Oskar shouted, “Go, go, go!” For the first few minutes, everything went well. He was in the middle of the group, and he had not fallen once.",
+    "Then came the first long [downhill|nedoverbakke]. Oskar went faster and faster, and his hat slid down over his eyes. By the time he had pushed it back up, the others had disappeared around a bend. In front of him, the track split in two. There was a ribbon on each side, but both were covered in frost, and in the grey winter light he could not tell which one was red.",
+    "“Left,” Oskar decided, because left felt lucky.",
+    "Left was not lucky. The track went up. And up. And up some more. Oskar [panted|peste], and his legs began to burn. After a while, he realised that there were no other ski tracks in front of him, only the tiny footprints of a hare.",
+    "At the top of the hill, he stopped and looked around. Far below, he could see smoke from the bonfire and lots of small, coloured dots that had to be his classmates. He was on the blue track. He was on the very long track. He was, if he was honest, a little bit lost.",
+    "Just then, someone came gliding up behind him. It was a tall girl from tenth grade with a race number on her chest. She [frowned|rynket pannen]. “Are you in the race for the big pupils?” she asked. “Not on purpose,” said Oskar. The girl [giggled|fniste]. “Well, there is only one way back from here. You might as well come with me. It is all downhill now.”",
+    "That sounded wonderful. It was not entirely true. The way down was steep, narrow and full of [bumps|humper]. Oskar [wobbled|vaklet] all over the place. He fell twice, once into a soft pile of snow and once into a much less soft spruce tree. Each time, the girl waited for him. “Bend your knees more!” she called. “Look where you want to go, not where you are scared of going.”",
+    "Oskar tried it. He bent his knees until he was almost sitting down. He looked at the track instead of the trees. And suddenly, it worked. He swooped round a corner, past a frozen stream, and shot out of the forest right at the finish line.",
+    "The whole of 6B turned to stare. A few of them were already eating hot dogs. Ms Berg looked at her stopwatch, then at Oskar, then back at her stopwatch. “Oskar,” she said slowly, “you have been missing for forty minutes.” “I know,” said Oskar, still out of breath. “I took the [scenic|naturskjønne] route.”",
+    "Everybody laughed, and Ms Berg laughed too. The tall girl skied past and gave him a thumbs-up. “He did the whole blue track,” she told the teacher. “Seven kilometres. Not bad for a sixth-grader.”",
+    "Oskar did not win the race. In fact, he came last in his class by a very long way. But that afternoon, while he sat by the bonfire with two hot dogs and very tired legs, people kept coming over to ask him about the big hill. And when the prizes were handed out, Ms Berg made up a brand-new one just for him: a paper medal that said Best Explorer.",
+    "He kept it on his bedroom wall for years. And from that day on, whenever he came to a place where the track split in two, he stopped, pushed up his hat and checked the colour of the ribbons very, very carefully."
+   ]
+  },
+  {
+   "id": "auto-2026-12-17-2",
+   "title": "The Troll Who Never Spoke",
+   "auto": true,
+   "paras": [
+    "Every year, the fifth graders at Bakken School put on a Christmas play for the whole village. This year it was a fairy tale about a lost star, a grumpy king and a forest full of trolls. Everybody wanted a big part. Everybody except Nora.",
+    "Nora was not much of a talker. She talked to her dog, to her best friend Amir and sometimes to the cat next door. But the thought of standing on a stage in front of a hundred people tied her stomach into a [knot|knute]. So when Mr Dahl handed out the parts, she was secretly glad to be Troll Number Three. Troll Number Three had no lines at all.",
+    "“You just stand at the back and look trollish,” Amir [whispered|hvisket]. He was playing the king and had about a thousand lines. “You’re so lucky.”",
+    "Nora [shrugged|trakk på skuldrene]. She did feel lucky. But during the rehearsals, she noticed something strange. Standing at the back with nothing to say, she had plenty of time to listen. And because she listened, she slowly learned everybody’s lines: the king’s, the star’s, the old woman’s, even the trolls’ song. She did not mean to. The words just stuck.",
+    "The evening of the play arrived. The gym had been turned into a dark forest with paper trees and tiny lights. Parents squeezed onto the benches, and little brothers and sisters sat on the floor at the front.",
+    "Behind the [curtain|sceneteppet], Amir was walking in circles. “What if I forget everything?” he said. “You won’t,” said Nora. “You know it better than anyone.” He did not look convinced. He kept mumbling his first line over and over, and he had pulled his paper crown so far down that it almost covered his eyebrows. Nora straightened it for him and gave him a thumbs-up.",
+    "The play started well. The star fell from the sky. The trolls stomped and growled, and Nora growled very well indeed. Then the king came on, wearing a crown made of gold paper, and sat down on his [throne|trone].",
+    "He opened his mouth. Nothing came out.",
+    "The hall went completely silent. Somebody’s grandfather coughed. Amir stared out at the audience, and Nora could see that his hands were shaking. Every single word had flown out of his head.",
+    "Nora knew the line. It was “Who dares to wake the king in the middle of winter?” She could see the words as clearly as if they were painted on the wall. But trolls did not speak in this play. And Nora did not speak on stages.",
+    "She thought about it for exactly two seconds. Then she [tiptoed|listet seg] forward on her big furry troll feet, [knelt|knelte] beside the throne and pretended to scratch her ear. “Who dares to wake the king in the middle of winter?” she whispered, right next to his ear.",
+    "Amir blinked. Then he jumped up so suddenly that his crown slid down over one eye. “WHO DARES TO WAKE THE KING IN THE MIDDLE OF WINTER?” he thundered. The audience burst out laughing, because it looked as if the troll had reminded him. Which, of course, she had. A small boy in the front row shouted, “The troll is helping!”",
+    "From then on, every time Amir stopped, Nora was there. She shuffled across the stage, pretended to look for fleas in her fur and pretended to sniff the king’s boots, and somewhere in all that troll business, she always whispered the first few words. The audience loved it. They thought it was all part of the play.",
+    "When it was over, the applause was so loud that the paper trees shook. Mr Dahl walked onto the stage, [beaming|strålende fornøyd]. “I have just one thing to say,” he announced. “Troll Number Three was never supposed to move. She was never supposed to say a single word. And she was the best thing in the whole show.”",
+    "Everybody turned to look at Nora. Her face was as red as the king’s cloak, but this time the knot in her stomach did not come. Instead, she felt warm all the way down to her furry troll feet.",
+    "Afterwards, Amir found her by the coat hooks. “You saved me,” he said. “You didn’t say anything for three months of rehearsals, and then you saved me.” Nora pulled off her troll nose and grinned. “I was listening,” she said. “Somebody has to.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-16-1",
    "title": "The Piggy Bank Plan",
    "auto": true,
@@ -3193,52 +3243,6 @@
     "He saved four more shots in that half: one with his knee, one with his stomach, one with his elbow and one with his bottom, which made the audience cheer louder than anything else all day. Meanwhile, Malik scored twice, and the match ended 3–2 to the orange team.",
     "They had lost, but nobody in 6B seemed to care. They carried Jonas around the hall on their shoulders as if they had won the [trophy|pokal]. Hedda, with her arm in a [sling|fatle], gave him a thumbs-up with her good hand.",
     "Afterwards, Tuva came running up to him with waffle all over her chin. “Did you look at the person?” she asked. “I did,” said Jonas. “But I still closed my eyes.” Tuva shrugged. “That's okay,” she said. “As long as you close them in the right direction.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-07-1",
-   "title": "The Choir Without a Conductor",
-   "auto": true,
-   "paras": [
-    "The gym at Holmen School did not look like a gym anymore. Someone had hung paper stars from the basketball hoops, and two hundred folding chairs stood in long rows across the floor. In ten minutes, the Christmas concert would begin, and every chair was already taken.",
-    "Behind the thick blue curtain on the [stage|scenen], twenty-four children in red jumpers were whispering nervously. Ingrid stood in the back row, holding her sheet music so tightly that the paper had started to [crumple|krølle seg].",
-    "“Where is Mr Lunde?” asked her friend Amir, peeking through a gap in the curtain. “He's never late. He's the kind of person who arrives an hour early just to check the chairs.”",
-    "At that moment, Ms Holm, the head teacher, hurried in with her phone in her hand. Her face was pale. “I've just spoken to Mr Lunde,” she said. “The ferry from the island has been [cancelled|innstilt] because of the storm. He can't get here tonight.”",
-    "Twenty-four mouths fell open at the same time. For a few seconds, the only sound was the noise of the audience chatting on the other side of the curtain. “But who's going to [conduct|dirigere] us?” someone asked. “We can't sing without him. We always start at different times!”",
-    "That was true, and everyone knew it. At the last rehearsal, the boys had started the second verse while the girls were still finishing the first, and the whole song had turned into a strange, wobbly [echo|ekko]. Only Mr Lunde's waving hands had saved them.",
-    "Ms Holm looked around at the frightened faces. “Does anyone here know all the songs well enough to lead the others?” she asked. Nobody answered. Then, slowly, Amir turned around and looked straight at Ingrid.",
-    "“Ingrid does,” he said. “She plays the piano. She knows every note. She even corrected Mr Lunde once, remember?” Ingrid felt her cheeks go hot. “That was an accident,” she muttered. “And I can't stand in front of all those people. I'll faint.”",
-    "“You won't have to look at the audience,” said Ms Holm gently. “You'll be facing the choir, with your back to everyone else. Just show them when to start and when to stop. That's all a conductor really does.” She paused. “Well, almost all.”",
-    "Ingrid looked at the twenty-three faces staring at her. They looked even more scared than she felt. Somehow, that made it easier. If they were all going to be terrified together, at least nobody would be terrified alone. “Okay,” she said, and her voice only shook a little. “But you have to watch my hands. Not the audience. Not your parents. My hands.”",
-    "The curtain opened. The lights were so bright that Ingrid could only see the first two rows of the [audience|publikum]. She turned her back to them, took a deep breath and lifted both arms. Twenty-three pairs of eyes followed her hands. She counted silently, one, two, three, and brought her hands down.",
-    "They started together. Every single voice began at exactly the same moment. The first song was slow and soft, and Ingrid moved her hands as if she were stroking a sleepy cat. She could hear the voices growing warmer and braver with every line. The second song was fast, so she bounced on her toes and tapped the [rhythm|rytmen] in the air. Somewhere behind her, people began to clap along.",
-    "Halfway through the third song, Ingrid noticed something strange. She wasn't scared anymore. She was actually enjoying herself. When Amir sang his solo a bit too loudly, she gave him a tiny signal with a flat hand, and he lowered his voice at once. It felt a little like magic.",
-    "When the last note faded, there was a moment of complete silence. Then the [applause|applausen] came like a wave. People stood up from their folding chairs and shouted for more. Ingrid turned around, and for the first time she saw all two hundred faces. She did not faint. Instead, she remembered what Mr Lunde always did, and she gave a small, polite [bow|bukk].",
-    "They sang the first song again as an [encore|ekstranummer]. Afterwards, while everyone was eating gingerbread in the corridor, Ms Holm's phone buzzed. She read the message and laughed. “It's from Mr Lunde,” she said. “Somebody filmed the concert and sent it to him. He says: ‘Excellent work. Maybe I should stay on the island more often.’”",
-    "Ingrid grinned. “Tell him he's not allowed,” she said. “Once was enough.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-07-2",
-   "title": "The Clock That Ran Backwards",
-   "auto": true,
-   "paras": [
-    "Every year in the Christmas holidays, Sander and his cousin Lea spent a week at their grandmother's flat in Trondheim. The flat was old and full of creaking floors, heavy curtains and strange objects from Grandma's travels. But the strangest thing of all was the tall wooden clock in the hallway.",
-    "“That clock is a hundred years old,” Grandma told them on the first evening. “It belonged to my grandfather. It has never been wrong, not once.” She said it with such pride that neither of them dared to point out that the clock was standing a little [crooked|skjevt].",
-    "The next morning, Sander walked past the clock on his way to breakfast and stopped. It said twenty past five. He checked his phone. It was ten to eight. “Grandma,” he called, “your perfect clock is two and a half hours [behind|etter]!”",
-    "Grandma came out of the kitchen with flour on her hands and frowned at the clock. “How odd,” she said. She opened the little glass door, moved the hands to the right time and gave the [pendulum|pendelen] a gentle push. Tick, tock, tick, tock. “There. It must have been tired.”",
-    "But the next morning it happened again. This time the clock showed a quarter to four, even though Grandma's radio was already playing the morning news. And the morning after that, it showed half past two.",
-    "“It's going backwards,” Sander whispered dramatically at breakfast. “Every night, it travels further back in time. Maybe the flat is [haunted|hjemsøkt].”",
-    "Lea rolled her eyes. She was a year younger than Sander but much more sensible, and she had read every detective book in the school library. “Clocks don't travel in time,” she said. “They either work or they stop. If it shows an earlier time, it means it stopped for a while during the night. The question is why.”",
-    "“Then explain why it always stops at a different time,” said Sander. Lea opened her mouth, closed it again and took out a notebook. “I can't,” she admitted. “Not yet. We need [evidence|bevis].”",
-    "They spent the whole day investigating. Lea examined the clock with a magnifying glass and found nothing but dust and one long grey hair stuck to the edge of the glass door. Sander interviewed Grandma, who said she slept like a stone and had heard nothing at all. Then he interviewed Pepper, Grandma's fat grey cat, who said nothing either but looked [suspicious|mistenkelig], as cats usually do.",
-    "“A grey hair,” said Lea thoughtfully, holding it up to the light. “Grandma's hair is white.” They both turned slowly and looked at Pepper. Pepper yawned, stretched and walked away with her tail in the air.",
-    "That evening, they set a [trap|felle]. It was not a real trap, of course, just Sander's old phone, propped up on the shoe rack and pointed at the clock, recording all night. Lea checked that the battery was full. Sander checked that the cat was not watching. Then they went to bed, far too excited to sleep.",
-    "At seven o'clock, they crept into the hallway in their socks. The clock showed ten past one. Sander grabbed the phone, and they sat on the floor together and fast-forwarded through hours of dark, boring video.",
-    "At twelve minutes past one, a grey shape appeared on the screen. Pepper jumped onto the shoe rack and then onto the little shelf beside the clock. With one clever paw, she [hooked|hektet] the glass door open. Then she reached inside, caught the swinging pendulum and held it still, like a goalkeeper catching a ball.",
-    "The ticking stopped. Pepper squeezed herself into the bottom of the clock case, which stood right above a hot radiator, curled up and fell fast asleep. She stayed there until almost six. Then she climbed out, gave her fur a quick wash and strolled off towards the kitchen to wait for breakfast.",
-    "“It was never time travel,” said Lea [triumphantly|triumferende]. “The clock stops whenever Pepper goes to bed, and it only starts again when Grandma pushes the pendulum. That's why it shows a different time every morning.” Sander sighed. “I liked my theory better.”",
-    "When they showed Grandma the video, she laughed so hard that she had to sit down. The next day she put a soft basket on top of the radiator, with an old woollen jumper inside. Pepper sniffed it, climbed in and never touched the clock again. And from then on, Grandma's hundred-year-old clock was exactly on time, even if it was still a little crooked."
    ]
   },
   {
