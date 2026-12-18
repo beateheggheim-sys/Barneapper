@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-18",
+   "name": "Dagens gloser: Insekter og småkryp (18. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "maur",
+     "en": "ant"
+    },
+    {
+     "no": "bie",
+     "en": "bee"
+    },
+    {
+     "no": "sommerfugl",
+     "en": "butterfly"
+    },
+    {
+     "no": "marihøne",
+     "en": "ladybird/ladybug"
+    },
+    {
+     "no": "edderkopp",
+     "en": "spider"
+    },
+    {
+     "no": "snegl",
+     "en": "snail"
+    },
+    {
+     "no": "meitemark",
+     "en": "worm/earthworm"
+    },
+    {
+     "no": "bille",
+     "en": "beetle"
+    },
+    {
+     "no": "flue",
+     "en": "fly"
+    },
+    {
+     "no": "veps",
+     "en": "wasp"
+    },
+    {
+     "no": "larve",
+     "en": "caterpillar"
+    },
+    {
+     "no": "gresshoppe",
+     "en": "grasshopper"
+    },
+    {
+     "no": "øyenstikker",
+     "en": "dragonfly"
+    },
+    {
+     "no": "vinge",
+     "en": "wing"
+    },
+    {
+     "no": "maurtue",
+     "en": "anthill"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-17",
    "name": "Dagens gloser: Eventyr (17. desember)",
    "auto": true,
@@ -840,73 +907,6 @@
     {
      "no": "ake",
      "en": "go sledging/go sledding"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-04",
-   "name": "Dagens gloser: Havet (4. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "krabbe",
-     "en": "crab"
-    },
-    {
-     "no": "blekksprut",
-     "en": "octopus"
-    },
-    {
-     "no": "hai",
-     "en": "shark"
-    },
-    {
-     "no": "hval",
-     "en": "whale"
-    },
-    {
-     "no": "manet",
-     "en": "jellyfish"
-    },
-    {
-     "no": "sjøstjerne",
-     "en": "starfish"
-    },
-    {
-     "no": "skjell",
-     "en": "shell/seashell"
-    },
-    {
-     "no": "bølge",
-     "en": "wave"
-    },
-    {
-     "no": "fyrtårn",
-     "en": "lighthouse"
-    },
-    {
-     "no": "tang",
-     "en": "seaweed"
-    },
-    {
-     "no": "delfin",
-     "en": "dolphin"
-    },
-    {
-     "no": "sjømann",
-     "en": "sailor"
-    },
-    {
-     "no": "anker",
-     "en": "anchor"
-    },
-    {
-     "no": "garn",
-     "en": "fishing net/net"
-    },
-    {
-     "no": "måke",
-     "en": "seagull/gull"
     }
    ]
   },
@@ -2595,6 +2595,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-18-1",
+   "title": "The Ladybird in the Curtain",
+   "auto": true,
+   "paras": [
+    "It is a cold morning in December. Snow lies on the roofs, and there is frost on the windows. Ella sits at the kitchen table with her porridge.",
+    "Suddenly she sees something small and red on the [curtain|gardin]. It moves very slowly. “Mum, look!” Ella says. “There is a [ladybird|marihøne] on the curtain!”",
+    "Mum comes to look. The ladybird has seven black [spots|prikker] on its back. “How funny,” Mum says. “Ladybirds sleep all winter. This one must have woken up because our kitchen is so warm.”",
+    "Ella holds out one finger. The ladybird starts to [crawl|krabbe] onto it. Its tiny legs tickle. Ella giggles, but she keeps her hand very still.",
+    "“Can she live outside?” Ella asks. Mum shakes her head. “It is too cold out there now. She needs a quiet, cool place where she can sleep until spring.”",
+    "Ella thinks hard. Then she has an idea. In the garage there is a little wooden house with lots of holes in it. Grandpa built it last summer. It is an [insect hotel|insekthotell], and it is still waiting to go out in the garden.",
+    "Mum finds a small [jar|glasskrukke] with a lid and makes tiny holes in the lid. Ella puts a leaf inside. Then she [gently|forsiktig] lets the ladybird crawl into the jar.",
+    "They walk out to the garage. It is cold and dark in there, but not as cold as the garden. Ella opens the jar next to the insect hotel. The ladybird crawls into one of the little holes and stops.",
+    "“Good night, Dotty,” Ella whispers. She has given the ladybird a name. Mum smiles. “Dotty will sleep for a long time now.”",
+    "All through the long, dark winter, Ella tiptoes into the garage once a week to look. Dotty is always in the same hole, as still as a stone.",
+    "Then one day in April, the sun is warm and the birds are singing. Ella runs to the garage. The hole is empty! She looks around and finds Dotty on the window. Ella opens the window wide.",
+    "Dotty lifts her red shell, and two thin [wings|vinger] come out. She flies away into the sunshine. “Bye, Dotty!” Ella shouts. “See you next winter!”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-18-2",
+   "title": "Who Ate the Lefse?",
+   "auto": true,
+   "paras": [
+    "On Saturday, Grandma makes lefse. She rolls the dough very thin and bakes each round on a hot pan. Then she spreads butter, sugar and cinnamon on them and folds them up. Soon there is a big pile on a plate.",
+    "“These are for the Christmas party tonight,” Grandma says. She puts the plate on the low table in the living room. “Nobody touches them!”",
+    "Oskar and his little sister Mia nod. Then they go outside to play in the snow. They build a snowman with a carrot nose and throw snowballs at the fence. Their dog, Rufus, stays inside on his warm rug by the fire.",
+    "When they come back in, Grandma is standing by the table with her hands on her hips. “Somebody has eaten three pieces of lefse!” she says. “Who was it?”",
+    "Oskar looks at Mia. Mia looks at Oskar. “Not me!” they both say. “We were outside the whole time.”",
+    "“Then we must be [detectives|detektiver],” Oskar says. He gets a [magnifying glass|forstørrelsesglass] from his desk. Mia gets a notebook and a pencil.",
+    "First they look under the table. There are tiny [crumbs|smuler] on the floor. “The thief was messy,” Mia says, and she writes it down. Oskar looks at the crumbs through the magnifying glass. “And the thief was hungry,” he adds.",
+    "Next they find a thin white [trail|spor] of sugar. It goes across the floor, past the sofa and out into the hall. They [follow|følger] it on their hands and knees.",
+    "In the hall the trail stops at Rufus’s basket. Rufus is lying there with his eyes closed. He is [pretending|later som] to sleep. But his nose is white with sugar, and his tail is wagging.",
+    "“Rufus!” Mia says. “You are the thief!” Rufus opens one eye and licks his nose. He looks a little [guilty|skyldig]. Then he rolls over onto his back.",
+    "Grandma laughs so much that she has to sit down. “Well,” she says, “good detectives always get a [reward|belønning].” She gives Oskar and Mia one piece of lefse each.",
+    "And Rufus? He gets a dog biscuit. But this time Grandma puts the plate on the top shelf, where no nose can reach it."
+   ]
+  },
+  {
    "id": "auto-2026-12-17-1",
    "title": "The Princess and the Broken Bridge",
    "auto": true,
@@ -2922,44 +2960,6 @@
     "Mrs Berg laughs when she hears the story. “So Trulte is the thief! She likes paper more than grass.” Ola and his mum build a new mailbox. They put it high up on a [pole|stolpe], where Trulte cannot reach it.",
     "Trulte is not happy. She stands under the pole and says, “Meeeh!” So Ola gives her an old newspaper every morning. Trulte chews it slowly, as if it is the best breakfast in the world.",
     "On Christmas Eve, Mrs Berg's sister comes with a big cake. Trulte gets a small piece too. But first, she eats the [napkin|serviett]."
-   ]
-  },
-  {
-   "id": "auto-2026-12-08-1",
-   "title": "The Tomato That Would Not Grow",
-   "auto": true,
-   "paras": [
-    "Lia is eight years old. She lives in a yellow house in Bodø. It is December, and it is dark and cold outside.",
-    "One day, Lia gets a small [seed|frø] from her teacher. “Plant it,” says the teacher. “Maybe it will be a [tomato|tomat] one day.”",
-    "Lia puts the seed in a pot with soil. She puts the pot in the kitchen window. Every morning she gives it a little water. Every morning she looks at it for a long time. Nothing happens. One week goes by, and then another week. Still nothing happens.",
-    "“Grow, little seed,” she whispers. “Please grow.” But the soil is still flat and brown.",
-    "Her big brother Even laughs. “Tomatoes don't grow in December,” he says. “They like the sun. There is almost no sun in Bodø now.”",
-    "Lia thinks about this. Then she gets an idea. She takes her old desk lamp and puts it next to the pot. She turns it on, and the pot gets warm and bright. “Here is your sun,” she says. “Now you have no excuse.”",
-    "She also sings to the pot. She sings songs about summer, about red [cherries|kirsebær] and sweet [strawberries|jordbær]. Mum smiles. “That is a lucky plant,” she says. Dad gives the plant a name. He calls it Mr Red, even if it is not red at all.",
-    "After ten days, Lia sees something. A tiny green [sprout|spire] is coming up from the soil! It is as small as an ant, but it is there.",
-    "“It is growing!” Lia shouts. Even comes running. He looks at the sprout for a long time. “Wow,” he says [quietly|stille]. “I was [wrong|feil].”",
-    "The plant grows a little every week. It gets [leaves|blader], and then small yellow flowers. In March, Lia sees a little green ball. In April, the ball is red. Lia shows it to everyone who comes to the house: her friends, her grandma and even the postman.",
-    "Lia picks the tomato. It is very small, as small as a [grape|drue]. She cuts it into four pieces: one for Mum, one for Dad, one for Even and one for herself.",
-    "“This is the best tomato in the world,” says Even. And this time, he is not laughing."
-   ]
-  },
-  {
-   "id": "auto-2026-12-08-2",
-   "title": "The Moose on the Ski Track",
-   "auto": true,
-   "paras": [
-    "It is Saturday, and Oskar and his grandmother are going skiing. The snow is new and white, and the sky is pink. Oskar has new skis. They are blue with white stars, and he is very proud of them.",
-    "“Do you have your [gloves|hansker]?” asks Grandma. “Yes!” says Oskar. “And I have hot chocolate in my bag.”",
-    "They ski into the forest. The ski [track|løype] is long and quiet. Oskar can hear only his skis: swish, swish, swish.",
-    "Then Grandma stops. “Shh,” she says, and she points. In the middle of the track, far ahead of them, stands a big, brown animal. It has long legs and a long face.",
-    "“A [moose|elg]!” whispers Oskar. The moose looks at them. It is chewing on a [branch|grein]. It does not look scared. It looks [sleepy|søvnig].",
-    "“What do we do now?” asks Oskar. “We stay here, and we wait,” says Grandma. “This is his forest. We are only [visitors|besøkende].”",
-    "So they wait. Oskar counts to one hundred. The moose eats a branch. Oskar counts to one hundred again. The moose eats [another|enda en] branch.",
-    "Oskar's toes start to get cold. “Maybe he wants some hot chocolate?” he says. Grandma laughs [softly|lavt]. “No, moose don't drink hot chocolate. But we can.”",
-    "They sit down on a stone at the side of the track. Grandma fills two cups. The chocolate is warm and sweet. The moose looks at them, and they look at the moose. Nobody says a word. A little bird lands in a tree and sings. Oskar thinks it is the quietest and nicest picnic he has ever had.",
-    "At last, the moose turns around. Slowly, it walks away between the trees. Its big feet make deep holes in the snow. Then it is gone.",
-    "“Bye, Mister Moose,” says Oskar. They ski on, and soon they see the holes again, a long [line|rekke] of them across a white field.",
-    "At home, Oskar draws the moose for his mum. “Was it big?” she asks. “Bigger than a car,” says Oskar. Grandma smiles. “Almost,” she says. “But not quite.” Oskar puts the drawing on the fridge. Under it, he writes: My friend in the forest."
    ]
   },
   {

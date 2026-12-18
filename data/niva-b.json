@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-18",
+   "name": "Dagens gloser: Motsetninger (adjektiver) (18. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "glatt",
+     "en": "smooth"
+    },
+    {
+     "no": "ru",
+     "en": "rough"
+    },
+    {
+     "no": "dyp",
+     "en": "deep"
+    },
+    {
+     "no": "grunn (om vann)",
+     "en": "shallow"
+    },
+    {
+     "no": "bred",
+     "en": "wide/broad"
+    },
+    {
+     "no": "smal",
+     "en": "narrow"
+    },
+    {
+     "no": "tung",
+     "en": "heavy"
+    },
+    {
+     "no": "lett (i vekt)",
+     "en": "light"
+    },
+    {
+     "no": "bråkete",
+     "en": "noisy"
+    },
+    {
+     "no": "trygg",
+     "en": "safe"
+    },
+    {
+     "no": "farlig",
+     "en": "dangerous"
+    },
+    {
+     "no": "tidlig",
+     "en": "early"
+    },
+    {
+     "no": "sen",
+     "en": "late"
+    },
+    {
+     "no": "sterk",
+     "en": "strong"
+    },
+    {
+     "no": "svak",
+     "en": "weak"
+    },
+    {
+     "no": "myk",
+     "en": "soft"
+    },
+    {
+     "no": "tørr",
+     "en": "dry"
+    },
+    {
+     "no": "våt",
+     "en": "wet"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-17",
    "name": "Dagens gloser: Bevegelse og kroppsspråk (17. desember)",
    "auto": true,
@@ -1056,85 +1135,6 @@
     {
      "no": "i tide",
      "en": "on time"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-04",
-   "name": "Dagens gloser: Bondegården (4. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "låve",
-     "en": "barn"
-    },
-    {
-     "no": "traktor",
-     "en": "tractor"
-    },
-    {
-     "no": "innhøsting",
-     "en": "harvest"
-    },
-    {
-     "no": "avling",
-     "en": "crop"
-    },
-    {
-     "no": "høy",
-     "en": "hay"
-    },
-    {
-     "no": "gjerde",
-     "en": "fence"
-    },
-    {
-     "no": "fôre",
-     "en": "feed"
-    },
-    {
-     "no": "melke",
-     "en": "milk"
-    },
-    {
-     "no": "kalv",
-     "en": "calf"
-    },
-    {
-     "no": "lam",
-     "en": "lamb"
-    },
-    {
-     "no": "geit",
-     "en": "goat"
-    },
-    {
-     "no": "stall",
-     "en": "stable"
-    },
-    {
-     "no": "gjørmete",
-     "en": "muddy"
-    },
-    {
-     "no": "pløye",
-     "en": "plough/plow"
-    },
-    {
-     "no": "fugleskremsel",
-     "en": "scarecrow"
-    },
-    {
-     "no": "hvete",
-     "en": "wheat"
-    },
-    {
-     "no": "hane",
-     "en": "cockerel/rooster"
-    },
-    {
-     "no": "dyrke",
-     "en": "grow"
     }
    ]
   },
@@ -2807,6 +2807,51 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-18-1",
+   "title": "The Heaviest Suitcase",
+   "auto": true,
+   "paras": [
+    "The alarm went off at half past four in the morning, and Sigrid groaned into her pillow. It was still pitch dark outside, and the street lamps made orange circles on the snow. “Why do planes always leave so [early|tidlig]?” she mumbled, but nobody answered. Downstairs, her little brother Theo, who was seven, was singing a song about reindeer at the top of his voice.",
+    "They were flying north to Lofoten to spend Christmas with Grandma and Grandpa. Sigrid had packed her suitcase the night before, very carefully. She had laid out exactly what she needed: two pairs of jeans, three sweaters, her woolly socks, a book, and the presents she had made for her grandparents. When she had zipped it shut, it had felt pleasantly light.",
+    "But when she carried it down the stairs, something was wrong. The suitcase bumped against every step, and by the time she reached the hall, her arms were aching. “Dad,” she said, frowning, “did you put something in my suitcase?” “Not me,” said Dad, pouring coffee into a flask. “Maybe it just feels [heavy|tung] because you’re half asleep.”",
+    "Sigrid wasn’t convinced, but there was no time to argue. The taxi was already waiting, and soon they were driving along the dark, empty roads towards the airport. Theo fell asleep almost immediately, with his mouth open and his woolly hat pulled down over his eyes.",
+    "At the airport, the queue for the bag drop was long. When it was finally their turn, Dad lifted his own bag onto the belt. Twenty kilos. Then Sigrid heaved hers up, and the numbers on the little screen jumped and wobbled before they stopped. “Twenty-six kilos,” said the woman behind the counter, raising her eyebrows. “I’m afraid the limit is twenty-three. You’ll have to pay extra or take something out.”",
+    "Dad stared at the suitcase. Sigrid stared at Dad. Then, slowly, they both turned to look at Theo, who was suddenly very interested in his shoelaces. “Theo,” said Sigrid in her most patient voice, “is there anything you want to tell us?”",
+    "Theo shuffled his feet. “Maybe,” he said. “It’s a [surprise|overraskelse] for Grandpa. You’re not allowed to look.” “We have to look,” said Dad. “Otherwise it’s going to be a very expensive surprise.”",
+    "They pulled the suitcase off the belt and opened it on the floor, right there in the middle of the departure hall. Under Sigrid’s neatly folded sweaters lay a lumpy cloth bag. Dad untied it, and out rolled stones. Dozens of them. Grey ones and white ones, round ones and [rough|ru] ones with sharp edges, a striped one, and one that [sparkled|glitret] under the bright lights.",
+    "“Theo!” Sigrid cried. “That’s your whole stone collection!” “Grandpa said he misses the stones from the forest near our house,” Theo explained, his cheeks turning pink. “He says the stones on his beach all look the same. So I wanted to give him all of mine. Every single one.”",
+    "Sigrid opened her mouth to say something cross, but then she closed it again. It was, she had to admit, a rather sweet idea. A few people in the queue were smiling.",
+    "“Here’s the problem,” Dad said gently, crouching down. “The plane can only carry so much. If we take all of these, it will cost more than the tickets. So you need to choose. Just one stone, the very best one, and Grandpa will know how much you thought about him.” Theo picked up the striped stone, then the sparkly one, then a flat grey one, and put each of them down again. Somewhere a voice announced that boarding would soon begin.",
+    "In the end, Sigrid knelt down beside him. “What about this one?” she said, holding up a small, flat stone with a white line that went all the way round it, like a ribbon. “It looks as if it’s already wrapped.” Theo’s eyes went [wide|store]. “That’s the one,” he whispered.",
+    "Dad stuffed the rest of the stones into his coat pockets. “They’re coming back home with us after Christmas,” he said firmly. “In my pockets. Every single one.” As they walked towards security, he clinked and clanked like a knight in armour, and Sigrid laughed so much that she had to lean against a pillar.",
+    "That afternoon, the little plane came down through the clouds and landed on a [narrow|smal] runway squeezed between the mountains and the sea. Grandpa was waiting in the tiny arrivals hall, in his old blue hat. Theo ran straight into his arms. Then he pulled the ribbon stone out of his pocket. “Merry Christmas, Grandpa. It’s from home. I chose it myself.”",
+    "Grandpa turned the stone over in his big hands for a long time without saying anything. Then he laughed, reached into his own pocket and took out another stone. It was dark and [smooth|glatt] from the sea, and a thin white line went all the way round it. “I found this on the beach last week,” he said. “I’ve been keeping it for you.”",
+    "Theo held the two stones side by side. They were almost exactly the same. Sigrid looked at her suitcase, then at Dad’s bulging pockets, and grinned. “Well,” she said, “at least this present was [light|lett] enough.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-18-2",
+   "title": "The Smallest Fish on the Lake",
+   "auto": true,
+   "paras": [
+    "Every year on the last Saturday before Christmas, the village held an [ice fishing|isfiske] contest on the big lake behind the church, and every year Jonas begged to take part. This year, at last, Grandma said yes. “On one condition,” she said, pointing a knitting needle at him. “On the ice, you do exactly what I tell you. No running, no wandering off, and no complaining about the cold.” “Deal,” said Jonas, who had never been so sure of anything in his life.",
+    "They set off before sunrise, pulling a sled loaded with everything they needed: two short fishing rods, a box of bait, a flask of hot chocolate, reindeer skins to sit on, and Grandma’s old ice [auger|isbor], which looked like a giant corkscrew. The snow squeaked under their boots, and their breath hung in white clouds in front of their faces.",
+    "When they reached the lake, dozens of people were already spread out across the white surface, bent over little holes in the ice. “Is the ice safe?” Jonas asked, suddenly a little nervous. “The organisers measured it yesterday,” said Grandma. “It’s more than twenty centimetres [thick|tykk]. But we’ll check our own spot anyway. Always check.”",
+    "Grandma chose a place near a small island, where she said the water was [shallow|grunt] and the fish liked to gather in winter. She showed Jonas how to turn the auger, leaning his whole weight on the handle. It was much harder than it looked. Round and round he went, until his arms burned. Then, all of a sudden, the auger broke through, and dark water came bubbling up into the [hole|hullet]. “Look at the edge,” said Grandma, and Jonas saw the thick, blue-white layer of ice. “See? Solid as a floor.”",
+    "They put bait on the hooks, let the lines down into the darkness and sat down on the reindeer skins to wait. And wait. And wait.",
+    "After ten minutes, Jonas pulled up his line to check that the bait was still there. It was. After twenty minutes he did it again. A girl with red mittens held up a fish as long as her arm, and everybody cheered. “The fish don’t like us,” Jonas muttered. “The fish don’t know us yet,” said Grandma calmly. She hadn’t moved at all. “Ice fishing is mostly sitting still and thinking. The catching is only a tiny part of it.”",
+    "“What do you think about?” Jonas asked. Grandma considered this. “Today I’ve been thinking about the first time I came here,” she said. “I was about your age. My father brought me. I didn’t catch a single fish all day, and I cried all the way home.” Jonas looked at her in surprise. He couldn’t imagine Grandma crying about anything. “Did you catch one the next year?” “No,” said Grandma, and she smiled. “But I learned [patience|tålmodighet]. That turned out to be much more useful.”",
+    "They drank hot chocolate. Jonas lay on his back and watched the pale winter sun creep a little way above the hills and then give up. He told Grandma about the new boy in his class and about a strange dream he’d had about a talking moose, and Grandma laughed in the right places. Without noticing it, Jonas forgot to check his line for a whole hour.",
+    "Then a man with a loudspeaker called out, “Fifteen minutes left!” Jonas sat up with a jolt. Fifteen minutes! He stared down into the black hole. Nothing happened. Ten minutes left. Five.",
+    "And then, just as he was about to give up, he felt it: a tiny [tug|napp] on the [line|snøret], so small that he thought he had imagined it. Then another one, stronger. “Grandma!” he whispered. “Something’s there!” “Slowly,” she said. “Don’t pull too hard. Just lift, nice and steady.”",
+    "Jonas lifted. His heart was hammering. Hand over hand, he pulled the line up through the hole, and out of the water came a fish. A very, very small fish. It was a [perch|abbor], green and gold with dark stripes, and it was about as long as his finger. For a moment there was silence. Then Jonas burst out laughing, and Grandma laughed too, so loudly that people turned around to look.",
+    "“He’s too little to keep,” said Jonas, when he could breathe again. “He should go back and grow.” “I agree,” said Grandma. “But first we’ll show him to the judges. Rules are rules.” She filled a bucket with lake water, and the little perch swam round and round in it.",
+    "At the prize-giving, the girl with the red mittens won first [prize|premie] for the biggest fish, and everybody clapped. Then the man with the loudspeaker cleared his throat. “And this year,” he announced, “for the first time ever, we have a special prize for the smallest fish of the day. It goes to Jonas, aged eleven, and his perch, aged… well, quite young!”",
+    "Jonas walked up to collect a small wooden medal shaped like a fish. Then he went back to the hole and [gently|forsiktig] tipped the bucket. The little perch flicked its tail once and vanished into the dark water.",
+    "On the way home under the first stars, Jonas was quiet for a long time. “Grandma,” he said finally, “can we come back next year?” “Of course,” said Grandma. “But I should warn you. Next year I’m going to catch a bigger one than you.” “We’ll see about that,” said Jonas, and grinned."
+   ]
+  },
+  {
    "id": "auto-2026-12-17-1",
    "title": "The Wrong Track on Ski Day",
    "auto": true,
@@ -3198,51 +3243,6 @@
     "The lights danced for almost an hour. When they finally faded, the lake was dark again, and the only sound was the [crunch|knasingen] of their boots in the snow as they walked back to the car.",
     "Back in Bergen after the holidays, Emil asked to see the photo. Lea showed him the dark picture with the green smudge. “That's it?” he said. “That could be anything. That could be a [blurry|uskarp] pickle.” Lea just smiled. She didn't need to [convince|overbevise] him. She had seen the sky dance, and she knew exactly what it looked like.",
     "And the next winter, when Grandpa asked if she wanted to come again, she said yes before he had finished the question. This time, she packed three extra batteries and a pair of much warmer socks."
-   ]
-  },
-  {
-   "id": "auto-2026-12-08-1",
-   "title": "The Tracks That Ended",
-   "auto": true,
-   "paras": [
-    "The snow had fallen all night, and by morning the valley behind Amira's house looked like a clean sheet of paper. Amira pulled on her boots, grabbed her phone and ran next door to knock on Sondre's window.",
-    "“Get up,” she said when his sleepy face appeared behind the glass. “It's the first real snow. If we want to find [tracks|spor], we have to go now, before the wind ruins everything.”",
-    "Sondre groaned, but ten minutes later he was outside, with his jacket zipped up to his nose. The two of them had a project: they were making a book about the wild animals that lived around their village. So far they had a squirrel, two magpies and a very [suspicious|mistenksom] cat, which did not really count. They needed something better, something rare and exciting, something that would make their teacher say “wow”.",
-    "They followed the path down towards the [stream|bekk]. The air was so cold that it hurt to breathe through their noses. Near the old pine tree, Amira suddenly stopped and crouched down.",
-    "“Look,” she whispered. In the snow was a neat line of prints, each one with three long toes pointing forward. The edges were soft and fuzzy, as if the animal had been wearing [slippers|tøfler]. “A bird?” said Sondre. “But birds hop.” “Not this one,” said Amira. “Look, it was walking. One foot in front of the other.”",
-    "They took photos and began to follow the tracks. The prints went around a bush, under a fallen branch and across the frozen stream, where the ice creaked under their boots. Then they led up the [slope|skråning] towards the meadow at the edge of the forest.",
-    "“This is the best thing we've found so far,” said Sondre, who had completely forgotten that he was cold. “Maybe it's a crow?” “Crows don't have fuzzy feet,” said Amira. “And crows don't go for walks in the middle of a field at eight o'clock in the morning.” Sondre had to admit that she was right. Whatever it was, it had walked calmly and slowly, as if it had nowhere special to be.",
-    "They reached the middle of the meadow, and there the tracks simply stopped. There was no hole, no tunnel, no hiding place. The last two prints sat side by side in the snow, and after that there was nothing but smooth, untouched white in every direction.",
-    "Sondre walked in a big circle around the spot. Then he walked in an even bigger circle. “That's [impossible|umulig],” he said. “Animals don't just disappear.” “Unless it could fly,” said Amira, laughing.",
-    "But then she stopped laughing. She knelt down beside the last prints and looked more carefully. On each side of them, very [faint|svak], were long, thin lines in the snow, spread out like a fan. “Wings,” she said. “It walked all the way here, and then it took off.” Sondre sighed. “So we lost it. Great.”",
-    "Just as he turned to go home, the snow beside his left boot exploded. Something white burst up out of the ground, then another, and another, with a loud [whirring|surrende] noise and an angry “kok-kok-kok”. Sondre fell over backwards with his arms in the air. Three white birds shot across the meadow, low and fast, and landed at the edge of the forest.",
-    "For a moment neither of them said anything. Then Amira began to laugh so hard that she had to sit down in the snow. “Your face!” she gasped. “I think you screamed louder than the birds.” “I did not scream,” said Sondre [with dignity|verdig]. “I made a surprised noise.”",
-    "Back home, Amira's grandfather looked at the photos and smiled. “[Willow grouse|lirype],” he said. “In winter they dig themselves into the snow to sleep. It's warmer down there than up in the wind. You walked right on top of their bedroom.”",
-    "“So the one we followed flew away,” said Amira slowly, “but the others were asleep under the snow the whole time we were standing there?” “Until you woke them up,” said Grandpa. “Not very polite of you.”",
-    "That evening they made the new page for their book. At the top, Amira drew three white birds with fuzzy feet. Underneath, Sondre wrote in his best handwriting: Willow grouse. Sleeps in the snow. Very good at hiding. Will [scare|skremme] you if you step on its bed."
-   ]
-  },
-  {
-   "id": "auto-2026-12-08-2",
-   "title": "The Goalkeeper Who Closed His Eyes",
-   "auto": true,
-   "paras": [
-    "Everyone in class 6B agreed that Jonas was the kindest boy in the school, the best at drawing and the only person who could make the caretaker laugh. Everyone also agreed that he was the worst goalkeeper in the history of football.",
-    "It was not that he was slow. It was not that he was small. The problem was much simpler: every time the ball came flying towards him, Jonas closed his eyes. He didn't mean to. His eyes just did it on their own, like a door slamming in the wind.",
-    "Normally this didn't matter, because Jonas never played in goal. But on the Thursday before the Christmas tournament, Hedda, their real goalkeeper, slipped on the icy steps outside the gym and [sprained|forstuet] her wrist. “Three weeks without football,” said the school nurse. The tournament was on Saturday.",
-    "“So, who's going in goal?” asked their coach. Twelve heads turned slowly towards the floor. Nobody wanted it. In the end, Jonas raised his hand, mostly because the silence was so [awkward|pinlig]. “I can try,” he said. “But you all know about my eyes.”",
-    "They knew. They had seen it in PE many times: Jonas standing bravely in the goal, the ball coming closer, his eyes shutting tight, and then the soft, sad sound of the ball hitting the net behind him.",
-    "That evening, Jonas sat in his room with a tennis ball. He threw it against the wall and tried to catch it with his eyes open. Bounce, blink, miss. Bounce, blink, miss. His little sister Tuva watched from the doorway for a while. “Why are you [blinking|blunker] like that?” she asked. “I'm not doing it on purpose,” said Jonas. “My eyes are scared of the ball.”",
-    "Tuva thought about this with the serious face of a seven-year-old. “Then don't look at the ball,” she said. “Look at the person who's kicking it.” Jonas laughed, but later, lying in bed, he kept thinking about it.",
-    "On Friday, during break, he asked his best friend Malik to kick balls at him in the schoolyard. This time he didn't stare at the ball. He watched Malik's foot, his hips and the way his body was leaning. And something strange happened. Before the ball even left the ground, Jonas had a feeling about where it would go. He still blinked, but now he blinked while he was already moving.",
-    "He saved one shot. Then another. Then he missed five in a row and got snow down the back of his neck. “That's progress,” said Malik [generously|raust].",
-    "On Saturday, the sports hall smelled of sweaty socks and waffles. Their first [opponents|motstandere] were a team from the other side of town who wore bright orange shirts and looked about two years older than everyone else. “They're not older,” whispered Malik. “They just eat a lot of porridge.”",
-    "The first half was a [disaster|katastrofe]. The orange team scored three goals, and Jonas was fairly sure he hadn't seen any of them. At half time, he sat on the bench with his face in his hands. “I'm sorry,” he said. “I told you so.”",
-    "The coach [crouched|satte seg på huk] down in front of him. “Jonas, did you watch their feet, like you practised?” Jonas looked up. He had completely forgotten. In all the noise and panic, he had gone straight back to staring at the ball.",
-    "In the second half, he tried again. The number nine from the orange team came running towards him, and this time Jonas didn't look at the ball. He looked at the boy's left shoulder, which dropped just a little, and he threw himself to the right. He felt something hit his gloves, hard. When he opened his eyes, because yes, he had still closed them, the ball was lying in front of him, and his whole team was screaming.",
-    "He saved four more shots in that half: one with his knee, one with his stomach, one with his elbow and one with his bottom, which made the audience cheer louder than anything else all day. Meanwhile, Malik scored twice, and the match ended 3–2 to the orange team.",
-    "They had lost, but nobody in 6B seemed to care. They carried Jonas around the hall on their shoulders as if they had won the [trophy|pokal]. Hedda, with her arm in a [sling|fatle], gave him a thumbs-up with her good hand.",
-    "Afterwards, Tuva came running up to him with waffle all over her chin. “Did you look at the person?” she asked. “I did,” said Jonas. “But I still closed my eyes.” Tuva shrugged. “That's okay,” she said. “As long as you close them in the right direction.”"
    ]
   },
   {

@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-18",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjøleskap",
+       "sjøleskap",
+       "kjøleskapp"
+      ],
+      [
+       "gress",
+       "gres",
+       "græss"
+      ],
+      [
+       "kjenne",
+       "sjenne",
+       "kjene"
+      ],
+      [
+       "hvisle",
+       "visle",
+       "hvissle"
+      ]
+     ],
+     "og": [
+      [
+       "Marihøna krabbet opp ___ ned langs bladet.",
+       "og"
+      ],
+      [
+       "Det er spennende ___ se på maurene.",
+       "å"
+      ],
+      [
+       "Vi prøvde ___ telle beina på edderkoppen.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "edderkopp",
+       "ederkopp",
+       "edderkop"
+      ],
+      [
+       "forsiktig",
+       "forsikti",
+       "forsigtig"
+      ],
+      [
+       "bestemme",
+       "besteme",
+       "bestemmme"
+      ],
+      [
+       "oppmerksom",
+       "opmerksom",
+       "oppmerksomm"
+      ]
+     ],
+     "og": [
+      [
+       "Bien fløy fra blomst til blomst ___ samlet nektar.",
+       "og"
+      ],
+      [
+       "Det er ikke lurt ___ klappe en veps.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ våren kommer, våkner insektene.",
+       "Når"
+      ],
+      [
+       "Vet du ___ marihøna våkner av vintersøvnen?",
+       "når"
+      ],
+      [
+       "Vi må gå inn ___, for maten er klar.",
+       "nå"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "konkurranse",
+       "konkuranse",
+       "konkurrance"
+      ],
+      [
+       "symmetri",
+       "symetri",
+       "symmettri"
+      ],
+      [
+       "eksperiment",
+       "experiment",
+       "eksperimennt"
+      ],
+      [
+       "metamorfose",
+       "metamorfosse",
+       "metamorphose"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi fant tre biller og slapp ___ ut i hagen igjen.",
+       "dem"
+      ],
+      [
+       "___ hadde bygget et insekthotell bak skolen.",
+       "De"
+      ],
+      [
+       "Læreren spurte om ___ ville se på maurene gjennom lupen.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "maurtue",
+       "maur tue",
+       "maur-tue"
+      ],
+      [
+       "bikube",
+       "bi kube",
+       "bi-kube"
+      ],
+      [
+       "vintersøvn",
+       "vinter søvn",
+       "vinter-søvn"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-17",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "julesang",
        "jule sang",
        "jule-sang"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-04",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjøpe",
-       "sjøpe",
-       "kjøppe"
-      ],
-      [
-       "hjul",
-       "jull",
-       "gjul"
-      ],
-      [
-       "trapp",
-       "trap",
-       "tråpp"
-      ],
-      [
-       "blod",
-       "blo",
-       "blodd"
-      ]
-     ],
-     "og": [
-      [
-       "Pappa lærte meg ___ sykle i sommer.",
-       "å"
-      ],
-      [
-       "Vi bakte boller ___ ga dem til naboen.",
-       "og"
-      ],
-      [
-       "Det er vanskelig ___ vente på julaften.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "plutselig",
-       "plutseli",
-       "pluttselig"
-      ],
-      [
-       "allerede",
-       "alerede",
-       "allerde"
-      ],
-      [
-       "hjemmelekse",
-       "jemmelekse",
-       "hjemelekse"
-      ],
-      [
-       "stjerne",
-       "sjerne",
-       "skjerne"
-      ]
-     ],
-     "og": [
-      [
-       "Vi lå i sengen ___ leste til vi sovnet.",
-       "og"
-      ],
-      [
-       "Han glemte ___ slå av lyset.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "Hun blir alltid glad ___ det snør.",
-       "når"
-      ],
-      [
-       "___ må vi gå, ellers kommer vi for sent.",
-       "Nå"
-      ],
-      [
-       "___ åpner butikken i morgen?",
-       "Når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "temperatur",
-       "temparatur",
-       "tempratur"
-      ],
-      [
-       "reparasjon",
-       "reperasjon",
-       "reparasion"
-      ],
-      [
-       "addisjon",
-       "adisjon",
-       "addisjonn"
-      ],
-      [
-       "kollisjon",
-       "kolisjon",
-       "kollison"
-      ]
-     ],
-     "dem": [
-      [
-       "Bestefar inviterte ___ på vafler etter skolen.",
-       "dem"
-      ],
-      [
-       "___ som har glemt gymtøy, må sitte på benken.",
-       "De"
-      ],
-      [
-       "Vet du om ___ har kommet hjem ennå?",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "snøskuffe",
-       "snø skuffe",
-       "snø-skuffe"
-      ],
-      [
-       "fyrtårn",
-       "fyr tårn",
-       "fyr-tårn"
-      ],
-      [
-       "skisko",
-       "ski sko",
-       "ski-sko"
       ]
      ]
     }
