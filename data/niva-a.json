@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-19",
+   "name": "Dagens gloser: Musikkinstrumenter (19. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "en tromme",
+     "en": "drum"
+    },
+    {
+     "no": "en gitar",
+     "en": "guitar"
+    },
+    {
+     "no": "en fiolin",
+     "en": "violin"
+    },
+    {
+     "no": "et piano",
+     "en": "piano"
+    },
+    {
+     "no": "en fløyte",
+     "en": "flute"
+    },
+    {
+     "no": "en blokkfløyte",
+     "en": "recorder"
+    },
+    {
+     "no": "en trompet",
+     "en": "trumpet"
+    },
+    {
+     "no": "et trekkspill",
+     "en": "accordion"
+    },
+    {
+     "no": "en xylofon",
+     "en": "xylophone"
+    },
+    {
+     "no": "en harpe",
+     "en": "harp"
+    },
+    {
+     "no": "et munnspill",
+     "en": "harmonica/mouth organ"
+    },
+    {
+     "no": "en triangel",
+     "en": "triangle"
+    },
+    {
+     "no": "en sang",
+     "en": "song"
+    },
+    {
+     "no": "en konsert",
+     "en": "concert"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-18",
    "name": "Dagens gloser: Insekter og småkryp (18. desember)",
    "auto": true,
@@ -848,65 +911,6 @@
     {
      "no": "klatrestativ",
      "en": "climbing frame/jungle gym"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-05",
-   "name": "Dagens gloser: Vinter og snø (5. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "snøfnugg",
-     "en": "snowflake"
-    },
-    {
-     "no": "snøball",
-     "en": "snowball"
-    },
-    {
-     "no": "istapp",
-     "en": "icicle"
-    },
-    {
-     "no": "skøyter",
-     "en": "skates"
-    },
-    {
-     "no": "frost",
-     "en": "frost"
-    },
-    {
-     "no": "varm sjokolade",
-     "en": "hot chocolate"
-    },
-    {
-     "no": "lue",
-     "en": "woolly hat/beanie"
-    },
-    {
-     "no": "skistav",
-     "en": "ski pole"
-    },
-    {
-     "no": "snøskuffe",
-     "en": "snow shovel"
-    },
-    {
-     "no": "glatt",
-     "en": "slippery"
-    },
-    {
-     "no": "fotspor",
-     "en": "footprints"
-    },
-    {
-     "no": "snøengel",
-     "en": "snow angel"
-    },
-    {
-     "no": "ake",
-     "en": "go sledging/go sledding"
     }
    ]
   },
@@ -2595,6 +2599,43 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-19-1",
+   "title": "Grandma’s Old Accordion",
+   "auto": true,
+   "paras": [
+    "It is Saturday, and Nora is visiting Grandma in her yellow house by the fjord. Outside, the snow is falling softly. Inside, it is warm and smells of waffles.",
+    "After lunch, Grandma says, “Will you help me find the Christmas decorations? They are up in the [attic|loft].” Nora loves the attic. It is full of old boxes, old pictures and old secrets.",
+    "They climb the narrow stairs. Grandma opens a big box with glass angels. Nora opens a small [suitcase|koffert] in the corner. Inside is something red and black and shiny. It has white keys like a piano and lots of little buttons.",
+    "“What is this?” Nora asks. Grandma smiles. “That is my old accordion. I played it when I was a girl. I have not played it for many years.”",
+    "Nora lifts it out. It is very heavy! She pulls the two sides apart, and it makes a long, sad sound. Nora laughs. “It sounds like a cow with a cold!”",
+    "Grandma laughs too. “Let me try,” she says. She sits down on an old chair and puts the [straps|reimer] over her shoulders. Her fingers are slow at first. Then they [remember|husker] the way.",
+    "Suddenly the attic is full of music. It is a happy, bouncy [tune|melodi]. Nora starts to dance between the boxes. Dust flies up in the light from the little window.",
+    "“Can you teach me?” Nora asks. “It looks [tricky|vrient].” “Of course,” says Grandma. “But it takes [practice|øving]. A little bit every day.”",
+    "They carry the accordion down to the living room. Grandma shows Nora where to put her fingers. Nora presses one key, then another. Squeak! Honk! It does not sound like music yet. But Grandma claps anyway.",
+    "Every weekend after that, Nora visits Grandma, and they play together. First she learns one song, then two. At the Christmas party, Nora and Grandma play for the whole family. Uncle Per plays the guitar, and little cousin Ida bangs on a drum.",
+    "Everyone sings along. Grandma’s cheeks are pink, and her eyes are [shining|skinner]. “Thank you, Nora,” she whispers. “You found more than an accordion in the attic. You found my music again.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-19-2",
+   "title": "Who Took the Snowman’s Nose?",
+   "auto": true,
+   "paras": [
+    "Theo and his little sister Maja build a snowman in the garden. He has stones for eyes, a red scarf and a long orange carrot for a nose. “He is the best snowman in the street,” says Theo.",
+    "The next morning, Maja runs to the window. “Theo! The snowman has no nose!” Theo looks out. She is right. The carrot is gone.",
+    "“Maybe it fell off,” says Theo. They put on their boots and go outside. They look in the snow all around the snowman. No carrot. But they see some small [tracks|spor] in the snow.",
+    "Mum gives them a new carrot, and they put it on the snowman. “Tonight we will be [detectives|detektiver],” says Theo. “We will catch the [thief|tyv].”",
+    "In the evening, they sit by the window with a [torch|lommelykt] and a bag of raisins. They wait and wait. Maja yawns. Theo yawns. Soon they are both asleep on the sofa, and Dad carries them to bed.",
+    "In the morning, the nose is gone again! “This time we must be [clever|lure],” says Theo. He takes a piece of paper and draws the tracks very carefully. There are two long marks and two small round marks.",
+    "Theo shows the drawing to Grandpa on the phone. Grandpa laughs. “I know who that is,” he says. “Long back feet and small front feet. It is a [hare|hare]!”",
+    "“A hare?” says Maja. “Do hares eat carrots?” “Of course,” says Grandpa. “In winter there is not much food in the forest. A carrot is like a big birthday cake for a hungry hare.”",
+    "Theo and Maja look at each other. They are not angry any more. “Poor little hare,” says Maja. “It must be so hungry.”",
+    "That afternoon, they make a plan. They put a new carrot on the snowman. Then they put two more carrots and an apple on a small plate next to him. Maja writes a sign: FOR THE HARE.",
+    "Early the next morning, they creep to the window. And there it is! A white hare with long ears sits next to the snowman. It [nibbles|gnager på] a carrot, and its nose moves up and down.",
+    "The snowman still has his nose, and the hare has its breakfast. “Now everyone is happy,” whispers Theo. Maja smiles. “Tomorrow we can build a snowman for the hare, too.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-18-1",
    "title": "The Ladybird in the Curtain",
    "auto": true,
@@ -2922,44 +2963,6 @@
     "“You are not a thief,” said Ingrid. “You are just getting ready for the long winter.” She did not take any of the seeds. She walked quietly back to the house.",
     "That afternoon, Ingrid and her dad built a second feeder. This one was only for the squirrel. They filled it with nuts and hung it on the pine tree.",
     "The next morning, the birds had their feeder, and the squirrel had its own. Everybody was happy. And every day after that, Ingrid sat by the window and watched her new friend with the fluffy tail."
-   ]
-  },
-  {
-   "id": "auto-2026-12-09-1",
-   "title": "The Cardboard Rocket",
-   "auto": true,
-   "paras": [
-    "Ella and her little brother Jonas find a huge box in the garage. It is the box from the new fridge. It is so big that Jonas can stand inside it.",
-    "“This box can be a [rocket|rakett],” says Ella. Jonas jumps up and down. “Can we fly to the moon?” “We can fly even further,” says Ella with a smile.",
-    "They carry the box into the garden. The snow is soft and white. Mum helps Ella cut a round window, and Jonas paints red flames at the bottom. They put an old bucket on top. Now it looks like a real rocket.",
-    "Dad gives them two bike helmets. “Every astronaut needs a [helmet|hjelm],” he says. Mum gives them a torch and a bag of raisins. “Space food,” she says.",
-    "The children climb into the rocket. It is a little dark inside, but the torch helps. Ella holds an old phone with no battery. That is the radio.",
-    "“Start the [countdown|nedtelling]!” says Jonas. They count together. “Ten, nine, eight, seven, six, five, four, three, two, one ... go!” Jonas shakes the box, and Ella makes a loud rocket noise. Whoosh!",
-    "“Look out of the window,” whispers Ella. “We are in [space|verdensrommet] now.” Jonas looks out. He sees the dark sky and the first stars of the evening. In December, it gets dark very early.",
-    "“There is a planet!” says Jonas and points at a [bright|lysende] light. It is really the lamp on the neighbour's house, but that does not matter.",
-    "Suddenly they hear a strange sound. Crunch, crunch, crunch. Something is walking in the snow outside the rocket. “Is it an [alien|romvesen]?” asks Jonas. His eyes are very big.",
-    "A face looks in through the round window. It has a big, red hat and a long, white [beard|skjegg]. Jonas screams, and then he laughs. It is Grandpa! He is wearing his old Christmas hat.",
-    "“Hello, astronauts,” says Grandpa. “I come from a planet far away. On my planet, we drink hot chocolate. Do you want some?” “Yes, please!” shout Ella and Jonas.",
-    "It is time to [land|lande]. The children climb out of the rocket and run inside. The hot chocolate is warm and sweet. Jonas looks at Grandpa and smiles. “Tomorrow we fly to the sun,” he says. “Then you must bring your [sunglasses|solbriller],” says Grandpa."
-   ]
-  },
-  {
-   "id": "auto-2026-12-09-2",
-   "title": "The Goat Who Loved Letters",
-   "auto": true,
-   "paras": [
-    "On a small farm near a big lake lives a goat called Trulte. Trulte is white with a brown spot on her nose. She is very [curious|nysgjerrig], and she likes to [chew|tygge] on everything.",
-    "Every morning, the [postman|postbud] comes in a little red car. He puts the letters in the mailbox by the road. Then he waves to Trulte, and Trulte says, “Meeeh!”",
-    "One day, the farmer, Mrs Berg, opens the mailbox. It is empty. “That is strange,” she says. “I am waiting for a letter from my sister.”",
-    "The next day, the mailbox is empty again. And the day after that. Mrs Berg is [puzzled|forvirret]. Where are all the letters?",
-    "Her son Ola is eight years old, and he wants to help. He takes his notebook and a pencil. “I will find the [thief|tyv],” he says.",
-    "Early the next morning, Ola hides behind the woodpile. It is cold, and his nose is red. He waits and waits. At last, the red car comes. The postman puts three letters in the mailbox and drives away.",
-    "Then Ola hears a sound. Click! A white head with a brown spot pushes the [lid|lokk] of the mailbox open. It is Trulte! She takes out a letter with her teeth and starts to chew.",
-    "“Stop, Trulte!” shouts Ola. He runs out from behind the woodpile. Trulte looks at him. Half a letter hangs out of her mouth. She looks very [guilty|skyldig].",
-    "Ola takes the letter. It is wet, but he can still read some of the words: “Dear sister ... coming for Christmas ... with a cake.”",
-    "Mrs Berg laughs when she hears the story. “So Trulte is the thief! She likes paper more than grass.” Ola and his mum build a new mailbox. They put it high up on a [pole|stolpe], where Trulte cannot reach it.",
-    "Trulte is not happy. She stands under the pole and says, “Meeeh!” So Ola gives her an old newspaper every morning. Trulte chews it slowly, as if it is the best breakfast in the world.",
-    "On Christmas Eve, Mrs Berg's sister comes with a big cake. Trulte gets a small piece too. But first, she eats the [napkin|serviett]."
    ]
   },
   {

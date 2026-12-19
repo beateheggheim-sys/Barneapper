@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-19",
+   "name": "Dagens gloser: Dyreliv (19. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "en art",
+     "en": "species"
+    },
+    {
+     "no": "et rovdyr",
+     "en": "predator"
+    },
+    {
+     "no": "et byttedyr",
+     "en": "prey"
+    },
+    {
+     "no": "utrydningstruet",
+     "en": "endangered"
+    },
+    {
+     "no": "å gå i dvale",
+     "en": "to hibernate"
+    },
+    {
+     "no": "pels",
+     "en": "fur"
+    },
+    {
+     "no": "fjær",
+     "en": "feathers"
+    },
+    {
+     "no": "klør",
+     "en": "claws"
+    },
+    {
+     "no": "et nebb",
+     "en": "beak"
+    },
+    {
+     "no": "en pote",
+     "en": "paw"
+    },
+    {
+     "no": "en hale",
+     "en": "tail"
+    },
+    {
+     "no": "et reir/et rede",
+     "en": "nest"
+    },
+    {
+     "no": "et hi",
+     "en": "den"
+    },
+    {
+     "no": "tam",
+     "en": "tame"
+    },
+    {
+     "no": "å jakte",
+     "en": "to hunt"
+    },
+    {
+     "no": "en flokk",
+     "en": "herd/flock"
+    },
+    {
+     "no": "nattaktiv",
+     "en": "nocturnal"
+    },
+    {
+     "no": "kamuflasje",
+     "en": "camouflage"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-18",
    "name": "Dagens gloser: Motsetninger (adjektiver) (18. desember)",
    "auto": true,
@@ -1048,93 +1127,6 @@
     {
      "no": "det øsregner",
      "en": "it's pouring"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-05",
-   "name": "Dagens gloser: Uttrykk (5. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "det pøsregner",
-     "en": "it's raining cats and dogs"
-    },
-    {
-     "no": "lett som en plett",
-     "en": "a piece of cake"
-    },
-    {
-     "no": "svært sjelden",
-     "en": "once in a blue moon"
-    },
-    {
-     "no": "lykke til (før en forestilling)",
-     "en": "break a leg"
-    },
-    {
-     "no": "holde øye med",
-     "en": "keep an eye on"
-    },
-    {
-     "no": "gi opp",
-     "en": "give up"
-    },
-    {
-     "no": "bestemme seg",
-     "en": "make up your mind"
-    },
-    {
-     "no": "ombestemme seg",
-     "en": "change your mind"
-    },
-    {
-     "no": "ta den tiden du trenger",
-     "en": "take your time"
-    },
-    {
-     "no": "med vilje",
-     "en": "on purpose"
-    },
-    {
-     "no": "ved et uhell",
-     "en": "by accident"
-    },
-    {
-     "no": "plutselig",
-     "en": "all of a sudden"
-    },
-    {
-     "no": "ha det travelt",
-     "en": "be in a hurry"
-    },
-    {
-     "no": "gjøre en feil",
-     "en": "make a mistake"
-    },
-    {
-     "no": "følge med",
-     "en": "pay attention"
-    },
-    {
-     "no": "det er opp til deg",
-     "en": "it's up to you"
-    },
-    {
-     "no": "glem det",
-     "en": "never mind"
-    },
-    {
-     "no": "andpusten",
-     "en": "out of breath"
-    },
-    {
-     "no": "utenat",
-     "en": "by heart"
-    },
-    {
-     "no": "i tide",
-     "en": "on time"
     }
    ]
   },
@@ -2807,6 +2799,51 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-19-1",
+   "title": "The Camera by the Bird Feeder",
+   "auto": true,
+   "paras": [
+    "Every winter, Ingrid’s grandad hung a bird feeder outside his kitchen window. It was a little wooden house on a pole, and every morning he filled it with seeds and a fresh ball of fat. Ingrid loved sitting at the window with a cup of cocoa, watching the great tits and the bullfinches arrive like tiny guests at a restaurant.",
+    "But this Christmas holiday, something strange was happening. Every morning the fat ball had vanished. It was not half eaten or pecked at. It was completely gone, string and all.",
+    "“A bird can’t carry off a whole fat ball,” Ingrid said on the third morning, pressing her nose against the cold glass. “Not even a big one.” “No,” Grandad agreed, stroking his beard. “I think we have a visitor at night.”",
+    "Ingrid’s eyes lit up. “Then we have to find out who it is!” Grandad disappeared into the [shed|bod] and came back with a small green box. “This,” he said proudly, “is a [wildlife camera|viltkamera]. When something moves in front of it, it takes pictures, even in the dark. I bought it last year, but I’ve never actually used it.”",
+    "They tied the camera to a birch tree and pointed it at the feeder. Back inside, Ingrid wrote a list of suspects on the back of an envelope: a squirrel, a fox, a magpie, or the neighbour’s fat grey cat. Grandad looked at the list and shook his head. “Squirrels sleep at night,” he said. “And magpies are far too lazy to work in the dark.”",
+    "“What about a bear?” Ingrid asked, half hoping and half worried. Grandad chuckled. “In December? Bears [hibernate|går i dvale] in their dens all winter. A bear would never wake up for a ball of fat.”",
+    "That night, Ingrid found it hard to fall asleep. Every time the old house creaked, she imagined something sneaking across the snow. In the morning she ran to the window in her pyjamas. The fat ball was gone again. “Quick, Grandad! The camera!”",
+    "They took out the little memory card and put it into Grandad’s laptop. The first pictures showed only snow and branches moving in the wind. Then came a picture from fourteen minutes past two. In the darkness there were two glowing eyes. Ingrid held her breath. In the next picture, a slim brown animal with a long, bushy tail was climbing straight up the pole. It had round ears and a creamy yellow patch on its [throat|strupe].",
+    "“Well, I never,” Grandad whispered. “That’s a [pine marten|mår].” Ingrid had never heard of one. Grandad explained that pine martens lived in the forest and could climb as well as squirrels. They were [nocturnal|nattaktive], so they hunted while people slept. “It’s a small [predator|rovdyr],” he said. “It eats mice, birds’ eggs and berries. And apparently fat balls, too. They are very shy. I have lived here for forty years, and I have only seen one twice.”",
+    "The best picture came last. The pine marten was hanging [upside down|opp ned] from the roof of the feeder, with the fat ball in its mouth, staring straight into the camera. Ingrid burst out laughing. “It looks like it’s posing for a photo!”",
+    "Then she stopped laughing. “Grandad, will it eat the little birds?” Grandad thought about it. “The small birds sleep deep inside the thick spruce trees at night,” he said. “They are quite safe there. I think our friend is just looking for an easy meal in the cold.”",
+    "Ingrid was quiet for a moment. Then she had an idea. “What if we give it its own breakfast? Far away from the bird feeder?” Grandad smiled slowly. “That,” he said, “is a very good idea.”",
+    "So they made a plan. Grandad wrapped the pole of the bird feeder in a piece of smooth metal, so that nothing could climb it. Then they found an old tree stump at the edge of the forest. Every evening, Ingrid put out a fat ball and a handful of frozen lingonberries on the stump, and they moved the camera to point at it.",
+    "It worked. Night after night, the pine marten came to the stump. Sometimes it ate quickly and ran off. Sometimes it sat and nibbled the berries one by one, as if it had all the time in the world. Ingrid named it Lingo, because it loved lingonberries more than anything.",
+    "On the last day of the holiday, Grandad gave Ingrid a present wrapped in brown paper. It was the upside-down picture of Lingo in a small wooden frame. Underneath, Grandad had written: The thief who became a friend. Ingrid hugged him so hard that his glasses slipped.",
+    "On the train home, she looked out at the dark forest rushing past and wondered how many other secret visitors were out there in the snow, [unseen|usett] by everyone, except sometimes by a little green camera."
+   ]
+  },
+  {
+   "id": "auto-2026-12-19-2",
+   "title": "The Clock That Ran Backwards",
+   "auto": true,
+   "paras": [
+    "Jonas was late for everything. He was late for school, late for football practice, and once he was even late for his own birthday party, because he had been building a model spaceship and had forgotten to look at the time.",
+    "“One day,” his mum sighed, “you will be late for something really important.” Jonas just shrugged. “Time goes too fast,” he said. “It isn’t my fault.”",
+    "That Christmas holiday, Jonas and his mum went to stay with Great-Aunt Solveig in her old flat in Trondheim. The flat was full of plants, books and a sleepy ginger cat called Pepper. But the strangest thing was in the hallway. There stood a tall wooden [grandfather clock|gulvur] with a shiny brass [pendulum|pendel] that swung slowly from side to side.",
+    "On the first evening, Jonas stood in front of it and frowned. Something was wrong. The minute hand was not moving forwards. It was moving backwards, from seven to six, from six to five. Tick, tock. Tick, tock.",
+    "“Oh, that old thing,” said Aunt Solveig, when he asked her about it. “It has always done that. My father said it was a [stubborn|sta] clock.” She lowered her voice. “People say that if you [wind it up|trekker det opp] at midnight, it gives you one extra minute. But nobody has ever tried. Who would want just one minute?”",
+    "Jonas would. That night he lay awake until the house was completely quiet. At two minutes to twelve, he tiptoed into the hallway. The little brass key was hanging on a hook beside the clock. With shaking fingers, he put it into the keyhole and turned it. Once, twice, three times.",
+    "The clock struck twelve. And then everything stopped. The ticking stopped. Outside the window, the snowflakes hung in the air like tiny white stars. In the living room, Pepper the cat was [frozen|stivnet] in the middle of a yawn, with her pink tongue sticking out. Only Jonas could move.",
+    "For a moment he just stood there with his mouth open. Then he laughed and ran around the flat. He touched a snowflake through the open window. He ate a gingerbread biscuit from the tin in the kitchen. He made a funny face at the frozen cat. And then, with a soft click, the clock started ticking again. The snow fell. Pepper finished her yawn and looked at him in surprise. The minute was over.",
+    "“That was too short,” Jonas whispered, disappointed. But as he crept back to bed, he started thinking. A minute was short, but it was not nothing. Maybe it could be [useful|nyttig].",
+    "The next night, he wound up the clock again. This time he did not run around. He sat down at the kitchen table and finished the drawing of the harbour that he had started earlier. He was surprised by how much he could do in sixty seconds when he did not waste them.",
+    "On the third night, something happened that he had not planned. When the minute began, he noticed that the balcony door in the living room had blown open. Snow was drifting in onto Aunt Solveig’s favourite plants, and she had fallen asleep in her armchair with her knitting on her lap. Jonas closed the door, brushed the snow off the leaves and laid a blanket over her knees. When the clock started ticking again, Aunt Solveig was still asleep, and she was smiling.",
+    "After that, Jonas began to notice minutes everywhere, even in the daytime. One minute was enough to put his shoes by the door before bed. One minute was enough to pack his bag the evening before. One minute was enough to help his mum carry the shopping up the stairs. Time did not go too fast at all. He had just never paid attention to it before.",
+    "On the last morning of the holiday, they had to catch an early train. His mum came out of the bathroom in a hurry, expecting to drag Jonas out of bed. Instead, he was standing by the door, fully dressed, with his jacket on and his bag packed. She was so [astonished|forbløffet] that she nearly dropped her toothbrush.",
+    "Aunt Solveig hugged him goodbye in the hallway, right next to the grandfather clock. “Tell me,” she said quietly, with a [twinkle|glimt] in her eye, “did the old clock give you some extra time?”",
+    "Jonas looked at the pendulum, swinging slowly backwards and forwards. “No,” he said with a grin. “I think it just showed me how long a minute really is.” And for the first time in his life, Jonas was the first one at the station."
+   ]
+  },
+  {
    "id": "auto-2026-12-18-1",
    "title": "The Heaviest Suitcase",
    "auto": true,
@@ -3199,50 +3236,6 @@
     "The next morning, the corridors were dark and the candles flickered as the [procession|opptoget] moved slowly through the school. The song echoed off the walls. Afterwards, everyone crowded into the hall, and the buns disappeared in minutes. The headteacher had three. Ms Berg said they were the best she had tasted in twenty years.",
     "But that was not the end of the turmeric buns. Aksel had not had the heart to throw them away, so he had put them in a box with a sign: “Experimental buns – for the [adventurous|eventyrlystne] only.” By lunchtime the box was empty. It turned out that quite a lot of people liked curry in their buns, especially the teachers.",
     "Ms Berg found Aksel in the corridor afterwards. “I heard about your little [experiment|eksperiment],” she said. Aksel felt his cheeks go hot. “Next year,” she went on, “I think we might have to make two kinds. Ordinary ones and yours.” She winked. “Just remember to label them.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-09-1",
-   "title": "The Vanishing Crown",
-   "auto": true,
-   "paras": [
-    "Every year on the thirteenth of December, the pupils at Lia School walked through the dark corridors dressed in white, singing and carrying candles. This year, Mira had been chosen to be Lucia. She was going to wear the crown, a ring of green leaves with seven electric candles that had belonged to the school for more than thirty years.",
-    "On the morning of the twelfth, the day before the big event, Mira's teacher, Mr Dahl, came into the classroom looking pale. “I'm afraid I have bad news,” he said. “The Lucia crown has [disappeared|forsvunnet]. It was in the cupboard in the music room yesterday afternoon. This morning, the box was empty.”",
-    "The class went completely silent. Then everybody started talking at once. Mira felt her stomach drop. Without the crown, there would be no Lucia. Her best friend, Sindre, leaned towards her. “Don't worry,” he whispered. “We'll [solve|løse] this. We've read every detective book in the library.”",
-    "During the lunch break, they went to the music room. The door was not locked, which was normal, because the pupils used the room all the time. Sindre took out his grandmother's old [magnifying glass|forstørrelsesglass], which he always carried in his bag, just in case. Mira rolled her eyes, but she was secretly glad he had it.",
-    "“Look,” said Sindre, kneeling by the cupboard. On the floor lay a few tiny pieces of something shiny and gold. “Glitter,” said Mira. “Who uses gold glitter?” “The first graders,” said Sindre. “They've been making Christmas decorations all week.” It was their first [clue|spor].",
-    "Next to the glitter, they found something else: a small, muddy [footprint|fotavtrykk]. It was much smaller than Mira's shoe. “A child,” Sindre said slowly. “A small child with muddy boots.” Mira frowned. “But why would a first grader take the crown? They can't even reach the top shelf.” “Unless,” said Sindre, “somebody helped them.”",
-    "They decided to talk to a [witness|vitne]. The caretaker, Arvid, had stayed at school until late the evening before. He was fixing a radiator in the hallway when they found him. “Did you see anyone near the music room yesterday?” Mira asked. Arvid scratched his beard. “Well, one of the older boys stayed behind to help me carry chairs. He had a little girl with him.”",
-    "“Which boy?” asked Sindre. “Tall fellow. Red hat. Always whistling,” said Arvid. Mira and Sindre looked at each other. There was only one boy at Lia School who always whistled: Jonas from the sixth grade, whose little sister, Ada, was in the first grade.",
-    "Sindre wanted to go straight to Jonas and [accuse|anklage] him. Mira stopped him. “We don't have any [evidence|bevis],” she said. “Glitter and a footprint aren't enough. And maybe he didn't do anything wrong at all.” Sindre sighed. “Fine. But we'll keep an eye on him.”",
-    "After school, they followed Jonas at a distance, not too close, the way detectives did in books. He walked his little sister home, and they both went into a yellow house at the end of Birch Road. Through the kitchen window, Mira could see a warm light. And then she saw something else: seven small lights glowing in a circle.",
-    "“The crown!” whispered Sindre. Before Mira could stop him, he marched up to the door and rang the bell. Jonas opened it. When he saw them, his face turned as red as his hat. “Oh,” he said. “I guess you found out.”",
-    "In the kitchen, Ada was standing on a chair, wearing the crown. It was far too big for her and kept sliding down over one ear. The table was covered in gold glitter, glue and pieces of cardboard. “She was sick for two weeks and missed all the practices, so she can't walk with her class tomorrow,” Jonas explained [quietly|stille]. “She cried every night. So I borrowed the crown, just for one evening, so she could be Lucia at home. I was going to put it back early tomorrow morning. I'm really sorry.”",
-    "Ada looked at Mira with big, worried eyes. “Are you the real Lucia?” she asked. Mira nodded. Ada carefully took off the crown and held it out. “Then you need this. But I made one too.” She pointed to the table, where a cardboard crown lay drying, covered in gold glitter and paper candles.",
-    "Mira looked at the two crowns, and suddenly she had an idea. The next morning, at seven o'clock, all the lights at Lia School were switched off. The door to the dark hall opened, and the singing began. First came Lucia, with seven candles shining in her hair. And right behind her, in a white dress that was a little too long, walked a small girl in a cardboard crown, holding Mira's hand and singing louder than anyone else.",
-    "Mr Dahl never asked where the crown had been. But afterwards, he gave Sindre a [wink|blunk] and said, “I hear there are some excellent detectives at this school.” Sindre grinned and polished his magnifying glass. “Case closed,” he said."
-   ]
-  },
-  {
-   "id": "auto-2026-12-09-2",
-   "title": "Waiting for the Green Sky",
-   "auto": true,
-   "paras": [
-    "Lea had lived in Bergen all her life, and in Bergen it mostly rained. So when her parents told her that she was going to spend the first week of the Christmas holidays with her grandfather in Tromsø, she had only one wish: to see the northern lights.",
-    "“Grandpa says they look like green curtains [dancing|som danser] across the sky,” she told her friend Emil on the phone before she left. “I'm going to take the best photo in the world.” Emil was not [impressed|imponert]. “My cousin went to Tromsø and saw nothing but clouds,” he said. “For a whole week.”",
-    "Grandpa met her at the airport. He was wearing a huge fur hat and a smile that was even bigger. It was only two o'clock in the afternoon, but it was already dark. “Welcome to the polar night,” he said. “The sun is on holiday until the middle of January.”",
-    "That first evening, Lea stood in the garden for an hour with her camera. The sky was full of thick, grey clouds. Nothing happened. The second evening was the same. On the third evening, it snowed so much that she could hardly see the fence. “Be [patient|tålmodig],” Grandpa said, handing her a cup of hot blackcurrant juice. “The sky does what it wants. It doesn't care about our plans.”",
-    "On the fourth day, Grandpa looked at an app on his phone, then at the sky, and then at the app again. “Tonight,” he said [mysteriously|hemmelighetsfullt]. “But not here. Too many streetlights. Put on your warmest clothes.”",
-    "They drove out of town, along a narrow road between white mountains, until there were no more houses. Grandpa parked the car by a frozen lake. When Lea stepped out, the cold bit her cheeks. It was so quiet that she could hear her own heartbeat. The clouds had gone, and the sky was full of stars, more stars than she had ever seen in her life.",
-    "They waited. And waited. Grandpa poured coffee for himself and hot chocolate for Lea from a big thermos. He told her about the winters when he was a boy, when the snow was so deep that he had to climb out of the window to get to school. Lea was not sure she [believed|trodde på] him, but she liked the story anyway.",
-    "After an hour, her toes were frozen, and her camera battery was nearly dead because of the cold. “Maybe Emil was right,” she said quietly. “Maybe it won't come.” Grandpa didn't answer. He was looking at something behind her. “Turn around,” he said. “Slowly.”",
-    "Lea turned. At first she thought it was a thin cloud, a pale stripe low over the mountains. Then the stripe began to glow. It grew brighter and greener, and suddenly it was moving, [waving|bølget] across the sky like a giant ribbon in the wind. Pink edges appeared at the bottom, flickering and fading and coming back again.",
-    "Lea forgot all about her camera. She forgot her cold toes. She just stood there with her mouth open, staring upwards. “It's dancing,” she whispered. “It really is dancing.” Grandpa put his arm around her shoulders. “Your grandmother always said that the lights were the sky [celebrating|som feiret] something,” he said. “She never told me what.”",
-    "After a few minutes, Lea remembered the photo. She lifted the camera with shaking fingers and pressed the button. The screen showed a dark, messy picture with a green smudge in the corner. She pressed again. The camera beeped twice and switched off. The battery was dead.",
-    "“Oh no,” said Lea. “Now nobody will believe me.” Grandpa laughed. “Some things are better in your head than on a screen,” he said. “Close your eyes.” Lea closed her eyes. She could still see it: the green ribbon, the pink edges, the stars behind. “Now you'll remember it forever,” said Grandpa. “No battery needed.”",
-    "The lights danced for almost an hour. When they finally faded, the lake was dark again, and the only sound was the [crunch|knasingen] of their boots in the snow as they walked back to the car.",
-    "Back in Bergen after the holidays, Emil asked to see the photo. Lea showed him the dark picture with the green smudge. “That's it?” he said. “That could be anything. That could be a [blurry|uskarp] pickle.” Lea just smiled. She didn't need to [convince|overbevise] him. She had seen the sky dance, and she knew exactly what it looked like.",
-    "And the next winter, when Grandpa asked if she wanted to come again, she said yes before he had finished the question. This time, she packed three extra batteries and a pair of much warmer socks."
    ]
   },
   {
