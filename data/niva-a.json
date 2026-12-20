@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-20",
+   "name": "Dagens gloser: I havet (20. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "krabbe",
+     "en": "crab"
+    },
+    {
+     "no": "skjell",
+     "en": "shell/seashell"
+    },
+    {
+     "no": "tang",
+     "en": "seaweed"
+    },
+    {
+     "no": "sjøstjerne",
+     "en": "starfish"
+    },
+    {
+     "no": "bølge",
+     "en": "wave"
+    },
+    {
+     "no": "manet",
+     "en": "jellyfish"
+    },
+    {
+     "no": "sel",
+     "en": "seal"
+    },
+    {
+     "no": "hval",
+     "en": "whale"
+    },
+    {
+     "no": "blekksprut",
+     "en": "octopus"
+    },
+    {
+     "no": "fyrtårn",
+     "en": "lighthouse"
+    },
+    {
+     "no": "fisker",
+     "en": "fisherman"
+    },
+    {
+     "no": "fiskegarn",
+     "en": "fishing net"
+    },
+    {
+     "no": "hai",
+     "en": "shark"
+    },
+    {
+     "no": "delfin",
+     "en": "dolphin"
+    },
+    {
+     "no": "sjømann",
+     "en": "sailor"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-19",
    "name": "Dagens gloser: Musikkinstrumenter (19. desember)",
    "auto": true,
@@ -848,69 +915,6 @@
     {
      "no": "fest",
      "en": "party"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-06",
-   "name": "Dagens gloser: Leker og lekeplassen (6. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "leke",
-     "en": "toy"
-    },
-    {
-     "no": "dukke",
-     "en": "doll"
-    },
-    {
-     "no": "kosebamse",
-     "en": "teddy bear"
-    },
-    {
-     "no": "drage",
-     "en": "kite"
-    },
-    {
-     "no": "puslespill",
-     "en": "jigsaw/puzzle"
-    },
-    {
-     "no": "byggeklosser",
-     "en": "building blocks/blocks"
-    },
-    {
-     "no": "huske",
-     "en": "swing"
-    },
-    {
-     "no": "sklie",
-     "en": "slide"
-    },
-    {
-     "no": "sandkasse",
-     "en": "sandpit/sandbox"
-    },
-    {
-     "no": "klinkekuler",
-     "en": "marbles"
-    },
-    {
-     "no": "hoppetau",
-     "en": "skipping rope/jump rope"
-    },
-    {
-     "no": "brettspill",
-     "en": "board game"
-    },
-    {
-     "no": "terning",
-     "en": "dice"
-    },
-    {
-     "no": "klatrestativ",
-     "en": "climbing frame/jungle gym"
     }
    ]
   },
@@ -2599,6 +2603,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-20-1",
+   "title": "The Seal in the Harbour",
+   "auto": true,
+   "paras": [
+    "It is a cold Sunday morning in December. Ida and her little brother Jonas walk down to the harbour with Dad. The sky is grey, and the water is very still.",
+    "Ida likes the harbour. There are big boats and small boats. There is a red [lighthouse|fyrtårn] at the end of the [pier|brygge]. And there are always lots of noisy seagulls.",
+    "Suddenly Jonas stops. “Look!” he shouts. “There is a dog in the water!” Ida looks. A round, grey head is [floating|flyter] between two boats. It has big black eyes and long [whiskers|værhår].",
+    "Dad laughs. “That is not a dog,” he says. “That is a seal.” The seal looks at them for a moment. Then it [dives|dykker] under the water. Splash!",
+    "“Where did it go?” asks Jonas. They wait and wait. Ida counts to ten. Then the seal comes up again, right next to an old fishing boat. It has a fish in its mouth!",
+    "An old fisherman is standing on the boat. He has a blue hat and a big grey beard. “Good morning,” he says. “I see you have met Sofie.” “Sofie?” says Ida. “Does the seal have a name?”",
+    "The fisherman smiles. “I gave her that name. She comes here every winter. She is a little bit [cheeky|frekk]. She likes to steal fish from my [net|garn].”",
+    "Just then, the seal climbs up on a flat rock. She lies down and [stretches|strekker seg] like a cat. Then she yawns a big, long yawn.",
+    "“She looks so [lazy|lat],” says Jonas. Ida giggles. “She looks like Grandpa after Christmas dinner!” Dad and the fisherman laugh so much that the seagulls fly away.",
+    "“Can we touch her?” Jonas asks. “No,” says the fisherman kindly. “She is a wild animal. We must look at her from far away. Then she feels safe, and she comes back.”",
+    "They watch Sofie for a long time. Then she slides into the water and swims away. Ida waves. “Bye, Sofie! See you next Sunday!”",
+    "On the way home, Jonas is very quiet. Then he says, “When I grow up, I want to be a fisherman. Then I can see Sofie every day.” Dad smiles and takes his hand. Their cheeks are red and cold, but they are very happy."
+   ]
+  },
+  {
+   "id": "auto-2026-12-20-2",
+   "title": "Where Is Dad’s Other Slipper?",
+   "auto": true,
+   "paras": [
+    "Every morning, Dad puts on his old brown [slippers|tøfler]. They are soft and warm, and he loves them. But this morning, there is only one slipper by the bed.",
+    "“Where is my other slipper?” Dad asks. He looks under the bed. He looks behind the door. No slipper. He walks to the kitchen with one warm foot and one cold foot.",
+    "“Has anyone seen my slipper?” he asks. Emma is eating her [porridge|grøt]. “No,” she says. Mum is drinking coffee. “No,” she says. Bamse the puppy is sitting under the table. He says nothing. He just wags his tail.",
+    "“This is a [mystery|mysterium],” says Emma. She puts on Grandpa’s old hat. “I am a [detective|detektiv]. I will find the slipper!”",
+    "First, Emma looks for [clues|spor]. On the floor in the hall, she finds a little piece of brown [wool|ull]. Then she finds another piece by the stairs. And another one by the bathroom door.",
+    "“The clues go upstairs!” she shouts. She runs up the stairs. Dad runs after her, with only one slipper on. Bamse runs after Dad. His ears go up and down.",
+    "The clues stop at the [laundry basket|skittentøykurven]. Emma looks inside. There are socks, towels and a pink T-shirt. But there is no slipper.",
+    "Emma thinks hard. Then she sees something. Bamse is not looking at the basket. He is looking at his own bed in the corner. And he looks a little bit [guilty|skyldig].",
+    "Emma walks over to the dog bed. She lifts the blanket. And there it is! Dad’s brown slipper. It is a bit wet, and there are little holes in it. Next to it are two socks, a mitten and a toy car.",
+    "“Bamse!” says Dad. “You are a little [thief|tyv]!” Bamse wags his tail and licks Dad’s cold foot. Emma laughs so much that the hat falls off her head.",
+    "Dad puts on his wet slipper. “Yuck,” he says, but he is smiling. Mum comes upstairs and looks at the dog bed. “So that is where my mitten went!”",
+    "That afternoon, Emma and Dad buy Bamse a new toy. It is soft and brown, and it looks just like a slipper. Bamse loves it. And Dad’s slippers? They live on a high shelf now."
+   ]
+  },
+  {
    "id": "auto-2026-12-19-1",
    "title": "Grandma’s Old Accordion",
    "auto": true,
@@ -2927,42 +2969,6 @@
     "Suddenly, Maja shouts, “Noah! Look at you! You are skating without the chair!” Noah looks down at his feet. It is true. He is [gliding|glir] across the ice all by himself.",
     "He wobbles a little bit. But he does not fall. He does one slow, [careful|forsiktig] circle, and then another one. The small girl claps her hands.",
     "That evening, Noah drinks hot chocolate in the kitchen. His legs are tired, but his smile is huge. “Tomorrow,” he says, “I will help that girl again. Soon she can skate without the chair too.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-10-1",
-   "title": "The Wobbly Pancake Tower",
-   "auto": true,
-   "paras": [
-    "It is Saturday morning, and Nora wakes up early. The house is quiet. Mum and Dad are still asleep. Nora has a big idea. “I will make breakfast for everyone,” she whispers.",
-    "She tiptoes down to the [kitchen|kjøkkenet]. Her little brother Jonas is already there. He is sitting on the floor with his teddy bear. “What are you doing?” he asks. “I am making pancakes,” says Nora. “Can I help?” asks Jonas. “Yes, but we must be very quiet.”",
-    "Nora takes out a big [bowl|bolle]. She puts in [flour|mel], milk and two eggs. Jonas stirs with a wooden [spoon|skje]. He stirs very fast. Some flour lands on his nose. Some lands on the teddy bear. “Oops,” says Jonas, and they both giggle.",
-    "Nora knows that she must not use the [cooker|komfyren] alone. That is the rule. So she goes upstairs and wakes up Grandma, who is visiting for the weekend. Grandma puts on her glasses and smiles. “Pancakes? What a wonderful idea!”",
-    "Grandma heats the [frying pan|stekepannen]. Nora pours the batter from a [jug|mugge]. Sssss! The first pancake is round and golden. The second pancake looks like a cloud. The third one looks like a dog with long ears.",
-    "“Let's build a tower,” says Jonas. He puts the pancakes on top of each other on a big [plate|tallerken]. Five pancakes. Eight pancakes. Twelve pancakes! The tower is very tall now. It starts to [wobble|vakle].",
-    "“Careful!” says Grandma. Jonas holds the plate with both hands. He walks very slowly to the table. One step. Two steps. Three steps. The tower leans to the left, so Jonas leans to the right. The tower leans to the right, so Jonas leans to the left.",
-    "Just then, the door opens. Mum and Dad come in, still in their pyjamas. “What is that lovely smell?” asks Dad. Jonas turns around to say good morning. The tower wobbles one last time, and the top pancake slides off.",
-    "It flies through the air. It lands right on Dad's head, like a warm, soft hat. Everybody is quiet for a second. Then Dad starts to laugh. Mum laughs too. Grandma laughs so much that she has to sit down.",
-    "“This is the best hat I have ever had,” says Dad. He takes the pancake and eats it in three big bites. Then everybody sits down at the table. They eat pancakes with jam and sugar until they are completely [full|mette].",
-    "After breakfast, Nora and Jonas do the washing-up. Mum says that they can make breakfast again next Saturday. “But maybe,” she says with a wink, “we can build a smaller tower next time.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-10-2",
-   "title": "The Squirrel at the Window",
-   "auto": true,
-   "paras": [
-    "Ingrid lived in a red house at the edge of the forest. Every winter, she put out food for the birds. She hung a [bird feeder|fuglebrett] outside the kitchen window and filled it with seeds.",
-    "One cold morning, Ingrid looked out of the window. The feeder was empty! Yesterday it was full of seeds. “Who ate all the food?” she asked. Her dad shrugged. “Maybe the birds were very hungry,” he said.",
-    "Ingrid filled the feeder again. Then she sat by the window with a cup of hot chocolate and waited. She wanted to solve the [mystery|mysteriet].",
-    "First, a small blue bird came. It took one seed and flew away. Then two [sparrows|spurver] came. They hopped around and ate a little. That was not much.",
-    "Then something red jumped onto the feeder. It had a long, [fluffy|lodden] tail and small, pointy ears. It was a [squirrel|ekorn]! The squirrel sat in the middle of the feeder and filled its [cheeks|kinn] with seeds. Its face got rounder and rounder.",
-    "Ingrid laughed so much that she almost spilled her hot chocolate. “So you are the thief!” she said. The squirrel looked at her through the glass. Then it jumped down and ran to a tall pine tree.",
-    "“Where is it going?” Ingrid wondered. She put on her boots and her coat and went outside. The snow went crunch, crunch under her feet. She followed the tiny footprints to the tree.",
-    "At the bottom of the tree, there was a little hole between the [roots|røttene]. Ingrid bent down and looked. Inside the hole, there was a big pile of seeds, nuts and even a dried mushroom. The squirrel had a secret [pantry|matbod]!",
-    "“You are not a thief,” said Ingrid. “You are just getting ready for the long winter.” She did not take any of the seeds. She walked quietly back to the house.",
-    "That afternoon, Ingrid and her dad built a second feeder. This one was only for the squirrel. They filled it with nuts and hung it on the pine tree.",
-    "The next morning, the birds had their feeder, and the squirrel had its own. Everybody was happy. And every day after that, Ingrid sat by the window and watched her new friend with the fluffy tail."
    ]
   },
   {

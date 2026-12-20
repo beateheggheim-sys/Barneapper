@@ -1,6 +1,93 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-20",
+   "name": "Dagens gloser: Preposisjoner – hvor og hvorhen (20. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "ovenfor/over",
+     "en": "above"
+    },
+    {
+     "no": "nedenfor",
+     "en": "below"
+    },
+    {
+     "no": "under (inn under)",
+     "en": "underneath"
+    },
+    {
+     "no": "inni",
+     "en": "inside"
+    },
+    {
+     "no": "utenfor",
+     "en": "outside"
+    },
+    {
+     "no": "mot (i retning av)",
+     "en": "towards"
+    },
+    {
+     "no": "tvers over",
+     "en": "across"
+    },
+    {
+     "no": "langs",
+     "en": "along"
+    },
+    {
+     "no": "gjennom",
+     "en": "through"
+    },
+    {
+     "no": "blant",
+     "en": "among"
+    },
+    {
+     "no": "ovenpå",
+     "en": "upstairs"
+    },
+    {
+     "no": "nede/nedenunder",
+     "en": "downstairs"
+    },
+    {
+     "no": "i nærheten",
+     "en": "nearby"
+    },
+    {
+     "no": "oppå",
+     "en": "on top of"
+    },
+    {
+     "no": "på bunnen av",
+     "en": "at the bottom of"
+    },
+    {
+     "no": "rundt",
+     "en": "around"
+    },
+    {
+     "no": "forbi",
+     "en": "past"
+    },
+    {
+     "no": "ut av",
+     "en": "out of"
+    },
+    {
+     "no": "inn i",
+     "en": "into"
+    },
+    {
+     "no": "foran",
+     "en": "in front of"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-19",
    "name": "Dagens gloser: Dyreliv (19. desember)",
    "auto": true,
@@ -1048,85 +1135,6 @@
     {
      "no": "noter",
      "en": "sheet music"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-06",
-   "name": "Dagens gloser: Været (6. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "værmelding",
-     "en": "weather forecast"
-    },
-    {
-     "no": "torden",
-     "en": "thunder"
-    },
-    {
-     "no": "lyn",
-     "en": "lightning"
-    },
-    {
-     "no": "bris",
-     "en": "breeze"
-    },
-    {
-     "no": "yr (lett regn)",
-     "en": "drizzle"
-    },
-    {
-     "no": "sludd",
-     "en": "sleet"
-    },
-    {
-     "no": "hagl",
-     "en": "hail"
-    },
-    {
-     "no": "vindkast",
-     "en": "gust of wind/gust"
-    },
-    {
-     "no": "hetebølge",
-     "en": "heatwave"
-    },
-    {
-     "no": "mild",
-     "en": "mild"
-    },
-    {
-     "no": "fuktig",
-     "en": "humid"
-    },
-    {
-     "no": "tåkete",
-     "en": "foggy"
-    },
-    {
-     "no": "kjølig",
-     "en": "chilly"
-    },
-    {
-     "no": "vannpytt",
-     "en": "puddle"
-    },
-    {
-     "no": "paraply",
-     "en": "umbrella"
-    },
-    {
-     "no": "regnbyge",
-     "en": "shower"
-    },
-    {
-     "no": "det klarner opp",
-     "en": "it's clearing up"
-    },
-    {
-     "no": "det øsregner",
-     "en": "it's pouring"
     }
    ]
   },
@@ -2799,6 +2807,51 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-20-1",
+   "title": "The Lighthouse Logbook",
+   "auto": true,
+   "paras": [
+    "During the Christmas holiday, Maja and her cousin Elias went with their grandparents to a tiny island off the coast of Helgeland. Long ago, a lighthouse keeper had lived there with his family. Now the old keeper’s house was a cabin that families could rent, and the white lighthouse stood empty above the rocks, like a tall, silent guard.",
+    "The first evening, the wind was howling across the sea, so the cousins stayed inside and played cards by the fireplace. Grandma was knitting, and Grandpa had fallen asleep in his chair with his glasses on the tip of his nose.",
+    "“This is the most boring holiday ever,” Elias whispered. “No internet, no shops, nothing.” Maja did not answer. She was staring at the wooden wall beside the fireplace. One of the [planks|planker] looked slightly different from the others. It was a little darker, and there was a tiny gap along one side.",
+    "She knelt down and pressed it gently. With a soft click, the plank swung open. Behind it was a small [hollow|hulrom], and inside lay a thick book with a cracked leather cover.",
+    "Elias forgot all about the internet. Together they carried the book to the table and opened it carefully. The pages were yellow and the handwriting was old-fashioned, but they could read it. On the first page it said: Logbook. Lighthouse keeper A. Holm, 1931.",
+    "Most of the [entries|innførsler] were short. Wind from the north-west. Lamp lit at half past three. Fog in the morning. But near the end of the book, Maja found something different. It was a little poem, and under it was a drawing of the island with an X near the shore. The poem said: “Past the boathouse, along the shore, under the stone shaped like a door, my winter treasure waits for you. Look with care, and you will find it too.”",
+    "“A treasure map!” Elias said, much too loudly. Grandpa woke up with a snort. “What treasure?” he mumbled. The cousins showed him the logbook. Grandpa read the poem twice and scratched his beard. “Well,” he said slowly, “it is too dark and windy now. But tomorrow morning, if the weather is calm, we can take a look.”",
+    "Neither of them slept much that night. By morning, the storm had passed. The sea was smooth and silver, and the sun was a pale orange ball low above the [horizon|horisont]. After breakfast, the whole family put on boots, hats and warm jackets and walked down the path towards the old boathouse.",
+    "They walked past the boathouse and along the rocky shore. Seaweed was lying everywhere after the storm, and the air smelled of salt. Grandma found a perfect white shell. Elias found a piece of blue rope. But nobody found a stone shaped like a door.",
+    "“Maybe the sea took it,” Elias said, [disappointed|skuffet]. But Maja was not ready to give up. She climbed onto a big rock to get a better view. From up there, she could see something they had all missed. Between two boulders, half hidden under seaweed, stood a tall, flat stone. It was narrow at the top and wide at the bottom. It looked exactly like a little door.",
+    "Grandpa helped them push the seaweed aside. Under the stone, the ground was surprisingly dry. Elias dug with his hands, and soon his fingers touched metal. Slowly, he pulled out a small [tin|blikk] box, brown with rust.",
+    "The lid was stuck. Grandpa used his pocket knife, and finally it opened with a squeak. Inside, wrapped in [oilcloth|voksduk], there were three things: a brass whistle, a handful of colourful glass marbles and a folded letter.",
+    "Maja unfolded the letter and read it aloud. “To the child who finds this: My own children grew up on this island. The winters were long and quiet, so we hid little treasures for each other. Now it is your turn. Take the marbles, keep the whistle, and hide something new for the next child. Happy winter! A. H.”",
+    "For a moment nobody said anything. Then Grandma wiped her eyes. “What a lovely idea,” she said. Elias blew the whistle. It was surprisingly loud, and a group of [eider ducks|ærfugler] flew off the water, complaining noisily.",
+    "Back at the cabin, the cousins spent the whole afternoon deciding what to put in the box. In the end, they chose a postcard from their town, two chocolate coins, a drawing of the lighthouse and a letter of their own. Then they wrote a new poem in the logbook, drew a new map, and Grandpa helped them hide the box under a different stone.",
+    "On the boat back to the mainland, Elias leaned against the [railing|rekkverk] and looked back at the island. “You know what?” he said. “That was the best holiday ever.” Maja laughed. “Even without internet?” “Especially without internet,” said Elias, and he blew the old whistle one more time."
+   ]
+  },
+  {
+   "id": "auto-2026-12-20-2",
+   "title": "The Slowest Kicksled Team",
+   "auto": true,
+   "paras": [
+    "Every year, on the last Saturday before Christmas, the little village of Berglia held its famous [kicksled|spark] race. Teams of two raced along the frozen road around the lake. One person stood on the [runners|meiene] and kicked, while the other sat on the seat and shouted directions. The winners got a golden [trophy|pokal], and their names were painted on a board outside the village shop.",
+    "Theo and his best friend Amira had entered the race three years in a row, and they had come last three years in a row. “This year will be different,” Theo announced at school on Monday. “This year, we are going to train.”",
+    "Amira looked at him [doubtfully|tvilende]. “We said that last year.” “Yes, but last year we didn’t have a plan,” Theo said, and he pulled a crumpled piece of paper out of his pocket. On it he had written: 1. Run every morning. 2. Eat more porridge. 3. Fix the sled. 4. WIN.",
+    "The first morning, Theo overslept. The second morning, it snowed so much that they could hardly find the road. On the third morning they finally went out to practise, but the old kicksled, which had belonged to Amira’s great-grandmother, made a terrible squeaking noise, and one of the runners was bent.",
+    "“It sounds like an angry seagull,” Amira said. “It sounds like it wants to retire,” said Theo. Just then, Mrs Lund, their elderly neighbour, came out of her house with a cup of coffee. She watched them for a while and then said, “That sled needs grease, a new screw and some [patience|tålmodighet]. Bring it to my garage after school.”",
+    "Mrs Lund turned out to be full of surprises. Her garage was packed with tools, and on the wall hung an old photo of a young woman on a kicksled, holding up a golden trophy. “Is that you?” Amira asked. Mrs Lund just winked. “A long time ago,” she said. “Now, hand me that spanner.”",
+    "For the rest of the week, they worked on the sled every afternoon. Mrs Lund showed them how to straighten the bent runner, how to [polish|pusse] the metal until it shone, and how to wax it so that it slid like butter in a hot pan. She also gave them some advice. “Don’t start too fast,” she said. “The road around the lake is long. The team that wins is the team that still has energy at the end.”",
+    "On Saturday morning, half the village was standing along the road, wearing woolly hats and drinking hot blackcurrant juice. There were twelve teams. Some had brand-new, shiny sleds. The twins from the farm on the hill wore matching racing suits. Theo felt his stomach flip. “We look like we have come straight out of a museum,” he muttered. “Good,” said Amira. “Then nobody will expect anything.”",
+    "The starter raised a flag, and the teams [shot off|suste av gårde]. Almost everyone raced away at top speed, kicking wildly and shouting. Theo wanted to do the same, but Amira, sitting on the seat, held up her hand. “Remember what Mrs Lund said. Steady!” So Theo kicked with long, calm kicks while the other teams disappeared around the first bend.",
+    "For a while it looked like they would come last again. But halfway around the lake, things started to change. One team had stopped because the boy who was kicking was out of breath. Another team had skidded into a snowdrift and was laughing too much to get out. Theo and Amira glided past them both. The waxed runners hissed over the ice, and the sled did not squeak once.",
+    "At the last bend, only the twins were ahead of them. “Now!” Amira shouted. Theo kicked harder than he had ever kicked before. His legs were burning, and his breath came out in white clouds. Slowly, slowly, they crept closer. Ten metres. Five metres. Side by side.",
+    "The crowd was cheering so loudly that Theo could not hear himself think. Just before the finish line, one of the twins turned to look at them in surprise, and in that tiny moment Theo and Amira slid past. They crossed the line half a sled ahead.",
+    "“Did we win?” Theo gasped, falling into the snow. “We WON!” Amira screamed, and she hugged him so hard that his hat flew off. The twins came over and shook their hands. “That was a [sneaky|lur] plan,” one of them said with a grin. “We will beat you next year.” “You can try,” said Amira.",
+    "When the [mayor|ordføreren] handed them the golden trophy, Theo looked around for Mrs Lund. She was standing at the back of the crowd with her coffee cup, smiling. Theo and Amira ran over and pressed the trophy into her hands. “We couldn’t have done it without you,” Amira said.",
+    "Mrs Lund laughed and gave it back. “Nonsense. You did the kicking.” But that evening, when the names of the winners were painted on the board outside the shop, there were three names instead of two: Theo, Amira and, in small letters underneath, Coach Lund."
+   ]
+  },
+  {
    "id": "auto-2026-12-19-1",
    "title": "The Camera by the Bird Feeder",
    "auto": true,
@@ -3191,51 +3244,6 @@
     "At a quarter to eleven, Ola fell asleep on the sofa with his head on Mr Haugen’s coat. Mr Haugen gently moved Ola onto a cushion, took his pot and his headlamp, and went home through the sleet. The candles had burned down to short [stubs|stumper].",
     "And then, with a sudden click and a hum, the power came back. Every light in the house switched on at once. The fridge started humming again. The screen in the living room glowed blue. It was so bright that everyone [squinted|myste].",
     "Mum stood up to blow out the candles. Elias looked at the bright screen for a moment. Then he walked over, turned off the big ceiling light and sat back down at the table. “One more round of Storm?” he asked. Grandma’s eyes [twinkled|glitret]. “I thought you would never ask.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-10-1",
-   "title": "The Bottle at Low Tide",
-   "auto": true,
-   "paras": [
-    "The [tide|tidevannet] was lower than Sigrid had ever seen it. Rocks that were usually hidden now stood out of the water like the backs of sleeping whales, covered in slippery seaweed. Her grandfather had told her that this only happened a few times a year, when the moon pulled the sea further away than normal.",
-    "“Come on,” said her cousin Magnus, who was already halfway across the beach. “If we hurry, we can walk all the way out to the lighthouse.” Sigrid zipped up her jacket. The wind smelled of salt and cold. She had lived in the little fishing village her whole life, but she had never been out to the lighthouse without a boat.",
-    "They jumped from stone to stone. Crabs [scuttled|pilte] sideways into the cracks, and once Magnus slipped and got one boot full of icy water. He complained loudly for about a minute, then forgot all about it, because Sigrid had stopped and was pointing at something stuck between two rocks.",
-    "It was a bottle. Not a plastic one, but an old, thick bottle made of green glass, with a cork pushed hard into the top. Inside, they could see a rolled-up piece of paper.",
-    "“A message in a bottle,” whispered Magnus. “That's not real. That only happens in films.” “Well, it's happening now,” said Sigrid. She picked it up carefully. The glass was scratched and [cloudy|uklart], as if it had been rolling around on the sea floor for a very long time.",
-    "They sat down on a dry rock at the foot of the lighthouse. It took them ages to get the cork out, but finally Magnus managed to pull it loose with his teeth, which Sigrid thought was disgusting. She shook out the paper and unrolled it. The ink had faded, but most of the words could still be read.",
-    "“To whoever finds this,” Sigrid read aloud. “My name is Edvard, and I am eleven years old. Today I went out in my grandfather's boat for the first time without him. I was very [seasick|sjøsyk], but I did not tell anyone. I am writing this in the [harbour|havna] in Vika. If you find this bottle, please tell me how far it travelled.” At the bottom there was a date. It was from more than fifty years ago.",
-    "Magnus let out a long whistle. “Fifty years! He's not eleven anymore. He must be a grandfather himself.” “If he still lives in Vika,” said Sigrid. Vika was the next village along the coast, about twenty minutes away by car. Sigrid felt a strange, fizzy feeling in her stomach, the kind she usually got before a football match.",
-    "They hurried back before the tide turned. By the time they reached the beach, the water was already creeping back over the rocks they had walked on. Sigrid looked back at the lighthouse, standing alone in the sea again, and was glad they had not stayed out there any longer.",
-    "At home, Grandad was sitting in the kitchen mending a fishing net. Sigrid put the bottle and the letter on the table in front of him. He read the letter slowly, his eyebrows climbing higher and higher. Then he took off his glasses. “Edvard,” he said. “Edvard Lunde. I went to school with him. He became a [captain|kaptein] on one of the big ferries.”",
-    "“Does he still live in Vika?” asked Magnus. Grandad nodded. “In the yellow house down by the boats. I see him at the shop sometimes. We talk about the weather and complain about the price of coffee.” He chuckled. “I never knew he was seasick as a boy.”",
-    "The next morning, Grandad drove them to Vika. Sigrid held the bottle on her lap the whole way. The yellow house was easy to find. An old man with a white beard was outside, painting a small wooden rowing boat. He looked up in surprise when three people walked up his path, one of them holding a green bottle.",
-    "Sigrid did not know how to begin, so she just held it out. The old man stared at it. Then he put down his brush, wiped his hands on his trousers and took the bottle with both hands. For a long moment, he said nothing at all. “I threw this from the end of the [pier|brygga],” he said finally, in a quiet voice. “I was sure it would go all the way to America.”",
-    "“It went about four kilometres,” said Magnus. Sigrid poked him with her elbow, but the old man burst out laughing. He laughed so hard that he had to sit down on the edge of his boat. “Four kilometres in fifty years! That's even slower than my old ferry.”",
-    "He invited them inside for waffles. He showed them pictures of the ships he had sailed on and told stories about storms, a cheerful [crew|mannskap] and a parrot that once lived on board. When it was time to go, he gave Sigrid a new letter, folded and sealed in an envelope. “For the next person,” he said with a wink. “Maybe this time it'll reach America.”",
-    "That evening, Sigrid and Magnus stood at the end of the pier in their own village and threw the bottle as far as they could. It bobbed on the dark water, [floated|fløt] for a moment in the beam from the lighthouse, and then drifted slowly out to sea."
-   ]
-  },
-  {
-   "id": "auto-2026-12-10-2",
-   "title": "The Saffron Bun Disaster",
-   "auto": true,
-   "paras": [
-    "Every year on the thirteenth of December, the sixth graders at Bakkeli School walked through the dark corridors in long white gowns, carrying candles and singing the Lucia song. And every year, the sixth graders also baked the saffron buns that were handed out afterwards. This year it was Aksel's class, and Aksel had been given the most important job of all: he was in charge of the buns.",
-    "“It's easy,” said Ms Berg, their teacher, handing him a recipe. “Flour, milk, butter, sugar, yeast and saffron. You just have to [measure|måle] carefully.” Aksel nodded confidently. He had watched his dad bake bread lots of times. How hard could it be?",
-    "On the afternoon of the twelfth, Aksel and his two best friends, Leah and Jonas, met in the school kitchen. They put on aprons and washed their hands. Leah read out the recipe while Jonas weighed the flour. Aksel was in charge of the saffron, which came in a tiny packet no bigger than a stamp.",
-    "“Is that all?” said Jonas, looking at the packet. “That won't make anything yellow.” “It says one packet,” said Leah. “But we're making a triple batch,” said Aksel. “So we need three packets.” He searched the cupboard. There were no more packets of saffron. But there was a big jar of something bright yellow with a label that said “[Turmeric|Gurkemeie]”.",
-    "“That's basically the same thing,” said Aksel. “It's yellow, isn't it?” Leah looked [doubtful|tvilende]. “I'm not sure that's how spices work.” But Aksel had already unscrewed the lid. He tipped in one spoonful, then another, and then, just to be safe, a third.",
-    "The [dough|deigen] turned the colour of a traffic light. Not the yellow one – it was more orange than that. Jonas leaned over the bowl and sniffed. “It smells like my uncle's curry,” he said. “Is that bad?” asked Aksel. “It depends,” said Jonas. “Do you like curry in your buns?”",
-    "They shaped the dough into little S-shapes with a raisin in each curl, just like the picture. When they took the first tray out of the oven, the whole kitchen went quiet. The buns were enormous, shiny and so bright that they almost seemed to [glow|gløde]. Leah took a photo. “They look amazing,” she admitted. “Like tiny suns.”",
-    "Then Jonas took a bite. He chewed slowly. His eyes began to water. “Well?” said Aksel. Jonas swallowed. “They're… interesting,” he said in a high voice, and drank a whole glass of water without stopping.",
-    "Aksel tried one himself. It was not sweet at all. It tasted warm and earthy and a little bit like soup. He sat down heavily on a chair. “Tomorrow,” he said, “the whole school is going to eat these. The parents are coming. The headteacher is coming. Everyone is going to know that I [ruined|ødela] Lucia.”",
-    "“Not necessarily,” said Leah. She had that look on her face that meant she was planning something. “We still have time. The shop doesn't close until eight.” Jonas checked his phone. “It's twenty past six.” “Then we'd better hurry,” said Leah, already pulling off her apron.",
-    "They ran all the way to the shop through the snow. The woman at the checkout raised her eyebrows when three out-of-breath kids put three packets of saffron, two bags of flour and a block of butter on the counter and began counting coins from their pockets. They were exactly four kroner short. Without a word, the woman paid the rest herself. “Lucia tomorrow?” she asked, smiling. They nodded. “I remember those days,” she said.",
-    "Back in the school kitchen, they started again from the beginning. This time Leah read every line of the recipe twice, and nobody was allowed to add anything that was not on the list. It was almost ten o'clock when the last tray came out of the oven, golden, soft and smelling exactly the way Lucia buns should smell. When Aksel's dad came to pick them up, he found all three of them asleep on the bench by the door, covered in flour.",
-    "The next morning, the corridors were dark and the candles flickered as the [procession|opptoget] moved slowly through the school. The song echoed off the walls. Afterwards, everyone crowded into the hall, and the buns disappeared in minutes. The headteacher had three. Ms Berg said they were the best she had tasted in twenty years.",
-    "But that was not the end of the turmeric buns. Aksel had not had the heart to throw them away, so he had put them in a box with a sign: “Experimental buns – for the [adventurous|eventyrlystne] only.” By lunchtime the box was empty. It turned out that quite a lot of people liked curry in their buns, especially the teachers.",
-    "Ms Berg found Aksel in the corridor afterwards. “I heard about your little [experiment|eksperiment],” she said. Aksel felt his cheeks go hot. “Next year,” she went on, “I think we might have to make two kinds. Ordinary ones and yours.” She winked. “Just remember to label them.”"
    ]
   },
   {
