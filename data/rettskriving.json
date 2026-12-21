@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-21",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "skygge",
+       "skyge",
+       "sjygge"
+      ],
+      [
+       "hvit",
+       "vit",
+       "hvid"
+      ],
+      [
+       "kjapp",
+       "sjapp",
+       "kjap"
+      ],
+      [
+       "himmel",
+       "himel",
+       "himmell"
+      ]
+     ],
+     "og": [
+      [
+       "Vi bygde en snøhule ___ krøp inn i den.",
+       "og"
+      ],
+      [
+       "Det er deilig ___ drikke varm kakao.",
+       "å"
+      ],
+      [
+       "Husket du ___ ta på deg votter?",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "plutselig",
+       "plutseli",
+       "plutslig"
+      ],
+      [
+       "ulykke",
+       "ulyke",
+       "ullykke"
+      ],
+      [
+       "sjelden",
+       "skjelden",
+       "sjellden"
+      ],
+      [
+       "kjærlighet",
+       "sjærlighet",
+       "kjærlihet"
+      ]
+     ],
+     "og": [
+      [
+       "Hun spente på seg skiene ___ suste ned bakken.",
+       "og"
+      ],
+      [
+       "Vi klarte ikke ___ finne den andre votten.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ sola snur, blir dagene lengre igjen.",
+       "Når"
+      ],
+      [
+       "Skynd deg, bussen går ___!",
+       "nå"
+      ],
+      [
+       "Ingen visste ___ snøstormen ville gi seg.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "assosiasjon",
+       "asosiasjon",
+       "assosiasion"
+      ],
+      [
+       "imponerende",
+       "inponerende",
+       "imponerene"
+      ],
+      [
+       "abonnement",
+       "abonement",
+       "abonnemang"
+      ],
+      [
+       "katastrofe",
+       "kattastrofe",
+       "katastroffe"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi inviterte ___ til å bygge snøhule sammen med oss.",
+       "dem"
+      ],
+      [
+       "___ bodde i et gammelt hus ved fjorden.",
+       "De"
+      ],
+      [
+       "Vet du hvorfor ___ kom så sent?",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "snøstorm",
+       "snø storm",
+       "snø-storm"
+      ],
+      [
+       "ordbok",
+       "ord bok",
+       "ord-bok"
+      ],
+      [
+       "postkasse",
+       "post kasse",
+       "post-kasse"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-20",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "juleverksted",
        "jule verksted",
        "jule-verksted"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-07",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjære",
-       "sjære",
-       "kjærre"
-      ],
-      [
-       "gjerde",
-       "jerde",
-       "gjerrde"
-      ],
-      [
-       "tusen",
-       "tussen",
-       "tusenn"
-      ],
-      [
-       "god",
-       "go",
-       "godd"
-      ]
-     ],
-     "og": [
-      [
-       "Mamma ba meg ___ henge opp jakken.",
-       "å"
-      ],
-      [
-       "Vi laget snølykter ___ satte lys i dem.",
-       "og"
-      ],
-      [
-       "Det er spennende ___ åpne adventskalenderen.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "ordentlig",
-       "ordentli",
-       "orntlig"
-      ],
-      [
-       "etterpå",
-       "etterpo",
-       "eterpå"
-      ],
-      [
-       "svømme",
-       "svømmme",
-       "svøme"
-      ],
-      [
-       "veldig",
-       "vældig",
-       "veldi"
-      ]
-     ],
-     "og": [
-      [
-       "Mormor lærte oss ___ lage lefser.",
-       "å"
-      ],
-      [
-       "Vi pyntet pepperkakene ___ la dem i en boks.",
-       "og"
-      ]
-     ],
-     "naar": [
-      [
-       "___ vi kommer fram, skal vi bade.",
-       "Når"
-      ],
-      [
-       "Mamma sier at vi må legge oss ___.",
-       "nå"
-      ],
-      [
-       "Han spurte ___ toget skulle gå.",
-       "når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "entusiastisk",
-       "entusiasstisk",
-       "entusjastisk"
-      ],
-      [
-       "ekspedisjon",
-       "eksspedisjon",
-       "ekspedisjonn"
-      ],
-      [
-       "illusjon",
-       "ilusjon",
-       "illusion"
-      ],
-      [
-       "karriere",
-       "karierre",
-       "kariere"
-      ]
-     ],
-     "dem": [
-      [
-       "Jeg lånte ___ boken min.",
-       "dem"
-      ],
-      [
-       "___ som bor i nabohuset, har fått en valp.",
-       "De"
-      ],
-      [
-       "Lærerne sa at ___ var fornøyde med prosjektet.",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "kakaokopp",
-       "kakao kopp",
-       "kakao-kopp"
-      ],
-      [
-       "vaffeljern",
-       "vaffel jern",
-       "vaffel-jern"
-      ],
-      [
-       "lommelykt",
-       "lomme lykt",
-       "lomme-lykt"
       ]
      ]
     }

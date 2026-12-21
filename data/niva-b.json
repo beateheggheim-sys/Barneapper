@@ -1,6 +1,81 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-21",
+   "name": "Dagens gloser: Engelske uttrykk (idiomer) (21. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "lett som en plett",
+     "en": "a piece of cake"
+    },
+    {
+     "no": "svært sjelden",
+     "en": "once in a blue moon"
+    },
+    {
+     "no": "å bryte isen",
+     "en": "to break the ice"
+    },
+    {
+     "no": "å få kalde føtter",
+     "en": "to get cold feet"
+    },
+    {
+     "no": "å holde øye med",
+     "en": "to keep an eye on"
+    },
+    {
+     "no": "å være lutter øre",
+     "en": "to be all ears"
+    },
+    {
+     "no": "å avsløre hemmeligheten",
+     "en": "to let the cat out of the bag"
+    },
+    {
+     "no": "bedre sent enn aldri",
+     "en": "better late than never"
+    },
+    {
+     "no": "å treffe spikeren på hodet",
+     "en": "to hit the nail on the head"
+    },
+    {
+     "no": "å føle seg litt dårlig",
+     "en": "to feel under the weather"
+    },
+    {
+     "no": "å gi en hjelpende hånd",
+     "en": "to lend a hand/to give a hand"
+    },
+    {
+     "no": "å være i den sjuende himmel",
+     "en": "to be on cloud nine/to be over the moon"
+    },
+    {
+     "no": "å koste skjorta",
+     "en": "to cost an arm and a leg/to cost a fortune"
+    },
+    {
+     "no": "det regner bøtter og spann",
+     "en": "it's raining cats and dogs/it's pouring down"
+    },
+    {
+     "no": "å sove som en stein",
+     "en": "to sleep like a log"
+    },
+    {
+     "no": "øvelse gjør mester",
+     "en": "practice makes perfect"
+    },
+    {
+     "no": "å være glad i søtsaker",
+     "en": "to have a sweet tooth"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-20",
    "name": "Dagens gloser: Preposisjoner – hvor og hvorhen (20. desember)",
    "auto": true,
@@ -1060,81 +1135,6 @@
     {
      "no": "vill",
      "en": "wild"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-07",
-   "name": "Dagens gloser: Musikk og konsert (7. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "scene",
-     "en": "stage"
-    },
-    {
-     "no": "applaus",
-     "en": "applause"
-    },
-    {
-     "no": "dirigent",
-     "en": "conductor"
-    },
-    {
-     "no": "melodi",
-     "en": "tune/melody"
-    },
-    {
-     "no": "rytme",
-     "en": "rhythm"
-    },
-    {
-     "no": "sangtekst",
-     "en": "lyrics"
-    },
-    {
-     "no": "å opptre",
-     "en": "to perform"
-    },
-    {
-     "no": "å bukke",
-     "en": "to bow"
-    },
-    {
-     "no": "å synge falskt",
-     "en": "to sing out of tune"
-    },
-    {
-     "no": "høyttaler",
-     "en": "loudspeaker/speaker"
-    },
-    {
-     "no": "ekko",
-     "en": "echo"
-    },
-    {
-     "no": "sceneskrekk",
-     "en": "stage fright"
-    },
-    {
-     "no": "refreng",
-     "en": "chorus"
-    },
-    {
-     "no": "ekstranummer",
-     "en": "encore"
-    },
-    {
-     "no": "å klappe",
-     "en": "to clap"
-    },
-    {
-     "no": "generalprøve",
-     "en": "dress rehearsal"
-    },
-    {
-     "no": "noter",
-     "en": "sheet music"
     }
    ]
   },
@@ -2807,6 +2807,49 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-21-1",
+   "title": "Grandpa’s English Homework",
+   "auto": true,
+   "paras": [
+    "Grandpa was seventy-four years old when he decided to learn English properly. He had an old friend in Scotland called Hamish, whom he had met on a fishing boat many years ago. In April, Hamish was going to turn seventy-five, and Grandpa was invited to the party.",
+    "“I even have to [give a speech|holde en tale],” he told Selma one rainy afternoon in December. They were sitting at his kitchen table, and in front of him lay a brand-new notebook. “My teacher at the evening class says that I speak like a dictionary. She wants us to learn idioms.”",
+    "“What are idioms?” asked Selma. “[Expressions|Uttrykk] that don’t mean exactly what they say,” Grandpa explained. “Listen to this one. It’s raining cats and dogs!” He pointed proudly at the window. Selma looked out. “I can only see rain,” she said, and Grandpa laughed until his glasses slid down his nose.",
+    "Selma was good at English, so she promised to lend a hand. Every Monday after school, she cycled to Grandpa’s flat. They drank tea, ate far too many biscuits and practised. “You have a sweet tooth,” said Selma. “No,” Grandpa answered seriously, “I have [false teeth|gebiss].” Selma nearly choked on her tea.",
+    "The biggest problem was that Grandpa mixed everything together. He loved Norwegian expressions, and he [translated|oversatte] them word for word. “There are owls in the moss,” he said when he could not find his keys. “Now you are completely out bicycling,” he said when Selma forgot the date.",
+    "“Grandpa, nobody in Scotland will understand that!” Selma groaned. “They will think there are real owls!” Grandpa scratched his chin. “But in Norwegian it’s a perfectly good way to say that something is [suspicious|mistenkelig].” Selma wrote a new rule in his notebook: No owls. No bicycles.",
+    "By February, Grandpa had filled three notebooks. He put yellow notes all over the flat. On the fridge it said “a piece of cake”, on the bathroom mirror “practice makes perfect”, and above his bed “to sleep like a log”. Even his neighbour, Mrs Dahl, had started saying “better late than never” whenever the lift was slow.",
+    "Then, one week before the trip, Grandpa rang. His voice sounded small. “I’m not going,” he said. “I’ll just send a card.” Selma put on her shoes at once and cycled over to him.",
+    "The speech lay on the table, and half of it was [crossed out|strøket over]. “What if I say everything wrong?” said Grandpa. “What if they laugh at me?” Selma sat down beside him. “You’ve got cold feet,” she said. Grandpa looked down at his slippers. “They are quite warm, actually,” he said, and then he understood, and a tiny smile appeared.",
+    "“Do you remember when I had to sing at school?” Selma asked. “I was so nervous that I wanted to hide in the [cloakroom|garderoben]. You told me that people don’t remember the mistakes. They remember that you dared.” Grandpa was silent for a while. “That was rather wise of me,” he [admitted|innrømmet]. Then he picked up his pen.",
+    "Two weeks later, Selma got a video from Scotland. There was Grandpa, in his best suit, in a room full of strangers. He held his paper with both hands. “Dear Hamish,” he began. “We meet only once in a blue moon, but you are always in my heart.” It was perfect. Selma held her breath.",
+    "Then Grandpa turned the page and stopped. He looked at the paper, turned it over and looked again. The next page was [missing|borte]. The room was completely quiet. Selma could hardly watch.",
+    "Grandpa put the paper in his pocket. “Well,” he said, “now there are owls in the moss.” For a second, nobody made a sound. Then Hamish began to laugh, and soon the whole room was laughing with him. Grandpa explained the owls, and after that he explained the bicycle. He told them about the fishing boat, the storm and the soup that had landed on the ceiling. He didn’t need the paper at all.",
+    "When he came home, Grandpa was on cloud nine. “It really broke the ice,” he told Selma. “And do you know what? Now everybody in Hamish’s village says that there are owls in the moss.” Selma opened his notebook and found her old rule. She drew a thick line through it and wrote a new one: Always bring an owl."
+   ]
+  },
+  {
+   "id": "auto-2026-12-21-2",
+   "title": "The Shop on the Longest Night",
+   "auto": true,
+   "paras": [
+    "On the way home from handball practice, Liv always took the shortcut through Smedgata. It was a narrow street with an empty bakery, a bicycle [repair shop|verksted] and a grey wall. She had walked past that wall hundreds of times. She was absolutely sure that there had never been a door in it.",
+    "But on the twenty-first of December, there was. It was round and green, and a warm light was shining through its little window. Above it hung a wooden sign: “Lost and Found. Open on the longest night.” Liv stood in the snow and read it twice. Then she pushed the door open.",
+    "A bell rang softly. Inside, there were shelves from the floor to the ceiling, and on every shelf stood glass jars with neat [labels|etiketter]. Behind the counter sat a tiny old woman with silver hair and an enormous yellow cardigan. “Good evening,” she said. “Better late than never. What have you lost?”",
+    "“Nothing, I think,” said Liv. She bent down to look at the jars. She had expected keys and mittens, but the labels were very strange. “The smell of Grandmother’s kitchen,” she read. “The name of a song. A good idea from the middle of the night.” She turned around. “Are these real?”",
+    "“Of course,” said the woman. “People lose such things all the time, and somebody has to [take care of|ta vare på] them. I collect them all year, and tonight people can have them back.” She lifted down a small blue jar and opened the lid [a crack|på gløtt]. For a moment, the whole shop smelled of summer rain. Then she closed it again.",
+    "Liv walked slowly along the shelves. There were lost jokes that giggled when she came near, and a jar of lost patience, which was very large and almost full. “That one belongs to parents, mostly,” the woman explained.",
+    "At the very end of the bottom shelf stood a jar that was glowing faintly, like a night light. Liv [knelt|knelte] down and wiped the dust off the label. Her heart jumped. It said: “Liv’s courage. Lost in October.”",
+    "She remembered it at once. In October, she had missed the last [penalty shot|straffekast] in the most important match of the autumn. Nobody had been angry, but since that day she had always passed the ball to someone else. Her coach had asked her why, and Liv had just [shrugged|trukket på skuldrene].",
+    "“How much does it cost?” she asked quietly. She had only twenty kroner in her pocket. “An arm and a leg,” said the woman. Then she saw Liv’s face and chuckled. “I’m only joking! It costs one story. You must tell me how you lost it, from beginning to end.”",
+    "So Liv told her. She told her about the noise in the hall, the sweaty ball in her hands and the sound when it hit the [post|stolpen]. She told her how she had lain awake that night and played the shot in her head again and again. She had never told anybody that before, and it was surprisingly good to say it out loud. The old woman didn’t interrupt her once. She was all ears.",
+    "When Liv had finished, the woman put the jar on the counter. “You may open it now,” she said. Liv [unscrewed|skrudde av] the lid and held her breath. But the jar was empty. There was no light, no smell and no sound. “There’s nothing in it!” she cried.",
+    "“No,” said the woman kindly, “not any more. It went back to you while you were talking.” Liv put a hand on her chest. Perhaps it was only the warm room, but something in there felt lighter than it had done for weeks.",
+    "A clock struck seven, and Liv [gasped|gispet]. Dinner! She thanked the woman, ran out into the snow and hurried down the street. At the corner she turned around to wave. The wall was grey and empty. There was no door, no sign and no light, only her own footprints, which began in the middle of nowhere.",
+    "In January, Liv’s team played in a [tournament|turnering] in the big hall. With ten seconds left, the score was level, and they got a penalty shot. The coach looked along the bench. “Who wants it?” Liv’s stomach was full of butterflies, but she was already on her feet. “I’ll take it,” she said.",
+    "She didn’t think about October. She took a deep breath, looked at the goalkeeper and threw. And while her teammates came running towards her, shouting and cheering, she was sure that she could hear a small bell ringing softly, somewhere far away."
+   ]
+  },
+  {
    "id": "auto-2026-12-20-1",
    "title": "The Lighthouse Logbook",
    "auto": true,
@@ -3201,49 +3244,6 @@
     "In the afternoon, Emil’s dad came out with a flask of hot chocolate and a bag of cinnamon buns. He stood at the edge of the rink for a long time, watching. Then he went into the garage and came back with a pair of very old hockey skates. “I haven’t worn these for twenty years,” he said. “Don’t laugh.”",
     "Of course, they laughed. Emil’s dad [wobbled|vaklet] like a newborn calf, waved his arms in circles and finally sat down with a thump in the middle of the ice. Mia laughed so much that she slipped and sat down right next to him. “Step six!” Emil shouted, and this time everybody laughed together, even Mia.",
     "That night, Emil crossed out the old plan on his bedroom wall and wrote a new one underneath. It had only one step: 1. Do it again next winter, with the whole [neighbourhood|nabolaget]."
-   ]
-  },
-  {
-   "id": "auto-2026-12-11-1",
-   "title": "The Treehouse Plan",
-   "auto": true,
-   "paras": [
-    "Sander and Amira had been best friends since kindergarten, and for almost as long they had dreamed of building a treehouse. Every summer they talked about it, and every summer something got in the way: a broken arm, a trip abroad, a summer so rainy that the garden turned into a swamp. But this autumn holiday, Sander’s grandfather finally said yes.",
-    "“The old apple tree is strong enough,” Grandpa Torleif said, patting its thick [trunk|stamme]. “It has survived sixty winters. I think it can survive two eleven-year-olds. But first, I want to see a plan.”",
-    "That evening, the two friends sat at the kitchen table with paper and pencils. Sander drew fast. His treehouse had three floors, a tower with a flag, a slide and a secret tunnel. Amira drew slowly and carefully. Her treehouse was one wide platform with a roof, a window and a [railing|rekkverk] all the way around.",
-    "“Yours is boring,” said Sander. “Yours is impossible,” said Amira. “Where are we going to find wood for three floors? And how does a tunnel even work in a tree?” Sander [frowned|rynket pannen]. He did not have an answer to the tunnel question, so he folded his arms and said nothing at all.",
-    "The next morning, Grandpa studied both drawings for a long time. Then he laughed. “Sander, you have the best ideas. Amira, you have the best [sketch|skisse]. A good builder needs both.” He put the two drawings side by side on the workbench. “What if we start with Amira’s platform, and then add one or two things from Sander’s?”",
-    "They argued about which things it should be for almost an hour. In the end they agreed on the flag, and on a [rope ladder|taustige] instead of ordinary steps. It was only a small [compromise|kompromiss], but it was a start.",
-    "Grandpa took out his old toolbox. It smelled of oil and sawdust. “Rule number one,” he said, holding up a yellow tape measure. “Measure twice, cut once.” Amira wrote it on the back of her sketch. Sander rolled his eyes, but later he would remember it.",
-    "For three days they worked in the garden. Amira measured every plank. Sander carried wood, held the ladder and hammered nails – usually into the wood, and once into his own thumbnail. Grandpa did all the sawing, because that was rule number two. They wore safety goggles that made them look like giant insects, and they burst out laughing every time they looked at each other.",
-    "On the third afternoon, Sander got impatient. The last plank for the floor needed to be cut, and he did not want to wait while Amira measured it again. “It looks right,” he [muttered|mumlet], and he drew a quick pencil line himself. Grandpa cut where the line was. But when they lifted the plank into place, it was ten centimetres too short. Now there was a gap in the floor, big enough for a foot to slip through.",
-    "Sander’s face went red. He waited for Amira to say, “I told you so.” But she only looked at the gap, tilted her head and said, “We could turn it into a [hatch|luke].” “A what?” “A little door in the floor, for the rope ladder. Then you climb up through the floor instead of over the edge. It’s almost like your secret tunnel.”",
-    "Sander stared at her. Then he grinned. “That’s actually brilliant.” Grandpa found two small hinges at the bottom of the toolbox, and by dinner time the treehouse had a hatch that opened and closed with a satisfying click. It was a little [crooked|skjev], but it worked perfectly.",
-    "On the last day of the holiday, they hung up the rope ladder and tied the flag to the highest branch. Sander had painted it himself: a red apple on a blue background. Amira had insisted that the treehouse should have a name, so above the window they nailed a small sign that said THE APPLE HOUSE.",
-    "When everything was finished, Grandpa climbed up to inspect it. He bounced once, very carefully, in the middle of the floor. Nothing moved. Nothing creaked. “Very [sturdy|solid],” he announced, and both children cheered so loudly that the neighbour’s cat ran under the hedge.",
-    "That evening, they sat in the treehouse with blankets and a thermos of hot cocoa while the sky turned pink behind the mountains. “Next year,” said Sander, “we can build the second floor.” Amira laughed. “Only if you measure twice.” “Measure twice, cut once,” said Sander. And this time, he did not roll his eyes."
-   ]
-  },
-  {
-   "id": "auto-2026-12-11-2",
-   "title": "The Night the Lights Went Out",
-   "auto": true,
-   "paras": [
-    "The storm had been coming all day. By four o’clock, the sky over the fjord was the colour of wet stone, and the wind was throwing sleet against the windows of the yellow house where Elias lived with his mum, his little brother Ola and their grandmother.",
-    "Elias did not care much about the weather. He cared about the online football tournament that started at seven. He had practised for weeks. His controller was charged, his snacks were ready, and his best friend Jonas was waiting in the team chat.",
-    "At ten to seven, the lights [flickered|blafret]. Once. Twice. Then the whole house went dark. The fridge stopped humming. The screen in the living room turned black. Outside, the wind [howled|hylte] around the corners of the house.",
-    "“[Power cut|Strømbrudd],” said Mum calmly, as if she had been expecting it. “Ola, stay where you are. I’ll find the torch.” “Nooo!” Elias moaned into the darkness. “The tournament! This is the worst night of my entire life.” “I doubt it,” said Grandma from her armchair. Elias could hear that she was smiling.",
-    "Mum found the torch in the kitchen drawer, and soon there were candles on the table, on the windowsill and on top of the piano. The living room looked completely different in [candlelight|levende lys]. The shadows were long and soft, and Grandma’s knitting needles glittered like tiny silver swords.",
-    "Elias checked his phone. The [battery|batteri] was at eleven percent, and there was no internet anyway. He sent one message to Jonas – “power cut, sorry” – and then switched the phone off to save what was left. He threw himself onto the sofa with a sigh so loud that Ola giggled.",
-    "“When I was your age,” Grandma began. Elias rolled his eyes. “Please don’t say you didn’t have electricity.” “Oh, we had electricity,” said Grandma. “We just didn’t have it very often. Every time there was a storm, the whole island went dark. And do you know what we did?” “Sat in the dark and were bored?” “We played cards. And I was the champion.”",
-    "Mum laughed. “She’s not joking. She beat me every Christmas until I was fifteen.” Grandma opened the drawer of the little table beside her chair and pulled out an old deck of cards held together with a rubber band. “Well?” she said. “Is anyone brave enough?”",
-    "First they played a simple game that Ola already knew. Then Grandma taught them a game she called Storm, which she claimed she had invented herself in 1961. Nobody could check if that was true. It involved a lot of slapping the table and shouting, and Ola laughed so much that he got hiccups.",
-    "Around eight o’clock, someone knocked on the door. It was Mr Haugen from next door, wearing a [headlamp|hodelykt] and carrying a large pot. “I cooked on our old [wood-burning stove|vedovn],” he explained, “and I made far too much fish soup. I thought you might be hungry.” Mum invited him in, and soon he was sitting at the table too, losing at Storm with a very serious face.",
-    "The soup was hot and salty and delicious. The wind kept howling, but inside it felt as if the house had become a small, warm boat in the middle of a wild sea. The old wooden walls [creaked|knirket] now and then, and every time they did, Ola whispered, “What was that?” and Grandma whispered back, “Just the house laughing at my last card.”",
-    "Elias was surprised to notice that he had not thought about the tournament for almost two hours. He was too busy trying to work out how Grandma always seemed to know which cards he was holding. “Are you cheating?” he asked at last. Grandma looked shocked. “I’m eighty-one,” she said. “I don’t need to cheat. I just pay attention.”",
-    "At a quarter to eleven, Ola fell asleep on the sofa with his head on Mr Haugen’s coat. Mr Haugen gently moved Ola onto a cushion, took his pot and his headlamp, and went home through the sleet. The candles had burned down to short [stubs|stumper].",
-    "And then, with a sudden click and a hum, the power came back. Every light in the house switched on at once. The fridge started humming again. The screen in the living room glowed blue. It was so bright that everyone [squinted|myste].",
-    "Mum stood up to blow out the candles. Elias looked at the bright screen for a moment. Then he walked over, turned off the big ceiling light and sat back down at the table. “One more round of Storm?” he asked. Grandma’s eyes [twinkled|glitret]. “I thought you would never ask.”"
    ]
   },
   {
