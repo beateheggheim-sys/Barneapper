@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
+<meta name="versjon" content="2026-12-22-2050">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -34,6 +35,7 @@ main{padding-block:16px 180px}
 <header><div class="in"><h1>Mat og lager</h1><p id="sum">Henter planen …</p></div></header>
 <nav><div class="in" role="tablist" aria-label="Visning">
 <button role="tab" data-t="middager">Middager</button><button role="tab" data-t="handle">Handle</button><button role="tab" data-t="lager">Lager</button><button role="tab" data-t="sverige">Sverige</button><button role="tab" data-t="hus">Hus</button></div></nav>
+<div id="ny" hidden><span>En ny versjon er klar.</span><button class="go" id="nyb">Oppdater</button></div>
 <main class="in">
 <style>
 .day{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -58,6 +60,7 @@ main{padding-block:16px 180px}
 #df .lg .seg button{padding:6px 9px}
 .st{align-items:center;gap:4px}.st b{min-width:58px;text-align:center;line-height:1.15;border-radius:10px;padding:5px 6px}.st small{display:block;font-size:13px;font-weight:400;color:inherit}.st button{min-width:44px;font-size:20px;line-height:1}.st.s0 b{background:var(--red);color:#fff}.st.s1 b{background:var(--yel);color:#2a0d17}
 .st .tal{min-width:58px;font-size:17px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);line-height:1.1;padding:4px 6px}.st.s0 .tal{background:var(--red);color:#fff}.st.s1 .tal{background:var(--yel);color:#2a0d17}
+#ny{position:sticky;top:44px;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:760px;margin:auto;padding:10px 16px;background:var(--soft);font-weight:500}
 #bar{position:fixed;inset:auto 12px 14px;max-width:560px;margin:auto;background:var(--bg);color:var(--ink);border:2px solid var(--red);border-radius:16px;padding:12px 14px;z-index:4;box-shadow:0 6px 24px #0004}#bar .bh{display:flex;align-items:center;gap:8px;margin-bottom:6px}#bar .bh b{flex:1}.kui{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.kui [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .kat{background:none;color:var(--ink);font-weight:700;font-size:18px;padding:4px 0;text-align:left}.kat small{color:var(--link);font-weight:500;font-size:14px;margin-left:6px}.kv{display:grid;gap:2px;max-height:46dvh;overflow:auto;border-block:1px solid var(--line);padding:6px 4px}.kv label{min-height:44px}.kv input{flex:none}
 .to{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}#ska{display:flex;align-items:center;gap:10px}#ska span{flex:1}
@@ -280,7 +283,12 @@ async function sync(){if(!mm||busy)return;busy=true;const n=Q.length,ops=Q.slice
  try{const a=await fetch('https://script.google.com/macros/s/'+mm[1]+'/exec',{method:'POST',body:JSON.stringify({k:mm[2],ops,kat:Date.now()-kt>600000}),signal:c.signal});const j=await a.json();if(!j.ok)throw Error(j.feil||'feil');S=j.data;if(j.matvarer){setK(j.matvarer);ls.set('mat-matvarer',JSON.stringify(j.matvarer));kt=Date.now()}Q.splice(0,ops.length);ls.set('mat-data',JSON.stringify(S));ls.set('mat-ko',JSON.stringify(Q));ok=true;off=false;emit()}
  catch(e){off=e.message==='nokkel'?'Lenken er ikke gyldig lenger. Be om en ny.':S?'Uten kontakt med regnearket. Endringer lagres på telefonen og sendes senere.':'Får ikke kontakt med regnearket. Sjekk nettet.';if(S)draw();else $('sum').textContent=off}
  clearTimeout(t);busy=false;if(ok&&Q.length)sync()}
-navigator.serviceWorker?.register('sw.js').catch(()=>{});
+navigator.serviceWorker?.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
+// Se etter ny versjon når appen åpnes eller hentes fram
+const minV=document.querySelector('meta[name=versjon]').content;let sjekkT=0;
+const nyVersjon=async()=>{if(document.hidden||Date.now()-sjekkT<30000)return;sjekkT=Date.now();try{const t=await(await fetch('./?v='+Date.now(),{cache:'no-store'})).text(),v=t.match(/name="versjon" content="([^"]+)"/)?.[1];if(v&&v>minV)$('ny').hidden=false}catch{}};
+nyVersjon();setInterval(nyVersjon,120000);document.addEventListener('visibilitychange',nyVersjon);
+$('nyb').onclick=async()=>{$('nyb').textContent='Oppdaterer …';try{await fetch('./',{cache:'reload'})}catch{}location.reload()};
 tab(ls.get('mat-fane'));
 if(mm){db={doc:p=>({set:d=>add(p,'set',d),update:d=>add(p,'update',d),delete:()=>add(p,'delete')})};emit();if(!S)$('sum').textContent='Henter planen …';sync();
  setInterval(()=>{if(!document.hidden)sync()},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});addEventListener('online',sync)}
