@@ -12,3 +12,6 @@ Format: `{"lists":[…],"stories":[…]}`
 - I avsnitt markeres ord som `[engelsk|norsk]`. `[`, `]` og `|` brukes ikke ellers.
 - Flere riktige svar skilles med `/`: `"rubber/eraser"`.
 - Nye elementer legges først. Maks 14 `auto`-lister og 20 `auto`-historier per fil; eldste `auto` fjernes. Elementer uten `"auto":true` røres aldri.
+
+## Mat og lager
+`mat/` er familiens matplan. Siden inneholder ingen data. Den henter og lagrer i et privat Google-regneark via et Apps Script, og adressen og nøkkelen ligger bare i delingslenken, aldri i repoet.
