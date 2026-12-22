@@ -18,10 +18,12 @@ const ST = ['Tomt', 'Lite', 'Har'];
 const ja = b => b ? 'Ja' : '', er = t => /^(ja|x|true|sant)$/i.test(t.trim());
 const tall = t => { const n = parseFloat(String(t).replace(',', '.')); return isFinite(n) && n >= 0 ? n : null; };
 const skrivTall = n => n == null || n === '' ? '' : String(n).replace('.', ',');
+// «Varsle ved» kan være Aldri (-1): varen havner aldri på handlelista av seg selv
+const grense = t => /^\s*aldri\s*$/i.test(t) ? -1 : tall(t);
 // Telles varen, bestemmer antallet statusen
 const status = (a, min, st) => a == null ? ST.indexOf(st) : a <= 0 ? 0 : a <= (min == null ? 1 : min) ? 1 : 2;
 const TIL = {
-  varer: (i, v) => [i, v.n, v.c, v.q, ST[v.s] || '', ja(v.lager), ja(v.sv), ja(v.list), ja(v.done), skrivTall(v.a), v.e, skrivTall(v.mi)],
+  varer: (i, v) => [i, v.n, v.c, v.q, ST[v.s] || '', ja(v.lager), ja(v.sv), ja(v.list), ja(v.done), skrivTall(v.a), v.e, v.mi < 0 ? 'Aldri' : skrivTall(v.mi)],
   dager: (i, v) => [i, v.m, v.d],
   retter: (i, v) => [i, v.n, (v.v || []).join(', '), v.b],
   gjoremal: (i, v) => [i, v.n, v.hvem, v.frist, ja(v.done), v.b],
@@ -31,7 +33,7 @@ const TIL = {
 };
 const del = t => t.split(',').map(x => x.trim()).filter(String);
 const FRA = {
-  varer: r => ({ n: r[1], c: r[2] || 'Annet', q: r[3], s: status(tall(r[9]), tall(r[11]), r[4]), a: tall(r[9]), e: r[10], mi: tall(r[11]), lager: er(r[5]), sv: er(r[6]), list: er(r[7]), done: er(r[8]) }),
+  varer: r => ({ n: r[1], c: r[2] || 'Annet', q: r[3], s: status(tall(r[9]), grense(r[11]), r[4]), a: tall(r[9]), e: r[10], mi: grense(r[11]), lager: er(r[5]), sv: er(r[6]), list: er(r[7]), done: er(r[8]) }),
   dager: r => ({ m: r[1], d: r[2] }),
   retter: r => ({ n: r[1], v: r[2].split(',').map(x => x.trim()).filter(String), b: r[3] }),
   gjoremal: r => ({ n: r[1], hvem: r[2], frist: r[3], done: er(r[4]), b: r[5] }),
