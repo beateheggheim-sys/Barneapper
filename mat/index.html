@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-22-2245">
+<meta name="versjon" content="2026-12-22-2330">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -27,14 +27,14 @@ header{background:var(--red);color:#fff;padding:20px 0 16px}
 h1{font-size:34px;line-height:1.05;margin:0}
 #sum{margin:6px 0 0;color:#ffe3ea}
 nav{position:sticky;top:0;z-index:2;background:var(--red)}
-nav .in{display:grid;grid-template-columns:1.25fr 1fr .9fr 1.05fr .75fr;gap:2px}
+nav .in{display:grid;grid-template-columns:.8fr 1fr .9fr 1.05fr .75fr;gap:2px}
 nav button{background:none;color:#fff;border-radius:10px 10px 0 0;padding:8px 0;font-size:clamp(14px,4vw,16px)}
 nav button[aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:700}
 main{padding-block:16px 180px}
 </style>
 <header><div class="in"><h1>Mat og lager</h1><p id="sum">Henter planen …</p></div></header>
 <nav><div class="in" role="tablist" aria-label="Visning">
-<button role="tab" data-t="middager">Middager</button><button role="tab" data-t="handle">Handle</button><button role="tab" data-t="lager">Lager</button><button role="tab" data-t="sverige">Sverige</button><button role="tab" data-t="hus">Hus</button></div></nav>
+<button role="tab" data-t="middager">Uka</button><button role="tab" data-t="handle">Handle</button><button role="tab" data-t="lager">Lager</button><button role="tab" data-t="sverige">Sverige</button><button role="tab" data-t="hus">Hus</button></div></nav>
 <div id="ny" hidden><span>En ny versjon er klar.</span><button class="go" id="nyb">Oppdater</button></div>
 <main class="in">
 <style>
@@ -74,10 +74,17 @@ dialog{border:0;border-radius:16px;padding:20px;width:min(440px,calc(100vw - 32p
 dialog::backdrop{background:#1d0c13aa}dialog form{display:grid;gap:12px}dialog h2{margin:0;font-size:22px}dialog .kv{max-height:38dvh}
 dialog{max-height:86dvh;overflow:auto}
 dialog label.c{display:flex;align-items:center;gap:10px}label.c input{width:24px;min-height:24px;accent-color:var(--red)}
+#kn1{margin-bottom:6px}#kn1p{min-height:1.4em;margin:6px 0 0}.uk{margin:22px 0 0;font-size:16px;color:var(--mut)}
+.day .dt{display:block}.day .dt button{margin-top:6px;min-height:40px;width:44px;padding:0;font-size:22px;line-height:1}
+.day .ev:empty{display:none}.day .av{justify-self:stretch;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 10px;text-align:left;background:var(--pb,var(--soft));color:var(--ink);border-left:6px solid var(--pf,var(--mut));padding:7px 10px;font-size:16px;line-height:1.3}.av b{font-weight:700;white-space:nowrap}.av span:only-child{grid-column:1/-1}.av small{display:block;font-size:14px;font-weight:400;color:var(--mut)}
+.adv{background:var(--yel);color:#2a0d17;border-radius:10px;padding:8px 10px;font-size:15px;font-weight:700;margin:0}
+.p0{--pf:light-dark(#c2185b,#ff7eb0);--pb:light-dark(#fdeaf2,#421629)}.p1{--pf:light-dark(#1f66b5,#7db8ff);--pb:light-dark(#e8f1fc,#14283f)}.p2{--pf:light-dark(#2c7a3f,#7fd694);--pb:light-dark(#e8f5eb,#14301d)}.p3{--pf:light-dark(#b85c00,#ffb067);--pb:light-dark(#fdf0e2,#3b230c)}.p4{--pf:light-dark(#6b46b8,#bfa3ff);--pb:light-dark(#f0eafb,#291c44)}.p5{--pf:light-dark(#0b7a80,#6fd6dc);--pb:light-dark(#e4f5f6,#0f2f31)}
+.hv button{border:2px solid var(--pf,var(--line));background:var(--bg);color:var(--ink)}.hv [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mh{display:flex;align-items:center;justify-content:space-between}.mg{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}.mg span{font-size:13px;color:var(--mut)}.mg button{padding:0;min-height:42px;background:var(--soft);color:var(--ink)}.mg button.f{opacity:.5}.mg button.i{outline:2px solid var(--mut);outline-offset:-2px}.mg [aria-pressed=true]{background:var(--red);color:#fff;font-weight:700;opacity:1}
 #toast{position:fixed;inset:auto 16px 20px;max-width:560px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:12px;z-index:5}#toast span{flex:1}
 </style>
-<section id="middager"><button id="igar" class="sk" hidden></button><div id="days"></div><div class="act"><button id="more">Vis to uker til</button></div>
-<h2>Retter barna liker</h2><p class="mut">Trykk på en rett for å se om dere har alt, eller for å endre den.</p><div class="chips" id="dishes"></div><div class="act"><button id="del">Kopier delingslenken</button></div></section>
+<section id="middager"><form class="add" id="kn1" hidden><input id="kn1i" placeholder="Tannlege fredag 14:30" aria-label="Ny avtale eller jobb" autocomplete="off" enterkeyhint="done"><button class="go">Legg til</button></form><p class="mut" id="kn1p" role="status" hidden></p><button id="kaln" class="sk" hidden></button><p class="mut" id="kalf" hidden></p><button id="igar" class="sk" hidden></button><div id="days"></div><div class="act"><button id="more">Vis to uker til</button></div>
+<h2>Retter barna liker</h2><p class="mut">Trykk på en rett for å se om dere har alt, eller for å endre den.</p><div class="chips" id="dishes"></div><div class="act"><button id="del">Kopier delingslenken</button><button id="delk" hidden>Kopier lenken med kalender</button></div></section>
 <section id="handle" hidden><form class="add" id="addf"><input id="addi" placeholder="Skriv en vare" enterkeyhint="done" aria-label="Legg til varer" autocomplete="off"><button class="go">Legg til</button></form><div class="sug" id="sugi"></div><button class="sk" data-skann="kurv">Skann strekkode</button><div id="hl"></div></section>
 <section id="lager" hidden><form class="add" id="addg"><input id="addl" placeholder="Søk, eller legg til vare" aria-label="Søk i lageret eller legg til vare" autocomplete="off" enterkeyhint="done"><button class="go">Legg til</button></form><div class="sug" id="sugl"></div>
 <h2 id="lh">Har vi alt til …</h2><div class="chips" id="lc"></div>
@@ -175,8 +182,9 @@ const grow=e=>{if(!e.offsetParent)return;e.style.height='auto';e.style.height=e.
 let huskLaget='';try{huskLaget=localStorage.getItem('mat-laget')||''}catch{}
 function days(){const now=new Date(),box=$('days'),k0=key(now)+len;
  if(box.dataset.k!==k0){box.dataset.k=k0;let h='';for(let i=0;i<len;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i),k=key(d);
-  h+=`<div class="day ${i?'':'now'}"><time datetime="${k}">${i?d.toLocaleDateString('nb',{weekday:'short'}):'I dag'}<b>${d.getDate()}.</b>${d.toLocaleDateString('nb',{month:'short'})}</time><div><input class="m" id="m-${k}" data-d="${k}" data-f="m" list="dn" autocomplete="off" aria-label="Middag ${k}" placeholder="${d.getDay()==5?'Taco?':'Middag'}"><textarea class="d" rows="1" id="d-${k}" data-d="${k}" data-f="d" aria-label="Notat ${k}" placeholder="Dessert, gjester, notat"></textarea><div class="act dk" hidden data-dk="${k}"><button data-ing="${k}"></button>${i?'':`<button class="go" data-laget="${k}">Laget</button>`}</div></div></div>`}box.innerHTML=h}
+  if(!i||d.getDay()===1)h+=`<h2 class="uk">Uke ${ukeNr(d)}</h2>`;h+=`<div class="day ${i?'':'now'}"><div class="dt"><time datetime="${k}">${i?d.toLocaleDateString('nb',{weekday:'short'}):'I dag'}<b>${d.getDate()}.</b>${d.toLocaleDateString('nb',{month:'short'})}</time><button data-nyav="${k}" hidden aria-label="Ny avtale ${d.toLocaleDateString('nb',{day:'numeric',month:'long'})}">+</button></div><div><div class="ev" data-ev="${k}"></div><input class="m" id="m-${k}" data-d="${k}" data-f="m" list="dn" autocomplete="off" aria-label="Middag ${k}" placeholder="${d.getDay()==5?'Taco?':'Middag'}"><textarea class="d" rows="1" id="d-${k}" data-d="${k}" data-f="d" aria-label="Notat ${k}" placeholder="Dessert, gjester, notat"></textarea><div class="act dk" hidden data-dk="${k}"><button data-ing="${k}"></button>${i?'':`<button class="go" data-laget="${k}">Laget</button>`}</div></div></div>`}box.innerHTML=h}
  box.querySelectorAll('input,textarea').forEach(e=>{const v=D[e.dataset.d]?.[e.dataset.f]||'';if(e!==document.activeElement&&e.value!==v)e.value=v;if(e.dataset.f==='d')grow(e)});
+ box.querySelectorAll('[data-ev]').forEach(b=>{const h=dagHTML(b.dataset.ev);if(b._h!==h){b._h=h;b.innerHTML=h}});box.querySelectorAll('[data-nyav]').forEach(b=>b.hidden=!ready.kalender);
  box.querySelectorAll('[data-dk]').forEach(b=>{const r=dish($('m-'+b.dataset.dk).value);b.hidden=!r;if(r){const m=mangler(r).length,t=m?'Sjekk varer: '+m+' mangler':'Dere har alt';if(b.firstChild.textContent!==t)b.firstChild.textContent=t}});
  const y=key(new Date(now.getFullYear(),now.getMonth(),now.getDate()-1)),ym=D[y]?.m;$('igar').hidden=!(ym&&dish(ym)&&huskLaget!==y);$('igar').dataset.laget=y;$('igar').textContent='I går: '+(ym||'')+'. Laget? Oppdater lageret'}
 
@@ -268,12 +276,12 @@ function laget(k){const r=dish(D[k]?.m||$('m-'+k)?.value);if(!r)return;const all
  open(`<h2>${E(r.n)} er laget</h2><p class="mut">Mengdene i retten er trukket fra. Rett det som ikke stemmer. Det som er lavt, havner på handlelista.</p>`+(foelg.map(i=>`<div class="lg"><span>${E(V[i].n)}</span>${telles(V[i])?`<div data-w="${E(i)}">${teller(V[i],`data-la="${E(i)}"`,valg[i])}</div>`:`<div class="seg" role="group" aria-label="Status for ${E(V[i].n)}">${['Tomt','Lite','Har'].map((t,n)=>`<button type="button" class="s${n}" data-lg="${E(i)}" data-v="${n}" aria-pressed="${valg[i]===n}">${t}</button>`).join('')}</div>`}</div>`).join('')||'<p>Ingen av ingrediensene følges i lageret.</p>')+(resten.length?`<p class="mut">Følges ikke i lageret: ${E(resten.join(', '))}. De kjøpes når retten planlegges.</p>`:'')+'<div class="act"><button class="go" value="ok">Lagre</button><button value="avbryt">Avbryt</button></div>');
  $('df').onclick=e=>{const c=e.target.closest('[data-la]');if(c){const i=c.dataset.la;valg[i]=Math.max(0,valg[i]+ +c.dataset.st);c.closest('[data-w]').innerHTML=teller(V[i],`data-la="${E(i)}"`,valg[i]);return}const b=e.target.closest('[data-lg]');if(!b)return;valg[b.dataset.lg]=+b.dataset.v;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
  save=()=>{huskLaget=k;try{localStorage.setItem('mat-laget',k)}catch{}const f=foelg.filter(i=>valg[i]!==(telles(V[i])?V[i].a:V[i].s)),old=f.map(i=>({s:V[i].s??-1,a:V[i].a??null}));f.forEach(i=>item(i,telles(V[i])?ant(V[i],valg[i]):{s:valg[i]}));days();const p=f.filter(i=>low(V[i])).map(i=>V[i].n);say(p.length?'På handlelista: '+p.join(', ')+'.':'Lageret er oppdatert.',f.length?()=>f.forEach((i,j)=>item(i,old[j])):null)}}
-$('df').onsubmit=e=>{const a=e.submitter?.value||'ok';if(a!=='avbryt')save&&save(a)};
+$('df').onsubmit=e=>{const a=e.submitter?.value||'ok';if(a!=='avbryt'&&save&&save(a)==='bli')e.preventDefault()};
 for(const d of[$('dlg'),$('skd')])d.addEventListener('close',()=>document.body.append($('toast')));
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 
 document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
- if(b.id==='mangler')leggInn();else if('kat' in x)editKat(x.kat);else if(x.mye)bar(x.mye);else if(x.nu)hvorIgjen(x.nu);else if(x.laget)laget(x.laget);else if(x.edit)editItem(x.edit);else if(x.tedit)editTodo(x.tedit);else if(b.id==='rydd')fjern(Object.keys(G).filter(i=>G[i].done));else if('dish' in x)x.dish?harVi(x.dish):editDish('');
+ if(x.av)editAvtale(x.av,x.dag);else if(x.ex)visEkst(+x.ex);else if(x.nyav)editAvtale('',x.nyav);else if(b.id==='kaln')aapneKal();else if(b.id==='mangler')leggInn();else if('kat' in x)editKat(x.kat);else if(x.mye)bar(x.mye);else if(x.nu)hvorIgjen(x.nu);else if(x.laget)laget(x.laget);else if(x.edit)editItem(x.edit);else if(x.tedit)editTodo(x.tedit);else if(b.id==='rydd')fjern(Object.keys(G).filter(i=>G[i].done));else if('dish' in x)x.dish?harVi(x.dish):editDish('');
  else if(x.st&&x.id&&V[x.id])lager(x.id,ant(V[x.id],V[x.id].a+ +x.st));else if(x.s)lager(x.id,{s:+x.s,...(V[x.id].done?{done:false,list:false}:{})});else if(x.plus)item(x.plus,{list:true,done:false});
  else if(x.ing){const r=dish($('m-'+x.ing).value),i=Object.keys(R).find(k=>R[k]===r);if(i)harVi(i)}
  else if(x.har)harVi(x.har);else if(x.ap!=null)settApne(apne.includes('*')?cats().filter(c=>c!==x.ap):apne.includes(x.ap)?apne.filter(c=>c!==x.ap):[...apne,x.ap]);else if(b.id==='apne')settApne(apne.length?[]:['*']);else if(b.id==='nyliste')editListe('')
@@ -336,17 +344,74 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)stans();els
 
 
 
+// Familiekalender: avtaler og jobb fra arket Kalender, og hendelser fra lenkene i Kalenderlenker
+let A={},P={},X=[],XF=[],kode2='';const PF=['rosa','blå','grønn','oransje','lilla','turkis'];
+const dt=k=>new Date(k+'T12:00'),pl=(k,n)=>{const d=dt(k);d.setDate(d.getDate()+n);return key(d)},ukeNr=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));t.setUTCDate(t.getUTCDate()+4-(t.getUTCDay()||7));return Math.ceil(((t-Date.UTC(t.getUTCFullYear(),0,1))/864e5+1)/7)};
+const folk=()=>Object.values(P),farge=n=>{const i=folk().findIndex(p=>p.n===n),f=PF.indexOf((folk()[i]?.f||'').toLowerCase());return i<0?'':'p'+(f<0?i%6:f)};
+const paaDag=(a,k)=>!(a.x||[]).includes(k)&&(a.g?(a.d||[]).some(s=>s<=k&&dt(s).getDay()===dt(k).getDay()):(a.d||[]).includes(k));
+const dagens=k=>[...Object.entries(A).filter(([,a])=>paaDag(a,k)).map(([id,a])=>({...a,id})),...X.map((a,i)=>({...a,ex:i})).filter(a=>a.d===k)].sort((a,b)=>(a.f||'').localeCompare(b.f||'')||a.n.localeCompare(b.n,'nb'));
+const mn=t=>+t.slice(0,2)*60+ +t.slice(3,5),spenn=a=>{if(!a.f)return[0,a.t?mn(a.t):1440];const s=mn(a.f),e=a.t?mn(a.t):s+60;return[s,e<=s?1440:e]},tid=a=>a.f?a.f+(a.t?'–'+a.t:''):a.t?'til '+a.t:'';
+// Varsler når et barn skal noe mens alle voksne er opptatt, og ingen av dem står på avtalen
+const krasj=l=>{const v=folk().filter(p=>p.v).map(p=>p.n);if(!v.length)return[];return l.filter(a=>a.f&&(a.h||[]).some(n=>!v.includes(n)&&folk().some(p=>p.n===n))&&!a.h.some(n=>v.includes(n))).filter(a=>{const[s,e]=spenn(a);return v.every(n=>l.some(b=>b!==a&&(b.h||[]).includes(n)&&spenn(b)[0]<e&&spenn(b)[1]>s))}).map(a=>`${v.length===2?'Begge voksne':'Alle voksne'} er opptatt kl. ${a.f}: ${a.h.join(' og ')}, ${a.n}`)};
+const dagHTML=k=>{const l=ready.kalender?dagens(k):[],g=Object.entries(G).filter(([,v])=>v.frist===k&&!v.done);
+ return l.map(a=>{const m=[(a.h||[]).join(', '),a.s,a.k].filter(Boolean).join(' · '),t=tid(a);return`<button class="av ${farge(a.h?.[0])}" ${a.ex!=null?`data-ex="${a.ex}"`:`data-av="${E(a.id)}" data-dag="${k}"`}>${t?`<b>${t}</b>`:''}<span>${E(a.n)}${m?`<small>${E(m)}</small>`:''}</span></button>`}).join('')+krasj(l).map(t=>`<p class="adv">${E(t)}</p>`).join('')+g.map(([i,v])=>`<button class="av" data-tedit="${E(i)}"><span>${E(v.n)}<small>${E(['Gjøremål',v.hvem].filter(Boolean).join(' · '))}</small></span></button>`).join('')};
+const datoer=d=>{const u=[...d].sort(),o=k=>dt(k).toLocaleDateString('nb',{weekday:'short',day:'numeric',month:'short'}),g=[];for(const k of u){const s=g[g.length-1];if(s&&pl(s[1],1)===k)s[1]=k;else g.push([k,k])}return g.map(([a,b])=>a===b?o(a):o(a)+' til '+o(b)).join(', ')};
+// Leser «Tannlege fredag 14:30», «Jobb 27.-29. nov», «Trening hver tirsdag 17-18»
+const MND='januar|jan|februar|feb|mars|mar|april|apr|mai|juni|jun|juli|jul|august|aug|september|sept|sep|oktober|okt|november|nov|desember|des',M3=['jan','feb','mar','apr','mai','jun','jul','aug','sep','okt','nov','des'],UKD=['søndag','mandag','tirsdag','onsdag','torsdag','fredag','lørdag'];
+function tolk(inn){let s=' '+inn.trim().replace(/\s+/g,' ')+' ',f='',t='',g=false;const nå=key(new Date()),d=new Set(),h=[];
+ const dato=(dd,m,y)=>{let k=null;for(const a of y?[+y]:[+nå.slice(0,4),+nå.slice(0,4)+1]){const x=new Date(a,m,+dd,12);if(x.getMonth()!==m||x.getDate()!==+dd)continue;k=key(x);if(y||k>=pl(nå,-60))return k}return k},fra=(a,b)=>{if(a&&b&&b>=a)for(let k=a,i=0;k<=b&&i<62;k=pl(k,1),i++)d.add(k)},mi=x=>M3.indexOf(x.slice(0,3).toLowerCase());
+ s=s.replace(/([ \-–])(\d{1,2})([./])(\d{1,2})(?:[./](20\d\d))?(\.?)(?=[ ,\-–])/g,(x,p,a,c,b,y,e)=>{const kl=c==='.'&&!y&&!e&&b.length===2&&+b<60&&+a<24&&(+b%5===0||+b>12);return kl?p+a+':'+b:+b>=1&&+b<=12&&+a>=1&&+a<=31?p+a+'. '+M3[b-1]+(y?' '+y:''):x});
+ s=s.replace(RegExp(' (?:fra |den )?(\\d{1,2})\\.? ?('+MND+')\\.?(?: ?[-–] ?| til (?:og med )?)(\\d{1,2})\\.? ?('+MND+')\\.?(?: (20\\d\\d))?(?=[ ,])','gi'),(x,a,m,b,n,y)=>{const e=dato(b,mi(n),y),st=e&&dato(a,mi(m),mi(m)>mi(n)?+e.slice(0,4)-1:+e.slice(0,4));fra(st,e);return' '});
+ s=s.replace(RegExp(' (?:fra |den )?((?:\\d{1,2}\\.? ?(?:,|og|-|–|til|\\+) ?)*\\d{1,2})\\.? ?('+MND+')\\.?(?: (20\\d\\d))?(?=[ ,])','gi'),(x,l,m,y)=>{let forr=null;for(const z of l.match(/\d+|-|–|til/g)){if(/\d/.test(z)){const k=dato(z,mi(m),y);if(forr?.r)fra(forr.k,k);else if(k)d.add(k);forr={k}}else if(forr)forr.r=1}return' '});
+ const eks=d.size,neste=(i,uke)=>{const n=dt(nå).getDay();return uke?pl(nå,(7-(n+6)%7)+(i+6)%7):pl(nå,(i-n+7)%7)};
+ s=s.replace(/ i (dag|morgen|overmorgen)(?=[ ,])/gi,(x,a)=>{if(!eks)d.add(pl(nå,{dag:0,morgen:1,overmorgen:2}[a.toLowerCase()]));return' '});
+ const UD='('+UKD.join('|')+')';
+ s=s.replace(RegExp(' (?:fra )?'+UD+'(?: ?[-–] ?| til (?:og med )?)'+UD+'(?=[ ,])','gi'),(x,a,b)=>{const i=neste(UKD.indexOf(a.toLowerCase()));if(!eks)fra(i,pl(i,(UKD.indexOf(b.toLowerCase())-UKD.indexOf(a.toLowerCase())+7)%7));return' '});
+ s=s.replace(RegExp(',?(?: og)? (?:på )?(hver |neste )?'+UD+'(?:er)?(?=[ ,])','gi'),(x,p,a)=>{if(/hver/i.test(p||''))g=true;if(!eks)d.add(neste(UKD.indexOf(a.toLowerCase()),/neste/i.test(p||'')));return' '});
+ const to=(a,b)=>String(a).padStart(2,'0')+':'+(b||'00');
+ s=s.replace(/ (?:fra )?(?:kl\.? ?)?(\d{1,2})(?::(\d\d))?(?: ?[-–] ?| til (?:kl\.? ?)?)(\d{1,2})(?::(\d\d))?(?=[ ,])/i,(x,a,b,c,e)=>{if(+a>23||+c>24)return x;f=to(a,b);t=+c===24?'23:59':to(c,e);return' '});
+ if(!f)s=s.replace(/ (?:fra )?kl\.? ?(\d{1,2})(?::(\d\d))?(?=[ ,])| (\d{1,2}):(\d\d)(?=[ ,])/i,(x,a,b,c,e)=>{a=a??c;b=b??e;if(+a>23)return x;f=to(a,b);return' '});
+ for(const p of folk()){const e=p.n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),i=s.search(RegExp('[ ,]'+e+'s?(?=[ ,:])','i'));if(i>=0){h.push(p.n);if(!s.slice(0,i).trim()||!s.slice(i+1+p.n.length).trim())s=s.slice(0,i)+' '+s.slice(i+1).replace(RegExp('^'+e+'s?(?: og)?[,:]?','i'),'')}}
+ if(/^ alle /i.test(s)){h.splice(0,9,...folk().map(p=>p.n));s=s.slice(5)}
+ let n=s.replace(/\s+/g,' ').replace(/^[ ,:–-]+|[ ,:–-]+$/g,'').replace(/ (på|den|kl\.?|fra|til|og)$/i,'');n=n?n[0].toUpperCase()+n.slice(1):'';return{n,h,d:[...d].sort(),f,t,g,s:''}}
+const tolket=a=>[a.n,a.h.join(', '),(a.g?'hver uke fra ':'')+datoer(a.d),tid(a)].filter(Boolean).join(' · ');
+const settA=(id,a)=>{A[id]=a;draw();return put('kalender/'+id,a)},slettA=id=>{delete A[id];draw();put('kalender/'+id,null,true)},nyId=()=>'a'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const husk=h=>{if(h.length===1)ls.set('mat-hvem',h[0])};
+const vis1=k=>{const n=Math.round((dt(k)-dt(key(new Date())))/864e5);if(n>=len){len=Math.min(196,Math.ceil((n+1)/14)*14);draw()}};
+$('kn1i').addEventListener('input',()=>{const v=$('kn1i').value.trim(),a=v&&tolk(v);$('kn1p').hidden=!v;$('kn1p').textContent=v?tolket(a)+(a.d.length&&a.h.length?'':' · Du velger '+[!a.h.length&&'hvem',!a.d.length&&'dager'].filter(Boolean).join(' og ')+' etterpå.'):''});
+$('kn1').onsubmit=e=>{e.preventDefault();const v=$('kn1i').value.trim();$('kn1i').blur();if(!v)return editAvtale('');const a=tolk(v);$('kn1i').value='';$('kn1p').hidden=true;if(!a.n||!a.d.length||!a.h.length)return editAvtale('',null,a);const id=nyId();settA(id,a);husk(a.h);vis1(a.d[0]);say('Lagt til: '+tolket(a),()=>slettA(id))};
+// Et skjema for både avtaler og jobb over flere dager. skill: dagen flyttes ut av en rekke for å få egne tider
+function editAvtale(id,dag,fyll,skill){const a=id&&!skill?A[id]:fyll||{n:'',h:[],d:dag?[dag]:[],f:'',t:'',s:'',g:false},ny=!id||skill,d=new Set(a.d),m0=ls.get('mat-hvem'),h=new Set(a.h?.length||!ny?a.h:folk().some(p=>p.n===m0)?[m0]:[]),nå=key(new Date()),flere=!ny&&dag&&(a.g||a.d.length>1);let mnd=(dag||[...d].find(k=>k>=nå)||[...d].pop()||nå).slice(0,7);
+ const før=new Map();if(ny&&!skill)Object.values(A).sort((x,y)=>(y.d[y.d.length-1]||'').localeCompare(x.d[x.d.length-1]||'')).forEach(x=>før.has(x.n)||før.set(x.n,x));const forr=[...før.values()].slice(0,6);
+ open(`<h2>${ny?'Ny avtale eller jobb':'Endre'}</h2><label>Hva<input id="an" autocomplete="off" maxlength="120" value="${E(a.n)}"></label>${forr.length?`<div class="chips">${forr.map((x,i)=>`<button type="button" data-fo="${i}">${E(x.n)}</button>`).join('')}</div>`:''}<div class="chips hv" role="group" aria-label="Hvem">${folk().map(p=>`<button type="button" class="${farge(p.n)}" data-hv="${E(p.n)}" aria-pressed="${h.has(p.n)}">${E(p.n)}</button>`).join('')}</div><div id="am"></div><p class="mut" id="ad" role="status"></p><div class="to" style="grid-template-columns:1fr 1fr"><label>Fra<input type="time" id="af" value="${E(a.f)}"></label><label>Til<input type="time" id="at" value="${E(a.t)}"></label></div><p class="mut" style="margin:-6px 0 0">Tomme klokkeslett betyr hele dagen.</p><label>Sted (valgfritt)<input id="as" autocomplete="off" maxlength="120" value="${E(a.s)}"></label><label class="c"><input type="checkbox" id="ag" ${a.g?'checked':''}>Gjentas hver uke</label><div class="act"><button class="go" value="ok">Lagre</button><button value="avbryt">Avbryt</button>${flere?'<button value="dag">Slett bare denne dagen</button>'+(a.g?'':'<button type="button" id="ask">Andre tider denne dagen</button>'):''}${ny?'':`<button value="del">${flere?'Slett alle dagene':'Slett'}</button>`}</div>`);
+ const tegn=()=>{const[y,m]=mnd.split('-').map(Number),n=new Date(y,m,0).getDate(),f=(new Date(y,m-1,1).getDay()+6)%7;$('am').innerHTML=`<div class="mh"><button type="button" data-mn="-1" aria-label="Forrige måned">‹</button><b>${new Date(y,m-1,1).toLocaleDateString('nb',{month:'long',year:'numeric'})}</b><button type="button" data-mn="1" aria-label="Neste måned">›</button></div><div class="mg">${['ma','ti','on','to','fr','lø','sø'].map(x=>`<span>${x}</span>`).join('')}${'<i></i>'.repeat(f)}${Array.from({length:n},(_,i)=>{const k=mnd+'-'+String(i+1).padStart(2,'0');return`<button type="button" data-dd="${k}" class="${k<nå?'f':''} ${k===nå?'i':''}" aria-pressed="${d.has(k)}" aria-label="${dt(k).toLocaleDateString('nb',{weekday:'long',day:'numeric',month:'long'})}">${i+1}</button>`}).join('')}</div>`;$('ad').textContent=d.size?($('ag').checked?'Hver uke fra ':'')+datoer(d):'Trykk på en eller flere dager.'};tegn();$('ag').onchange=tegn;
+ $('df').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
+  if(x.mn){const z=new Date(+mnd.slice(0,4),+mnd.slice(5)-1+ +x.mn,1,12);mnd=key(z).slice(0,7);tegn();$('am').querySelector(`[data-mn="${x.mn}"]`).focus()}
+  else if(x.dd){d.has(x.dd)?d.delete(x.dd):d.size<120&&d.add(x.dd);tegn();$('am').querySelector(`[data-dd="${x.dd}"]`).focus()}
+  else if(x.hv){h.has(x.hv)?h.delete(x.hv):h.add(x.hv);b.setAttribute('aria-pressed',h.has(x.hv))}
+  else if(x.fo){const z=forr[x.fo];$('an').value=z.n;$('af').value=z.f;$('at').value=z.t;$('as').value=z.s;h.clear();z.h.forEach(n=>h.add(n));$('df').querySelectorAll('[data-hv]').forEach(c=>c.setAttribute('aria-pressed',h.has(c.dataset.hv)))}
+  else if(b.id==='ask'){$('dlg').close();editAvtale(id,dag,{...a,d:[dag],g:false,x:[]},true)}};
+ save=v=>{const old=id&&{...A[id]};
+  if(v==='del'){slettA(id);say(old.n+' er slettet.',()=>settA(id,old));return}
+  if(v==='dag'){settA(id,a.g?{...old,x:[...(old.x||[]),dag]}:{...old,d:old.d.filter(k=>k!==dag)});say('Slettet '+datoer([dag])+'.',()=>settA(id,old));return}
+  const n=$('an').value.trim();if(!n||!d.size){$('ad').textContent=!n?'Skriv hva det gjelder.':'Velg minst en dag.';(!n?$('an'):$('ad')).scrollIntoView({block:'center'});if(!n)$('an').focus();return'bli'}
+  const g=$('ag').checked,o={n,h:folk().map(p=>p.n).filter(x=>h.has(x)),d:[...d].sort(),f:$('af').value.slice(0,5),t:$('at').value.slice(0,5),s:$('as').value.trim(),g,x:g&&!skill?a.x||[]:[]};
+  if(skill){const rest=old.d.filter(k=>k!==dag);settA(id,{...old,d:rest})}const i=ny?nyId():id;settA(i,o);husk(o.h);if(ny)vis1(o.d.find(k=>k>=nå)||nå);say('Lagret: '+tolket(o),()=>{ny?slettA(i):settA(i,old);if(skill)settA(id,old)})}}
+function visEkst(i){const a=X[i];if(!a)return;open(`<h2>${E(a.n)}</h2><p>${E([datoer([a.d]),tid(a)].filter(Boolean).join(', '))}</p>${a.s?`<p>${E(a.s)}</p>`:''}${a.h?.length?`<p>${E(a.h.join(', '))}</p>`:''}<p class="mut">Hentet fra ${E(a.k||'en annen kalender')}. Svar og endringer gjøres der.</p><div class="act"><button value="avbryt">Lukk</button></div>`);save=null}
+function aapneKal(){open('<h2>Familiekalender</h2><p class="mut">Skriv kalenderkoden én gang på denne telefonen. Den er skilt fra delingslenken, så andre kan få handlelista uten å se hvor dere er.</p><label>Kode<input id="kk1" autocomplete="off" autocapitalize="none" spellcheck="false"></label><div class="act"><button class="go" value="ok">Åpne</button><button value="avbryt">Avbryt</button></div>');save=()=>{const k=$('kk1').value.trim().toLowerCase();if(k){kode2=k;kodeNy=true;ls.set('mat-kode',k);et=0;say('Sjekker koden …');sync()}}}
+let et=0,kodeNy=false;const kalUI=()=>{const a=!!ready.kalender;$('kn1').hidden=!a;$('delk').hidden=!a;$('kaln').hidden=a||!S;$('kaln').textContent='Åpne familiekalenderen';sett($('kalf'),a&&XF.length?'Får ikke hentet '+XF.join(' og ')+' akkurat nå.':'')};
+
 // Felles base: Google-regnearket. Lenken har formen #<skript-id>.<nøkkel> og ligger bare på telefonen.
 const ls={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
-const RX=/#([\w-]{20,})\.([\w-]{16,})$/;
-const link=(location.hash.match(RX)?location.hash:ls.get('mat-lenke'))||'',mm=link.match(RX);
+const RX=/#([\w-]{20,})\.([\w-]{16,})(?:\.([\w-]{6,}))?$/;
+const link0=(location.hash.match(RX)?location.hash:ls.get('mat-lenke'))||'',mm=link0.match(RX),link=mm?'#'+mm[1]+'.'+mm[2]:'';if(mm&&mm[3]){ls.set('mat-kode',mm[3]);history.replaceState(null,'',link)}kode2=ls.get('mat-kode')||'';
 let kt=0,S=null,Q=[],busy=false,off=false,T=0;const subs={};
-if(mm){ls.set('mat-lenke',link);if(!location.hash)history.replaceState(null,'',link);try{S=JSON.parse(ls.get('mat-data'))}catch{}try{Q=JSON.parse(ls.get('mat-ko'))||[]}catch{}try{setK(JSON.parse(ls.get('mat-matvarer')))}catch{}}
-const view=()=>{const o={varer:{...S.varer},dager:{...S.dager},retter:{...S.retter},gjoremal:{...S.gjoremal},koder:{...S.koder}};for(const{p,op,d}of Q){const[c,i]=p.split('/');if(op==='delete')delete o[c][i];else o[c][i]=op==='set'?d:{...o[c][i],...d}}return o};
-const emit=()=>{if(!S)return;const o=view();V=o.varer;D=o.dager;R=o.retter;G=o.gjoremal;B=o.koder;ready.koder=ready.gjoremal=ready.varer=ready.dager=ready.retter=true;draw()};
+if(mm){ls.set('mat-lenke',link);if(!location.hash)history.replaceState(null,'',link);try{S=JSON.parse(ls.get('mat-data'))}catch{}try{Q=JSON.parse(ls.get('mat-ko'))||[]}catch{}try{const x=JSON.parse(ls.get('mat-ekst'));if(x&&kode2)X=x}catch{}try{setK(JSON.parse(ls.get('mat-matvarer')))}catch{}}
+const view=()=>{const o={varer:{...S.varer},dager:{...S.dager},retter:{...S.retter},gjoremal:{...S.gjoremal},koder:{...S.koder}};if(S.kalender&&kode2){o.kalender={...S.kalender};o.personer={...S.personer}}for(const{p,op,d}of Q){const[c,i]=p.split('/');if(!o[c])continue;if(op==='delete')delete o[c][i];else o[c][i]=op==='set'?d:{...o[c][i],...d}}return o};
+const emit=()=>{if(!S)return;const o=view();V=o.varer;D=o.dager;R=o.retter;G=o.gjoremal;B=o.koder;A=o.kalender||{};P=o.personer||{};ready.kalender=!!o.kalender;kalUI();ready.koder=ready.gjoremal=ready.varer=ready.dager=ready.retter=true;draw()};
 const add=(p,op,d)=>{Q.push({p,op,d});ls.set('mat-ko',JSON.stringify(Q));clearTimeout(T);T=setTimeout(sync,350);return Promise.resolve()};
-async function sync(){if(!mm||busy)return;busy=true;const n=Q.length,ops=Q.slice(0,200),c=new AbortController(),t=setTimeout(()=>c.abort(),30000);let ok=false;
- try{const a=await fetch('https://script.google.com/macros/s/'+mm[1]+'/exec',{method:'POST',body:JSON.stringify({k:mm[2],ops,kat:Date.now()-kt>600000}),signal:c.signal});const j=await a.json();if(!j.ok)throw Error(j.feil||'feil');S=j.data;if(j.matvarer){setK(j.matvarer);ls.set('mat-matvarer',JSON.stringify(j.matvarer));kt=Date.now()}Q.splice(0,ops.length);ls.set('mat-data',JSON.stringify(S));ls.set('mat-ko',JSON.stringify(Q));ok=true;off=false;emit()}
+async function sync(){if(!mm||busy)return;busy=true;const sendt=kode2,n=Q.length,ops=Q.slice(0,200),c=new AbortController(),t=setTimeout(()=>c.abort(),30000);let ok=false;
+ try{const a=await fetch('https://script.google.com/macros/s/'+mm[1]+'/exec',{method:'POST',body:JSON.stringify({k:mm[2],ops,kat:Date.now()-kt>600000,...(kode2?{kk:sendt,ekst:Date.now()-et>600000}:{})}),signal:c.signal});const j=await a.json();if(!j.ok)throw Error(j.feil||'feil');S=j.data;if(sendt&&sendt===kode2){if(j.kal===false){kode2='';ls.set('mat-kode','');ls.set('mat-ekst','[]');X=[];say('Kalenderkoden stemmer ikke.')}else if(j.kal&&kodeNy){kodeNy=false;say('Kalenderen er åpnet på denne telefonen.')}if(j.ekst){et=Date.now();X=j.ekst.ev||[];XF=j.ekst.feil||[];ls.set('mat-ekst',JSON.stringify(X))}}if(j.matvarer){setK(j.matvarer);ls.set('mat-matvarer',JSON.stringify(j.matvarer));kt=Date.now()}Q.splice(0,ops.length);ls.set('mat-data',JSON.stringify(S));ls.set('mat-ko',JSON.stringify(Q));ok=true;off=false;emit()}
  catch(e){off=e.message==='nokkel'?'Lenken er ikke gyldig lenger. Be om en ny.':S?'Uten kontakt med regnearket. Endringer lagres på telefonen og sendes senere.':'Får ikke kontakt med regnearket. Sjekk nettet.';if(S)draw();else $('sum').textContent=off}
  clearTimeout(t);busy=false;if(ok&&Q.length)sync()}
 navigator.serviceWorker?.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
@@ -359,7 +424,7 @@ tab(ls.get('mat-fane'));
 if(mm){db={doc:p=>({set:d=>add(p,'set',d),update:d=>add(p,'update',d),delete:()=>add(p,'delete')})};emit();if(!S)$('sum').textContent='Henter planen …';sync();
  setInterval(()=>{if(!document.hidden)sync()},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)sync()});addEventListener('online',sync)}
 else{$('sum').textContent='Ikke koblet til ennå.';document.querySelectorAll('main>section').forEach(x=>x.hidden=true);$('kobl').hidden=false;document.querySelector('nav').hidden=true}
-$('kf').onsubmit=e=>{e.preventDefault();const x=$('kl').value.trim().match(RX);if(!x){say('Lim inn hele lenken, også det som står etter #.');return}ls.set('mat-lenke',x[0]);location.hash=x[0];location.reload()};
-$('del').onclick=async()=>{const u=location.href.split('#')[0]+link;try{await navigator.clipboard.writeText(u);say('Lenken er kopiert. Del den bare med dem som skal kunne endre lista.')}catch{open('<h2>Delingslenke</h2><textarea rows="5" readonly>'+E(u)+'</textarea><div class="act"><button value="avbryt">Lukk</button></div>');save=null}};
+$('kf').onsubmit=e=>{e.preventDefault();const x=$('kl').value.trim().match(RX);if(x?.[3])ls.set('mat-kode',x[3]);if(!x){say('Lim inn hele lenken, også det som står etter #.');return}ls.set('mat-lenke','#'+x[1]+'.'+x[2]);location.hash='#'+x[1]+'.'+x[2];location.reload()};
+$('delk').onclick=()=>kopier(link+'.'+kode2);$('del').onclick=()=>kopier(link);const kopier=async l=>{const u=location.href.split('#')[0]+l;try{await navigator.clipboard.writeText(u);say('Lenken er kopiert. Del den bare med dem som skal kunne endre lista.')}catch{open('<h2>Delingslenke</h2><textarea rows="5" readonly>'+E(u)+'</textarea><div class="act"><button value="avbryt">Lukk</button></div>');save=null}};
 }
 </script></body></html>
