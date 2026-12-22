@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-22-2050">
+<meta name="versjon" content="2026-12-22-2055">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -61,7 +61,7 @@ main{padding-block:16px 180px}
 .st{align-items:center;gap:4px}.st b{min-width:58px;text-align:center;line-height:1.15;border-radius:10px;padding:5px 6px}.st small{display:block;font-size:13px;font-weight:400;color:inherit}.st button{min-width:44px;font-size:20px;line-height:1}.st.s0 b{background:var(--red);color:#fff}.st.s1 b{background:var(--yel);color:#2a0d17}
 .st .tal{min-width:58px;font-size:17px;font-weight:700;color:var(--ink);background:var(--bg);border:1px solid var(--line);line-height:1.1;padding:4px 6px}.st.s0 .tal{background:var(--red);color:#fff}.st.s1 .tal{background:var(--yel);color:#2a0d17}
 #ny{position:sticky;top:44px;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:760px;margin:auto;padding:10px 16px;background:var(--soft);font-weight:500}
-#bar{position:fixed;inset:auto 12px 14px;max-width:560px;margin:auto;background:var(--bg);color:var(--ink);border:2px solid var(--red);border-radius:16px;padding:12px 14px;z-index:4;box-shadow:0 6px 24px #0004}#bar .bh{display:flex;align-items:center;gap:8px;margin-bottom:6px}#bar .bh b{flex:1}.kui{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.kui [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#bar{position:fixed;inset:auto 12px 14px;max-width:560px;margin:auto;background:var(--bg);color:var(--ink);border:2px solid var(--red);border-radius:16px;padding:12px 14px;z-index:4;box-shadow:0 6px 24px #0004}#bar .bh{display:flex;align-items:center;gap:8px;margin-bottom:6px}#bar .bh b{flex:1}label select{margin-top:2px}.kui{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.kui [aria-pressed=true]{background:var(--ink);color:var(--bg)}
 .kat{background:none;color:var(--ink);font-weight:700;font-size:18px;padding:4px 0;text-align:left}.kat small{color:var(--link);font-weight:500;font-size:14px;margin-left:6px}.kv{display:grid;gap:2px;max-height:46dvh;overflow:auto;border-block:1px solid var(--line);padding:6px 4px}.kv label{min-height:44px}.kv input{flex:none}
 .to{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}#ska{display:flex;align-items:center;gap:10px}#ska span{flex:1}
 .mye{flex:none}.kj{display:flex;align-items:center;gap:6px}.kj input{width:76px;text-align:center}.kj small{min-width:42px}
@@ -86,7 +86,7 @@ dialog label.c{display:flex;align-items:center;gap:10px}label.c input{width:24px
 <dialog id="skd"><h2>Skann strekkode</h2><div class="seg" id="skm" role="group" aria-label="Hva skal skje med varen">
 <button data-m="2">Har</button><button data-m="1">Lite</button><button data-m="0">Tomt</button><button data-m="kurv">I kurven</button><button data-m="liste">Legg på lista</button></div>
 <div id="skv"><video id="vid" playsinline muted></video></div><p id="skt" role="status"></p><div id="ska"></div>
-<form id="skf" hidden><label>Hva kaller dere den?<input id="skn" autocomplete="off" required></label><div class="sug" id="sugs"></div><label id="skal">Antall pakker hjemme (valgfritt)<input id="ska1" inputmode="decimal" autocomplete="off" placeholder="Telles ikke"></label><div class="act"><button class="go">Lagre</button><button type="button" id="skh">Hopp over</button></div></form>
+<form id="skf" hidden><label>Hva kaller dere den?<input id="skn" autocomplete="off" required></label><div class="sug" id="sugs"></div><label>Kategori<select id="skc"></select></label><label id="skal">Antall pakker hjemme (valgfritt)<input id="ska1" inputmode="decimal" autocomplete="off" placeholder="Telles ikke"></label><div class="act"><button class="go">Lagre</button><button type="button" id="skh">Hopp over</button></div></form>
 <div class="act"><button id="skx">Ferdig</button><button id="skb">Bruk bilde i stedet</button><input type="file" id="skp" accept="image/*" hidden></div>
 <p class="mut">Ukjente koder slås opp i Open Food Facts. Bare strekkoden sendes dit.</p></dialog>
 <div id="bar" hidden></div>
@@ -184,6 +184,10 @@ const kst=id=>kfg(V[id]).pk[0]||1;
 const kurvUI=id=>{const k=kfg(V[id]);return`<div class="kui">${k.pk.length>1?k.pk.map(n=>`<button type="button" data-sk="${E(id)}" data-set="${n}" aria-pressed="${kurv[id]===n}">${n}</button>`).join(''):''}${teller({n:V[id].n,e:k.e||V[id].e,mi:-1},`data-sk="${E(id)}"`,kurv[id]||0,kst(id))}</div>`};
 const kurvKlikk=b=>{const id=b.dataset.sk;if(!V[id])return;settKurv(id,b.dataset.set?+b.dataset.set:(kurv[id]||0)+ +b.dataset.st);if(!kurv[id])item(id,{done:false});else if(!V[id].done)item(id,{done:true});else draw();return id};
 let bt=0;const bar=id=>{clearTimeout(bt);$('bar').hidden=!id;if(!id)return;$('toast').hidden=true;$('bar').innerHTML=`<div class="bh"><b>${E(V[id].n)}: hvor mye?</b><button type="button" data-skriv="${E(id)}">Skriv</button><button type="button" data-lukk aria-label="Lukk">Ok</button></div>${kurvUI(id)}`;bt=setTimeout(()=>$('bar').hidden=true,15000)};
+const katValg=(c,ny)=>cats().concat(cats().includes(c)?[]:[c]).map(x=>`<option ${x===c?'selected':''}>${E(x)}</option>`).join('')+(ny?'<option value="+">+ Ny kategori …</option>':'');
+// Rett etter at en vare er lagt til: velg kategori med en gang
+const katBar=(id,t)=>{const v=V[id];bar(null);setTimeout(()=>{if(/INPUT|TEXTAREA/.test(document.activeElement?.tagName))document.activeElement.blur()});$('bar').hidden=false;$('toast').hidden=true;$('bar').innerHTML=`<div class="bh"><b>${E(v.n)} ${t}</b><button type="button" data-lukk>Ok</button></div><label>Kategori<select id="bk">${katValg(v.c||'Annet',1)}</select></label>`;bt=setTimeout(()=>$('bar').hidden=true,15000);
+ $('bk').onfocus=()=>clearTimeout(bt);$('bk').onchange=()=>{const c=$('bk').value;if(c==='+'){bar(null);editItem(id);$('ec').value='+';$('ec').onchange();return}item(id,{c});clearTimeout(bt);bt=setTimeout(()=>$('bar').hidden=true,2500)}};
 $('bar').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.sk){const id=kurvKlikk(b);bar(V[id]?.done?id:null)}else{const id=b.dataset.skriv;bar(null);if(id)hvorMye(id)}};
 function hvorMye(id){const v=V[id],q=iQ(v);open(`<h2>${E(v.n)}</h2><div class="to" style="grid-template-columns:1fr 1fr"><label>Hvor mye kjøpte dere?<input id="hn" inputmode="decimal" autocomplete="off" value="${kurv[id]?fmt(kurv[id]):kfg(v).pk[0]?fmt(foreslatt(id)):q?fmt(q.n):''}"></label><label>Telles i<input id="he" autocomplete="off" value="${E(kfg(v).e||q?.e||'')}" placeholder="kg, stk, poser"></label></div><label class="c"><input type="checkbox" id="hl2" checked>Følg mengden i lageret</label><p class="mut">Legges til det dere har når du trykker «Ferdig handlet».</p><div class="act"><button class="go" value="ok">Lagre</button><button value="avbryt">Avbryt</button></div>`);$('hn').select();
  save=()=>{const n=num($('hn').value),k=kfg(v),e=enk($('he').value.trim(),k.pk);settKurv(id,n||0);if(!n)return draw();item(id,$('hl2').checked?{e,lager:true,mi:v.mi??(k.ny?k.mi:n>1?1:0),...ant({...v,mi:v.mi??k.mi},v.a??0)}:telles(v)?{e,a:null,s:2}:{e})}}
@@ -221,8 +225,8 @@ document.querySelector('main').addEventListener('click',e=>{const b=e.target.clo
 document.querySelector('main').addEventListener('change',e=>{const x=e.target.dataset;if(x.todo)todo(x.todo,{done:e.target.checked});if(x.buy){const id=x.buy,pa=e.target.checked;if(!pa)settKurv(id,0);else if(!kurv[id]&&(telles(V[id])||kfg(V[id]).pk.length))settKurv(id,foreslatt(id));item(id,{done:pa});bar(pa?id:null)}
  if(x.d){const had=D[x.d],ch={[x.f]:e.target.value.trim()};D[x.d]={...had,...ch};put('dager/'+x.d,D[x.d],false,had&&ch);draw()}});
 $('days').addEventListener('input',e=>{const b=$('days').querySelector(`[data-dk="${e.target.dataset.d}"]`);if(e.target.dataset.f==='d')grow(e.target);if(e.target.dataset.f==='m')b.hidden=!dish(e.target.value)});
-const tilListe=a=>{const[l,h]=addList(a,true);if(l.length)say('På lista: '+l.join(', ')+'.'+(h.length?' Lageret sier at dere har '+h.join(', ')+'.':''))};
-const tilLager=a=>{for(const n of a){const id=slug(n);if(id)item(id,V[id]?{lager:true}:{...kjent(n),lager:true,s:-1})}};
+const tilListe=a=>{const en=a.length===1&&!V[slug(a[0])]&&slug(a[0]),[l,h]=addList(a,true);if(en&&V[en])katBar(en,'er på lista');else if(l.length)say('På lista: '+l.join(', ')+'.'+(h.length?' Lageret sier at dere har '+h.join(', ')+'.':''))};
+const tilLager=a=>{for(const n of a){const id=slug(n);if(id)item(id,V[id]?{lager:true}:{...kjent(n),lager:true,s:-1})}const en=a.length===1&&slug(a[0]);if(en&&V[en])katBar(en,'er lagt til');else if(a.length)say(a.length+' varer er lagt til.')};
 const tomI=forslag($('addi'),$('sugi'),tilListe,v=>on(v)?'på lista':v.lager&&v.s===2?'har':''),tomL=forslag($('addl'),$('sugl'),tilLager,v=>v.lager?'følges':'');
 $('addf').onsubmit=e=>{e.preventDefault();if(!ready.varer){say('Vent til lista er hentet.');return}tilListe(names($('addi').value));tomI()};
 $('addt').onsubmit=e=>{e.preventDefault();const n=$('addti').value.trim();if(!ready.gjoremal){say('Vent til lista er hentet.');return}if(n){todo('g'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),{n,hvem:'',frist:'',done:false});$('addti').value=''}};
@@ -248,10 +252,12 @@ async function funnet(raw){const k=norm(raw),now=Date.now();if(k===sist&&now-sis
  if(B[k]?.n){bruk(B[k].n);return}
  pause=true;skt('Slår opp '+raw+' …');let p=null;if(k.length>7){const c=new AbortController(),t=setTimeout(()=>c.abort(),7000);try{const r=await fetch('https://world.openfoodfacts.org/api/v2/product/'+k+'.json?fields=product_name,product_name_no,product_name_nb,generic_name,brands,categories_tags',{signal:c.signal});p=(await r.json()).product||null}catch{}clearTimeout(t)}
  if(!$('skd').open||kode!==k)return;prod=p?[String(p.brands||'').split(',')[0].trim(),p.product_name_no||p.product_name_nb||p.product_name].filter(Boolean).join(' ').slice(0,100):'';
- skt(prod?'Fant: '+prod:'Koden er ny og ikke i oppslaget. Gi den et navn, så husker appen den.');skA(null);$('skal').hidden=butikk(mod);$('skf').hidden=false;$('skn').value=p?(gjett(p)||p.product_name_no||p.product_name||'').slice(0,60):'';$('skf').scrollIntoView({block:'nearest'})}
-const videre=()=>{$('skf').hidden=true;$('skn').value='';$('ska1').value='';$('sugs').innerHTML='';kode='';pause=false;sistT=Date.now()};
-const lagreKode=n=>{n=kjent(n.trim()).n;const id=slug(n);if(!id)return;if(V[id])n=V[id].n;B[kode]={n,p:prod};put('koder/'+kode,B[kode]);bruk(n,butikk(mod)?null:num($('ska1').value));videre()};
-forslag($('skn'),$('sugs'),a=>{const n=a[a.length-1];if(butikk(mod))return lagreKode(n);setTimeout(()=>{$('skn').value=n;$('ska1').focus()})},v=>v.c);
+ skt(prod?'Fant: '+prod:'Koden er ny og ikke i oppslaget. Gi den et navn, så husker appen den.');skA(null);$('skal').hidden=butikk(mod);$('skf').hidden=false;$('skn').value=p?(gjett(p)||p.product_name_no||p.product_name||'').slice(0,60):'';skRort=false;skKat();$('skf').scrollIntoView({block:'nearest'})}
+let skRort=false;const skKat=()=>{if(skRort)return;const n=$('skn').value.trim(),id=slug(n||'x');$('skc').innerHTML=katValg(n?(V[id]?.c||kjent(n).c||'Annet'):'Annet')};
+$('skn').addEventListener('input',skKat);$('skc').onchange=()=>skRort=true;
+const videre=()=>{skRort=false;$('skf').hidden=true;$('skn').value='';$('ska1').value='';$('sugs').innerHTML='';kode='';pause=false;sistT=Date.now()};
+const lagreKode=n=>{n=kjent(n.trim()).n;const id=slug(n);if(!id)return;if(V[id])n=V[id].n;B[kode]={n,p:prod};put('koder/'+kode,B[kode]);bruk(n,butikk(mod)?null:num($('ska1').value));if(skRort&&V[id]&&(V[id].c||'Annet')!==$('skc').value)item(id,{c:$('skc').value});videre()};
+forslag($('skn'),$('sugs'),a=>{const n=a[a.length-1];if(butikk(mod))return lagreKode(n);setTimeout(()=>{$('skn').value=n;skKat();$('ska1').focus()})},v=>v.c);
 $('skf').onsubmit=e=>{e.preventDefault();if($('skn').value.trim())lagreKode($('skn').value)};
 $('skh').onclick=()=>{videre();skt('Hoppet over. Skann neste.')};
 async function skann(m){if(!ready.varer){say('Vent til lista er hentet.');return}modus(m);videre();skA(null);sist='';$('skd').showModal();last().catch(()=>skt('Klarte ikke å hente skanneren. Sjekk nettet.'));kamera()}
