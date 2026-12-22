@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-22-2200">
+<meta name="versjon" content="2026-12-22-2215">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -136,10 +136,12 @@ const finn=(t,ikke)=>{const q=slug(t);if(!q)return[];const m=new Map();for(const
  return[...m.values()].map(x=>({...x,r:x.id===q?0:x.id.startsWith(q)?1:x.id.includes('-'+q)?2:x.id.includes(q)?3:9})).filter(x=>x.r<9&&!(ikke&&x.v&&ikke(x.v))).sort((a,b)=>a.r-b.r||b.eg-a.eg||a.n.localeCompare(b.n,'nb')).slice(0,6)};
 const forslag=(inp,box,velg,note,ikke)=>{const bit=()=>inp.value.split(',').pop().trim(),vis=()=>{box.innerHTML=ready.varer?finn(bit(),ikke).map(x=>`<button type="button" data-n="${E(x.n)}"><span>${E(x.n)}</span><small>${E(x.v&&note(x.v)||x.c||'')}</small></button>`).join(''):''};
  inp.addEventListener('input',vis);box.addEventListener('mousedown',e=>e.preventDefault());box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;e.stopPropagation();const f=inp.value.split(',').slice(0,-1);velg([...f.map(x=>x.trim()).filter(Boolean),b.dataset.n]);inp.value='';box.innerHTML='';inp.focus()});return()=>{inp.value='';box.innerHTML=''}};
-const addList=(arr,tving)=>{const a=[],h=[];for(let n of arr){if(!tving){const t=stat(n);if(t.s===2){h.push(V[t.p[0]].n);continue}if(t.p[0])n=V[t.p[0]].n}const id=slug(n);if(!id)continue;const v=V[id];if(v&&v.lager&&v.s===2){h.push(v.n);if(!tving)continue}item(id,v?{list:true,done:false}:{...kjent(n),list:true});a.push(v?v.n:kjent(n).n)}return[a,h]};
+const addList=(arr,tving)=>{const a=[],h=[];for(let n of arr){if(!tving){const t=stat(n);if(t.s===2){h.push(V[t.p[0]].n);continue}if(t.p[0])n=V[t.p[0]].n;else n=utenTall(n)}const id=slug(n);if(!id)continue;const v=V[id];if(v&&v.lager&&v.s===2){h.push(v.n);if(!tving)continue}item(id,v?{list:true,done:false}:{...kjent(n),list:true});a.push(v?v.n:kjent(n).n)}return[a,h]};
 // En ingrediens kan passe flere varer: «Pasta» er oppfylt av hvilken som helst pasta
-const TYPER=[[/^pasta$/,/pasta(?!saus)|fusilli|makaroni|spagetti|penne|tagliatelle|farfalle/],[/^ris$/,/(^|-)(?!grotris)[a-z]*ris(-|$)/],[/^tomat(er)?$/,/^(cherry)?tomat(er)?$/],[/^(mat|krem)?flote$/,/^(mat|krem)?flote$/],[/^crispisalat$|^salat$|^isbergsalat$/,/^(crispi|isberg)?salat$/],[/^ost$/,/ost$/],[/^yoghurt$/,/yoghurt/]];
-const passer=n=>{const id=slug(n),t=TYPER.find(([a])=>a.test(id)),l=Object.keys(V).filter(i=>i===id||i===id+'er'||i===id+'r'||i+'er'===id||t&&t[1].test(i));const f=l.filter(i=>V[i].lager);return f.length?f:l.includes(id)?[id]:l};
+const TYPER=[[/^pasta$/,/pasta(?!saus)|fusilli|makaroni|spagetti|penne|tagliatelle|farfalle/],[/^ris$/,/(^|-)(?!grotris)[a-z]*ris(-|$)/],[/^tomat(er)?$/,/^(cherry)?tomat(er)?$/],[/^(mat|krem)?flote$/,/^(mat|krem)?flote$/],[/^crispisalat$|^salat$|^isbergsalat$/,/^(crispi|isberg)?salat$/],[/^(hakkede?|hermetiske?|knuste?)-tomat(er)?$/,/^(hakkede?|hermetiske?|knuste?)-tomat(er)?$/],[/^tomatpurr?e$/,/^tomatpurr?e$/],[/^ost$/,/ost$/],[/^yoghurt$/,/yoghurt/]];
+// Mengde i ingrediensen («2 stk») og mellomrom i navnet har ikke noe å si
+const utenTall=n=>n.replace(/\s+\d+([.,]\d+)?\s*(stk|bokser?|poser?|pk|pakker?|g|kg|dl|l|ss|ts)?\.?$/i,'').replace(/^\d+([.,]\d+)?\s*(stk|bokser?|poser?|pk|pakker?|g|kg|dl|l|ss|ts)?\.?\s+/i,'')||n,tett=i=>i.replace(/-/g,'');
+const passer=n=>{const id=slug(utenTall(n)),t=TYPER.find(([a])=>a.test(id)),l=Object.keys(V).filter(i=>i===id||tett(i)===tett(id)||i===id+'er'||i===id+'r'||i+'er'===id||t&&t[1].test(i));const f=l.filter(i=>V[i].lager);return f.length?f:l.includes(id)?[id]:l};
 const stat=n=>{const p=passer(n),f=p.filter(i=>V[i].lager);if(!f.length)return{s:-2,p};const m=Math.max(...f.map(i=>V[i].s??-1));return{s:m,p:f.filter(i=>(V[i].s??-1)===m)}};
 const mangler=r=>(r.v||[]).filter(n=>stat(n).s<2),erListe=i=>i.startsWith('liste-');
 const dish=t=>{t=(t||'').toLowerCase();return Object.entries(R).filter(([i])=>!erListe(i)).map(([,r])=>r).filter(r=>r.n&&t.includes(r.n.toLowerCase())).sort((a,b)=>b.n.length-a.n.length)[0]};
