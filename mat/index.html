@@ -54,6 +54,8 @@ main{padding-block:16px 110px}
 .sk{width:100%;margin-top:10px}
 #skd h2{margin:0 0 12px}#skm{flex-wrap:wrap}#skm button{flex:1}#skm [aria-pressed=true]{background:var(--red);color:#fff}
 #skv{position:relative;margin-top:12px;aspect-ratio:4/3;background:#1d0c13;border-radius:12px;overflow:hidden}#skv video{width:100%;height:100%;object-fit:cover}#skv::after{content:"";position:absolute;inset:30% 10%;border:3px solid var(--yel);border-radius:10px}#skt{font-weight:700;min-height:1.5em}
+.day .dk{display:flex;margin-top:0}.lg{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:5px 0}.lg>span{flex:1;font-weight:500}
+#df .lg .seg button{padding:6px 9px}
 .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 dialog{border:0;border-radius:16px;padding:20px;width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}
@@ -62,7 +64,7 @@ dialog{max-height:86dvh;overflow:auto}
 dialog label.c{display:flex;align-items:center;gap:10px}label.c input{width:24px;min-height:24px;accent-color:var(--red)}
 #toast{position:fixed;inset:auto 16px 20px;max-width:560px;margin:auto;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;display:flex;align-items:center;gap:12px;z-index:5}#toast span{flex:1}
 </style>
-<section id="middager"><div id="days"></div><div class="act"><button id="more">Vis to uker til</button></div>
+<section id="middager"><button id="igar" class="sk" hidden></button><div id="days"></div><div class="act"><button id="more">Vis to uker til</button></div>
 <h2>Retter barna liker</h2><p class="mut">Trykk på en rett for å endre ingrediensene. Skriver du navnet på en dag, kan varene legges rett på handlelista.</p><div class="chips" id="dishes"></div><div class="act"><button id="del">Kopier delingslenken</button></div></section>
 <section id="handle" hidden><form class="add" id="addf"><input id="addi" placeholder="Skriv en vare" enterkeyhint="done" aria-label="Legg til varer" autocomplete="off"><button class="go">Legg til</button></form><div class="sug" id="sugi"></div><button class="sk" data-skann="liste">Skann strekkode</button><div id="hl"></div></section>
 <section id="lager" hidden><p class="mut">«Lite» og «Tomt» havner på handlelista av seg selv. Når varen er handlet, står den som «Har» igjen.</p><form class="add" id="addg"><input id="addl" placeholder="Ny grunnvare" aria-label="Ny grunnvare" autocomplete="off"><button class="go">Legg til</button></form><div class="sug" id="sugl"></div><button class="sk" data-skann="2">Skann strekkode</button><div id="ll"></div></section>
@@ -113,11 +115,13 @@ const listHTML=(vs,empty)=>{const o=vs.filter(([,v])=>!v.done),d=vs.filter(([,v]
 const fill=(el,h)=>{h=h.replace(/ id="(n|b|p|s\d)-/g,` id="${el.id}-$1-`);if(el._h===h)return;const a=document.activeElement?.id;el._h=h;el.innerHTML=h;if(a&&!document.activeElement?.id)$(a)?.focus()};
 
 const grow=e=>{if(!e.offsetParent)return;e.style.height='auto';e.style.height=e.scrollHeight+2+'px'};
+let huskLaget='';try{huskLaget=localStorage.getItem('mat-laget')||''}catch{}
 function days(){const now=new Date(),box=$('days'),k0=key(now)+len;
  if(box.dataset.k!==k0){box.dataset.k=k0;let h='';for(let i=0;i<len;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i),k=key(d);
-  h+=`<div class="day ${i?'':'now'}"><time datetime="${k}">${i?d.toLocaleDateString('nb',{weekday:'short'}):'I dag'}<b>${d.getDate()}.</b>${d.toLocaleDateString('nb',{month:'short'})}</time><div><input class="m" id="m-${k}" data-d="${k}" data-f="m" list="dn" autocomplete="off" aria-label="Middag ${k}" placeholder="${d.getDay()==5?'Taco?':'Middag'}"><textarea class="d" rows="1" id="d-${k}" data-d="${k}" data-f="d" aria-label="Notat ${k}" placeholder="Dessert, gjester, notat"></textarea><button data-ing="${k}" hidden>Legg varene på lista</button></div></div>`}box.innerHTML=h}
+  h+=`<div class="day ${i?'':'now'}"><time datetime="${k}">${i?d.toLocaleDateString('nb',{weekday:'short'}):'I dag'}<b>${d.getDate()}.</b>${d.toLocaleDateString('nb',{month:'short'})}</time><div><input class="m" id="m-${k}" data-d="${k}" data-f="m" list="dn" autocomplete="off" aria-label="Middag ${k}" placeholder="${d.getDay()==5?'Taco?':'Middag'}"><textarea class="d" rows="1" id="d-${k}" data-d="${k}" data-f="d" aria-label="Notat ${k}" placeholder="Dessert, gjester, notat"></textarea><div class="act dk" hidden data-dk="${k}"><button data-ing="${k}">Legg varene på lista</button>${i?'':`<button class="go" data-laget="${k}">Laget</button>`}</div></div></div>`}box.innerHTML=h}
  box.querySelectorAll('input,textarea').forEach(e=>{const v=D[e.dataset.d]?.[e.dataset.f]||'';if(e!==document.activeElement&&e.value!==v)e.value=v;if(e.dataset.f==='d')grow(e)});
- box.querySelectorAll('[data-ing]').forEach(b=>b.hidden=!dish($('m-'+b.dataset.ing).value))}
+ box.querySelectorAll('[data-dk]').forEach(b=>b.hidden=!dish($('m-'+b.dataset.dk).value));
+ const y=key(new Date(now.getFullYear(),now.getMonth(),now.getDate()-1)),ym=D[y]?.m;$('igar').hidden=!(ym&&dish(ym)&&huskLaget!==y);$('igar').dataset.laget=y;$('igar').textContent='I går: '+(ym||'')+'. Laget? Oppdater lageret'}
 
 function draw(){const all=Object.entries(V).sort((a,b)=>a[1].n.localeCompare(b[1].n,'nb')),L=all.filter(([,v])=>on(v));
  days();
@@ -134,7 +138,7 @@ function draw(){const all=Object.entries(V).sort((a,b)=>a[1].n.localeCompare(b[1
 
 const tab=t=>{if(!['middager','handle','lager','sverige','hus'].includes(t))t='middager';document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));if(t==='middager')days()};
 document.querySelector('nav').onclick=e=>{const t=e.target.dataset.t;if(t){tab(t);ls.set('mat-fane',t);scrollTo(0,0)}};
-const open=h=>{$('df').innerHTML=h;$('dlg').showModal()};let save=null;
+const open=h=>{$('df').onclick=null;$('df').innerHTML=h;$('dlg').showModal()};let save=null;
 function editItem(id){const v=V[id];open(`<h2>${E(v.n)}</h2><label>Mengde<input id="eq" value="${E(v.q)}" placeholder="F.eks. 2 l"></label><label>Avdeling<select id="ec">${CATS.map(c=>`<option ${c===(v.c||'Annet')?'selected':''}>${c}</option>`).join('')}</select></label><label class="c"><input type="checkbox" id="el" ${v.lager?'checked':''}>Grunnvare vi følger med på</label><label class="c"><input type="checkbox" id="es" ${v.sv?'checked':''}>Kjøpes helst i Sverige</label><div class="act"><button class="go" value="ok">Lagre</button>${on(v)?'<button value="off">Ta av lista</button>':'<button value="on">På lista</button>'}<button value="del">Slett</button></div>`);
  save=a=>{if(a==='del'){const old={...V[id]};delete V[id];draw();put('varer/'+id,null,true);say(old.n+' er slettet.',()=>item(id,old));return}
   const ch={q:$('eq').value.trim(),c:$('ec').value,lager:$('el').checked,sv:$('es').checked};
@@ -146,11 +150,18 @@ const todo=(i,ch)=>{const had=G[i];G[i]={...had,...ch};draw();return put('gjorem
 const fjern=ids=>{const old=ids.map(i=>({...G[i]}));ids.forEach(i=>{delete G[i];put('gjoremal/'+i,null,true)});draw();say(ids.length===1?old[0].n+' er slettet.':ids.length+' gjøremål er fjernet.',()=>ids.forEach((i,j)=>todo(i,old[j])))};
 function editTodo(i){const v=G[i];open(`<h2>Gjøremål</h2><label>Hva<input id="tn" value="${E(v.n)}" required></label><label>Hvem<input id="th" value="${E(v.hvem)}" list="folk" autocomplete="off"></label><datalist id="folk">${[...new Set(Object.values(G).map(x=>x.hvem).filter(Boolean))].map(x=>`<option value="${E(x)}">`).join('')}</datalist><label>Frist<input type="date" id="tf" value="${E(v.frist)}"></label><div class="act"><button class="go" value="ok">Lagre</button><button value="del" formnovalidate>Slett</button></div>`);
  save=a=>a==='del'?fjern([i]):todo(i,{n:$('tn').value.trim()||v.n,hvem:$('th').value.trim(),frist:$('tf').value})}
+// Etter middag: marker det som ble lite eller tomt
+function laget(k){const r=dish(D[k]?.m||$('m-'+k)?.value);if(!r)return;const alle=[...new Set((r.v||[]).map(slug))].filter(i=>V[i]),foelg=alle.filter(i=>V[i].lager),resten=(r.v||[]).filter(n=>!V[slug(n)]?.lager),valg={};
+ for(const i of foelg)valg[i]=V[i].c==='Kjøtt og fisk'?0:V[i].s;
+ open(`<h2>${E(r.n)} er laget</h2><p class="mut">Trykk på det som ble lite eller tomt. Det havner på handlelista.</p>`+(foelg.map(i=>`<div class="lg"><span>${E(V[i].n)}</span><div class="seg" role="group" aria-label="Status for ${E(V[i].n)}">${['Tomt','Lite','Har'].map((t,n)=>`<button type="button" class="s${n}" data-lg="${E(i)}" data-v="${n}" aria-pressed="${valg[i]===n}">${t}</button>`).join('')}</div></div>`).join('')||'<p>Ingen av ingrediensene følges i lageret.</p>')+(resten.length?`<p class="mut">Følges ikke i lageret: ${E(resten.join(', '))}. De kjøpes når retten planlegges.</p>`:'')+'<div class="act"><button class="go" value="ok">Lagre</button><button value="avbryt">Avbryt</button></div>');
+ $('df').onclick=e=>{const b=e.target.closest('[data-lg]');if(!b)return;valg[b.dataset.lg]=+b.dataset.v;b.parentNode.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b))};
+ save=()=>{huskLaget=k;try{localStorage.setItem('mat-laget',k)}catch{}const f=foelg.filter(i=>valg[i]!==V[i].s),old=f.map(i=>V[i].s);f.forEach(i=>item(i,{s:valg[i]}));days();const p=f.filter(i=>valg[i]<2&&valg[i]>=0).map(i=>V[i].n);say(p.length?'På handlelista: '+p.join(', ')+'.':'Lageret er oppdatert.',f.length?()=>f.forEach((i,j)=>item(i,{s:old[j]??-1})):null)}}
 $('df').onsubmit=e=>{const a=e.submitter?.value||'ok';if(a!=='avbryt')save&&save(a)};
+for(const d of[$('dlg'),$('skd')])d.addEventListener('close',()=>document.body.append($('toast')));
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 
 document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
- if(x.edit)editItem(x.edit);else if(x.tedit)editTodo(x.tedit);else if(b.id==='rydd')fjern(Object.keys(G).filter(i=>G[i].done));else if('dish' in x)editDish(x.dish);
+ if(x.laget)laget(x.laget);else if(x.edit)editItem(x.edit);else if(x.tedit)editTodo(x.tedit);else if(b.id==='rydd')fjern(Object.keys(G).filter(i=>G[i].done));else if('dish' in x)editDish(x.dish);
  else if(x.s)item(x.id,{s:+x.s,done:false});else if(x.plus)item(x.plus,{list:true,done:false});
  else if(x.ing){const r=dish($('m-'+x.ing).value);if(r){const[a,h]=addList(r.v||[]);say((a.length?'På lista: '+a.join(', ')+'.':'Ingenting nytt trengs.')+(h.length?' Har: '+h.join(', ')+'.':''))}}
  else if(b.id==='more'){len+=14;draw()}
@@ -158,7 +169,7 @@ document.querySelector('main').addEventListener('click',e=>{const b=e.target.clo
  else if(b.id==='fin'){const ids=Object.keys(V).filter(i=>V[i].done),old=ids.map(i=>({...V[i]}));ids.forEach(i=>item(i,{done:false,list:false,...(V[i].lager?{s:2}:{})}));say(ids.length+' varer er handlet, og lageret er oppdatert.',()=>ids.forEach((i,j)=>item(i,{done:true,list:!!old[j].list,s:old[j].s??-1})))}});
 document.querySelector('main').addEventListener('change',e=>{const x=e.target.dataset;if(x.todo)todo(x.todo,{done:e.target.checked});if(x.buy)item(x.buy,{done:e.target.checked});
  if(x.d){const had=D[x.d],ch={[x.f]:e.target.value.trim()};D[x.d]={...had,...ch};put('dager/'+x.d,D[x.d],false,had&&ch);draw()}});
-$('days').addEventListener('input',e=>{const b=$('days').querySelector(`[data-ing="${e.target.dataset.d}"]`);if(e.target.dataset.f==='d')grow(e.target);if(e.target.dataset.f==='m')b.hidden=!dish(e.target.value)});
+$('days').addEventListener('input',e=>{const b=$('days').querySelector(`[data-dk="${e.target.dataset.d}"]`);if(e.target.dataset.f==='d')grow(e.target);if(e.target.dataset.f==='m')b.hidden=!dish(e.target.value)});
 const tilListe=a=>{const[l,h]=addList(a,true);if(l.length)say('På lista: '+l.join(', ')+'.'+(h.length?' Lageret sier at dere har '+h.join(', ')+'.':''))};
 const tilLager=a=>{for(const n of a){const id=slug(n);if(id)item(id,V[id]?{lager:true}:{...kjent(n),lager:true,s:-1})}};
 const tomI=forslag($('addi'),$('sugi'),tilListe,v=>on(v)?'på lista':v.lager&&v.s===2?'har':''),tomL=forslag($('addl'),$('sugl'),tilLager,v=>v.lager?'følges':'');
