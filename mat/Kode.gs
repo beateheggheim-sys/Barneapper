@@ -5,6 +5,7 @@ const ARK = {
   dager: ['Middager', ['Dato', 'Middag', 'Notat']],
   retter: ['Retter', ['Id', 'Rett', 'Ingredienser']],
   gjoremal: ['Gjøremål', ['Id', 'Oppgave', 'Hvem', 'Frist', 'Ferdig']],
+  koder: ['Strekkoder', ['Kode', 'Vare', 'Produkt']],
   matvarer: ['Matvarer', ['Vare', 'Avdeling']]
 };
 const ST = ['Tomt', 'Lite', 'Har'];
@@ -13,13 +14,15 @@ const TIL = {
   varer: (i, v) => [i, v.n, v.c, v.q, ST[v.s] || '', ja(v.lager), ja(v.sv), ja(v.list), ja(v.done)],
   dager: (i, v) => [i, v.m, v.d],
   retter: (i, v) => [i, v.n, (v.v || []).join(', ')],
-  gjoremal: (i, v) => [i, v.n, v.hvem, v.frist, ja(v.done)]
+  gjoremal: (i, v) => [i, v.n, v.hvem, v.frist, ja(v.done)],
+  koder: (i, v) => [i, v.n, v.p]
 };
 const FRA = {
   varer: r => ({ n: r[1], c: r[2] || 'Annet', q: r[3], s: ST.indexOf(r[4]), lager: er(r[5]), sv: er(r[6]), list: er(r[7]), done: er(r[8]) }),
   dager: r => ({ m: r[1], d: r[2] }),
   retter: r => ({ n: r[1], v: r[2].split(',').map(x => x.trim()).filter(String) }),
-  gjoremal: r => ({ n: r[1], hvem: r[2], frist: r[3], done: er(r[4]) })
+  gjoremal: r => ({ n: r[1], hvem: r[2], frist: r[3], done: er(r[4]) }),
+  koder: r => ({ n: r[1], p: r[2] })
 };
 const slug = s => s.trim().toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o').replace(/å/g, 'a').normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -51,7 +54,7 @@ function skriv(k, o) {
   if (gammel > rader.length) a.getRange(2 + rader.length, 1, gammel - rader.length, w).clearContent();
 }
 function bruk(ops) {
-  const data = { varer: les('varer'), dager: les('dager'), retter: les('retter'), gjoremal: les('gjoremal') }, endret = {};
+  const data = { varer: les('varer'), dager: les('dager'), retter: les('retter'), gjoremal: les('gjoremal'), koder: les('koder') }, endret = {};
   ops.slice(0, 200).forEach(x => {
     const [k, id] = String(x.p).split('/');
     if (!data[k] || !/^[a-z0-9-]{1,120}$/.test(id || '')) return;

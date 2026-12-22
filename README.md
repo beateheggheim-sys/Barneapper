@@ -15,3 +15,4 @@ Format: `{"lists":[…],"stories":[…]}`
 
 ## Mat og lager
 `mat/` er familiens matplan. Siden inneholder ingen data. Den henter og lagrer i et privat Google-regneark via et Apps Script, og adressen og nøkkelen ligger bare i delingslenken, aldri i repoet.
+Strekkoder leses på telefonen med zxing-wasm (`mat/skann/`), og ukjente koder slås opp i Open Food Facts. Skriptet ligger i `mat/Kode.gs`, uten nøkkelen.

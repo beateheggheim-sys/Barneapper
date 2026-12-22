@@ -51,6 +51,9 @@ main{padding-block:16px 110px}
 .seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}.seg .s0[aria-pressed=true]{background:var(--red);color:#fff}.seg .s1[aria-pressed=true]{background:var(--yel);color:#2a0d17}
 .add{display:flex;gap:8px}.add button{flex:none}
 .sug:not(:empty){margin-top:8px;border:1px solid var(--line);border-radius:12px;overflow:hidden}.sug button{display:flex;justify-content:space-between;gap:12px;width:100%;border-radius:0;background:var(--bg);color:var(--ink);text-align:left;border-bottom:1px solid var(--line)}.sug button:last-child{border:0}.sug small{color:var(--mut);font-size:14px;font-weight:400;text-align:right}
+.sk{width:100%;margin-top:10px}
+#skd h2{margin:0 0 12px}#skm{flex-wrap:wrap}#skm button{flex:1}#skm [aria-pressed=true]{background:var(--red);color:#fff}
+#skv{position:relative;margin-top:12px;aspect-ratio:4/3;background:#1d0c13;border-radius:12px;overflow:hidden}#skv video{width:100%;height:100%;object-fit:cover}#skv::after{content:"";position:absolute;inset:30% 10%;border:3px solid var(--yel);border-radius:10px}#skt{font-weight:700;min-height:1.5em}
 .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 dialog{border:0;border-radius:16px;padding:20px;width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}
@@ -61,14 +64,20 @@ dialog label.c{display:flex;align-items:center;gap:10px}label.c input{width:24px
 </style>
 <section id="middager"><div id="days"></div><div class="act"><button id="more">Vis to uker til</button></div>
 <h2>Retter barna liker</h2><p class="mut">Trykk på en rett for å endre ingrediensene. Skriver du navnet på en dag, kan varene legges rett på handlelista.</p><div class="chips" id="dishes"></div><div class="act"><button id="del">Kopier delingslenken</button></div></section>
-<section id="handle" hidden><form class="add" id="addf"><input id="addi" placeholder="Skriv en vare" enterkeyhint="done" aria-label="Legg til varer" autocomplete="off"><button class="go">Legg til</button></form><div class="sug" id="sugi"></div><div id="hl"></div></section>
-<section id="lager" hidden><p class="mut">«Lite» og «Tomt» havner på handlelista av seg selv. Når varen er handlet, står den som «Har» igjen.</p><form class="add" id="addg"><input id="addl" placeholder="Ny grunnvare" aria-label="Ny grunnvare" autocomplete="off"><button class="go">Legg til</button></form><div class="sug" id="sugl"></div><div id="ll"></div></section>
+<section id="handle" hidden><form class="add" id="addf"><input id="addi" placeholder="Skriv en vare" enterkeyhint="done" aria-label="Legg til varer" autocomplete="off"><button class="go">Legg til</button></form><div class="sug" id="sugi"></div><button class="sk" data-skann="liste">Skann strekkode</button><div id="hl"></div></section>
+<section id="lager" hidden><p class="mut">«Lite» og «Tomt» havner på handlelista av seg selv. Når varen er handlet, står den som «Har» igjen.</p><form class="add" id="addg"><input id="addl" placeholder="Ny grunnvare" aria-label="Ny grunnvare" autocomplete="off"><button class="go">Legg til</button></form><div class="sug" id="sugl"></div><button class="sk" data-skann="2">Skann strekkode</button><div id="ll"></div></section>
 <section id="sverige" hidden><p><b>Kvote: 10 kg kjøtt, kjøttvarer og ost til sammen per person.</b> <span class="mut">Barn har egne regler. Sjekk <a href="https://www.toll.no/no/varer/mat/handle-kjot-ost" style="color:var(--link)">toll.no</a> før dere drar, også for sykdomsrestriksjoner.</span></p><div id="sl"></div></section>
 <section id="hus" hidden><form class="add" id="addt"><input id="addti" placeholder="Nytt gjøremål" aria-label="Nytt gjøremål" autocomplete="off"><button class="go">Legg til</button></form><p class="mut">Trykk på et gjøremål for å sette hvem og frist.</p><div id="tl"></div></section>
 <section id="kobl" hidden><p>Åpne lenken du har fått, eller lim den inn her.</p><form class="add" id="kf"><input id="kl" aria-label="Lenke" autocomplete="off"><button class="go">Koble til</button></form></section>
 </main>
 <datalist id="dn"></datalist>
 <dialog id="dlg"><form method="dialog" id="df"></form></dialog>
+<dialog id="skd"><h2>Skann strekkode</h2><div class="seg" id="skm" role="group" aria-label="Hva skal skje med varen">
+<button data-m="2">Har</button><button data-m="1">Lite</button><button data-m="0">Tomt</button><button data-m="liste">På lista</button></div>
+<div id="skv"><video id="vid" playsinline muted></video></div><p id="skt" role="status"></p>
+<form id="skf" hidden><label>Hva kaller dere den?<input id="skn" autocomplete="off" required></label><div class="sug" id="sugs"></div><div class="act"><button class="go">Lagre</button><button type="button" id="skh">Hopp over</button></div></form>
+<div class="act"><button id="skx">Ferdig</button><button id="skb">Bruk bilde i stedet</button><input type="file" id="skp" accept="image/*" hidden></div>
+<p class="mut">Ukjente koder slås opp i Open Food Facts. Bare strekkoden sendes dit.</p></dialog>
 <div id="toast" role="status" hidden><span></span><button hidden>Angre</button></div>
 <script>
 {
@@ -76,9 +85,9 @@ const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'
 const CATS=['Frukt og grønt','Brød og bakst','Meieri og egg','Kjøtt og fisk','Frys','Tørrvarer','Drikke','Hus og bad','Annet'];
 const slug=s=>s.trim().toLowerCase().replace(/æ/g,'ae').replace(/ø/g,'o').replace(/å/g,'a').normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const key=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-let db=null,V={},D={},R={},G={},len=14,ready={},undo=null,tt;
+let db=null,V={},D={},R={},G={},B={},len=14,ready={},undo=null,tt;
 const low=v=>v.lager&&(v.s===0||v.s===1),on=v=>v.list||low(v)||v.done;
-const say=(t,u)=>{clearTimeout(tt);$('toast').hidden=false;$('toast').firstChild.textContent=t;undo=u||null;$('toast').lastChild.hidden=!u;tt=setTimeout(()=>$('toast').hidden=true,u?8000:4500)};
+const say=(t,u)=>{clearTimeout(tt);(document.querySelector('dialog[open]')||document.body).append($('toast'));$('toast').hidden=false;$('toast').firstChild.textContent=t;undo=u||null;$('toast').lastChild.hidden=!u;tt=setTimeout(()=>$('toast').hidden=true,u?8000:4500)};
 $('toast').lastChild.onclick=()=>{undo&&undo();$('toast').hidden=true};
 const q={};
 // En skriving om gangen per dokument
@@ -156,7 +165,40 @@ const tomI=forslag($('addi'),$('sugi'),tilListe,v=>on(v)?'på lista':v.lager&&v.
 $('addf').onsubmit=e=>{e.preventDefault();if(!ready.varer){say('Vent til lista er hentet.');return}tilListe(names($('addi').value));tomI()};
 $('addt').onsubmit=e=>{e.preventDefault();const n=$('addti').value.trim();if(!ready.gjoremal){say('Vent til lista er hentet.');return}if(n){todo('g'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),{n,hvem:'',frist:'',done:false});$('addti').value=''}};
 $('addg').onsubmit=e=>{e.preventDefault();if(!ready.varer){say('Vent til lista er hentet.');return}tilLager(names($('addl').value));tomL()};
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)days()});
+// Strekkoder: kjente koder brukes med en gang, nye får navn første gang
+const KATEG={spaghetti:'Spagetti',pastas:'Pasta',rices:'Ris',milks:'Melk',creams:'Fløte',butters:'Smør',yogurts:'Yoghurt',cheeses:'Gulost',eggs:'Egg',breads:'Brød',crispbreads:'Knekkebrød','breakfast-cereals':'Cornflakes',mueslis:'Müsli','rolled-oats':'Havregryn',flours:'Mel',sugars:'Sukker','canned-tomatoes':'Hermetiske tomater','tomato-ketchup':'Tomatketsjup',ketchup:'Tomatketsjup',mayonnaises:'Majones',mustards:'Sennep',jams:'Syltetøy',honeys:'Honning',coffees:'Kaffe',teas:'Te','fruit-juices':'Juice',sodas:'Brus','frozen-pizzas':'Pizza',pizzas:'Pizza','ice-creams':'Is',chocolates:'Sjokolade',crisps:'Potetgull','tortilla-chips':'Tortillachips',tortillas:'Tacolefser',salsas:'Salsa',biscuits:'Kjeks',nuts:'Nøtter','canned-tunas':'Tunfisk','fish-fingers':'Fiskepinner','olive-oils':'Olivenolje',salts:'Salt',bacons:'Bacon'};
+let mod='2',strom=null,les=null,kode='',sist='',sistT=0,pause=false,prod='';
+const skt=t=>$('skt').textContent=t,modus=m=>{mod=m;$('skm').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m))};
+const last=()=>les||(les=new Promise((ok,no)=>{const s=document.createElement('script');s.src='skann/zxing.js';s.onload=()=>{ZXingWASM.prepareZXingModule({overrides:{locateFile:(p,pre)=>p.endsWith('.wasm')?new URL('skann/'+p,location.href.split('#')[0]).href:pre+p}});ok(ZXingWASM)};s.onerror=()=>{les=null;no(Error('last'))};document.head.append(s)}));
+const tyd=async b=>{const z=await last(),r=await z.readBarcodes(b,{formats:['EAN-13','EAN-8','UPC-A','UPC-E'],tryHarder:true,maxNumberOfSymbols:1});return r.find(x=>x.isValid!==false&&/^\d{8,13}$/.test(x.text))?.text||''};
+// Butikkveide varer (starter med 2) har pris eller vekt i koden, så bare varenummeret brukes
+const norm=t=>{if(t.length===12)t='0'+t;return t.length===13&&t[0]==='2'?t.slice(0,7):t};
+const bruk=n=>{const id=slug(n);if(!id)return;const f=V[id]?{...V[id]}:null,ny=V[id]?{}:kjent(n);item(id,mod==='liste'?{...ny,list:true,done:false}:{...ny,lager:true,s:+mod,done:false});const t={2:'Har',1:'Lite',0:'Tomt',liste:'På lista'}[mod];skt(V[id].n+': '+t+'. Skann neste.');say(V[id].n+': '+t,()=>{if(f)item(id,f);else{delete V[id];draw();put('varer/'+id,null,true)}skt('Angret. Skann neste.')})};
+const gjett=(p)=>{const t=' '+slug([p.product_name_no,p.product_name_nb,p.product_name,p.generic_name].filter(Boolean).join(' ')).replace(/-/g,' ').replace(/gh/g,'g')+' ',al=[...Object.values(V).map(v=>v.n),...K.map(k=>k[0])];
+ const hit=al.map(n=>[n,slug(n).replace(/-/g,' ')]).filter(([,s])=>s.length>2&&(t.includes(' '+s+' ')||s.length>4&&t.includes(s))).sort((a,b)=>b[1].length-a[1].length)[0];if(hit)return hit[0];
+ for(const c of[...(p.categories_tags||[])].reverse()){const[l,x]=c.split(':');if(l==='en'&&KATEG[x])return KATEG[x];const k=(l==='nb'||l==='no')&&al.find(n=>slug(n)===slug(x||''));if(k)return k}return''};
+async function funnet(raw){const k=norm(raw),now=Date.now();if(k===sist&&now-sistT<4000){sistT=now;return}sist=k;sistT=now;navigator.vibrate?.(60);kode=k;prod='';
+ if(B[k]?.n){bruk(B[k].n);return}
+ pause=true;skt('Slår opp '+raw+' …');let p=null;if(k.length>7){const c=new AbortController(),t=setTimeout(()=>c.abort(),7000);try{const r=await fetch('https://world.openfoodfacts.org/api/v2/product/'+k+'.json?fields=product_name,product_name_no,product_name_nb,generic_name,brands,categories_tags',{signal:c.signal});p=(await r.json()).product||null}catch{}clearTimeout(t)}
+ if(!$('skd').open||kode!==k)return;prod=p?[String(p.brands||'').split(',')[0].trim(),p.product_name_no||p.product_name_nb||p.product_name].filter(Boolean).join(' ').slice(0,100):'';
+ skt(prod?'Fant: '+prod:'Koden er ny og ikke i oppslaget. Gi den et navn, så husker appen den.');$('skf').hidden=false;$('skn').value=p?(gjett(p)||p.product_name_no||p.product_name||'').slice(0,60):'';$('skf').scrollIntoView({block:'nearest'})}
+const videre=()=>{$('skf').hidden=true;$('skn').value='';$('sugs').innerHTML='';kode='';pause=false;sistT=Date.now()};
+const lagreKode=n=>{n=kjent(n.trim()).n;const id=slug(n);if(!id)return;if(V[id])n=V[id].n;B[kode]={n,p:prod};put('koder/'+kode,B[kode]);bruk(n);videre()};
+forslag($('skn'),$('sugs'),a=>lagreKode(a[a.length-1]),v=>v.c);
+$('skf').onsubmit=e=>{e.preventDefault();if($('skn').value.trim())lagreKode($('skn').value)};
+$('skh').onclick=()=>{videre();skt('Hoppet over. Skann neste.')};
+async function skann(m){if(!ready.varer){say('Vent til lista er hentet.');return}modus(m);videre();sist='';$('skv').hidden=false;$('skd').showModal();skt('Starter kameraet …');last().catch(()=>skt('Klarte ikke å hente skanneren. Sjekk nettet.'));
+ try{const st=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1280},height:{ideal:960}},audio:false});if(!$('skd').open){st.getTracks().forEach(t=>t.stop());return}strom=st;$('vid').srcObject=st;await $('vid').play();skt('Hold strekkoden i ruten.');runde(st)}
+ catch{$('skv').hidden=true;skt('Får ikke brukt kameraet. Gi tilgang i innstillingene, eller bruk et bilde.')}}
+const cv=document.createElement('canvas');
+async function runde(st){while(strom===st&&$('skd').open){if(!pause&&$('vid').videoWidth){const w=$('vid').videoWidth,h=$('vid').videoHeight;cv.width=w;cv.height=Math.round(h*.6);const x=cv.getContext('2d',{willReadFrequently:true});x.drawImage($('vid'),0,h*.2,w,h*.6,0,0,w,cv.height);try{const t=await tyd(x.getImageData(0,0,cv.width,cv.height));if(t&&strom===st&&!pause)await funnet(t)}catch{}}await new Promise(r=>setTimeout(r,150))}}
+const stans=()=>{strom?.getTracks().forEach(t=>t.stop());strom=null;$('vid').srcObject=null};
+$('skd').addEventListener('close',()=>{stans();kode=''});$('skx').onclick=()=>$('skd').close();
+$('skm').onclick=e=>{const m=e.target.dataset.m;if(m)modus(m)};
+$('skb').onclick=()=>$('skp').click();
+$('skp').onchange=async()=>{const f=$('skp').files[0];$('skp').value='';if(!f)return;videre();skt('Leser bildet …');try{const t=await tyd(f);if(t){sist='';await funnet(t)}else skt('Fant ingen strekkode. Prøv nærmere og skarpere.')}catch{skt('Klarte ikke å lese bildet.')}};
+document.querySelectorAll('[data-skann]').forEach(b=>b.onclick=e=>{e.stopPropagation();skann(b.dataset.skann)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if($('skd').open)$('skd').close()}else days()});
 
 
 
@@ -166,8 +208,8 @@ const RX=/#([\w-]{20,})\.([\w-]{16,})$/;
 const link=(location.hash.match(RX)?location.hash:ls.get('mat-lenke'))||'',mm=link.match(RX);
 let kt=0,S=null,Q=[],busy=false,off=false,T=0;const subs={};
 if(mm){ls.set('mat-lenke',link);if(!location.hash)history.replaceState(null,'',link);try{S=JSON.parse(ls.get('mat-data'))}catch{}try{Q=JSON.parse(ls.get('mat-ko'))||[]}catch{}try{setK(JSON.parse(ls.get('mat-matvarer')))}catch{}}
-const view=()=>{const o={varer:{...S.varer},dager:{...S.dager},retter:{...S.retter},gjoremal:{...S.gjoremal}};for(const{p,op,d}of Q){const[c,i]=p.split('/');if(op==='delete')delete o[c][i];else o[c][i]=op==='set'?d:{...o[c][i],...d}}return o};
-const emit=()=>{if(!S)return;const o=view();V=o.varer;D=o.dager;R=o.retter;G=o.gjoremal;ready.gjoremal=ready.varer=ready.dager=ready.retter=true;draw()};
+const view=()=>{const o={varer:{...S.varer},dager:{...S.dager},retter:{...S.retter},gjoremal:{...S.gjoremal},koder:{...S.koder}};for(const{p,op,d}of Q){const[c,i]=p.split('/');if(op==='delete')delete o[c][i];else o[c][i]=op==='set'?d:{...o[c][i],...d}}return o};
+const emit=()=>{if(!S)return;const o=view();V=o.varer;D=o.dager;R=o.retter;G=o.gjoremal;B=o.koder;ready.koder=ready.gjoremal=ready.varer=ready.dager=ready.retter=true;draw()};
 const add=(p,op,d)=>{Q.push({p,op,d});ls.set('mat-ko',JSON.stringify(Q));clearTimeout(T);T=setTimeout(sync,350);return Promise.resolve()};
 async function sync(){if(!mm||busy)return;busy=true;const n=Q.length,ops=Q.slice(0,200),c=new AbortController(),t=setTimeout(()=>c.abort(),30000);let ok=false;
  try{const a=await fetch('https://script.google.com/macros/s/'+mm[1]+'/exec',{method:'POST',body:JSON.stringify({k:mm[2],ops,kat:Date.now()-kt>600000}),signal:c.signal});const j=await a.json();if(!j.ok)throw Error(j.feil||'feil');S=j.data;if(j.matvarer){setK(j.matvarer);ls.set('mat-matvarer',JSON.stringify(j.matvarer));kt=Date.now()}Q.splice(0,ops.length);ls.set('mat-data',JSON.stringify(S));ls.set('mat-ko',JSON.stringify(Q));ok=true;off=false;emit()}
