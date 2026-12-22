@@ -58,6 +58,7 @@ main{padding-block:16px 110px}
 #df .lg .seg button{padding:6px 9px}
 .st{align-items:center;gap:4px}.st b{min-width:58px;text-align:center;line-height:1.15;border-radius:10px;padding:5px 6px}.st small{display:block;font-size:13px;font-weight:400;color:inherit}.st button{min-width:44px;font-size:20px;line-height:1}.st.s0 b{background:var(--red);color:#fff}.st.s1 b{background:var(--yel);color:#2a0d17}
 .to{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end}#ska{display:flex;align-items:center;gap:10px}#ska span{flex:1}
+.mye{flex:none}.kj{display:flex;align-items:center;gap:6px}.kj input{width:76px;text-align:center}.kj small{min-width:42px}
 .act{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 dialog{border:0;border-radius:16px;padding:20px;width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}
@@ -116,10 +117,10 @@ const dish=t=>{t=(t||'').toLowerCase();return Object.values(R).filter(r=>r.n&&t.
 
 const group=(vs,f)=>CATS.map(c=>{const x=vs.filter(([,v])=>(CATS.includes(v.c)?v.c:'Annet')===c);return x.length?`<h2>${c}</h2>`+x.map(f).join(''):''}).join('');
 const nm=(id,v)=>`<button class="nm" id="n-${E(id)}" data-edit="${E(id)}">${E(v.n)} ${v.q?`<small>${E(v.q)}</small>`:''}</button>`;
-const buy=([id,v])=>`<div class="row ${v.done?'done':''}"><input type="checkbox" id="b-${E(id)}" data-buy="${E(id)}" ${v.done?'checked':''} aria-label="${E(v.n)} er kjøpt">${nm(id,telles(v)&&!v.done?{n:v.n,q:[v.q,'har '+fmt(v.a)].filter(Boolean).join(', ')}:v.done&&kurv[id]?{n:v.n,q:kurv[id]+' i kurven'}:v)}</div>`;
+const buy=([id,v])=>`<div class="row ${v.done?'done':''}"><input type="checkbox" id="b-${E(id)}" data-buy="${E(id)}" ${v.done?'checked':''} aria-label="${E(v.n)} er kjøpt">${nm(id,telles(v)&&!v.done?{n:v.n,q:[v.q,'har '+fmt(v.a)].filter(Boolean).join(', ')}:v.done?{n:v.n}:v)}${v.done?`<button class="mye" id="k-${E(id)}" data-mye="${E(id)}">${kurv[id]?E(fmt(kurv[id])+' '+(v.e||'stk')):'Hvor mye?'}</button>`:''}</div>`;
 const listHTML=(vs,empty)=>{const o=vs.filter(([,v])=>!v.done),d=vs.filter(([,v])=>v.done);
  return (o.length?group(o,buy):`<p>${empty}</p>`)+(d.length?`<h2>I kurven</h2>`+d.map(buy).join(''):'')};
-const fill=(el,h)=>{h=h.replace(/ id="(n|b|p|s\d)-/g,` id="${el.id}-$1-`);if(el._h===h)return;const a=document.activeElement?.id;el._h=h;el.innerHTML=h;if(a&&!document.activeElement?.id)$(a)?.focus()};
+const fill=(el,h)=>{h=h.replace(/ id="(n|b|p|k|s\d)-/g,` id="${el.id}-$1-`);if(el._h===h)return;const a=document.activeElement?.id;el._h=h;el.innerHTML=h;if(a&&!document.activeElement?.id)$(a)?.focus()};
 
 const grow=e=>{if(!e.offsetParent)return;e.style.height='auto';e.style.height=e.scrollHeight+2+'px'};
 let huskLaget='';try{huskLaget=localStorage.getItem('mat-laget')||''}catch{}
@@ -150,8 +151,14 @@ function editItem(id){const v=V[id];open(`<h2>${E(v.n)}</h2><label>Hvor mye skal
  save=a=>{if(a==='del'){const old={...V[id]};delete V[id];draw();put('varer/'+id,null,true);say(old.n+' er slettet.',()=>item(id,old));return}
   const ch={q:$('eq').value.trim(),c:$('ec').value,lager:$('el').checked,sv:$('es').checked,e:$('ee').value.trim(),mi:num($('em').value)??1};const na=num($('ea').value);if(na!=null)Object.assign(ch,{lager:true,a:na,s:antS(na,ch.mi)});else if(telles(v))ch.a=null;
   if(a==='off'){Object.assign(ch,{list:false,done:false});if(low(v))ch.s=2}if(a==='on')Object.assign(ch,{list:true,done:false});item(id,ch)}}
-function velgAntall(t,m,ids,kj,ferdig){open(`<h2>${t}</h2><p class="mut">${m}</p>`+ids.map(i=>`<div class="lg"><span>${E(V[i].n)}</span><div data-w="${E(i)}">${teller({...V[i],mi:-1},`data-kj="${E(i)}"`,kj[i])}</div></div>`).join('')+'<div class="act"><button class="go" value="ok">Lagre</button><button value="avbryt">Avbryt</button></div>');
- $('df').onclick=e=>{const b=e.target.closest('[data-kj]');if(!b)return;const i=b.dataset.kj;kj[i]=Math.max(0,kj[i]+ +b.dataset.st);b.closest('[data-w]').querySelector('b').firstChild.textContent=fmt(kj[i])};save=ferdig}
+const iQ=v=>{const m=String(v?.q||'').match(/(\d+(?:[.,]\d+)?)\s*([a-zæøå]*)/i);return m?{n:num(m[1]),e:m[2].toLowerCase()}:null};
+const foreslatt=(id)=>{const v=V[id],q=iQ(v);return kurv[id]||(q&&(q.e===(v.e||'').toLowerCase()||!q.e||/^(stk|boks|pose|pakk|pk|x)/.test(q.e)&&!v.e)?q.n:null)||1};
+function hvorMye(id){const v=V[id],q=iQ(v);open(`<h2>${E(v.n)}</h2><div class="to" style="grid-template-columns:1fr 1fr"><label>Hvor mye kjøpte dere?<input id="hn" inputmode="decimal" autocomplete="off" value="${kurv[id]?fmt(kurv[id]):q?fmt(q.n):''}"></label><label>Enhet<input id="he" autocomplete="off" value="${E(v.e||q?.e||'')}" placeholder="kg, stk, poser"></label></div><label class="c"><input type="checkbox" id="hl2" checked>Følg mengden i lageret</label><p class="mut">Legges til det dere har når du trykker «Ferdig handlet».</p><div class="act"><button class="go" value="ok">Lagre</button><button value="avbryt">Avbryt</button></div>`);$('hn').select();
+ save=()=>{const n=num($('hn').value),e=$('he').value.trim();settKurv(id,n||0);if(!n)return draw();item(id,$('hl2').checked?{e,lager:true,...ant(v,v.a??0)}:telles(v)?{e,a:null,s:2}:{e})}}
+function velgAntall(t,m,ids,kj,ferdig){const kn=(i,d,t)=>`<button type="button" data-kj="${E(i)}" data-st="${d}" aria-label="${d<0?'Mindre':'Mer'}">${t}</button>`;
+ open(`<h2>${t}</h2><p class="mut">${m}</p>`+ids.map(i=>`<div class="lg"><span>${E(V[i].n)}<br><small class="mut">har ${E(fmt(V[i].a)+' '+(V[i].e||'stk'))}</small></span><div class="kj">${kn(i,-1,'−')}<input inputmode="decimal" autocomplete="off" data-kv="${E(i)}" aria-label="Kjøpt ${E(V[i].n)}" value="${fmt(kj[i])}">${kn(i,1,'+')}</div></div>`).join('')+'<div class="act"><button class="go" value="ok">Lagre</button><button value="avbryt">Avbryt</button></div>');
+ const felt=i=>[...$('df').querySelectorAll('[data-kv]')].find(x=>x.dataset.kv===i);
+ $('df').onclick=e=>{const b=e.target.closest('[data-kj]');if(b){const f=felt(b.dataset.kj);f.value=fmt(Math.max(0,(num(f.value)??0)+ +b.dataset.st))}};save=()=>{for(const i of ids)kj[i]=num(felt(i).value)??0;ferdig()}}
 function editDish(id){const r=R[id]||{n:'',v:[]};open(`<h2>${id?E(r.n):'Ny rett'}</h2>${id?'':'<label>Navn<input id="rn" required></label>'}<label>Ingredienser, med komma mellom<textarea id="rv" rows="4">${E((r.v||[]).join(', '))}</textarea></label><div class="act"><button class="go" value="ok">Lagre</button>${id?'<button value="del">Slett</button>':''}</div>`);
  save=a=>{if(a==='del'){const old=R[id];delete R[id];draw();put('retter/'+id,null,true);say(old.n+' er slettet.',()=>{R[id]=old;draw();put('retter/'+id,old)});return}
   const n=id?r.n:$('rn').value.trim(),k=id||slug(n);if(!k)return;R[k]={n,v:names($('rv').value)};draw();put('retter/'+k,R[k])}}
@@ -170,12 +177,12 @@ for(const d of[$('dlg'),$('skd')])d.addEventListener('close',()=>document.body.a
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 
 document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
- if(x.laget)laget(x.laget);else if(x.edit)editItem(x.edit);else if(x.tedit)editTodo(x.tedit);else if(b.id==='rydd')fjern(Object.keys(G).filter(i=>G[i].done));else if('dish' in x)editDish(x.dish);
+ if(x.mye)hvorMye(x.mye);else if(x.laget)laget(x.laget);else if(x.edit)editItem(x.edit);else if(x.tedit)editTodo(x.tedit);else if(b.id==='rydd')fjern(Object.keys(G).filter(i=>G[i].done));else if('dish' in x)editDish(x.dish);
  else if(x.st&&x.id&&V[x.id])item(x.id,ant(V[x.id],V[x.id].a+ +x.st));else if(x.s)item(x.id,{s:+x.s,done:false});else if(x.plus)item(x.plus,{list:true,done:false});
  else if(x.ing){const r=dish($('m-'+x.ing).value);if(r){const[a,h]=addList(r.v||[]);say((a.length?'På lista: '+a.join(', ')+'.':'Ingenting nytt trengs.')+(h.length?' Har: '+h.join(', ')+'.':''))}}
  else if(b.id==='more'){len+=14;draw()}
  else if(b.id==='tick')Object.keys(V).forEach(i=>on(V[i])&&!V[i].done&&item(i,{done:true}));
- else if(b.id==='fin'){const tl=Object.keys(V).filter(i=>V[i].done&&V[i].lager&&telles(V[i])),fin=kj=>{const ids=Object.keys(V).filter(i=>V[i].done),old=ids.map(i=>({...V[i],kv:kurv[i]}));ids.forEach(i=>{settKurv(i,0);item(i,{done:false,list:false,...(kj[i]!=null?ant(V[i],V[i].a+kj[i]):V[i].lager?{s:2}:{})})});say(ids.length+' varer er handlet, og lageret er oppdatert.',()=>ids.forEach((i,j)=>{settKurv(i,old[j].kv);item(i,{done:true,list:!!old[j].list,s:old[j].s??-1,a:old[j].a??null})}))};if(tl.length){const kj={};for(const i of tl)kj[i]=kurv[i]||(/^\d+\s*(stk|boks|pose|pakk|pk|x|$)/i.test(V[i].q||'')?parseInt(V[i].q):1);velgAntall('Hvor mange kjøpte dere?','Antallet legges til det dere har.',tl,kj,()=>fin(kj))}else fin({})}});
+ else if(b.id==='fin'){const tl=Object.keys(V).filter(i=>V[i].done&&V[i].lager&&telles(V[i])),fin=kj=>{const ids=Object.keys(V).filter(i=>V[i].done),old=ids.map(i=>({...V[i],kv:kurv[i]}));ids.forEach(i=>{settKurv(i,0);item(i,{done:false,list:false,...(kj[i]!=null?ant(V[i],V[i].a+kj[i]):V[i].lager?{s:2}:{})})});say(ids.length+' varer er handlet, og lageret er oppdatert.',()=>ids.forEach((i,j)=>{settKurv(i,old[j].kv);item(i,{done:true,list:!!old[j].list,s:old[j].s??-1,a:old[j].a??null})}))};if(tl.length){const kj={};for(const i of tl)kj[i]=foreslatt(i);velgAntall('Hvor mye kjøpte dere?','Legges til det dere har.',tl,kj,()=>fin(kj))}else fin({})}});
 document.querySelector('main').addEventListener('change',e=>{const x=e.target.dataset;if(x.todo)todo(x.todo,{done:e.target.checked});if(x.buy){if(!e.target.checked)settKurv(x.buy,0);item(x.buy,{done:e.target.checked})}
  if(x.d){const had=D[x.d],ch={[x.f]:e.target.value.trim()};D[x.d]={...had,...ch};put('dager/'+x.d,D[x.d],false,had&&ch);draw()}});
 $('days').addEventListener('input',e=>{const b=$('days').querySelector(`[data-dk="${e.target.dataset.d}"]`);if(e.target.dataset.f==='d')grow(e.target);if(e.target.dataset.f==='m')b.hidden=!dish(e.target.value)});
