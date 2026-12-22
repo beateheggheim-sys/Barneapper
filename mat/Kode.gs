@@ -6,7 +6,7 @@ const SONE = 'Europe/Oslo';
 const ARK = {
   varer: ['Varer', ['Id', 'Vare', 'Avdeling', 'Mengde', 'Status', 'Grunnvare', 'Sverige', 'På lista', 'I kurven', 'Antall', 'Enhet', 'Varsle ved']],
   dager: ['Middager', ['Dato', 'Middag', 'Notat']],
-  retter: ['Retter', ['Id', 'Rett', 'Ingredienser']],
+  retter: ['Retter', ['Id', 'Rett', 'Ingredienser', 'Notat']],
   gjoremal: ['Gjøremål', ['Id', 'Oppgave', 'Hvem', 'Frist', 'Ferdig', 'Notat']],
   koder: ['Strekkoder', ['Kode', 'Vare', 'Produkt']],
   matvarer: ['Matvarer', ['Vare', 'Avdeling']],
@@ -23,7 +23,7 @@ const status = (a, min, st) => a == null ? ST.indexOf(st) : a <= 0 ? 0 : a <= (m
 const TIL = {
   varer: (i, v) => [i, v.n, v.c, v.q, ST[v.s] || '', ja(v.lager), ja(v.sv), ja(v.list), ja(v.done), skrivTall(v.a), v.e, skrivTall(v.mi)],
   dager: (i, v) => [i, v.m, v.d],
-  retter: (i, v) => [i, v.n, (v.v || []).join(', ')],
+  retter: (i, v) => [i, v.n, (v.v || []).join(', '), v.b],
   gjoremal: (i, v) => [i, v.n, v.hvem, v.frist, ja(v.done), v.b],
   koder: (i, v) => [i, v.n, v.p],
   kalender: (i, v) => [i, v.n, (v.h || []).join(', '), (v.d || []).join(', '), v.f, v.t, v.s, v.g ? 'Ukentlig' : '', (v.x || []).join(', ')],
@@ -33,7 +33,7 @@ const del = t => t.split(',').map(x => x.trim()).filter(String);
 const FRA = {
   varer: r => ({ n: r[1], c: r[2] || 'Annet', q: r[3], s: status(tall(r[9]), tall(r[11]), r[4]), a: tall(r[9]), e: r[10], mi: tall(r[11]), lager: er(r[5]), sv: er(r[6]), list: er(r[7]), done: er(r[8]) }),
   dager: r => ({ m: r[1], d: r[2] }),
-  retter: r => ({ n: r[1], v: r[2].split(',').map(x => x.trim()).filter(String) }),
+  retter: r => ({ n: r[1], v: r[2].split(',').map(x => x.trim()).filter(String), b: r[3] }),
   gjoremal: r => ({ n: r[1], hvem: r[2], frist: r[3], done: er(r[4]), b: r[5] }),
   koder: r => ({ n: r[1], p: r[2] }),
   kalender: r => ({ n: r[1], h: del(r[2]), d: del(r[3]), f: r[4], t: r[5], s: r[6], g: /^ukentlig$/i.test(r[7].trim()), x: del(r[8]) }),
