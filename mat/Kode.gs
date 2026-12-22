@@ -1,12 +1,18 @@
 /** @OnlyCurrentDoc */
 const NOKKEL = '__NOKKEL__';
+// Egen kode for kalenderen. Uten den kommer verken avtaler eller navn med i svaret
+const KODE = '__KODE__';
+const SONE = 'Europe/Oslo';
 const ARK = {
   varer: ['Varer', ['Id', 'Vare', 'Avdeling', 'Mengde', 'Status', 'Grunnvare', 'Sverige', 'På lista', 'I kurven', 'Antall', 'Enhet', 'Varsle ved']],
   dager: ['Middager', ['Dato', 'Middag', 'Notat']],
   retter: ['Retter', ['Id', 'Rett', 'Ingredienser']],
   gjoremal: ['Gjøremål', ['Id', 'Oppgave', 'Hvem', 'Frist', 'Ferdig']],
   koder: ['Strekkoder', ['Kode', 'Vare', 'Produkt']],
-  matvarer: ['Matvarer', ['Vare', 'Avdeling']]
+  matvarer: ['Matvarer', ['Vare', 'Avdeling']],
+  kalender: ['Kalender', ['Id', 'Hva', 'Hvem', 'Datoer', 'Fra', 'Til', 'Sted', 'Gjentas', 'Unntak']],
+  personer: ['Personer', ['Id', 'Navn', 'Farge', 'Voksen']],
+  lenker: ['Kalenderlenker', ['Navn', 'Lenke', 'Hvem']]
 };
 const ST = ['Tomt', 'Lite', 'Har'];
 const ja = b => b ? 'Ja' : '', er = t => /^(ja|x|true|sant)$/i.test(t.trim());
@@ -19,14 +25,19 @@ const TIL = {
   dager: (i, v) => [i, v.m, v.d],
   retter: (i, v) => [i, v.n, (v.v || []).join(', ')],
   gjoremal: (i, v) => [i, v.n, v.hvem, v.frist, ja(v.done)],
-  koder: (i, v) => [i, v.n, v.p]
+  koder: (i, v) => [i, v.n, v.p],
+  kalender: (i, v) => [i, v.n, (v.h || []).join(', '), (v.d || []).join(', '), v.f, v.t, v.s, v.g ? 'Ukentlig' : '', (v.x || []).join(', ')],
+  personer: (i, v) => [i, v.n, v.f, ja(v.v)]
 };
+const del = t => t.split(',').map(x => x.trim()).filter(String);
 const FRA = {
   varer: r => ({ n: r[1], c: r[2] || 'Annet', q: r[3], s: status(tall(r[9]), tall(r[11]), r[4]), a: tall(r[9]), e: r[10], mi: tall(r[11]), lager: er(r[5]), sv: er(r[6]), list: er(r[7]), done: er(r[8]) }),
   dager: r => ({ m: r[1], d: r[2] }),
   retter: r => ({ n: r[1], v: r[2].split(',').map(x => x.trim()).filter(String) }),
   gjoremal: r => ({ n: r[1], hvem: r[2], frist: r[3], done: er(r[4]) }),
-  koder: r => ({ n: r[1], p: r[2] })
+  koder: r => ({ n: r[1], p: r[2] }),
+  kalender: r => ({ n: r[1], h: del(r[2]), d: del(r[3]), f: r[4], t: r[5], s: r[6], g: /^ukentlig$/i.test(r[7].trim()), x: del(r[8]) }),
+  personer: r => ({ n: r[1], f: r[2], v: er(r[3]) })
 };
 const slug = s => s.trim().toLowerCase().replace(/æ/g, 'ae').replace(/ø/g, 'o').replace(/å/g, 'a').normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -57,8 +68,9 @@ function skriv(k, o) {
   if (rader.length) a.getRange(2, 1, rader.length, w).setNumberFormat('@').setValues(rader);
   if (gammel > rader.length) a.getRange(2 + rader.length, 1, gammel - rader.length, w).clearContent();
 }
-function bruk(ops) {
+function bruk(ops, kal) {
   const data = { varer: les('varer'), dager: les('dager'), retter: les('retter'), gjoremal: les('gjoremal'), koder: les('koder') }, endret = {};
+  if (kal) { data.kalender = les('kalender'); data.personer = les('personer'); }
   ops.slice(0, 200).forEach(x => {
     const [k, id] = String(x.p).split('/');
     if (!data[k] || !/^[a-z0-9-]{1,120}$/.test(id || '')) return;
@@ -76,6 +88,90 @@ function matvarer() {
   const a = ark('matvarer'), n = a.getLastRow() - 1;
   return n < 1 ? [] : a.getRange(2, 1, n, 2).getDisplayValues().filter(r => r[0].trim()).map(r => [r[0].trim(), r[1].trim() || 'Annet']);
 }
+/** Henter kalenderne i arket Kalenderlenker (iCal). Hvem: et navn, eller regler som «U13=Per, U10=Kari». */
+function eksterne() {
+  const a = ark('lenker'), n = a.getLastRow() - 1, ut = { ev: [], feil: [] };
+  if (n < 1) return ut;
+  const bufre = CacheService.getScriptCache();
+  a.getRange(2, 1, n, 3).getDisplayValues().forEach((r, nr) => {
+    const url = r[1].trim().replace(/^webcal:/i, 'https:');
+    if (!/^https:\/\//.test(url)) return;
+    const k = 'ics' + nr + '-' + url.length + '-' + url.slice(-24).replace(/\W/g, '');
+    let ev = null;
+    try { ev = JSON.parse(bufre.get(k)); } catch (f) {}
+    if (!ev) {
+      try {
+        const sv = UrlFetchApp.fetch(url, { muteHttpExceptions: true });
+        if (sv.getResponseCode() !== 200) throw Error('status');
+        ev = tolkIcs(sv.getContentText());
+        try { bufre.put(k, JSON.stringify(ev), 540); } catch (f) {}
+      } catch (f) { ut.feil.push(r[0] || 'Kalender ' + (nr + 1)); return; }
+    }
+    const regler = del(r[2]).map(x => x.split('=').map(y => y.trim()));
+    ev.forEach(e => {
+      const t = (e.n + ' ' + e.s + ' ' + e.b).toLowerCase(), h = [];
+      regler.forEach(g => { if (g.length === 1) h.push(g[0]); else if (t.indexOf(g[0].toLowerCase()) >= 0) h.push(g[1]); });
+      ut.ev.push({ n: e.n, s: e.s, d: e.d, f: e.f, t: e.t, h, k: r[0] });
+    });
+  });
+  return ut;
+}
+function tolkIcs(tekst) {
+  const linjer = tekst.replace(/\r/g, '').replace(/\n[ \t]/g, '').split('\n'), alle = [];
+  let e = null, dyp = 0;
+  linjer.forEach(l => {
+    if (l === 'BEGIN:VEVENT') { e = { x: [] }; dyp = 0; return; }
+    if (!e) return;
+    if (/^BEGIN:/.test(l)) { dyp++; return; }
+    if (l === 'END:VEVENT') { alle.push(e); e = null; return; }
+    if (/^END:/.test(l)) { dyp--; return; }
+    if (dyp) return;
+    const i = l.search(/:(?=(?:[^"]*"[^"]*")*[^"]*$)/), h = l.slice(0, i), v = l.slice(i + 1), navn = h.split(';')[0];
+    if (navn === 'DTSTART') e.fra = icsTid(v); else if (navn === 'DTEND') e.til = icsTid(v);
+    else if (navn === 'EXDATE') v.split(',').forEach(x => e.x.push(icsTid(x).d));
+    else if (navn === 'RECURRENCE-ID') e.rid = icsTid(v).d;
+    else if (navn === 'UID') e.uid = v; else if (navn === 'RRULE') e.rr = v; else if (navn === 'STATUS') e.st = v;
+    else if (navn === 'SUMMARY') e.n = ren(v); else if (navn === 'LOCATION') e.s = ren(v); else if (navn === 'DESCRIPTION') e.b = ren(v).slice(0, 300);
+  });
+  const naa = new Date(), fra = pluss(dagT(naa), -7), til = pluss(dagT(naa), 150), ut = [];
+  alle.forEach(m => { if (m.rid) alle.forEach(x => { if (x.uid === m.uid && x.rr) x.x.push(m.rid); }); });
+  alle.forEach(m => {
+    if (!m.fra || m.st === 'CANCELLED') return;
+    const slutt = m.til || m.fra, siste = !slutt.t && slutt.d > m.fra.d ? pluss(slutt.d, -1) : slutt.t === '00:00' && slutt.d > m.fra.d ? pluss(slutt.d, -1) : slutt.d, varer = Math.min(60, diff(m.fra.d, siste));
+    gjenta(m, til).forEach(d => {
+      if (m.x.indexOf(d) >= 0) return;
+      for (let i = 0; i <= varer; i++) {
+        const dag = pluss(d, i);
+        if (dag >= fra && dag <= til && ut.length < 800) ut.push({ n: (m.n || 'Avtale').slice(0, 120), s: (m.s || '').slice(0, 120), b: m.b || '', d: dag, f: i ? '' : m.fra.t, t: i === varer ? slutt.t : '' });
+      }
+    });
+  });
+  return ut;
+}
+function gjenta(m, til) {
+  if (!m.rr) return [m.fra.d];
+  const p = {}; m.rr.split(';').forEach(x => { const y = x.split('='); p[y[0]] = y[1]; });
+  const hver = +(p.INTERVAL || 1), maks = +(p.COUNT || 9999), stopp = p.UNTIL ? icsTid(p.UNTIL).d : til, UD = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'], start = m.fra.d, ukedag = new Date(start + 'T12:00:00Z').getUTCDay(), dager = p.BYDAY ? p.BYDAY.split(',').map(x => UD.indexOf(x.slice(-2))) : [ukedag], man = pluss(start, -((ukedag + 6) % 7)), ut = [];
+  for (let i = 0, d = start; i < 4000 && d <= til && d <= stopp && ut.length < maks; i++, d = pluss(start, i)) {
+    const w = new Date(d + 'T12:00:00Z').getUTCDay();
+    const treff = p.FREQ === 'DAILY' ? i % hver === 0 : p.FREQ === 'WEEKLY' ? Math.floor(diff(man, d) / 7) % hver === 0 && dager.indexOf(w) >= 0
+      : p.FREQ === 'YEARLY' ? d.slice(5) === start.slice(5) : p.FREQ === 'MONTHLY' ? !p.BYDAY && d.slice(8) === start.slice(8) : i === 0;
+    if (treff) ut.push(d);
+  }
+  return ut;
+}
+const ren = t => t.replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1').trim();
+const dagT = d => Utilities.formatDate(d, SONE, 'yyyy-MM-dd');
+const pluss = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
+const diff = (a, b) => Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 864e5);
+function icsTid(v) {
+  const m = v.trim().match(/^(\d{4})(\d\d)(\d\d)(?:T(\d\d)(\d\d)(\d\d)?(Z)?)?$/);
+  if (!m) return { d: '1970-01-01', t: '' };
+  if (!m[4]) return { d: m[1] + '-' + m[2] + '-' + m[3], t: '' };
+  if (!m[7]) return { d: m[1] + '-' + m[2] + '-' + m[3], t: m[4] + ':' + m[5] };
+  const o = Utilities.formatDate(new Date(Date.UTC(+m[1], m[2] - 1, +m[3], +m[4], +m[5])), SONE, 'yyyy-MM-dd HH:mm').split(' ');
+  return { d: o[0], t: o[1] };
+}
 function svar(o) { return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON); }
 function doPost(e) {
   let inn;
@@ -83,12 +179,19 @@ function doPost(e) {
   if (inn.k !== NOKKEL) return svar({ ok: false, feil: 'nokkel' });
   const l = LockService.getScriptLock();
   try { l.waitLock(20000); } catch (f) { return svar({ ok: false, feil: 'opptatt' }); }
-  try { return svar({ ok: true, data: bruk(inn.ops || []), matvarer: inn.kat ? matvarer() : undefined }); }
+  const kal = inn.kk === KODE;
+  try { return svar({ ok: true, kal, data: bruk(inn.ops || [], kal), matvarer: inn.kat ? matvarer() : undefined, ekst: kal && inn.ekst ? eksterne() : undefined }); }
   catch (f) { return svar({ ok: false, feil: 'lagring' }); }
   finally { SpreadsheetApp.flush(); l.releaseLock(); }
 }
 function doGet() { return ContentService.createTextOutput('Mat og lager svarer.'); }
 
+/** Kjør denne for å gi tilgang til å hente kalenderlenker, og se i kjøreloggen om de virker. */
+function testKalender() {
+  UrlFetchApp.getRequest('https://www.google.com');
+  const e = eksterne();
+  console.log(e.ev.length + ' hendelser hentet. Feil: ' + (e.feil.join(', ') || 'ingen'));
+}
 /** Kjøres én gang: lager arkene og fyller Matvarer hvis det er tomt. */
 function start() {
   Object.keys(ARK).forEach(k => {
