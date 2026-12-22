@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-22",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "hvordan",
+       "vordan",
+       "hvordann"
+      ],
+      [
+       "kylling",
+       "kjylling",
+       "sjylling"
+      ],
+      [
+       "hoppe",
+       "hope",
+       "håppe"
+      ],
+      [
+       "kald",
+       "kal",
+       "kalld"
+      ]
+     ],
+     "og": [
+      [
+       "Vi blåste opp ballonger ___ hang dem i taket.",
+       "og"
+      ],
+      [
+       "Det er gøy ___ åpne gaver.",
+       "å"
+      ],
+      [
+       "Hun glemte ___ sende invitasjonen.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "etterpå",
+       "etterpo",
+       "eterpå"
+      ],
+      [
+       "selskap",
+       "selsskap",
+       "selskapp"
+      ],
+      [
+       "bursdag",
+       "bursda",
+       "busdag"
+      ],
+      [
+       "skuffelse",
+       "skufelse",
+       "sjuffelse"
+      ]
+     ],
+     "og": [
+      [
+       "Vi tente lysene på kaka ___ sang for henne.",
+       "og"
+      ],
+      [
+       "Det er vanskelig ___ vente på julaften.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ gjestene kommer, skal vi leke gjemsel.",
+       "Når"
+      ],
+      [
+       "___ er det bare to dager igjen til julaften.",
+       "Nå"
+      ],
+      [
+       "Jeg lurer på ___ pakken kommer i posten.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "invitasjon",
+       "invitasion",
+       "inwitasjon"
+      ],
+      [
+       "dekorasjon",
+       "dekorasion",
+       "dekkorasjon"
+      ],
+      [
+       "kommentar",
+       "komentar",
+       "kommentarr"
+      ],
+      [
+       "assistent",
+       "asistent",
+       "assistennt"
+      ]
+     ],
+     "dem": [
+      [
+       "Gjestene var sultne, så vi serverte ___ boller med en gang.",
+       "dem"
+      ],
+      [
+       "___ hadde pyntet stua med ballonger og flagg.",
+       "De"
+      ],
+      [
+       "Mormor spurte om ___ ville ha mer kakao.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "bursdagskake",
+       "bursdags kake",
+       "bursdags-kake"
+      ],
+      [
+       "gavepapir",
+       "gave papir",
+       "gave-papir"
+      ],
+      [
+       "juleferie",
+       "jule ferie",
+       "jule-ferie"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-21",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "kakeboks",
        "kake boks",
        "kake-boks"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-08",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "sjiraff",
-       "skjiraff",
-       "kjiraff"
-      ],
-      [
-       "hvisker",
-       "visker",
-       "hvissker"
-      ],
-      [
-       "snill",
-       "snil",
-       "snild"
-      ],
-      [
-       "gjerne",
-       "jerne",
-       "gjærne"
-      ]
-     ],
-     "og": [
-      [
-       "Jeg skal hjelpe mamma med ___ bake.",
-       "å"
-      ],
-      [
-       "Vi tok på oss lue ___ skjerf.",
-       "og"
-      ],
-      [
-       "Det er spennende ___ gå på skøyter.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "skjebne",
-       "sjebne",
-       "skjæbne"
-      ],
-      [
-       "selvsagt",
-       "selsagt",
-       "selvsakt"
-      ],
-      [
-       "oppdage",
-       "opdage",
-       "oppdaage"
-      ],
-      [
-       "fortsatt",
-       "fortsat",
-       "fortssatt"
-      ]
-     ],
-     "og": [
-      [
-       "Vi ble enige om ___ møtes ved skolen.",
-       "å"
-      ],
-      [
-       "Hun tok fram blyanten ___ begynte å tegne.",
-       "og"
-      ]
-     ],
-     "naar": [
-      [
-       "Mamma spurte ___ treningen var ferdig.",
-       "når"
-      ],
-      [
-       "___ har det sluttet å snø.",
-       "Nå"
-      ],
-      [
-       "___ lyset blir grønt, kan vi gå over veien.",
-       "Når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "reservasjon",
-       "reservasion",
-       "reserrvasjon"
-      ],
-      [
-       "intervju",
-       "interjvu",
-       "intervjuu"
-      ],
-      [
-       "applaus",
-       "aplaus",
-       "applaws"
-      ],
-      [
-       "kontroll",
-       "kontrol",
-       "konntroll"
-      ]
-     ],
-     "dem": [
-      [
-       "Vi ventet til ___ var ferdige med å spise.",
-       "de"
-      ],
-      [
-       "Treneren ga ___ ros etter kampen.",
-       "dem"
-      ],
-      [
-       "___ som har lest boken, kan fortelle om den.",
-       "De"
-      ]
-     ],
-     "sammen": [
-      [
-       "vinterdekk",
-       "vinter dekk",
-       "vinter-dekk"
-      ],
-      [
-       "fuglekasse",
-       "fugle kasse",
-       "fugle-kasse"
-      ],
-      [
-       "juleverksted",
-       "jule verksted",
-       "jule-verksted"
       ]
      ]
     }

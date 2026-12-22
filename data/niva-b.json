@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-22",
+   "name": "Dagens gloser: Snakke og diskutere (verb) (22. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "å foreslå",
+     "en": "to suggest"
+    },
+    {
+     "no": "å klage",
+     "en": "to complain"
+    },
+    {
+     "no": "å overtale",
+     "en": "to persuade/to convince"
+    },
+    {
+     "no": "å nevne",
+     "en": "to mention"
+    },
+    {
+     "no": "å innrømme",
+     "en": "to admit"
+    },
+    {
+     "no": "å benekte",
+     "en": "to deny"
+    },
+    {
+     "no": "å avbryte",
+     "en": "to interrupt"
+    },
+    {
+     "no": "å beskrive",
+     "en": "to describe"
+    },
+    {
+     "no": "å diskutere",
+     "en": "to discuss"
+    },
+    {
+     "no": "å anbefale",
+     "en": "to recommend"
+    },
+    {
+     "no": "å minne (noen) på",
+     "en": "to remind"
+    },
+    {
+     "no": "å advare",
+     "en": "to warn"
+    },
+    {
+     "no": "å love",
+     "en": "to promise"
+    },
+    {
+     "no": "å nekte",
+     "en": "to refuse"
+    },
+    {
+     "no": "å insistere",
+     "en": "to insist"
+    },
+    {
+     "no": "å overdrive",
+     "en": "to exaggerate"
+    },
+    {
+     "no": "å mumle",
+     "en": "to mumble"
+    },
+    {
+     "no": "å skryte",
+     "en": "to boast/to brag"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-21",
    "name": "Dagens gloser: Engelske uttrykk (idiomer) (21. desember)",
    "auto": true,
@@ -1056,85 +1135,6 @@
     {
      "no": "en tyv",
      "en": "a thief"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-08",
-   "name": "Dagens gloser: Naturen (8. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "mose",
-     "en": "moss"
-    },
-    {
-     "no": "bekk",
-     "en": "stream/brook"
-    },
-    {
-     "no": "foss",
-     "en": "waterfall"
-    },
-    {
-     "no": "furu",
-     "en": "pine/pine tree"
-    },
-    {
-     "no": "gran",
-     "en": "spruce"
-    },
-    {
-     "no": "myr",
-     "en": "bog/marsh"
-    },
-    {
-     "no": "eng",
-     "en": "meadow"
-    },
-    {
-     "no": "grein",
-     "en": "branch"
-    },
-    {
-     "no": "røtter",
-     "en": "roots"
-    },
-    {
-     "no": "fjelltopp",
-     "en": "summit/peak"
-    },
-    {
-     "no": "stup",
-     "en": "cliff"
-    },
-    {
-     "no": "dyrespor",
-     "en": "animal tracks"
-    },
-    {
-     "no": "klatre",
-     "en": "climb"
-    },
-    {
-     "no": "oppdage",
-     "en": "discover"
-    },
-    {
-     "no": "beskytte",
-     "en": "protect"
-    },
-    {
-     "no": "bratt",
-     "en": "steep"
-    },
-    {
-     "no": "fredelig",
-     "en": "peaceful"
-    },
-    {
-     "no": "vill",
-     "en": "wild"
     }
    ]
   },
@@ -2807,6 +2807,50 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-22-1",
+   "title": "The Great Class Money Debate",
+   "auto": true,
+   "paras": [
+    "Every year, just before Christmas, class 6B had a meeting about the class money. They had earned almost four thousand kroner by selling waffles at the school concert and collecting bottles for recycling, and now they had to decide how to spend it. Ms Lunde, their teacher, wrote two words on the board: “Ideas, please.”",
+    "Sofie’s hand shot up first. She had been thinking about this for weeks. “We should make a reading corner,” she said. “With bean bags, a soft rug and a [shelf|hylle] full of comics. It would make the classroom so much cosier.”",
+    "Before she had finished, Aksel [interrupted|avbrøt] her. “Boring! We need a new football. Ours is flat, and the goal net has a hole the size of a car.” A few of the boys laughed. “The size of a car?” said Sofie. “Now you’re [exaggerating|overdriver].” “Only a little,” said Aksel with a grin.",
+    "Soon everyone was talking at the same time. Some wanted a class trip to the swimming pool. Some wanted a pizza party. Mia wanted to buy a hamster, which made Ms Lunde shake her head very quickly. The noise grew louder and louder, until the teacher clapped her hands three times.",
+    "“Stop,” she said. “This isn’t a discussion. It’s a [contest|konkurranse] to see who can talk the loudest. We are going to do this properly. You will work in groups for ten minutes, and then each group will try to [persuade|overtale] the rest of the class. After that, we vote.”",
+    "Sofie ended up in a group with Aksel, of all people. At first they just sat there with their arms crossed. “Reading corner,” said Sofie. “Football,” said Aksel. Jonas, the third person in the group, sighed loudly. “This is going to be the longest ten minutes of my life.”",
+    "Then Sofie remembered something her grandmother often said: if you want people to listen to you, you have to listen to them first. So she took a deep breath. “Okay,” she said. “Why do you want a football so much? Really?”",
+    "Aksel looked surprised. He had expected her to [complain|klage] again. “Because the breaks are boring when we can’t play,” he said slowly. “And the younger kids always ask to borrow our ball. When it’s flat, nobody can use it.” He paused. “Why do you want a reading corner, then?”",
+    "Sofie [admitted|innrømmet] something she had not told anyone before. “On rainy days, I don’t really like going outside. And there’s nowhere nice to sit inside. I think lots of people feel the same. They just don’t say it.” Jonas nodded. “Me too,” he said. “I always end up sitting on the floor next to the radiator.”",
+    "For a moment, nobody spoke. Then Jonas picked up the price list that Ms Lunde had handed out. “Wait a minute,” he said. “A good football costs about three hundred kroner. A new net is maybe two hundred. Bean bags are expensive, but the school library is giving away an old shelf. What if we [suggest|foreslår] doing both?”",
+    "Sofie and Aksel stared at him. Then they both started to grin. They spent the rest of the ten minutes writing down numbers, crossing them out and writing them down again. Aksel even [offered|tilbød seg] to bring some comics from home, and Sofie promised to help mend the goal net with a bag of [zip ties|strips] from her dad’s garage.",
+    "When it was their turn, the three of them stood at the front of the classroom together. Aksel explained the football part, Sofie described the reading corner, and Jonas wrote the numbers on the board. “We don’t have to choose,” Sofie said at the end. “Everyone in this class likes different things. The money should be for all of us.”",
+    "The classroom went quiet. Then Mia put up her hand. “Is there any money left for a hamster?” Everyone laughed, even Ms Lunde. “No hamster,” she said. “But I think this is the best [proposal|forslag] I have heard in years. Shall we vote?”",
+    "Twenty-two hands went up. Only one person voted against it, and that was Henrik, who still believed that pizza was more important than anything else in the world. Even he agreed to help carry the bean bags, as long as he could sit in one first.",
+    "After school, Sofie and Aksel walked out of the gate together. “You’re not as annoying as I thought,” said Aksel. “Thanks,” said Sofie. “You’re exactly as annoying as I thought. But at least you listen.” Aksel laughed so loudly that a magpie flew off the fence."
+   ]
+  },
+  {
+   "id": "auto-2026-12-22-2",
+   "title": "The Snow Figures on the Porch",
+   "auto": true,
+   "paras": [
+    "On the first morning of the Christmas holiday, Live found a tiny snow owl on the porch [railing|rekkverket] outside her grandparents’ cabin. It was no bigger than a coffee cup. It had two little stones for eyes and a beak made from a piece of bark, and it sat perfectly still, as if it were [guarding|voktet] the front door.",
+    "“Did you make this?” she asked her little brother, Tobias. He was still in his pyjamas, and he shook his head. “I was asleep,” he said. “Maybe Grandpa did it.” But Grandpa only raised his eyebrows over his newspaper. “Not me,” he said. “My fingers are far too [clumsy|klossete] for something that small.”",
+    "The next morning there was a snow hare next to the owl. It had long ears and a round little tail, and someone had used two [rowan berries|rognebær] for its eyes. The morning after that, a snow fox appeared, curled up as if it were asleep. Each figure was more beautiful than the last.",
+    "“This is a [mystery|mysterium],” said Live at breakfast. “And we are going to solve it.” Tobias was so excited that he spilled his milk. Grandma handed him a cloth and smiled. “Mysteries are best solved on a full stomach,” she said. “Eat your porridge first.”",
+    "After breakfast, they looked for clues. The cabin was at the end of a quiet road, and the only other house nearby belonged to a family who had moved in during the autumn. Grandma said they had a boy about Live’s age, but nobody had really talked to them yet. In the snow by the porch, Live found small [boot prints|støvelspor] that came from the forest path and went back the same way.",
+    "“We need to stay up and watch,” said Tobias. “All night.” “You always fall asleep at eight o’clock,” Live reminded him. “Not tonight,” he said firmly. “Tonight I am a [detective|detektiv].” He was asleep on the sofa by half past seven, with his torch still in his hand.",
+    "So Live decided to get up early instead. She set the alarm on her watch for six o’clock and went to bed with her clothes on. When the alarm beeped, the cabin was dark and silent. She [crept|listet seg] into the hall, past the sound of Grandpa snoring, and sat down by the small window next to the front door.",
+    "Outside, the sky was dark blue and full of stars. For a long time, nothing happened. Her feet got cold, and she began to [yawn|gjespe]. Then, at the edge of the forest, she saw a small light bobbing between the trees. It came closer and closer, and then it stopped right by the porch.",
+    "It was a boy in a green hat with a headlamp. He knelt down by the railing, took off his mittens and began to shape the snow with quick, careful fingers. Live watched as a little snow bird appeared, with its wings folded and its head tilted to one side. It looked so real that she almost expected it to sing.",
+    "Very quietly, Live opened the door. The boy jumped so high that his hat fell off. “Sorry!” he said, grabbing it. “I’ll go. I didn’t mean to…” “Wait,” said Live. “Are you the one who made all of them?” The boy turned red. He nodded and stared at his boots. “I’m Elias,” he said. “We live in the yellow house. I don’t really know anyone here yet.”",
+    "“Why didn’t you just knock on the door?” asked Live. Elias shrugged. “I wanted to,” he said. “But I’m not very good at saying hello. So I thought that if I made something nice first, maybe it would be easier.” He smiled a little. “I didn’t think anyone would actually catch me.”",
+    "Live laughed. “You haven’t met my brother. He’s been planning to catch you for three days.” Just then the door creaked behind her, and Tobias appeared in his pyjamas, pointing his torch straight ahead. “Who is the [culprit|skyldige]?” he whispered loudly. Then he saw the snow bird, and his mouth fell open. “Did you make that? Can you teach me?”",
+    "Grandma, who had been woken up by all the whispering, put the kettle on. Soon four people were sitting around the kitchen table with mugs of hot chocolate, and Elias was showing them how he made ears and feathers with the tip of a teaspoon. He talked more and more, and by the time the sun came up over the hills, he did not seem shy at all.",
+    "For the rest of the holiday, the three children built snow animals together. They made a whole row along the porch railing: an owl, a hare, a fox, a bird, an elk with antlers made of twigs, and a very strange creature that Tobias insisted was a dragon. People who walked past on the road stopped to take pictures.",
+    "On the last morning, Live found one final figure on the railing. It was three little snow children holding hands. Underneath, someone had written two words in the snow with a finger: THANK YOU. Live smiled, pulled off her mitten and wrote her answer next to it: SEE YOU AT EASTER."
+   ]
+  },
+  {
    "id": "auto-2026-12-21-1",
    "title": "Grandpa’s English Homework",
    "auto": true,
@@ -3200,50 +3244,6 @@
     "“That was me,” said the librarian, pointing at the photo. “My name is Randi. When I was your age, I came here every single day. A seagull used to sit on the windowsill every Tuesday, and I fed it bits of my lunch. I hid the cards because I wanted to know if anyone else read books as carefully as I did. Then I grew up, got a job here, and checked now and then whether the cards were still there. Nobody ever found them. I had almost [given up|gitt opp].”",
     "Theo read the letter out loud. It said: “Dear Reader, if you have found this, please do one thing for me. Hide something new for the next person. Libraries are full of stories, but the best ones are the ones we leave for each other.”",
     "On the way home, Selma was unusually quiet. Then she said, “We need yellow cards. And a better password than Seagull Tuesday.” Theo grinned. He was already thinking about which shelf the next mystery should begin on. And he still had a whole bird book to finish."
-   ]
-  },
-  {
-   "id": "auto-2026-12-12-1",
-   "title": "The Dog in the Painting",
-   "auto": true,
-   "paras": [
-    "Every year in December, Sofie’s class went on a trip to the art museum in Bergen. Most of her classmates thought it was boring, but Sofie loved it. She liked the quiet rooms, the creaking wooden floors and the paintings that seemed to look back at you.",
-    "This year, the class was visiting an [exhibition|utstilling] of old Norwegian paintings. There were stormy seas, snowy mountains and farms in the evening light. But Sofie walked straight to her favourite painting, the one she had visited every year since she was six.",
-    "It was a [portrait|portrett] of a girl in a blue dress, sitting on a wooden bench in a garden. The girl had a serious face and a red ribbon in her hair. Behind her there was an apple tree, and at her feet there was an empty patch of grass. Sofie had always thought the painting looked a little lonely.",
-    "Today, however, something was different. Sofie stopped so suddenly that her friend Jonas walked into her. “Ow! What are you doing?” he asked. Sofie pointed at the painting. “Look,” she [whispered|hvisket]. “There’s a dog.”",
-    "Jonas looked. Sure enough, at the girl’s feet, where Sofie remembered only grass, sat a small brown dog with floppy ears. It was looking up at the girl as if it were waiting for a treat. “So what?” said Jonas. “It’s a painting with a dog in it.” “No,” said Sofie. “Last year there was no dog. I’m absolutely sure.”",
-    "Jonas raised his eyebrows. “Maybe you remember wrong.” But Sofie took out her phone and scrolled back through her photos. She always took a picture of the girl in the blue dress. There it was, from last December: the bench, the apple tree, the red ribbon and the empty grass. No dog.",
-    "Jonas [stared|stirret] at the phone, then at the painting, then at the phone again. “Okay,” he said slowly. “That is weird.” Now he was interested too. They leaned closer. The colours looked brighter than in the photo, and the gold [frame|ramme] was shinier. Even the girl’s face looked less grey.",
-    "“Maybe someone swapped it,” Jonas whispered. “Maybe this is a fake, and the real one has been stolen!” Sofie frowned. A thief who stole a painting and then added a dog to the copy? That didn’t make much sense. Still, she wrote everything down in her [notebook|notatbok]: the brighter colours, the shiny frame, the dog.",
-    "They decided to ask someone. In the corner of the room stood a [security guard|vakt] with grey hair and a friendly face. Sofie showed him the two photos. The guard smiled as if he had been waiting for this question all morning. “You have sharp eyes,” he said. “Most people walk right past. Come with me.”",
-    "He led them through a door marked Staff Only and down a narrow corridor. At the end was a bright room that smelled of paint and something sharp, like lemons. A woman in a white coat was bending over a painting with a tiny brush and a magnifying glass. “This is Ingrid,” said the guard. “She is our [restorer|konservator]. She takes care of the old paintings and repairs them when they are damaged.”",
-    "Ingrid listened to the story and laughed. “Ah, the dog! Yes, that was my doing. Or, well, the dog was always there. I just found him.” Sofie and Jonas looked at each other. “Found him?”",
-    "Ingrid explained that old paintings are often covered with [varnish|ferniss], a clear [layer|lag] that protects the paint. Over many years the varnish turns yellow and dirty. Sometimes, long ago, people also painted over parts of a picture they did not like. “When I cleaned this painting in the autumn,” she said, “I removed the old varnish. Underneath, there was some extra paint in the grass. Very carefully, I took it away, and there he was. A little brown dog, hidden for more than a hundred years.”",
-    "“But why would anyone paint over a dog?” Jonas asked. Ingrid shrugged. “Nobody knows for sure. Perhaps the person who bought the painting did not like dogs. Perhaps the artist changed his mind. But we found a letter in the museum [archives|arkiv] where the artist wrote about his daughter and her puppy, Kvikk. We think this is them.”",
-    "Sofie thought about the girl in the blue dress, sitting alone on her bench year after year, while her dog was hidden under a layer of paint. Now they were together again. Back in the exhibition room, she took a new photo for her collection. The girl still had a serious face, but somehow she didn’t look lonely anymore.",
-    "On the bus home, Jonas was unusually quiet. Then he said, “Next year, can I come with you to look at the paintings again?” Sofie grinned. “Only if you bring your sharp eyes,” she said."
-   ]
-  },
-  {
-   "id": "auto-2026-12-12-2",
-   "title": "The Backyard Rink",
-   "auto": true,
-   "paras": [
-    "For three winters in a row, Emil had asked his parents the same question: “Can we make an ice rink in the garden?” And for three winters in a row, the answer had been the same: “Maybe next year.” This year, Emil decided not to ask. He was eleven now, and he had a plan.",
-    "The plan was written on a piece of paper stuck to his bedroom wall. It said: 1. Find a flat place. 2. Stamp the snow hard. 3. Add water. 4. Wait. 5. Skate. It looked easy. Emil’s older sister Mia read it and laughed. “You forgot step six,” she said. “Fall on your bottom.”",
-    "The only flat place in the garden was the old vegetable patch behind the garage. On Saturday morning, Emil put on his boots and started stamping. It took much longer than he had expected. After half an hour, his legs [ached|verket] and he had only flattened a tiny square. That was when his neighbour Amir looked over the fence. “What are you doing?” Amir asked. “Some kind of dance?”",
-    "Emil explained the plan. Amir looked [skeptical|skeptisk] at first, but then he climbed over the fence. “Two pairs of feet are faster than one,” he said. Soon Amir’s little sister Leila came out too, and then the twins from the yellow house at the end of the road. By lunchtime, five children were marching back and forth across the vegetable patch like a strange little army.",
-    "Next, they built low walls of snow around the edges, so the water would not run away. Emil called them the [boards|vant], like the ones around a real hockey rink. They were not very straight. One side was much taller than the other, and one corner looked like a sleeping polar bear. “It doesn’t matter,” said Leila. “It has character.”",
-    "Then came the water. Emil’s dad was not very happy about lending them the garden [hose|hageslange], because it was supposed to stay in the garage until spring. “If it freezes and breaks, you are buying a new one,” he warned. Emil promised to be careful. They pushed the hose out through the kitchen window and turned on the tap.",
-    "The first evening was a disaster. They poured far too much water at once. It soaked into the snow and made a grey, slushy mess, like a giant bowl of porridge. The next morning it had frozen into hard, [bumpy|humpete] lumps. Amir tried to walk across it and fell over twice. “Step six!” Mia called from the window, and she laughed so hard that she had to sit down.",
-    "Emil felt like giving up. He stood in the kitchen, staring out at the lumpy ice, until his grandfather, who was visiting for the weekend, came and stood beside him. “Do you know the secret to good ice?” Grandpa asked. Emil shook his head. “[Patience|Tålmodighet],” said Grandpa. “Thin layers, one at a time. And you only add more water when the last layer is frozen solid.”",
-    "Grandpa had made rinks when he was a boy in Røros, where the winters were even colder than in Trondheim. That afternoon he came outside in his old wool coat and showed them how to spray the water gently, like rain, instead of pouring it. “Not a waterfall,” he kept saying. “Just a light shower.”",
-    "So every evening that week, after homework and dinner, the five of them met behind the garage. They took turns holding the hose while the others shovelled away new snow. It was so cold that their eyebrows turned white. Between sessions they kept the hose in the warm hallway, which made Emil’s mum [grumble|klage] about puddles on the floor.",
-    "Slowly, layer by layer, the ice became smoother. On Wednesday it was still a bit rough. On Thursday you could slide across it in your boots. On Friday evening, Emil knelt down and looked along the surface with his cheek almost touching the ice. It was as flat and shiny as a mirror, and the stars were reflected in it.",
-    "On Saturday morning, everybody arrived with their skates. Even Mia came out, although she pretended she was only there to watch. The rink was small, and the polar bear corner was a little dangerous, but it was theirs. They played tag, raced from one end to the other and tried to skate backwards. Leila invented a game called Penguin, which mostly involved falling over on purpose.",
-    "In the afternoon, Emil’s dad came out with a flask of hot chocolate and a bag of cinnamon buns. He stood at the edge of the rink for a long time, watching. Then he went into the garage and came back with a pair of very old hockey skates. “I haven’t worn these for twenty years,” he said. “Don’t laugh.”",
-    "Of course, they laughed. Emil’s dad [wobbled|vaklet] like a newborn calf, waved his arms in circles and finally sat down with a thump in the middle of the ice. Mia laughed so much that she slipped and sat down right next to him. “Step six!” Emil shouted, and this time everybody laughed together, even Mia.",
-    "That night, Emil crossed out the old plan on his bedroom wall and wrote a new one underneath. It had only one step: 1. Do it again next winter, with the whole [neighbourhood|nabolaget]."
    ]
   },
   {
