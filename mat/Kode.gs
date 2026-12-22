@@ -1,7 +1,7 @@
 /** @OnlyCurrentDoc */
 const NOKKEL = '__NOKKEL__';
 const ARK = {
-  varer: ['Varer', ['Id', 'Vare', 'Avdeling', 'Mengde', 'Status', 'Grunnvare', 'Sverige', 'På lista', 'I kurven']],
+  varer: ['Varer', ['Id', 'Vare', 'Avdeling', 'Mengde', 'Status', 'Grunnvare', 'Sverige', 'På lista', 'I kurven', 'Antall', 'Enhet', 'Varsle ved']],
   dager: ['Middager', ['Dato', 'Middag', 'Notat']],
   retter: ['Retter', ['Id', 'Rett', 'Ingredienser']],
   gjoremal: ['Gjøremål', ['Id', 'Oppgave', 'Hvem', 'Frist', 'Ferdig']],
@@ -10,15 +10,19 @@ const ARK = {
 };
 const ST = ['Tomt', 'Lite', 'Har'];
 const ja = b => b ? 'Ja' : '', er = t => /^(ja|x|true|sant)$/i.test(t.trim());
+const tall = t => { const n = parseFloat(String(t).replace(',', '.')); return isFinite(n) && n >= 0 ? n : null; };
+const skrivTall = n => n == null || n === '' ? '' : String(n).replace('.', ',');
+// Telles varen, bestemmer antallet statusen
+const status = (a, min, st) => a == null ? ST.indexOf(st) : a <= 0 ? 0 : a <= (min == null ? 1 : min) ? 1 : 2;
 const TIL = {
-  varer: (i, v) => [i, v.n, v.c, v.q, ST[v.s] || '', ja(v.lager), ja(v.sv), ja(v.list), ja(v.done)],
+  varer: (i, v) => [i, v.n, v.c, v.q, ST[v.s] || '', ja(v.lager), ja(v.sv), ja(v.list), ja(v.done), skrivTall(v.a), v.e, skrivTall(v.mi)],
   dager: (i, v) => [i, v.m, v.d],
   retter: (i, v) => [i, v.n, (v.v || []).join(', ')],
   gjoremal: (i, v) => [i, v.n, v.hvem, v.frist, ja(v.done)],
   koder: (i, v) => [i, v.n, v.p]
 };
 const FRA = {
-  varer: r => ({ n: r[1], c: r[2] || 'Annet', q: r[3], s: ST.indexOf(r[4]), lager: er(r[5]), sv: er(r[6]), list: er(r[7]), done: er(r[8]) }),
+  varer: r => ({ n: r[1], c: r[2] || 'Annet', q: r[3], s: status(tall(r[9]), tall(r[11]), r[4]), a: tall(r[9]), e: r[10], mi: tall(r[11]), lager: er(r[5]), sv: er(r[6]), list: er(r[7]), done: er(r[8]) }),
   dager: r => ({ m: r[1], d: r[2] }),
   retter: r => ({ n: r[1], v: r[2].split(',').map(x => x.trim()).filter(String) }),
   gjoremal: r => ({ n: r[1], hvem: r[2], frist: r[3], done: er(r[4]) }),
@@ -87,7 +91,10 @@ function doGet() { return ContentService.createTextOutput('Mat og lager svarer.'
 
 /** Kjøres én gang: lager arkene og fyller Matvarer hvis det er tomt. */
 function start() {
-  Object.keys(ARK).forEach(ark);
+  Object.keys(ARK).forEach(k => {
+    const kol = ARK[k][1];
+    ark(k).getRange(1, 1, 1, kol.length).setValues([kol]).setFontWeight('bold').setBackground('#a3123a').setFontColor('#ffffff');
+  });
   if (matvarer().length) return;
   const rader = [];
   KATALOG.trim().split('\n').forEach(l => { const [c, v] = l.split(': '); v.split(', ').forEach(n => rader.push([n, c])); });
