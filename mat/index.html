@@ -187,18 +187,19 @@ const lagreKode=n=>{n=kjent(n.trim()).n;const id=slug(n);if(!id)return;if(V[id])
 forslag($('skn'),$('sugs'),a=>lagreKode(a[a.length-1]),v=>v.c);
 $('skf').onsubmit=e=>{e.preventDefault();if($('skn').value.trim())lagreKode($('skn').value)};
 $('skh').onclick=()=>{videre();skt('Hoppet over. Skann neste.')};
-async function skann(m){if(!ready.varer){say('Vent til lista er hentet.');return}modus(m);videre();sist='';$('skv').hidden=false;$('skd').showModal();skt('Starter kameraet …');last().catch(()=>skt('Klarte ikke å hente skanneren. Sjekk nettet.'));
- try{const st=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1280},height:{ideal:960}},audio:false});if(!$('skd').open){st.getTracks().forEach(t=>t.stop());return}strom=st;$('vid').srcObject=st;await $('vid').play();skt('Hold strekkoden i ruten.');runde(st)}
- catch{$('skv').hidden=true;skt('Får ikke brukt kameraet. Gi tilgang i innstillingene, eller bruk et bilde.')}}
+async function skann(m){if(!ready.varer){say('Vent til lista er hentet.');return}modus(m);videre();sist='';$('skd').showModal();last().catch(()=>skt('Klarte ikke å hente skanneren. Sjekk nettet.'));kamera()}
+async function kamera(){stans();$('skv').hidden=false;if(!pause)skt('Starter kameraet …');
+ try{const st=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment',width:{ideal:1280},height:{ideal:960}},audio:false});if(!$('skd').open||document.hidden||strom){st.getTracks().forEach(t=>t.stop());return}strom=st;$('vid').srcObject=st;await $('vid').play();if(!pause)skt('Hold strekkoden i ruten.');runde(st)}
+ catch{if(document.hidden||!$('skd').open)return;stans();$('skv').hidden=true;skt('Får ikke brukt kameraet. Gi tilgang i innstillingene, eller bruk et bilde.')}}
 const cv=document.createElement('canvas');
 async function runde(st){while(strom===st&&$('skd').open){if(!pause&&$('vid').videoWidth){const w=$('vid').videoWidth,h=$('vid').videoHeight;cv.width=w;cv.height=Math.round(h*.6);const x=cv.getContext('2d',{willReadFrequently:true});x.drawImage($('vid'),0,h*.2,w,h*.6,0,0,w,cv.height);try{const t=await tyd(x.getImageData(0,0,cv.width,cv.height));if(t&&strom===st&&!pause)await funnet(t)}catch{}}await new Promise(r=>setTimeout(r,150))}}
 const stans=()=>{strom?.getTracks().forEach(t=>t.stop());strom=null;$('vid').srcObject=null};
-$('skd').addEventListener('close',()=>{stans();kode=''});$('skx').onclick=()=>$('skd').close();
+$('skd').addEventListener('close',()=>{stans();kode=''});$('skx').onclick=()=>{stans();$('skd').close()};
 $('skm').onclick=e=>{const m=e.target.dataset.m;if(m)modus(m)};
 $('skb').onclick=()=>$('skp').click();
 $('skp').onchange=async()=>{const f=$('skp').files[0];$('skp').value='';if(!f)return;videre();skt('Leser bildet …');try{const t=await tyd(f);if(t){sist='';await funnet(t)}else skt('Fant ingen strekkode. Prøv nærmere og skarpere.')}catch{skt('Klarte ikke å lese bildet.')}};
 document.querySelectorAll('[data-skann]').forEach(b=>b.onclick=e=>{e.stopPropagation();skann(b.dataset.skann)});
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if($('skd').open)$('skd').close()}else days()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stans();else{days();if($('skd').open)kamera()}});
 
 
 
