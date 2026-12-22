@@ -26,14 +26,14 @@ header{background:var(--red);color:#fff;padding:20px 0 16px}
 h1{font-size:34px;line-height:1.05;margin:0}
 #sum{margin:6px 0 0;color:#ffe3ea}
 nav{position:sticky;top:0;z-index:2;background:var(--red)}
-nav .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
-nav button{background:none;color:#fff;border-radius:10px 10px 0 0;padding:8px 2px;font-size:16px}
+nav .in{display:grid;grid-template-columns:1.25fr 1fr .9fr 1.05fr .75fr;gap:2px}
+nav button{background:none;color:#fff;border-radius:10px 10px 0 0;padding:8px 0;font-size:clamp(14px,4vw,16px)}
 nav button[aria-selected=true]{background:var(--bg);color:var(--ink);font-weight:700}
 main{padding-block:16px 110px}
 </style>
 <header><div class="in"><h1>Mat og lager</h1><p id="sum">Henter planen …</p></div></header>
 <nav><div class="in" role="tablist" aria-label="Visning">
-<button role="tab" data-t="middager">Middager</button><button role="tab" data-t="handle">Handle</button><button role="tab" data-t="lager">Lager</button><button role="tab" data-t="sverige">Sverige</button></div></nav>
+<button role="tab" data-t="middager">Middager</button><button role="tab" data-t="handle">Handle</button><button role="tab" data-t="lager">Lager</button><button role="tab" data-t="sverige">Sverige</button><button role="tab" data-t="hus">Hus</button></div></nav>
 <main class="in">
 <style>
 .day{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
@@ -45,6 +45,7 @@ main{padding-block:16px 110px}
 .row .nm{flex:1;background:none;color:inherit;text-align:left;padding:6px 4px;font-weight:500}
 .row small{color:var(--mut);font-size:15px;font-weight:400}
 .row input[type=checkbox]{flex:none;width:30px;min-height:30px;height:30px;margin:7px;accent-color:var(--red)}
+.row small.sen{color:var(--link);font-weight:700}
 .done .nm{text-decoration:line-through;color:var(--mut)}
 .seg{display:flex;flex:none;gap:3px}.seg button{padding:6px 9px;font-size:15px}
 .seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}.seg .s0[aria-pressed=true]{background:var(--red);color:#fff}.seg .s1[aria-pressed=true]{background:var(--yel);color:#2a0d17}
@@ -62,6 +63,7 @@ dialog label.c{display:flex;align-items:center;gap:10px}label.c input{width:24px
 <section id="handle" hidden><form class="add" id="addf"><input id="addi" list="names" placeholder="Melk, brød, ost" aria-label="Legg til varer" autocomplete="off"><button class="go">Legg til</button></form><div id="hl"></div></section>
 <section id="lager" hidden><p class="mut">«Lite» og «Tomt» havner på handlelista av seg selv. Når varen er handlet, står den som «Har» igjen.</p><form class="add" id="addg"><input id="addl" placeholder="Ny grunnvare" aria-label="Ny grunnvare" autocomplete="off"><button class="go">Legg til</button></form><div id="ll"></div></section>
 <section id="sverige" hidden><p><b>Kvote: 10 kg kjøtt, kjøttvarer og ost til sammen per person.</b> <span class="mut">Barn har egne regler. Sjekk <a href="https://www.toll.no/no/varer/mat/handle-kjot-ost" style="color:var(--link)">toll.no</a> før dere drar, også for sykdomsrestriksjoner.</span></p><div id="sl"></div></section>
+<section id="hus" hidden><form class="add" id="addt"><input id="addti" placeholder="Nytt gjøremål" aria-label="Nytt gjøremål" autocomplete="off"><button class="go">Legg til</button></form><p class="mut">Trykk på et gjøremål for å sette hvem og frist.</p><div id="tl"></div></section>
 <section id="kobl" hidden><p>Åpne lenken du har fått, eller lim den inn her.</p><form class="add" id="kf"><input id="kl" aria-label="Lenke" autocomplete="off"><button class="go">Koble til</button></form></section>
 </main>
 <datalist id="names"></datalist><datalist id="dn"></datalist>
@@ -73,7 +75,7 @@ const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'
 const CATS=['Frukt og grønt','Brød og bakst','Meieri og egg','Kjøtt og fisk','Frys','Tørrvarer','Drikke','Hus og bad','Annet'];
 const slug=s=>s.trim().toLowerCase().replace(/æ/g,'ae').replace(/ø/g,'o').replace(/å/g,'a').normalize('NFD').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const key=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
-let db=null,V={},D={},R={},len=14,ready={},undo=null,tt;
+let db=null,V={},D={},R={},G={},len=14,ready={},undo=null,tt;
 const low=v=>v.lager&&(v.s===0||v.s===1),on=v=>v.list||low(v)||v.done;
 const say=(t,u)=>{clearTimeout(tt);$('toast').hidden=false;$('toast').firstChild.textContent=t;undo=u||null;$('toast').lastChild.hidden=!u;tt=setTimeout(()=>$('toast').hidden=true,u?8000:4500)};
 $('toast').lastChild.onclick=()=>{undo&&undo();$('toast').hidden=true};
@@ -107,11 +109,13 @@ function draw(){const all=Object.entries(V).sort((a,b)=>a[1].n.localeCompare(b[1
  fill($('ll'),group(all.filter(([,v])=>v.lager),([id,v])=>`<div class="row">${nm(id,v)}<div class="seg" role="group" aria-label="Status for ${E(v.n)}">${['Tomt','Lite','Har'].map((t,s)=>`<button class="s${s}" id="s${s}-${E(id)}" data-s="${s}" data-id="${E(id)}" aria-pressed="${v.s===s}">${t}</button>`).join('')}</div></div>`)||'<p>Ingen grunnvarer ennå.</p>');
  const S=all.filter(([,v])=>v.sv),so=S.filter(([,v])=>on(v)),sr=S.filter(([,v])=>!on(v));
  fill($('sl'),listHTML(so,'Ingen Sverige-varer på lista nå.')+(sr.length?`<h2>Andre varer å kjøpe i Sverige</h2>`+sr.map(([id,v])=>`<div class="row">${nm(id,v)}<button id="p-${E(id)}" data-plus="${E(id)}">På lista</button></div>`).join(''):'')+'<p class="mut">Trykk på en vare i Handle eller Lager for å merke den som Sverige-vare.</p>');
+ const dag=f=>new Date(f+'T12:00').toLocaleDateString('nb',{weekday:'short',day:'numeric',month:'short'}),nå=key(new Date()),gs=Object.entries(G).sort((a,b)=>(a[1].frist||'9').localeCompare(b[1].frist||'9')||a[1].n.localeCompare(b[1].n,'nb')),grow1=([i,v])=>`<div class="row ${v.done?'done':''}"><input type="checkbox" id="t-${E(i)}" data-todo="${E(i)}" ${v.done?'checked':''} aria-label="${E(v.n)} er gjort"><button class="nm" id="u-${E(i)}" data-tedit="${E(i)}">${E(v.n)}${v.hvem||v.frist?`<br><small ${v.frist&&v.frist<nå&&!v.done?'class="sen"':''}>${E([v.hvem,/^\d{4}-\d\d-\d\d$/.test(v.frist)?(v.frist<nå&&!v.done?'skulle vært gjort ':'')+dag(v.frist):v.frist].filter(Boolean).join(', '))}</small>`:''}</button></div>`,go=gs.filter(([,v])=>!v.done),gd=gs.filter(([,v])=>v.done);
+ fill($('tl'),(go.length?go.map(grow1).join(''):'<p>Ingen gjøremål nå.</p>')+(gd.length?'<h2>Ferdig</h2>'+gd.map(grow1).join('')+'<div class="act"><button id="rydd">Fjern ferdige</button></div>':''));
  fill($('names'),all.map(([,v])=>`<option value="${E(v.n)}">`).join(''));fill($('dn'),Object.values(R).map(r=>`<option value="${E(r.n)}">`).join(''));
  if(ready.varer&&ready.dager){const t=D[key(new Date())]?.m,n=L.filter(([,v])=>!v.done).length,u=all.filter(([,v])=>v.lager&&!(v.s>=0)).length;
   $('sum').textContent=`${t?'I dag: '+t:'Ingen middag satt i dag'}. ${n} på handlelista${u?`, ${u} grunnvarer ikke sjekket`:''}.${off?' '+off:''}`}}
 
-const tab=t=>{if(!['middager','handle','lager','sverige'].includes(t))t='middager';document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));if(t==='middager')days()};
+const tab=t=>{if(!['middager','handle','lager','sverige','hus'].includes(t))t='middager';document.querySelectorAll('main>section').forEach(s=>s.hidden=s.id!==t);document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));if(t==='middager')days()};
 document.querySelector('nav').onclick=e=>{const t=e.target.dataset.t;if(t){tab(t);ls.set('mat-fane',t);scrollTo(0,0)}};
 const open=h=>{$('df').innerHTML=h;$('dlg').showModal()};let save=null;
 function editItem(id){const v=V[id];open(`<h2>${E(v.n)}</h2><label>Mengde<input id="eq" value="${E(v.q)}" placeholder="F.eks. 2 l"></label><label>Avdeling<select id="ec">${CATS.map(c=>`<option ${c===(v.c||'Annet')?'selected':''}>${c}</option>`).join('')}</select></label><label class="c"><input type="checkbox" id="el" ${v.lager?'checked':''}>Grunnvare vi følger med på</label><label class="c"><input type="checkbox" id="es" ${v.sv?'checked':''}>Kjøpes helst i Sverige</label><div class="act"><button class="go" value="ok">Lagre</button>${on(v)?'<button value="off">Ta av lista</button>':'<button value="on">På lista</button>'}<button value="del">Slett</button></div>`);
@@ -121,20 +125,25 @@ function editItem(id){const v=V[id];open(`<h2>${E(v.n)}</h2><label>Mengde<input 
 function editDish(id){const r=R[id]||{n:'',v:[]};open(`<h2>${id?E(r.n):'Ny rett'}</h2>${id?'':'<label>Navn<input id="rn" required></label>'}<label>Ingredienser, med komma mellom<textarea id="rv" rows="4">${E((r.v||[]).join(', '))}</textarea></label><div class="act"><button class="go" value="ok">Lagre</button>${id?'<button value="del">Slett</button>':''}</div>`);
  save=a=>{if(a==='del'){const old=R[id];delete R[id];draw();put('retter/'+id,null,true);say(old.n+' er slettet.',()=>{R[id]=old;draw();put('retter/'+id,old)});return}
   const n=id?r.n:$('rn').value.trim(),k=id||slug(n);if(!k)return;R[k]={n,v:names($('rv').value)};draw();put('retter/'+k,R[k])}}
+const todo=(i,ch)=>{const had=G[i];G[i]={...had,...ch};draw();return put('gjoremal/'+i,G[i],false,had&&ch)};
+const fjern=ids=>{const old=ids.map(i=>({...G[i]}));ids.forEach(i=>{delete G[i];put('gjoremal/'+i,null,true)});draw();say(ids.length===1?old[0].n+' er slettet.':ids.length+' gjøremål er fjernet.',()=>ids.forEach((i,j)=>todo(i,old[j])))};
+function editTodo(i){const v=G[i];open(`<h2>Gjøremål</h2><label>Hva<input id="tn" value="${E(v.n)}" required></label><label>Hvem<input id="th" value="${E(v.hvem)}" list="folk" autocomplete="off"></label><datalist id="folk">${[...new Set(Object.values(G).map(x=>x.hvem).filter(Boolean))].map(x=>`<option value="${E(x)}">`).join('')}</datalist><label>Frist<input type="date" id="tf" value="${E(v.frist)}"></label><div class="act"><button class="go" value="ok">Lagre</button><button value="del" formnovalidate>Slett</button></div>`);
+ save=a=>a==='del'?fjern([i]):todo(i,{n:$('tn').value.trim()||v.n,hvem:$('th').value.trim(),frist:$('tf').value})}
 $('df').onsubmit=e=>{const a=e.submitter?.value||'ok';if(a!=='avbryt')save&&save(a)};
 $('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 
 document.querySelector('main').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const x=b.dataset;
- if(x.edit)editItem(x.edit);else if('dish' in x)editDish(x.dish);
+ if(x.edit)editItem(x.edit);else if(x.tedit)editTodo(x.tedit);else if(b.id==='rydd')fjern(Object.keys(G).filter(i=>G[i].done));else if('dish' in x)editDish(x.dish);
  else if(x.s)item(x.id,{s:+x.s,done:false});else if(x.plus)item(x.plus,{list:true,done:false});
  else if(x.ing){const r=dish($('m-'+x.ing).value);if(r){const[a,h]=addList(r.v||[]);say((a.length?'På lista: '+a.join(', ')+'.':'Ingenting nytt trengs.')+(h.length?' Har: '+h.join(', ')+'.':''))}}
  else if(b.id==='more'){len+=14;draw()}
  else if(b.id==='tick')Object.keys(V).forEach(i=>on(V[i])&&!V[i].done&&item(i,{done:true}));
  else if(b.id==='fin'){const ids=Object.keys(V).filter(i=>V[i].done),old=ids.map(i=>({...V[i]}));ids.forEach(i=>item(i,{done:false,list:false,...(V[i].lager?{s:2}:{})}));say(ids.length+' varer er handlet, og lageret er oppdatert.',()=>ids.forEach((i,j)=>item(i,{done:true,list:!!old[j].list,s:old[j].s??-1})))}});
-document.querySelector('main').addEventListener('change',e=>{const x=e.target.dataset;if(x.buy)item(x.buy,{done:e.target.checked});
+document.querySelector('main').addEventListener('change',e=>{const x=e.target.dataset;if(x.todo)todo(x.todo,{done:e.target.checked});if(x.buy)item(x.buy,{done:e.target.checked});
  if(x.d){const had=D[x.d],ch={[x.f]:e.target.value.trim()};D[x.d]={...had,...ch};put('dager/'+x.d,D[x.d],false,had&&ch);draw()}});
 $('days').addEventListener('input',e=>{const b=$('days').querySelector(`[data-ing="${e.target.dataset.d}"]`);if(e.target.dataset.f==='d')grow(e.target);if(e.target.dataset.f==='m')b.hidden=!dish(e.target.value)});
 $('addf').onsubmit=e=>{e.preventDefault();if(!ready.varer){say('Vent til lista er hentet.');return}const[,h]=addList(names($('addi').value));$('addi').value='';if(h.length)say('Dere har '+h.join(', ')+'. Sett den til «Lite» i Lager hvis dere trenger mer.')};
+$('addt').onsubmit=e=>{e.preventDefault();const n=$('addti').value.trim();if(!ready.gjoremal){say('Vent til lista er hentet.');return}if(n){todo('g'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),{n,hvem:'',frist:'',done:false});$('addti').value=''}};
 $('addg').onsubmit=e=>{e.preventDefault();if(!ready.varer){say('Vent til lista er hentet.');return}for(const n of names($('addl').value)){const id=slug(n);if(id)item(id,V[id]?{lager:true}:{n,c:'Annet',lager:true,s:-1})}$('addl').value=''};
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)days()});
 
@@ -146,8 +155,8 @@ const RX=/#([\w-]{20,})\.([\w-]{16,})$/;
 const link=(location.hash.match(RX)?location.hash:ls.get('mat-lenke'))||'',mm=link.match(RX);
 let S=null,Q=[],busy=false,off=false,T=0;const subs={};
 if(mm){ls.set('mat-lenke',link);if(!location.hash)history.replaceState(null,'',link);try{S=JSON.parse(ls.get('mat-data'))}catch{}try{Q=JSON.parse(ls.get('mat-ko'))||[]}catch{}}
-const view=()=>{const o={varer:{...S.varer},dager:{...S.dager},retter:{...S.retter}};for(const{p,op,d}of Q){const[c,i]=p.split('/');if(op==='delete')delete o[c][i];else o[c][i]=op==='set'?d:{...o[c][i],...d}}return o};
-const emit=()=>{if(!S)return;const o=view();V=o.varer;D=o.dager;R=o.retter;ready.varer=ready.dager=ready.retter=true;draw()};
+const view=()=>{const o={varer:{...S.varer},dager:{...S.dager},retter:{...S.retter},gjoremal:{...S.gjoremal}};for(const{p,op,d}of Q){const[c,i]=p.split('/');if(op==='delete')delete o[c][i];else o[c][i]=op==='set'?d:{...o[c][i],...d}}return o};
+const emit=()=>{if(!S)return;const o=view();V=o.varer;D=o.dager;R=o.retter;G=o.gjoremal;ready.gjoremal=ready.varer=ready.dager=ready.retter=true;draw()};
 const add=(p,op,d)=>{Q.push({p,op,d});ls.set('mat-ko',JSON.stringify(Q));clearTimeout(T);T=setTimeout(sync,350);return Promise.resolve()};
 async function sync(){if(!mm||busy)return;busy=true;const n=Q.length,ops=Q.slice(0,200),c=new AbortController(),t=setTimeout(()=>c.abort(),30000);let ok=false;
  try{const a=await fetch('https://script.google.com/macros/s/'+mm[1]+'/exec',{method:'POST',body:JSON.stringify({k:mm[2],ops}),signal:c.signal});const j=await a.json();if(!j.ok)throw Error(j.feil||'feil');S=j.data;Q.splice(0,ops.length);ls.set('mat-data',JSON.stringify(S));ls.set('mat-ko',JSON.stringify(Q));ok=true;off=false;emit()}
