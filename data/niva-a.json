@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-23",
+   "name": "Dagens gloser: Campingtur (23. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "telt",
+     "en": "tent"
+    },
+    {
+     "no": "sovepose",
+     "en": "sleeping bag"
+    },
+    {
+     "no": "bål",
+     "en": "campfire/bonfire"
+    },
+    {
+     "no": "lommelykt",
+     "en": "torch/flashlight"
+    },
+    {
+     "no": "kart",
+     "en": "map"
+    },
+    {
+     "no": "ryggsekk",
+     "en": "rucksack/backpack"
+    },
+    {
+     "no": "kompass",
+     "en": "compass"
+    },
+    {
+     "no": "pinne",
+     "en": "stick"
+    },
+    {
+     "no": "ugle",
+     "en": "owl"
+    },
+    {
+     "no": "sti",
+     "en": "path"
+    },
+    {
+     "no": "kano",
+     "en": "canoe"
+    },
+    {
+     "no": "fyrstikker",
+     "en": "matches"
+    },
+    {
+     "no": "mygg",
+     "en": "mosquito"
+    },
+    {
+     "no": "hengekøye",
+     "en": "hammock"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-22",
    "name": "Dagens gloser: Bursdag (22. desember)",
    "auto": true,
@@ -856,73 +919,6 @@
     {
      "no": "komfyr",
      "en": "cooker/stove"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-09",
-   "name": "Dagens gloser: Verdensrommet (9. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "rakett",
-     "en": "rocket"
-    },
-    {
-     "no": "planet",
-     "en": "planet"
-    },
-    {
-     "no": "astronaut",
-     "en": "astronaut"
-    },
-    {
-     "no": "romvesen",
-     "en": "alien"
-    },
-    {
-     "no": "teleskop",
-     "en": "telescope"
-    },
-    {
-     "no": "komet",
-     "en": "comet"
-    },
-    {
-     "no": "verdensrommet",
-     "en": "space"
-    },
-    {
-     "no": "romskip",
-     "en": "spaceship"
-    },
-    {
-     "no": "hjelm",
-     "en": "helmet"
-    },
-    {
-     "no": "asteroide",
-     "en": "asteroid"
-    },
-    {
-     "no": "satellitt",
-     "en": "satellite"
-    },
-    {
-     "no": "krater",
-     "en": "crater"
-    },
-    {
-     "no": "nedtelling",
-     "en": "countdown"
-    },
-    {
-     "no": "romdrakt",
-     "en": "spacesuit"
-    },
-    {
-     "no": "stjerneskudd",
-     "en": "shooting star"
     }
    ]
   },
@@ -2611,6 +2607,42 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-23-1",
+   "title": "The Owl Above the Tent",
+   "auto": true,
+   "paras": [
+    "Ella and her big brother Jonas are on a camping trip with Mum. They walk along a narrow [path|sti] into the forest. Ella carries a small [rucksack|ryggsekk] with a torch, a map and three apples.",
+    "“Here!” says Mum. She points to a flat place by a lake. The grass is soft, and the water is quiet. Jonas helps Mum put up the [tent|telt]. It is green and round, like a big turtle.",
+    "Ella looks for sticks. She finds long sticks and short sticks. Soon they have a small [campfire|bål]. Mum gives them sausages, and they hold them over the fire. The sausages turn brown and smell wonderful.",
+    "The sun goes down behind the hills. The sky turns pink, then purple, then dark blue. A few [mosquitoes|mygg] buzz around Ella’s ears. “Go away!” she laughs, and waves her hands.",
+    "At bedtime, Ella crawls into her [sleeping bag|sovepose]. It is warm and soft. Jonas reads a comic with his torch. Mum is already asleep. Outside, the forest is very still.",
+    "Then Ella hears a sound. “Hoo-hoo. Hoo-hoo.” She sits up. “Jonas! What is that?” Jonas turns off his torch and listens. “Hoo-hoo,” says the sound again. It comes from the tree above the tent.",
+    "Ella is a little bit [scared|redd]. Is it a troll? Is it a ghost? Jonas smiles. “I think it is an [owl|ugle],” he whispers. “Owls are awake at night. They sleep in the day.”",
+    "Very slowly, Ella opens the tent door. She shines her torch up into the tree. Two big yellow eyes look down at her. The owl has soft grey feathers and a round face. It turns its head, and then it turns it back again.",
+    "“Hello, owl,” whispers Ella. The owl blinks. It does not fly away. Maybe it is [curious|nysgjerrig] too. Maybe it has never seen a girl in a green tent before.",
+    "Then the owl opens its wide wings and flies over the lake without a sound. Ella watches it until it is gone. She closes the tent door and lies down again. Soon she is asleep too.",
+    "In the morning, Ella tells Mum everything. Mum laughs. “So you had a [visitor|besøkende] last night!” Ella nods. “Can we come back next weekend? I want to say good morning to the owl.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-23-2",
+   "title": "Who Hid the Almond?",
+   "auto": true,
+   "paras": [
+    "It is the twenty-third of December. In Norway, many families call this day Little Christmas Eve. At Grandma’s house, there is always rice [porridge|grøt] for lunch.",
+    "Grandma stirs the big pot. The porridge is white and thick. She puts butter, sugar and [cinnamon|kanel] on top. Then she takes out one small, white [almond|mandel]. “Close your eyes!” she says.",
+    "Theo, Mia and little Lars close their eyes. Grandma hides the almond in one of the bowls. “The person who finds the almond wins the [prize|premie],” she says. The prize is a pink marzipan pig with a red bow.",
+    "Everyone starts to eat. Theo eats very fast. Mia eats very slowly and looks at every spoonful. Little Lars eats a bit, then he looks at the pig, then he eats a bit more.",
+    "Soon Theo’s bowl is empty. “No almond,” he says. He is [disappointed|skuffet]. Mia’s bowl is empty too. “No almond here,” she says. Grandma’s bowl is empty. Grandpa’s bowl is empty. Dad’s bowl is empty.",
+    "Everyone looks at little Lars. He is chewing and chewing. His cheeks are round like apples. “Lars,” says Mum, “do you have the almond?” Lars shakes his head. Then he [giggles|fniser].",
+    "“That is strange,” says Grandpa. He puts on his glasses and looks under the table. “Maybe the cat has it?” But the cat is asleep on the sofa. It does not like porridge.",
+    "Mia thinks hard. She is a good [detective|detektiv]. “Lars,” she says, “can you open your mouth?” Lars shakes his head again. He giggles even more. Something small and white is hiding in his cheek.",
+    "At last, Lars opens his mouth. There is the almond! He has kept it in his cheek the whole time. “Why did you hide it?” asks Theo. Lars smiles. “Because it was fun to keep a [secret|hemmelighet],” he says.",
+    "Everyone laughs. Grandma gives Lars the marzipan pig. Lars looks at it for a long time. Then he breaks it into small pieces and gives one piece to everyone at the table.",
+    "“Now everyone wins,” says Lars. Grandma gives him a big hug. “That is the best almond story we have ever had,” she says. And tomorrow, it is Christmas Eve."
+   ]
+  },
+  {
    "id": "auto-2026-12-22-1",
    "title": "Ingrid’s Runaway Balloon",
    "auto": true,
@@ -2940,44 +2972,6 @@
     "“Now you can come skiing,” she says. She ties a rope to the sled and pulls it behind her. Mons sits like a king. His ears [flap|blafrer] in the wind.",
     "They ski down a small hill. The sled goes fast. Mons closes his eyes and [purrs|maler]. This is the best day of his life.",
     "When they come home, Mons is tired and happy. He eats a big bowl of fish and then sleeps by the [fireplace|peis] all afternoon. In his dreams, he wins a big ski race, and everybody [cheers|jubler] for the fastest cat in Norway."
-   ]
-  },
-  {
-   "id": "auto-2026-12-13-1",
-   "title": "Teddy Has a Cough",
-   "auto": true,
-   "paras": [
-    "Sofie is seven years old, and she has a teddy bear called Bamse. Bamse is old and soft, and one of his ears is a little bit loose.",
-    "One morning Sofie wakes up and hears a funny sound. “Khh-khh!” It is not Mum. It is not her little brother. It is Bamse! Well, Sofie thinks it is Bamse.",
-    "“Oh no,” says Sofie. “Bamse has a [cough|hoste].” She puts her hand on his head. “And he is very warm. I think he has a [fever|feber].”",
-    "Sofie runs to the kitchen. “Mum! Bamse is [ill|syk]! We have to go to the doctor.” Mum smiles. “Then you must be the doctor today,” she says.",
-    "Sofie gets an old white shirt from Dad. It is much too big, but that is fine. Now she looks like a real doctor. She makes a sign for her door: DOCTOR SOFIE. Then she puts two chairs in the hall. That is the [waiting room|venterom].",
-    "Her little brother, Emil, comes with his toy dog. “My dog hurt his paw,” he says. “Please sit in the waiting room,” says Sofie. “The doctor is busy.”",
-    "First Sofie looks at Bamse. She looks in his ears. She looks in his mouth. “Say aah,” she says. Then she takes a pencil and holds it under his arm. It is her [thermometer|termometer]. “Oh dear. Thirty-nine degrees,” she says.",
-    "Bamse needs [medicine|medisin]. Sofie gives him a spoon of pretend juice. Then she puts a small [bandage|bandasje] around his loose ear, so it does not fall off. “Now you must rest,” she says, and she tucks him into bed.",
-    "Next is Emil’s dog. Sofie looks at the paw very [carefully|forsiktig]. She finds a plaster in the bathroom and puts it on the paw. Emil claps. “Thank you, Doctor Sofie!”",
-    "Then Dad comes in. He coughs and holds his back. “Doctor, I have a terrible [headache|hodepine], and my back hurts, and I am very, very hungry,” he says.",
-    "Sofie looks at him. She listens to his tummy. It makes a loud noise. “Hmm,” she says. “I know what you need. You need pancakes. Lots of pancakes.”",
-    "Dad laughs. “That is the best medicine I have ever heard of.” So that afternoon everyone eats pancakes, even Bamse. And after that, he does not cough once."
-   ]
-  },
-  {
-   "id": "auto-2026-12-13-2",
-   "title": "The Star in the Snow",
-   "auto": true,
-   "paras": [
-    "It is a cold, clear night in December. Jonas cannot sleep. He looks out of his window. The sky is full of stars, and the snow in the garden is white and [sparkly|glitrende].",
-    "Suddenly something falls from the sky. It is small and bright, like a tiny lamp. It lands in the snow, right next to the [shed|boden]. Plopp!",
-    "Jonas puts on his boots, and he puts his jacket on over his pyjamas. Very [quietly|stille], he opens the back door and walks out into the garden.",
-    "In the snow there is a little star. It has five points, and it is [glowing|lyser]. But it is also crying. “Hello,” says Jonas softly. “Are you OK?”",
-    "“I fell down,” says the star in a thin voice. “I was playing tag with the other stars, and I [slipped|skled]. Now I cannot get home. I am too small to fly so high.”",
-    "Jonas thinks hard. How do you help a star get back to the sky? He cannot throw it. That is too far. He cannot use a ladder. That is too short.",
-    "Then he has an idea. “Wait here,” he says. He runs inside and comes back with his kite. It is red, with a long tail. Dad made it for him last summer.",
-    "“[Hold on tight|Hold godt fast],” says Jonas. The star holds on to the kite with all five points. Jonas runs across the garden. The wind is strong tonight, and the kite goes up, up, up. Jonas lets out more and more [string|snor].",
-    "The kite flies higher than the trees, higher than the church, [higher|høyere] than the clouds. At last Jonas cannot see it. He can only feel a small pull on the string. Then the pull stops, and slowly the kite comes back down. The star is not there.",
-    "Jonas looks up. Right above his house, a new little star is [twinkling|blinker]. It blinks once, twice, three times. Jonas is sure it is saying thank you.",
-    "He goes back to bed with cold toes and a warm heart. In the morning he tells Mum and Dad. “A star? In our garden?” says Dad. “That was a nice dream.”",
-    "But that night, and every night after, the little star above the house twinkles three times when Jonas says good night. And that is not a dream."
    ]
   },
   {

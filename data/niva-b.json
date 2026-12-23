@@ -1,6 +1,81 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-23",
+   "name": "Dagens gloser: Høytider og tradisjoner (23. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "tradisjon",
+     "en": "tradition"
+    },
+    {
+     "no": "skikk",
+     "en": "custom"
+    },
+    {
+     "no": "slektninger",
+     "en": "relatives"
+    },
+    {
+     "no": "å pynte",
+     "en": "to decorate"
+    },
+    {
+     "no": "å pakke inn",
+     "en": "to wrap"
+    },
+    {
+     "no": "å pakke opp",
+     "en": "to unwrap"
+    },
+    {
+     "no": "å utveksle",
+     "en": "to exchange"
+    },
+    {
+     "no": "å ønske",
+     "en": "to wish"
+    },
+    {
+     "no": "ønskeliste",
+     "en": "wish list"
+    },
+    {
+     "no": "festlig",
+     "en": "festive"
+    },
+    {
+     "no": "et festmåltid",
+     "en": "a feast"
+    },
+    {
+     "no": "matrester",
+     "en": "leftovers"
+    },
+    {
+     "no": "fyrverkeri",
+     "en": "fireworks"
+    },
+    {
+     "no": "midnatt",
+     "en": "midnight"
+    },
+    {
+     "no": "julesang",
+     "en": "carol/Christmas carol"
+    },
+    {
+     "no": "god jul",
+     "en": "Merry Christmas"
+    },
+    {
+     "no": "godt nytt år",
+     "en": "Happy New Year"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-22",
    "name": "Dagens gloser: Snakke og diskutere (verb) (22. desember)",
    "auto": true,
@@ -1048,93 +1123,6 @@
     {
      "no": "brygge",
      "en": "pier/jetty"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-09",
-   "name": "Dagens gloser: Detektiv og mysterier (9. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "et spor",
-     "en": "a clue"
-    },
-    {
-     "no": "en mistenkt",
-     "en": "a suspect"
-    },
-    {
-     "no": "et vitne",
-     "en": "a witness"
-    },
-    {
-     "no": "bevis",
-     "en": "evidence"
-    },
-    {
-     "no": "å løse",
-     "en": "to solve"
-    },
-    {
-     "no": "å etterforske",
-     "en": "to investigate"
-    },
-    {
-     "no": "et fotavtrykk",
-     "en": "a footprint"
-    },
-    {
-     "no": "et forstørrelsesglass",
-     "en": "a magnifying glass"
-    },
-    {
-     "no": "et fingeravtrykk",
-     "en": "a fingerprint"
-    },
-    {
-     "no": "mystisk",
-     "en": "mysterious"
-    },
-    {
-     "no": "å mistenke",
-     "en": "to suspect"
-    },
-    {
-     "no": "skjult",
-     "en": "hidden"
-    },
-    {
-     "no": "en hemmelighet",
-     "en": "a secret"
-    },
-    {
-     "no": "å lete etter",
-     "en": "to look for/to search for"
-    },
-    {
-     "no": "å undersøke",
-     "en": "to examine"
-    },
-    {
-     "no": "skyldig",
-     "en": "guilty"
-    },
-    {
-     "no": "uskyldig",
-     "en": "innocent"
-    },
-    {
-     "no": "å legge merke til",
-     "en": "to notice"
-    },
-    {
-     "no": "å avsløre",
-     "en": "to reveal"
-    },
-    {
-     "no": "en tyv",
-     "en": "a thief"
     }
    ]
   },
@@ -2807,6 +2795,51 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-23-1",
+   "title": "The Wish List Mix-Up",
+   "auto": true,
+   "paras": [
+    "Two days before Christmas, Nora sat at the kitchen table with a pen in her mouth and a blank sheet of paper in front of her. Grandma had called that morning. “Send me a [wish list|ønskeliste], darling,” she had said. “And please do it today, or I will end up buying you socks again.”",
+    "Nora did not mind socks, but she had a plan. She wanted a proper [sketchbook|skisseblokk] and a set of watercolour paints, the kind real artists used. She wrote them at the top of the list in her neatest handwriting. Under them, she added a book about birds and a warm hat with a bobble.",
+    "Her little brother Emil climbed onto the chair next to her. He was eight, and he had opinions about everything. “That is a boring list,” he said. “Where are the dinosaurs?” “I don’t want dinosaurs,” said Nora. “I’m eleven.” “Eleven-year-olds can like dinosaurs too,” Emil said, deeply [offended|fornærmet].",
+    "Nora sighed, folded the list and put it in an envelope. She wrote Grandma’s name on the front in big letters. Then the doorbell rang. It was her friend Sara, with snow in her hair and a sledge under her arm. Nora left the envelope on the table and ran to find her boots.",
+    "When she came home two hours later, with red cheeks and wet mittens, the envelope was gone. “Mum, where is my letter?” she called. “Emil ran over to Grandma’s with it,” Mum answered from the living room. “She only lives three streets away, and he said he wanted to help. Wasn’t that kind of him?”",
+    "Nora looked at Emil. Emil looked at the [ceiling|tak]. “Emil,” she said slowly, “did you open my letter?” “No,” said Emil. Then, after a short [hesitation|nøling], he added, “Only a little bit.” “What does ‘only a little bit’ mean?” “It means I added a few things,” Emil said. “To make it more exciting.”",
+    "Nora’s stomach dropped. “What things?” Emil counted on his fingers. “A dinosaur. A real one, if possible. A pet penguin. A trampoline for the roof. And a hundred kilos of chocolate.” “A hundred kilos?” “I wrote it in your handwriting,” Emil said [proudly|stolt]. “I practised.”",
+    "Nora put her head down on the table. Grandma took everything very seriously. Last year, Nora had mentioned that she liked foxes, and she had received a fox calendar, a fox mug, fox slippers and a cushion shaped like a fox.",
+    "“We have to call her,” Nora said. “Now.” Mum tried to hide a smile and handed her the phone. Grandma answered after the first ring. “Nora! I was just going to call you. Your brother delivered your list an hour ago. What a helpful boy.”",
+    "“Grandma, about the list—” Nora began. “Such an [unusual|uvanlig] list,” Grandma said. “I must say, I had no idea you were so interested in penguins.” Nora closed her eyes. Behind her, Emil was rolling around on the floor, trying not to laugh out loud.",
+    "“Grandma, Emil wrote some of it,” Nora said quickly. “The dinosaur and the penguin and the trampoline. And the chocolate. Please don’t buy a hundred kilos of chocolate.” There was a long silence. Then Grandma began to laugh, a big, warm laugh that made the phone crackle.",
+    "“Oh, thank goodness,” she said. “I was getting worried. I had already started to [measure|måle] the roof.” Now Nora laughed too. “The sketchbook and the paints are mine,” she said. “And the bird book and the hat. That’s all.” “I understand,” said Grandma. “And I think I know what to get for a certain little brother as well.”",
+    "On Christmas Eve, the whole family gathered at Grandma’s house. Under the tree there was a flat, square present for Nora. Inside were a beautiful sketchbook and a box of watercolours, exactly as she had hoped.",
+    "Emil’s present was big and round. He tore off the paper with great [excitement|begeistring]. Inside was a soft, fluffy toy penguin, almost as tall as he was, and one single bar of chocolate. A note was tied around the penguin’s neck. It said: “For Emil. Sorry, real penguins are not allowed in flats. And one bar is plenty. Love, Grandma.”",
+    "Emil hugged the penguin so hard that its eyes nearly popped out. “Best Christmas ever,” he said. Nora opened her new sketchbook, picked up a pencil and started to draw. Her first picture showed a small boy, a very large penguin and a grandmother who was laughing so hard that she had to [hold on to|holde seg fast i] the Christmas tree."
+   ]
+  },
+  {
+   "id": "auto-2026-12-23-2",
+   "title": "The Mystery of the Missing Sheaf",
+   "auto": true,
+   "paras": [
+    "The day before Christmas Eve was always the same at Grandpa Leif’s farm. First, everyone ate rice porridge. Then they went out into the yard to put up the Christmas sheaf for the birds. It was a family [tradition|tradisjon] older than the red barn itself.",
+    "This year, Ingrid and her cousin Amir were in charge. Grandpa had grown the oats himself in the summer, dried them in the barn and tied them into a thick, golden bundle. “Higher,” he said, as Amir climbed the ladder. “If it hangs too low, it’s not only the birds who will have a feast.”",
+    "Amir tied the sheaf to the top of the tall pole by the gate with a double knot. Ingrid held the ladder and watched the first sparrows arrive before Amir had even climbed down. Within minutes, a dozen small birds were [pecking|hakket] at the oats, chattering as if they had been waiting all year.",
+    "That night it snowed, quietly and steadily, until the whole farm looked as if someone had covered it with a thick white blanket. When Ingrid woke up on Christmas Eve, she ran to the window to see the birds. The pole was still there. The ladder was leaning against the barn wall where they had left it. But the sheaf was gone.",
+    "“Amir!” she shouted, banging on the door of the guest room. “Someone has stolen the sheaf!” Amir appeared in his pyjamas with his hair standing straight up. “Who would steal a bunch of oats?” he mumbled. “That’s what we’re going to find out,” said Ingrid. “Get dressed. We have a [mystery|mysterium] to solve.”",
+    "Five minutes later, they were standing by the pole in boots and hats. The fresh snow was smooth and [untouched|urørt] almost everywhere, which was perfect. Any visitor would have left a trail. Amir knelt down and pointed. “Look. Footprints.”",
+    "They were small, neat prints, shaped like split hearts. They came from the direction of the forest, stopped right beneath the pole, and then went back the same way. Around the pole, the snow was trampled, and a few loose stalks of oats lay scattered about.",
+    "“A dog?” Ingrid suggested. Amir shook his head. “Dogs have round paws with claws. These are [hooves|hover].” “But the sheaf was so high up,” said Ingrid. “How could anything with hooves reach it?” They both looked up at the pole. A short piece of string was still hanging from the top, and the knot had been pulled loose.",
+    "“Something stood on its back legs,” said Amir slowly. “Or something was very, very tall.” “A moose?” whispered Ingrid. Amir thought about it. “Moose prints are much bigger. These are tiny.” They decided there was only one thing to do. They would follow the [trail|spor].",
+    "The prints led across the field, past the frozen pond and along the old stone wall. Every now and then they found another stalk of oats in the snow, like a clue someone had dropped on purpose. “Whoever it is, they are a messy eater,” said Amir. Ingrid giggled, then shushed him. They were getting close to the edge of the forest.",
+    "Behind a big spruce tree, the prints stopped. Ingrid and Amir crouched down and peeked around the trunk. In a small clearing, not twenty metres away, stood two roe deer, a mother and her young one. Between them, on the snow, lay the golden sheaf. The young deer was munching happily, while its mother kept lifting her head to listen.",
+    "“Don’t move,” breathed Amir. They stayed perfectly still. The mother deer looked straight at them for a long moment, her large dark eyes calm and [alert|årvåkne]. Then she lowered her head and went on eating, as if she had decided that two children in woolly hats were no danger at all.",
+    "They watched until their toes were numb. Then they crept back the way they had come and ran the last part to the farmhouse. Grandpa was in the kitchen, making coffee. “The thief is a roe deer!” Ingrid announced, out of breath. “Two roe deer, actually,” Amir [corrected|rettet] her.",
+    "Grandpa laughed so hard he had to put down the coffee pot. “I should have guessed,” he said. “It has been a cold, snowy winter, and food is hard to find in the forest. A deer can stand on its back legs to reach things, you know. Especially if something delicious is hanging there.” “But what about the birds?” asked Ingrid. “They will be hungry now.”",
+    "Grandpa went to the barn and came back with a second sheaf, which he had kept in case the first one blew away. This time, they hung it from the edge of the barn roof, where no deer could ever reach. Then Grandpa put a small pile of oats and a few apples at the edge of the field, close to the forest. “There,” he said. “Now everyone gets a Christmas dinner.”",
+    "That evening, before the presents, Ingrid looked out of the window once more. In the blue [twilight|skumring], she could see two shadows by the edge of the forest, and on the barn roof, the sparrows had already found their sheaf. “Merry Christmas,” she whispered to all of them."
+   ]
+  },
+  {
    "id": "auto-2026-12-22-1",
    "title": "The Great Class Money Debate",
    "auto": true,
@@ -3199,51 +3232,6 @@
     "Letter by letter, with Lea reading from the alphabet and Grandma tapping the key, they sent a short message: This is Holm’s radio. Grandma and granddaughter here. Merry Christmas. It took them nearly ten minutes. Then they waited. The radio hissed. Lea held her breath.",
     "Then the beeps came back, fast and happy, so fast that Lea could hardly write them down. When they had decoded them, Grandma had tears in her eyes, but she was smiling. The message said: Merry Christmas to you both. I have called every Sunday for five years. Thank you for answering.",
     "Lea and Grandma never found the box of Christmas decorations that day. They forgot all about it. Instead, they spent the whole evening at the kitchen table with the old radio, two cups of cocoa and a [stranger|fremmed] who was not really a stranger at all. And when the biscuits finally came out of the oven, they were a little bit burnt, but nobody minded."
-   ]
-  },
-  {
-   "id": "auto-2026-12-13-1",
-   "title": "The Group Project",
-   "auto": true,
-   "paras": [
-    "When Mr Haugen announced the group projects on Monday morning, Nora crossed her fingers under the desk. She hoped she would end up with Ingrid, her best friend. Instead, she ended up with Aksel, Sander and a girl called Mina, who had only moved to Tromsø in August.",
-    "“Your task is to build a model of our town as it looked a hundred years ago,” said Mr Haugen. “You have three weeks, and the [deadline|frist] is the Friday before Christmas. You will present it to your parents at the Christmas show.”",
-    "Aksel was already drawing before the bell rang. He was good at drawing, and he knew it. By lunch he had planned the whole thing: the harbour, the church, the old wooden houses and the market square. “I’ll make the houses,” he said. “Sander, you can paint. Mina, you can do the labels. Nora, you can… hold things, maybe.”",
-    "Nora felt her cheeks go hot. Hold things? Last summer she had spent weeks helping her grandfather [restore|restaurere] an old wooden boat. She knew how to measure and cut and glue. But nobody asked her. For the rest of the week, she sat at the edge of the table and felt completely [left out|holdt utenfor].",
-    "Mina noticed. She didn’t say much, but on Thursday she slid a piece of paper across the table. On it was a small drawing of a ferry, with neat measurements next to it. “My grandmother has an old photo of this boat,” she whispered. “It sailed from the harbour every day. Maybe you could build it?”",
-    "Nora studied the drawing. It was really good. “Why don’t you show it to Aksel?” she asked. Mina shrugged. “He doesn’t listen to me either.”",
-    "The next Monday, everything went wrong. Aksel had glued the church to the wrong side of the square, and Sander had painted the harbour bright purple “to make it more interesting”. Aksel was [furious|rasende]. Sander said Aksel was [bossy|sjefete]. They [argued|kranglet] so loudly that Mr Haugen came over and asked them to step outside the classroom for a few minutes.",
-    "While they were gone, Nora looked at the model. It was a mess, but it wasn’t hopeless. She looked at Mina. Mina looked at her. Without a word, they started working. Mina carefully lifted the church off with a ruler. Nora measured the square again and found the right spot. Then they mixed grey and blue paint and gave the harbour a second coat, so the purple only showed a tiny bit at the edges, like a sunset.",
-    "When the boys came back, they stopped in the doorway. “Did you do this?” Aksel asked. “We just fixed a few things,” said Nora. She held her breath and waited for him to be annoyed.",
-    "Instead, Aksel sat down and was quiet for a long time. Then he [sighed|sukket]. “I think I wanted it to be perfect,” he said. “And I thought the only way to make it perfect was to do everything myself. That was stupid. Sorry, Nora. Sorry, Mina.” Sander poked him. “And me?” “Sorry for calling your harbour ugly,” said Aksel. “But it really was very purple.”",
-    "Everyone laughed, and suddenly the air felt lighter. “Okay,” said Nora. “Let’s [cooperate|samarbeide] properly this time. Mina has a drawing of an old ferry, and I can build it. Aksel, you’re the best at the houses. Sander, you can paint, but maybe check the colours with us first.” “Deal,” said Sander, grinning.",
-    "The last two weeks were the best part. They met at Mina’s flat on Wednesday afternoons, where her grandmother served them waffles and told stories about the town. She showed them the photo of the ferry, and Nora built it from thin pieces of wood, with a tiny chimney made from a drinking straw. Aksel made twelve houses with real windows. Sander painted snow on every roof. Mina wrote the labels by hand in beautiful old-fashioned letters.",
-    "There was one more problem. Two days before the show, the ferry’s chimney disappeared, and Nora found it in Sander’s pocket. He turned red. “I wanted to fix it before you noticed,” he said. “I [promise|lover] I didn’t break it on purpose.” Nora looked at him for a moment and decided to [trust|stole på] him. “Then let’s fix it together,” she said.",
-    "On the night of the Christmas show, the model stood in the middle of the gym. Parents leaned over it and pointed at the little houses and the ferry in the harbour. Mina’s grandmother stood in front of it for a long time with her hand over her mouth. “That’s exactly how it looked,” she said quietly. “That’s the boat I took to school.”",
-    "Afterwards, Mr Haugen asked the group what they had learned. Aksel answered first. “That a good team is better than a good drawing,” he said. Nora smiled. She had learned something too: sometimes the quietest person in the group has the best idea. You just have to give them a chance to share it."
-   ]
-  },
-  {
-   "id": "auto-2026-12-13-2",
-   "title": "The Note in the Library Book",
-   "auto": true,
-   "paras": [
-    "Theo had never been especially interested in birds. He had only [borrowed|lånte] the thick bird book from the library because it was the biggest book on the shelf, and his sister had bet him that he couldn’t read the whole thing before the Christmas holidays.",
-    "On the second evening, a small yellow card fell out from between two pages. It was old and soft, and the ink had [faded|falmet] a little. The [handwriting|håndskriften] was round and careful. It said: “Hello, reader! If you have found this, you are the kind of person who actually reads. Go to the shelf where the stars live. Look for the blue book with the moon on the back.”",
-    "Theo read it three times. Then he showed it to his sister, Selma, who was fourteen and claimed she was far too old for mysteries. She read it once, and then she said, “Where the stars live. That must be astronomy. Are we going tomorrow?”",
-    "The next day after school, they went to the library. The astronomy section was in a quiet corner upstairs, next to a window that looked out over the harbour. Theo ran his finger along the spines. Most of the books were new and shiny, but on the bottom shelf there was a [dusty|støvete] blue one. On the back cover was a silver moon.",
-    "Inside, folded into a tiny square, was another yellow card. “Well done!” it said. “Now find the oldest story in the house. It begins with ‘Once upon a time’, but it is not a fairy tale. Look under the lamp.”",
-    "Selma frowned. “That’s a [riddle|gåte],” she said. “Every fairy tale starts with ‘Once upon a time’.” Theo looked around, [puzzled|forvirret]. Then he noticed something he had walked past a hundred times without really seeing it: a glass case by the stairs with an old reading lamp on top. Inside the case lay a big, handwritten book. A small sign said: The first guestbook of the library, 1923.",
-    "The first page really did begin with the words “Once upon a time, this town had no library”. Theo and Selma knelt down by the case. Under the lamp, tucked into a gap in the wooden frame, was the corner of a yellow card. Theo pulled it out very gently.",
-    "“You are almost there,” it read. “Ask the [librarian|bibliotekaren] for the key to box number 7. Tell her the password: Seagull Tuesday.”",
-    "Selma laughed. “Seagull Tuesday? This is getting silly.” But Theo was already walking towards the front desk. Behind it sat the librarian, a woman with grey hair, red glasses and a cardigan covered in tiny embroidered birds. She was stamping books and humming to herself.",
-    "“Excuse me,” said Theo, and his voice came out higher than he had meant it to. “We need the key to box number 7. The password is… Seagull Tuesday.” The librarian stopped stamping. She looked at him over her glasses for a long moment. Then a huge smile spread across her face.",
-    "“Well, I never,” she said. “Thirty-nine years. I have waited thirty-nine years for someone to say that.” She opened a drawer, dug around behind some rubber bands and old bookmarks, and held up a small brass key with a paper label: 7.",
-    "She led them down to the basement, past shelves of old newspapers, to a wall of small metal lockers. Number 7 opened with a squeak. Inside was a biscuit tin with a picture of a ship on the lid. Theo lifted it out and opened it carefully.",
-    "The tin was a [time capsule|tidskapsel]. There was a photo of a girl with a gap in her teeth, holding a bird book. There was a cassette tape labelled My favourite songs, 1987. There was a drawing of a seagull wearing a hat, a list of the ten best books ever written, according to someone who was eleven, and a letter addressed to “The Reader of the Future”.",
-    "“That was me,” said the librarian, pointing at the photo. “My name is Randi. When I was your age, I came here every single day. A seagull used to sit on the windowsill every Tuesday, and I fed it bits of my lunch. I hid the cards because I wanted to know if anyone else read books as carefully as I did. Then I grew up, got a job here, and checked now and then whether the cards were still there. Nobody ever found them. I had almost [given up|gitt opp].”",
-    "Theo read the letter out loud. It said: “Dear Reader, if you have found this, please do one thing for me. Hide something new for the next person. Libraries are full of stories, but the best ones are the ones we leave for each other.”",
-    "On the way home, Selma was unusually quiet. Then she said, “We need yellow cards. And a better password than Seagull Tuesday.” Theo grinned. He was already thinking about which shelf the next mystery should begin on. And he still had a whole bird book to finish."
    ]
   },
   {
