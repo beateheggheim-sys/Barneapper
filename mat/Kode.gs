@@ -71,7 +71,7 @@ function skriv(k, o) {
   if (gammel > rader.length) a.getRange(2 + rader.length, 1, gammel - rader.length, w).clearContent();
 }
 // Barnelenke: koden står i kolonnen Kode i arket Personer («barn-…»). Den gir bare lesing av Uka
-// og avkrysning av egne gjøremål. Slettes koden i arket, slutter lenken å virke.
+// og avkrysning av egne gjøremål, samt antall i lageret og nye varer på handlelista. Slettes koden i arket, slutter lenken å virke.
 function barnFor(kode) {
   if (!/^barn-[a-z0-9]{12,40}$/.test(String(kode))) return '';
   const a = ark('personer'), n = a.getLastRow() - 1;
@@ -80,7 +80,24 @@ function barnFor(kode) {
 }
 function brukBarn(ops, navn) {
   const alle = les('gjoremal'), sin = v => { const h = v.hvem.toLowerCase().split(/[^a-zæøåäöüé]+/); return h.indexOf(navn.toLowerCase()) >= 0 || h.indexOf('alle') >= 0; };
-  let endret = false;
+  const varer = les('varer'), har = (o, i) => Object.prototype.hasOwnProperty.call(o, i), tekst = (t, n) => String(t == null ? '' : t).slice(0, n);
+  let endret = false, endretV = false;
+  // Barn kan rette antall og sette på eller ta av handlelista. Ikke slette, gi nytt navn eller endre oppsettet
+  ops.slice(0, 50).forEach(x => {
+    const p = String(x.p).split('/'), id = p[1], d = Object(x.d);
+    if (p[0] !== 'varer' || !/^[a-z0-9-]{1,80}$/.test(id || '')) return;
+    if (x.op === 'set' && !har(varer, id) && String(d.n || '').trim() && d.list === true) {
+      varer[id] = { n: tekst(d.n, 80).trim(), c: tekst(d.c, 40) || 'Annet', q: tekst(d.q, 40), s: -1, a: null, e: '', mi: null, lager: false, sv: false, list: true, done: false };
+      endretV = true;
+    } else if ((x.op === 'update' || x.op === 'set') && har(varer, id)) {
+      const v = varer[id];
+      if (typeof d.a === 'number' && d.a >= 0 && d.a < 10000 && v.a != null) { v.a = d.a; endretV = true; }
+      if ([0, 1, 2].indexOf(d.s) >= 0) { v.s = d.s; endretV = true; }
+      if (typeof d.list === 'boolean') { v.list = d.list; if (d.list) v.done = false; endretV = true; }
+      if (d.list === true && d.q) v.q = tekst(d.q, 40);
+    }
+  });
+  if (endretV) skriv('varer', varer);
   ops.slice(0, 50).forEach(x => {
     const p = String(x.p).split('/'), v = p[0] === 'gjoremal' && Object.prototype.hasOwnProperty.call(alle, p[1]) ? alle[p[1]] : null, d = Object(x.d);
     if (!v || x.op !== 'update' || !sin(v)) return;
@@ -90,7 +107,7 @@ function brukBarn(ops, navn) {
   if (endret) skriv('gjoremal', alle);
   const egne = {}; Object.keys(alle).forEach(i => { if (sin(alle[i])) egne[i] = alle[i]; });
   const kal = les('kalender'); Object.keys(kal).forEach(i => { if (/^svart-/.test(i)) delete kal[i]; });
-  return { dager: les('dager'), gjoremal: egne, kalender: kal, personer: les('personer') };
+  return { varer, dager: les('dager'), gjoremal: egne, kalender: kal, personer: les('personer') };
 }
 function bruk(ops, kal) {
   const data = { varer: les('varer'), dager: les('dager'), retter: les('retter'), gjoremal: les('gjoremal'), koder: les('koder') }, endret = {};
@@ -206,7 +223,7 @@ function doPost(e) {
   try { l.waitLock(20000); } catch (f) { return svar({ ok: false, feil: 'opptatt' }); }
   const kal = inn.kk === KODE;
   try {
-    if (barn) return svar({ ok: true, kal: true, barn, data: brukBarn(inn.ops || [], barn), ekst: inn.ekst ? eksterne() : undefined });
+    if (barn) return svar({ ok: true, kal: true, barn, data: brukBarn(inn.ops || [], barn), matvarer: inn.kat ? matvarer() : undefined, ekst: inn.ekst ? eksterne() : undefined });
     return svar({ ok: true, kal, data: bruk(inn.ops || [], kal), matvarer: inn.kat ? matvarer() : undefined, ekst: kal && inn.ekst ? eksterne() : undefined });
   }
   catch (f) { return svar({ ok: false, feil: 'lagring' }); }
