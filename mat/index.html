@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-23-1100">
+<meta name="versjon" content="2026-12-23-1115">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -388,7 +388,8 @@ const folk=()=>Object.values(P),farge=n=>{const i=folk().findIndex(p=>p.n===n),f
 const paaDag=(a,k)=>!(a.x||[]).includes(k)&&(a.g?(a.d||[]).some(s=>s<=k&&dt(s).getDay()===dt(k).getDay()):(a.d||[]).includes(k));
 // Samme trening kan komme både fra Spond (evt. fra to telefoner) og være lagt inn for hånd. Da vises den én gang
 const likt=(a,b)=>a.f===b.f&&(slug(a.n)===slug(b.n)||String(b.id||'').startsWith('spond-')&&(a.h||[]).some(n=>(b.h||[]).includes(n)));
-const dagens=k=>[...X.map((a,i)=>({...a,ex:i})).filter(a=>a.d===k)].reduce((l,a)=>l.some(b=>likt(a,b))?l:[...l,a],Object.entries(A).filter(([,a])=>paaDag(a,k)).map(([id,a])=>({...a,id}))).sort((a,b)=>(a.f||'').localeCompare(b.f||'')||a.n.localeCompare(b.n,'nb'));
+// «Klubbkveld=skjul» i kolonnen Hvem i Kalenderlenker skjuler hendelser med den teksten
+const dagens=k=>[...X.map((a,i)=>({...a,ex:i})).filter(a=>a.d===k&&!(a.h||[]).some(n=>/^skjul$/i.test(n)))].reduce((l,a)=>l.some(b=>likt(a,b))?l:[...l,a],Object.entries(A).filter(([,a])=>paaDag(a,k)).map(([id,a])=>({...a,id}))).sort((a,b)=>(a.f||'').localeCompare(b.f||'')||a.n.localeCompare(b.n,'nb'));
 const mn=t=>+t.slice(0,2)*60+ +t.slice(3,5),spenn=a=>{if(!a.f)return[0,a.t?mn(a.t):1440];const s=mn(a.f),e=a.t?mn(a.t):s+60;return[s,e<=s?1440:e]},tid=a=>a.f?a.f+(a.t?'–'+a.t:''):a.t?'til '+a.t:'';
 // Varsler når et barn skal noe mens alle voksne er opptatt, og ingen av dem står på avtalen
 const krasj=l=>{const v=folk().filter(p=>p.v).map(p=>p.n);if(!v.length)return[];return l.filter(a=>a.f&&(a.h||[]).some(n=>!v.includes(n)&&folk().some(p=>p.n===n))&&!a.h.some(n=>v.includes(n))).filter(a=>{const[s,e]=spenn(a);return v.every(n=>l.some(b=>b!==a&&(b.h||[]).includes(n)&&spenn(b)[0]<e&&spenn(b)[1]>s))}).map(a=>`${v.length===2?'Begge voksne':'Alle voksne'} er opptatt kl. ${a.f}: ${a.h.join(' og ')}, ${a.n}`)};
