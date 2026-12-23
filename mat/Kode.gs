@@ -11,7 +11,7 @@ const ARK = {
   koder: ['Strekkoder', ['Kode', 'Vare', 'Produkt']],
   matvarer: ['Matvarer', ['Vare', 'Avdeling']],
   kalender: ['Kalender', ['Id', 'Hva', 'Hvem', 'Datoer', 'Fra', 'Til', 'Sted', 'Gjentas', 'Unntak']],
-  personer: ['Personer', ['Id', 'Navn', 'Farge', 'Voksen']],
+  personer: ['Personer', ['Id', 'Navn', 'Farge', 'Voksen', 'Kode']],
   lenker: ['Kalenderlenker', ['Navn', 'Lenke', 'Hvem']]
 };
 const ST = ['Tomt', 'Lite', 'Har'];
@@ -70,12 +70,34 @@ function skriv(k, o) {
   if (rader.length) a.getRange(2, 1, rader.length, w).setNumberFormat('@').setValues(rader);
   if (gammel > rader.length) a.getRange(2 + rader.length, 1, gammel - rader.length, w).clearContent();
 }
+// Barnelenke: koden står i kolonnen Kode i arket Personer («barn-…»). Den gir bare lesing av Uka
+// og avkrysning av egne gjøremål. Slettes koden i arket, slutter lenken å virke.
+function barnFor(kode) {
+  if (!/^barn-[a-z0-9]{12,40}$/.test(String(kode))) return '';
+  const a = ark('personer'), n = a.getLastRow() - 1;
+  const r = n < 1 ? null : a.getRange(2, 1, n, 5).getDisplayValues().find(x => x[4].trim() === kode);
+  return r ? r[1].trim() : '';
+}
+function brukBarn(ops, navn) {
+  const alle = les('gjoremal'), sin = v => { const h = v.hvem.toLowerCase().split(/[^a-zæøåäöüé]+/); return h.indexOf(navn.toLowerCase()) >= 0 || h.indexOf('alle') >= 0; };
+  let endret = false;
+  ops.slice(0, 50).forEach(x => {
+    const p = String(x.p).split('/'), v = p[0] === 'gjoremal' && Object.prototype.hasOwnProperty.call(alle, p[1]) ? alle[p[1]] : null, d = Object(x.d);
+    if (!v || x.op !== 'update' || !sin(v)) return;
+    if (typeof d.done === 'boolean') { v.done = d.done; endret = true; }
+    if (/^\d{4}-\d\d-\d\d, hve/.test(v.frist) && /^\d{4}-\d\d-\d\d, hve[a-zå0-9. ]{1,14}$/.test(d.frist || '')) { v.frist = d.frist; endret = true; }
+  });
+  if (endret) skriv('gjoremal', alle);
+  const egne = {}; Object.keys(alle).forEach(i => { if (sin(alle[i])) egne[i] = alle[i]; });
+  const kal = les('kalender'); Object.keys(kal).forEach(i => { if (/^svart-/.test(i)) delete kal[i]; });
+  return { dager: les('dager'), gjoremal: egne, kalender: kal, personer: les('personer') };
+}
 function bruk(ops, kal) {
   const data = { varer: les('varer'), dager: les('dager'), retter: les('retter'), gjoremal: les('gjoremal'), koder: les('koder') }, endret = {};
   if (kal) { data.kalender = les('kalender'); data.personer = les('personer'); }
   ops.slice(0, 200).forEach(x => {
     const [k, id] = String(x.p).split('/');
-    if (!data[k] || !/^[a-z0-9-]{1,120}$/.test(id || '')) return;
+    if (!data[k] || k === 'personer' || !/^[a-z0-9-]{1,120}$/.test(id || '')) return;
     if (x.op === 'delete') delete data[k][id];
     else if (x.op === 'set') data[k][id] = Object(x.d);
     else if (data[k][id] || k === 'dager') data[k][id] = Object.assign({}, data[k][id], x.d);
@@ -178,11 +200,15 @@ function svar(o) { return ContentService.createTextOutput(JSON.stringify(o)).set
 function doPost(e) {
   let inn;
   try { inn = JSON.parse(e.postData.contents); } catch (f) { return svar({ ok: false, feil: 'format' }); }
-  if (inn.k !== NOKKEL) return svar({ ok: false, feil: 'nokkel' });
+  const barn = inn.k === NOKKEL ? '' : barnFor(inn.k);
+  if (inn.k !== NOKKEL && !barn) return svar({ ok: false, feil: 'nokkel' });
   const l = LockService.getScriptLock();
   try { l.waitLock(20000); } catch (f) { return svar({ ok: false, feil: 'opptatt' }); }
   const kal = inn.kk === KODE;
-  try { return svar({ ok: true, kal, data: bruk(inn.ops || [], kal), matvarer: inn.kat ? matvarer() : undefined, ekst: kal && inn.ekst ? eksterne() : undefined }); }
+  try {
+    if (barn) return svar({ ok: true, kal: true, barn, data: brukBarn(inn.ops || [], barn), ekst: inn.ekst ? eksterne() : undefined });
+    return svar({ ok: true, kal, data: bruk(inn.ops || [], kal), matvarer: inn.kat ? matvarer() : undefined, ekst: kal && inn.ekst ? eksterne() : undefined });
+  }
   catch (f) { return svar({ ok: false, feil: 'lagring' }); }
   finally { SpreadsheetApp.flush(); l.releaseLock(); }
 }

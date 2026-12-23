@@ -16,4 +16,6 @@ Format: `{"lists":[…],"stories":[…]}`
 ## Mat og lager
 `mat/` er familiens matplan. Siden inneholder ingen data. Den henter og lagrer i et privat Google-regneark via et Apps Script, og adressen og nøkkelen ligger bare i delingslenken, aldri i repoet.
 Strekkoder leses på telefonen med zxing-wasm (`mat/skann/`), og ukjente koder slås opp i Open Food Facts. Skriptet ligger i `mat/Kode.gs`, uten nøkkelen.
+En barnelenke (kolonnen Kode i arket Personer, `barn-…`) gir bare lesing av Uka og avkrysning av egne gjøremål. Slett koden for å stenge den.
+
 Familiekalenderen ligger i arkene Kalender, Personer og Kalenderlenker, og sendes bare til telefoner som har fått den egne kalenderkoden (`KODE` i skriptet). Kalenderlenker (iCal) hentes av skriptet og sendes aldri til telefonen.
