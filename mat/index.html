@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-23-1620">
+<meta name="versjon" content="2026-12-23-1625">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -196,7 +196,7 @@ function days(){const now=new Date(),box=$('days'),k0=key(now)+len;
   if(!i||d.getDay()===1)h+=`<div class="lt uk"><h2>Uke ${ukeNr(d)}</h2>${i?'':'<button data-tilr>Retter ↓</button>'}</div>`;h+=`<div class="day ${i?'':'now'}"><div class="dt"><time datetime="${k}">${i?d.toLocaleDateString('nb',{weekday:'short'}):'I dag'}<b>${d.getDate()}.</b>${d.toLocaleDateString('nb',{month:'short'})}</time><button data-nyav="${k}" hidden aria-label="Ny avtale ${d.toLocaleDateString('nb',{day:'numeric',month:'long'})}">+</button></div><div><div class="ev" data-ev="${k}"></div><input class="m" id="m-${k}" data-d="${k}" data-f="m" autocomplete="off" aria-label="Middag ${k}" placeholder="${d.getDay()==5?'Taco?':'Middag'}"><div class="sug" data-sm="${k}"></div><textarea class="d" rows="1" id="d-${k}" data-d="${k}" data-f="d" aria-label="Notat ${k}" placeholder="Dessert, gjester, notat"></textarea><div class="act dk" hidden data-dk="${k}"><button data-ing="${k}"></button>${i?'':`<button class="go" data-laget="${k}">Trykk når den er laget</button>`}</div></div></div>`}box.innerHTML=h}
  box.querySelectorAll('input,textarea').forEach(e=>{const v=D[e.dataset.d]?.[e.dataset.f]||'';if(e!==document.activeElement&&e.value!==v)e.value=v;if(BARN)e.readOnly=true;if(e.dataset.f==='d')grow(e)});
  box.querySelectorAll('[data-ev]').forEach(b=>{const h=dagHTML(b.dataset.ev);if(b._h!==h){b._h=h;b.innerHTML=h}});box.querySelectorAll('[data-nyav]').forEach(b=>b.hidden=!ready.kalender);
- box.querySelectorAll('[data-dk]').forEach(b=>{const r=dish($('m-'+b.dataset.dk).value);b.hidden=!r;if(r){const m=mangler(r).length,t=m?'Sjekk varer: '+m+' mangler':'Dere har alt';if(b.firstChild.textContent!==t)b.firstChild.textContent=t;const g=b.querySelector('[data-laget]');if(g){const f=erLaget(g.dataset.laget);g.className=f?'':'go';sett(g,f?'✓ Laget':'Trykk når den er laget')}}});
+ box.querySelectorAll('[data-dk]').forEach(b=>{const r=dish($('m-'+b.dataset.dk).value);b.hidden=!r;if(r){const m=mangler(r).length,t=m?'Sjekk varer: '+m+' mangler':'Dere har alt';if(b.firstChild.textContent!==t)b.firstChild.textContent=t;const g=b.querySelector('[data-laget]');if(g){const f=erLaget(g.dataset.laget);b.firstChild.hidden=f;g.className=f?'':'go';sett(g,f?'✓ Laget':'Trykk når den er laget')}}});
  const y=key(new Date(now.getFullYear(),now.getMonth(),now.getDate()-1)),ym=D[y]?.m;$('igar').hidden=!(ym&&dish(ym)&&!erLaget(y));$('igar').dataset.laget=y;$('igar').textContent='I går: '+(ym||'')+'. Laget? Oppdater lageret'}
 
 // Retter: gruppert liste med søk, og valg av dag
