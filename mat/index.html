@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-23-0440">
+<meta name="versjon" content="2026-12-23-1100">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -395,7 +395,7 @@ const krasj=l=>{const v=folk().filter(p=>p.v).map(p=>p.n);if(!v.length)return[];
 // Svarfrist i Spond står først i Sted: «Svar i Spond innen fre. 25. des. · Oppmøte …»
 const SV=/^((?:Svar|Bekreft plassen) i Spond innen [^·]+?)(?: · |$)/;
 // Spond sender ikke svarstatus. «Vi har svart» lagres derfor i arket Kalender som en rad uten dato, så begge ser det
-const svId=a=>('svart-'+a.d+'-'+(a.f||'').replace(':','')+'-'+slug(a.n)).slice(0,110).replace(/-$/,''),maaSvare=a=>a.ex!=null&&/spond/i.test(a.k||'')&&a.d>=key(new Date())&&!A[svId(a)];
+const svId=a=>('svart-'+a.d+'-'+(a.f||'').replace(':','')+'-'+slug(a.n)).slice(0,110).replace(/-$/,''),maaSvare=a=>a.ex!=null&&/spond/i.test(a.k||'')&&a.d>=key(new Date())&&a.d<=pl(key(new Date()),14)&&!A[svId(a)];
 const dagHTML=k=>{const l=ready.kalender?dagens(k):[],g=Object.entries(G).filter(([,v])=>!v.done&&gPaa(v,k));
  return l.map(a=>{const sv=(a.s||'').match(SV)?.[1]||(maaSvare(a)?'Svart i Spond?':''),m=[(a.h||[]).join(', '),(a.s||'').replace(SV,''),a.k].filter(Boolean).join(' · '),t=tid(a);return`<button class="av ${farge(a.h?.[0])}" ${a.ex!=null?`data-ex="${a.ex}"`:`data-av="${E(a.id)}" data-dag="${k}"`}>${t?`<b>${t}</b>`:''}<span>${E(a.n)}${m?`<small>${E(m)}</small>`:''}${sv?`<em class="mk sv">${E(sv)}</em>`:''}</span></button>`}).join('')+krasj(l).map(t=>`<p class="adv">${E(t)}</p>`).join('')+g.map(([i,v])=>`<button class="av" data-tedit="${E(i)}"><span>${E(v.n)}<small>${E(['Gjøremål',v.hvem,v.g].filter(Boolean).join(' · '))}</small></span></button>`).join('')};
 const datoer=d=>{const u=[...d].sort(),o=k=>dt(k).toLocaleDateString('nb',{weekday:'short',day:'numeric',month:'short'}),g=[];for(const k of u){const s=g[g.length-1];if(s&&pl(s[1],1)===k)s[1]=k;else g.push([k,k])}return g.map(([a,b])=>a===b?o(a):o(a)+' til '+o(b)).join(', ')};
