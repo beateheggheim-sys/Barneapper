@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-24",
+   "name": "Dagens gloser: Leker og lekeplassen (24. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "leke",
+     "en": "toy"
+    },
+    {
+     "no": "dukke",
+     "en": "doll"
+    },
+    {
+     "no": "bamse",
+     "en": "teddy bear"
+    },
+    {
+     "no": "papirdrage",
+     "en": "kite"
+    },
+    {
+     "no": "huske",
+     "en": "swing"
+    },
+    {
+     "no": "sklie",
+     "en": "slide"
+    },
+    {
+     "no": "vippe",
+     "en": "seesaw"
+    },
+    {
+     "no": "sandkasse",
+     "en": "sandpit/sandbox"
+    },
+    {
+     "no": "puslespill",
+     "en": "jigsaw/jigsaw puzzle/puzzle"
+    },
+    {
+     "no": "klinkekule",
+     "en": "marble"
+    },
+    {
+     "no": "hoppetau",
+     "en": "skipping rope/jump rope"
+    },
+    {
+     "no": "byggeklosser",
+     "en": "building blocks/blocks"
+    },
+    {
+     "no": "lekebil",
+     "en": "toy car"
+    },
+    {
+     "no": "terning",
+     "en": "dice/die"
+    },
+    {
+     "no": "robot",
+     "en": "robot"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-23",
    "name": "Dagens gloser: Campingtur (23. desember)",
    "auto": true,
@@ -852,73 +919,6 @@
     {
      "no": "eske",
      "en": "box"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-10",
-   "name": "Dagens gloser: På kjøkkenet (10. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "skje",
-     "en": "spoon"
-    },
-    {
-     "no": "gaffel",
-     "en": "fork"
-    },
-    {
-     "no": "kniv",
-     "en": "knife"
-    },
-    {
-     "no": "tallerken",
-     "en": "plate"
-    },
-    {
-     "no": "kopp",
-     "en": "cup"
-    },
-    {
-     "no": "glass",
-     "en": "glass"
-    },
-    {
-     "no": "bolle",
-     "en": "bowl"
-    },
-    {
-     "no": "kjele",
-     "en": "saucepan/pot"
-    },
-    {
-     "no": "stekepanne",
-     "en": "frying pan"
-    },
-    {
-     "no": "ovn",
-     "en": "oven"
-    },
-    {
-     "no": "vannkoker",
-     "en": "kettle"
-    },
-    {
-     "no": "serviett",
-     "en": "napkin"
-    },
-    {
-     "no": "mugge",
-     "en": "jug"
-    },
-    {
-     "no": "oppvaskmaskin",
-     "en": "dishwasher"
-    },
-    {
-     "no": "komfyr",
-     "en": "cooker/stove"
     }
    ]
   },
@@ -2607,6 +2607,42 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-24-1",
+   "title": "Mr Button and the Sledge Hill",
+   "auto": true,
+   "paras": [
+    "It is the morning of Christmas Eve. Snow lies on the roofs of the little town, and the sky is pink and quiet. Ella is seven years old. She looks out of the window and smiles.",
+    "“Can I go to the sledge hill, Mum?” she asks. “Yes,” says Mum. “But be home before lunch. We have a lot to do today.”",
+    "Ella puts on her warm jacket, her hat and her mittens. Then she takes her sledge and her old [teddy bear|bamse]. His name is Mr Button. He has one brown eye and one black eye, and Ella loves him very much.",
+    "At the hill, there are many children. They laugh and shout. Ella sits on her sledge with Mr Button in her lap. Whoosh! Down they go, faster and faster. The snow [sparkles|glitrer] in the sun.",
+    "Ella goes up and down the hill ten times. Her cheeks are red, and her nose is cold. It is time to go home. But wait! Where is Mr Button?",
+    "Ella looks on the sledge. She looks in the snow. She looks under the big tree by the swings. He is not there. “Mr Button!” she calls. “Where are you?” Her eyes fill with [tears|tårer].",
+    "A boy in a green hat comes over. His name is Jonas, and he lives in the yellow house next to the shop. “Did you lose something?” he asks. Ella nods. “My teddy bear. He is small and brown, and one of his eyes is a [button|knapp].”",
+    "“I can help you [look for|lete etter] him,” says Jonas. Together they walk slowly up the hill. They look [carefully|nøye] at the snow. Then Jonas points. Next to a big stone, there is something small and brown.",
+    "It is Mr Button! He is sitting in the snow, halfway up the hill, as if he wants to watch the children. He is wet and cold, but he is fine. Ella gives him a big [hug|klem].",
+    "“Thank you, Jonas!” she says. “You are a [hero|helt].” Jonas laughs. “It’s Christmas Eve,” he says. “Everybody should be at home with the people they love. Teddy bears too.”",
+    "Ella walks home with her sledge and Mr Button. At home, she puts him on the warm [radiator|varmeovn], so he can get dry. Mum smiles. “Did you have a nice morning?” “Yes,” says Ella. “I made a new friend. And Mr Button had a real [adventure|eventyr].”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-24-2",
+   "title": "The Goat Who Loved the Seesaw",
+   "auto": true,
+   "paras": [
+    "On a small farm by the fjord, there lives a goat called Pelle. He is white, with a little grey beard, and he is very [curious|nysgjerrig].",
+    "Next to the farm, there is a playground. It has a slide, two swings and a red seesaw. Every day after school, the children come to play there. Pelle watches them over the [fence|gjerdet].",
+    "“What a funny thing,” Pelle thinks. “One child goes up, and one child goes down. Up and down, up and down. I want to try!”",
+    "One Saturday morning, the farmer forgets to close the [gate|grinda]. Pelle trots out of the field and into the playground. There is nobody there. The seesaw is waiting for him.",
+    "Pelle jumps up on one end. Bump! His end goes down to the ground. Nothing happens. He jumps off and jumps on the other end. Bump! Now that end goes down. Pelle is [puzzled|forvirret]. “Maa-aa!” he says. “It does not work!”",
+    "Just then, a little girl comes walking with her dad. Her name is Sara. She stops and [stares|stirrer]. “Dad, look! A goat on the seesaw!”",
+    "Sara laughs. “You need a friend on the other end, silly goat. You can’t seesaw alone.” She climbs on. Sara is light, and Pelle is heavy, so Sara goes up high in the air. “Wheee!” she shouts.",
+    "Then Pelle pushes with his [hooves|klover]. Up he goes, and down goes Sara. Up and down, up and down. Pelle is so happy that he says “Maa-aa!” every time he is at the top.",
+    "Soon, more children come. They all want to seesaw with the goat. They stand in a long queue and wait for their [turn|tur]. Sara’s dad takes pictures and laughs.",
+    "Then the farmer comes running. “Pelle! There you are!” He is out of [breath|pust], and his face is red. But when he sees the happy children, he starts to laugh too.",
+    "Now there is a new [rule|regel] on the farm. Every Saturday at ten o’clock, Pelle can visit the playground. The children call it “Goat Day”. And the farmer? He always remembers to close the gate on all the other days."
+   ]
+  },
+  {
    "id": "auto-2026-12-23-1",
    "title": "The Owl Above the Tent",
    "auto": true,
@@ -2936,42 +2972,6 @@
     "“Thank you,” says Dad. “You are very [kind|snill].” He eats his half in three quick bites. He keeps one eye on the sky the whole time.",
     "Up on the roof, the seagull has finished its waffle. It [screams|skriker] loudly, and then it flies away over the [waves|bølgene]. Maybe it is looking for more waffles.",
     "Dad and Jonas walk home along the water. Dad holds his scarf over his head, just in case. “Next time,” he says, “we eat our waffles inside.” Jonas grins. “Or we buy three,” he says. “One for the seagull.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-14-1",
-   "title": "Grandpa’s Wobbly Birdhouse",
-   "auto": true,
-   "paras": [
-    "It is a cold Saturday in December. Ella and Grandpa are in the garage. It is snowing outside, but the garage is warm. Grandpa has a big red [toolbox|verktøykasse] on the table.",
-    "“Today we will make a birdhouse,” Grandpa says. “The little birds need a warm home in the winter.” Ella claps her hands. She loves birds. Every morning she gives them bread crumbs on the kitchen windowsill.",
-    "First, Grandpa takes out a long piece of wood. He draws a line with his pencil. Then he uses the [saw|sag]. Back and forth, back and forth. Sawdust falls on the floor like yellow snow.",
-    "“Can I help?” Ella asks. “Of course,” says Grandpa. He gives her a small [hammer|hammer] and a box of [nails|spiker]. “Hold the nail like this. Then hit it gently.”",
-    "Bang! Bang! Ella hits the nail. Bang! Oops. She hits her thumb instead. “Ouch!” she says. Grandpa smiles kindly and blows on her thumb. “That happens to everyone. Even to me.”",
-    "They put the walls together. They put on a little roof. Grandpa makes a round hole in the front, so the birds can get in. Ella paints the birdhouse blue with a [paintbrush|pensel]. She paints a yellow sun on the door.",
-    "But when they put the birdhouse on the table, it moves. It goes left. It goes right. It is [wobbly|vaklete].",
-    "“Oh no,” says Ella. “The birds will feel seasick!” Grandpa looks under the birdhouse. One side is shorter than the other. “We can fix it,” he says. He finds a small piece of wood and some [glue|lim].",
-    "Now the birdhouse stands still. Grandpa gets the [ladder|stige], and together they go out into the garden. Grandpa climbs up and hangs the birdhouse in the old apple tree. Ella holds the ladder. She is very [careful|forsiktig].",
-    "Then they go inside and drink hot chocolate by the window. They wait and wait. At last, a small bird with a blue cap flies to the tree. It looks at the birdhouse. Then it hops inside.",
-    "“Look, Grandpa!” Ella whispers. “It likes our house!” Grandpa smiles. “It is a little wobbly, maybe. But it is made with love.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-14-2",
-   "title": "The Cat Who Wanted to Ski",
-   "auto": true,
-   "paras": [
-    "Mons is a big orange cat. He lives in a yellow house in the mountains with a girl called Nora and her family.",
-    "Every winter, the family goes skiing. They put on warm clothes, take their skis and go out into the white snow. Mons sits in the window and watches them. He feels [jealous|sjalu].",
-    "“Why can’t I ski too?” he thinks. “I have four legs. That is two more than Nora! I am fast, I am strong, and I am very good at jumping. I would be a great skier.”",
-    "One morning, Mons has an idea. He finds two [wooden spoons|tresleiver] in the kitchen. He puts one under his front paws and one under his back paws. It is not easy. The spoons keep rolling away. But at last he stands on them. Then he waits by the door.",
-    "When Nora opens the door, Mons runs out. Well, he tries to run. The spoons [slide|glir] in all directions. His front legs go left. His back legs go right. Plop! He lands on his tummy in the snow.",
-    "Nora laughs so much that she falls over too. “Mons! What are you doing?” Mons looks at her with a [serious|alvorlig] face. He is not laughing. Skiing is very important.",
-    "Nora picks him up and brushes the snow off his [whiskers|værhår]. “Poor Mons. You really want to come with us, don’t you?”",
-    "Then Nora has an idea too. She runs to the shed and comes back with a small sled and a soft blanket. She puts the blanket on the sled and Mons on the blanket.",
-    "“Now you can come skiing,” she says. She ties a rope to the sled and pulls it behind her. Mons sits like a king. His ears [flap|blafrer] in the wind.",
-    "They ski down a small hill. The sled goes fast. Mons closes his eyes and [purrs|maler]. This is the best day of his life.",
-    "When they come home, Mons is tired and happy. He eats a big bowl of fish and then sleeps by the [fireplace|peis] all afternoon. In his dreams, he wins a big ski race, and everybody [cheers|jubler] for the fastest cat in Norway."
    ]
   },
   {

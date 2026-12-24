@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-24",
+   "name": "Dagens gloser: Detektiv og mysterier (24. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "detektiv",
+     "en": "detective"
+    },
+    {
+     "no": "ledetråd",
+     "en": "clue"
+    },
+    {
+     "no": "en mistenkt",
+     "en": "a suspect"
+    },
+    {
+     "no": "bevis",
+     "en": "evidence/proof"
+    },
+    {
+     "no": "vitne",
+     "en": "witness"
+    },
+    {
+     "no": "å undersøke/etterforske",
+     "en": "to investigate"
+    },
+    {
+     "no": "fingeravtrykk",
+     "en": "fingerprint"
+    },
+    {
+     "no": "fotspor",
+     "en": "footprint"
+    },
+    {
+     "no": "å løse (en gåte)",
+     "en": "to solve"
+    },
+    {
+     "no": "forstørrelsesglass",
+     "en": "magnifying glass"
+    },
+    {
+     "no": "mystisk",
+     "en": "mysterious"
+    },
+    {
+     "no": "å mistenke",
+     "en": "to suspect"
+    },
+    {
+     "no": "å forsvinne",
+     "en": "to disappear/to vanish"
+    },
+    {
+     "no": "skyldig",
+     "en": "guilty"
+    },
+    {
+     "no": "uskyldig",
+     "en": "innocent"
+    },
+    {
+     "no": "å avsløre",
+     "en": "to reveal"
+    },
+    {
+     "no": "skjult",
+     "en": "hidden"
+    },
+    {
+     "no": "en hemmelighet",
+     "en": "a secret"
+    },
+    {
+     "no": "å legge merke til",
+     "en": "to notice"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-23",
    "name": "Dagens gloser: Høytider og tradisjoner (23. desember)",
    "auto": true,
@@ -1044,85 +1127,6 @@
     {
      "no": "stødig",
      "en": "steady"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-10",
-   "name": "Dagens gloser: Havet og sjøliv (10. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "tidevann / flo og fjære",
-     "en": "tide"
-    },
-    {
-     "no": "bølge",
-     "en": "wave"
-    },
-    {
-     "no": "fyrtårn",
-     "en": "lighthouse"
-    },
-    {
-     "no": "skipsvrak",
-     "en": "shipwreck"
-    },
-    {
-     "no": "å dykke",
-     "en": "to dive"
-    },
-    {
-     "no": "å synke",
-     "en": "to sink"
-    },
-    {
-     "no": "å flyte",
-     "en": "to float"
-    },
-    {
-     "no": "havn",
-     "en": "harbour/harbor"
-    },
-    {
-     "no": "mannskap",
-     "en": "crew"
-    },
-    {
-     "no": "kaptein",
-     "en": "captain"
-    },
-    {
-     "no": "redningsvest",
-     "en": "life jacket"
-    },
-    {
-     "no": "sjøsyk",
-     "en": "seasick"
-    },
-    {
-     "no": "dekk (på en båt)",
-     "en": "deck"
-    },
-    {
-     "no": "anker",
-     "en": "anchor"
-    },
-    {
-     "no": "havstrøm",
-     "en": "ocean current"
-    },
-    {
-     "no": "å ro",
-     "en": "to row"
-    },
-    {
-     "no": "seil",
-     "en": "sail"
-    },
-    {
-     "no": "brygge",
-     "en": "pier/jetty"
     }
    ]
   },
@@ -2795,6 +2799,49 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-24-1",
+   "title": "The Puzzle of the Missing Mittens",
+   "auto": true,
+   "paras": [
+    "On the morning of Christmas Eve, the first thing Sofie noticed was that her red mittens were gone. She had hung them on the washing line on the porch the night before, so they could dry after a long snowball fight. Now there were only two empty pegs, swinging gently in the wind.",
+    "“Mum, have you taken my mittens?” she called through the kitchen door. Her mother was busy with a huge pot of rice porridge. “Of course not, sweetheart. Maybe the wind blew them away. Have a look in the garden.”",
+    "Sofie searched the garden, the hedge and even the bin, but the mittens had [vanished|forsvunnet]. Then she heard voices from the street. Her neighbour, Mrs Lund, was standing by her gate in her dressing gown, looking cross. “Somebody has taken my best woollen socks!” she said. “I left them on the line last night, and this morning they were gone.”",
+    "Further down the road, Emil from number seven came out with a [puzzled|forvirret] look on his face. “My dad’s gloves are missing too,” he said. “He left them on the steps when he was shovelling snow.” Sofie and Emil looked at each other. Something strange was going on in Birkeveien, and they were going to [investigate|etterforske] it.",
+    "Sofie fetched her grandfather’s old [magnifying glass|forstørrelsesglass], and Emil brought a notebook and a pencil. In the fresh snow by Mrs Lund’s gate, they found some small, round prints. They were not from boots or shoes. Each one had four toes and tiny marks from [claws|klør].",
+    "“A fox?” Emil whispered. “Or a cat,” Sofie said. “But why would a cat take socks?” They followed the tracks along the fence, past the postbox and behind the garages. Every now and then, they found something: a thread of red wool on a branch, a single brown glove lying in the snow. “It’s a trail,” said Emil, writing everything down. “Our [suspect|mistenkte] is collecting things.”",
+    "The tracks led them to the end of the road, where a new family had moved in a few weeks earlier. Nobody knew them very well yet. The house had a wide wooden porch, and the tracks disappeared underneath it. Emil frowned. “Maybe the new people did it,” he said quietly. “They hardly ever say hello.”",
+    "“We don’t have any [evidence|bevis] of that,” Sofie answered. “A good detective never [accuses|anklager] anybody without proof. Let’s knock on the door and ask.” Emil did not look sure, but he followed her up the steps.",
+    "A tall man in an apron covered in flour opened the door. Behind him, a girl about their age peeked out shyly. “Hello,” said Sofie. “Sorry to bother you on Christmas Eve, but some things have disappeared from our street, and the tracks go under your porch.”",
+    "The man raised his eyebrows. Then the girl’s face turned pink. “Oh no,” she said. “I think I know who did it.” She ran past them, knelt down in the snow and called softly, “Pepper! Pepper, come out!” For a moment, nothing happened. Then a small, fluffy puppy with a black nose crawled out from under the porch, wagging its tail. In its mouth was a red mitten.",
+    "“My mitten!” Sofie laughed. The girl, whose name was Amira, wriggled halfway under the porch and pulled out a whole pile of treasures: Mrs Lund’s socks, the brown gloves, a scarf, two hats and an old tennis ball. “Pepper is only four months old,” Amira explained. “She loves soft things, and she hides them in her secret [den|hule]. I’m really sorry. We didn’t know she could get out through the hole in the fence.”",
+    "“So the [culprit|synderen] is a puppy,” Emil said with a grin, closing his notebook. “Case solved.” Pepper licked his hand, as if she was very proud of herself.",
+    "Together, the three children walked up and down the street and gave everything back. Mrs Lund was so [relieved|lettet] to see her socks again that she gave each of them a gingerbread biscuit. Emil’s dad laughed so hard that he had to sit down on the steps. And everybody wanted to pat Pepper.",
+    "Later that afternoon, when the church bells were ringing in Christmas, Sofie stood by the window wearing her red mittens again. They were a little damp, but warm. Across the road, she could see Amira and her father hanging a wreath on their door. Sofie smiled. She had solved her first mystery, and even better, she had found a new friend. Tomorrow, she decided, she would invite Amira and Pepper to build a snowman. And this time, they would keep a close eye on the mittens."
+   ]
+  },
+  {
+   "id": "auto-2026-12-24-2",
+   "title": "The Moose in the Schoolyard",
+   "auto": true,
+   "paras": [
+    "It was the last school day before the Christmas holidays, and Class 6B could hardly sit still. The classroom smelled of oranges and candles, and Mr Haugen had promised them a quiz, hot chocolate and a film after lunch. Nobody was thinking about fractions.",
+    "Jonas sat by the window, as usual. He was the quietest boy in the class. He rarely put his hand up, and at break time he often stood by the fence with a book about animals. Some of the others thought he was a bit odd, but nobody really knew him.",
+    "Halfway through the quiz, Jonas suddenly pressed his nose against the glass. “There’s a moose in the schoolyard,” he said. Everybody laughed. “Very funny, Jonas,” said Mia. But then she looked out too, and her mouth fell open.",
+    "Next to the football goal stood a young moose with long, thin legs and a big, soft nose. It was calmly chewing the branches of the little birch tree that the first graders had planted in the spring. Snow lay on its back like icing sugar. Within seconds, the whole class was crowded around the windows.",
+    "“Everyone stay inside,” Mr Haugen said firmly, reaching for the phone on his desk. “Nobody goes out until we know what to do.” He called the office, and soon the head teacher’s voice came over the loudspeaker: all pupils were to stay in their classrooms until further notice. In the next room, the younger children squealed with [excitement|spenning].",
+    "“Is it dangerous?” asked Mia. She sounded a little [anxious|engstelig]. For a moment, nobody answered. Then Jonas cleared his throat. “Not if we leave it alone,” he said. “It’s probably a calf from last spring. In winter, they come down from the forest to find food when the snow gets too deep. It’s just hungry.”",
+    "The class turned to stare at him. “How do you know that?” asked Oskar. Jonas shrugged, and his cheeks turned red. “My aunt is a [ranger|oppsynsmann] in a national park,” he said. “She says that moose are usually [peaceful|fredelige], but you should never get too close. Especially not if the animal feels trapped.”",
+    "Mr Haugen nodded slowly. “That’s exactly what the [council|kommunen] said on the phone. They’re sending someone who knows about wild animals. Jonas, would you like to tell us a bit more while we wait?”",
+    "At first, Jonas looked as if he wanted to disappear under his desk. But then he stood up and walked to the board. He drew a moose with a few quick lines: the long legs, the hump on its back, the funny, [droopy|hengende] nose. “A grown-up male can weigh as much as a small car,” he explained. “Only the males have [antlers|gevir], and they lose them every winter. This one doesn’t have any, so it might be a female, or a young male.”",
+    "Questions came from all directions. What do moose eat? Twigs, bark and leaves. Can they swim? Yes, really well. Do they sleep standing up? Sometimes, but usually they lie down. Jonas answered every single question, and the more he talked, the less his voice shook. Mia even wrote some of his facts down in her notebook.",
+    "After about half an hour, a green van stopped outside the school gate. A woman in a thick jacket climbed out. She did not run or shout. She walked slowly along the fence, and then she opened the gate at the back of the schoolyard wide, towards the forest. After that, she stepped away and waited.",
+    "The moose lifted its head and looked around. It took one step, then another. With long, [graceful|elegante] steps, it walked past the bike shed, through the open gate and into the trees. The last thing they saw was its brown back disappearing between the snowy spruces. The whole class [cheered|jublet], and the younger children next door cheered even louder.",
+    "“Well,” said Mr Haugen with a smile, “I think that was better than any film.” He looked at Jonas. “And I think we had a guest teacher today. Thank you, Jonas.”",
+    "Jonas sat down, embarrassed but happy. At break time, he did not stand alone by the fence. Mia, Oskar and three others followed him outside to look at the huge hoofprints in the snow. “Can you teach us more about animal tracks?” asked Mia. “After the holidays, maybe?” Jonas grinned. “Sure,” he said. “I know a place in the forest where you can find fox tracks too.”",
+    "That afternoon, as the bus drove home through the snow, Jonas looked out of the window again. He did not see any more moose. But for the first time in a long while, he could hardly wait for school to start again."
+   ]
+  },
+  {
    "id": "auto-2026-12-23-1",
    "title": "The Wish List Mix-Up",
    "auto": true,
@@ -3191,47 +3238,6 @@
     "Before they went home, they did one more thing. They put the last six waffles on paper plates and carried them to the people who had helped them: the woman with the candles, the man with the wool socks and the young man in the café. “We couldn’t have done it without you,” Nora said each time, and each time she meant it a little more.",
     "On Monday they brought the money to the animal shelter, together with Kasper, who was allowed to come along. The woman at the [reception|resepsjonen] was so happy that she took a photo of them for the shelter’s website. In the photo, Ali is holding the sign, Nora is holding the biscuit tin, and Kasper is looking at the camera as if the whole thing had been his idea.",
     "On the way home, Ali kicked at the snow. “Next year we’ll need two more waffle irons,” he said. Nora laughed. “And a car that starts,” she said. “And a lot less cement.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-14-1",
-   "title": "The Tent That Would Not Stand",
-   "auto": true,
-   "paras": [
-    "Jonas had been looking forward to the camping trip for weeks. He and his best friend Amira were going to sleep in a tent by Lake Svarttjern, a small lake an hour’s walk from the nearest road. Jonas’s dad was coming too, but he had promised to sleep in his own tent and let them do everything themselves.",
-    "“Everything?” Amira had asked. “Everything,” Dad had said with a grin. “You will [pitch the tent|slå opp teltet], light the fire and cook the food. I am only there in case of bears.” “There are no bears here,” Jonas said. “Exactly,” said Dad. “So I will have a very relaxing trip.”",
-    "On Saturday morning they packed their [rucksacks|ryggsekker]. Jonas checked the list three times: sleeping bags, sleeping mats, a [torch|lommelykt], matches, sausages, bread, marshmallows and a big bag of dry socks. Amira added a pack of cards and a small notebook. “For writing down important discoveries,” she explained.",
-    "The walk through the forest was beautiful. The [path|sti] went up and down between tall pine trees, and the ground was soft with moss. They saw a squirrel, three mushrooms that Dad said they should definitely not eat, and a woodpecker knocking on a tree like a tiny carpenter. When they finally reached the lake, the water was completely still, like a mirror.",
-    "“Perfect,” said Amira. “Let’s put up the tent before we do anything else.” Jonas opened the tent bag and poured everything out on the grass. There were poles, pegs, ropes and a big piece of green fabric. There were no [instructions|bruksanvisning].",
-    "“How hard can it be?” Jonas said. Twenty minutes later, they knew the answer. The tent looked like a sad green [blob|klump]. Every time they pushed one pole into place, another one jumped out. Once, the whole tent fell down on top of Amira, and all Jonas could see was a moving pile of fabric that said, “Get me out of here!”",
-    "Dad sat on a rock nearby and ate an apple. He did not say a word, but his shoulders were shaking. “Are you laughing?” Jonas asked [suspiciously|mistenksomt]. “Me? No,” said Dad. “I just have something in my throat.”",
-    "Amira crawled out and sat down on the grass. Her hair was full of pine needles. “OK,” she said. “Let’s stop and think. We are going too fast.” She opened her notebook and started to draw. She drew the poles, the fabric and the little plastic clips. Then she counted. “Two long poles and one short one. The long ones must cross in the middle, like an X. The short one goes over the door.”",
-    "Jonas looked at the drawing. “You are a [genius|geni],” he said. “I know,” said Amira. They tried again, slowly this time. Jonas held the poles while Amira clicked the clips into place, one by one. Then they pushed the pegs into the ground and pulled the ropes tight. The tent stood up. It did not lean to one side. It did not fall down. It looked exactly like a tent.",
-    "“Ta-da!” they shouted together. Dad clapped. “Very good. And only one hour and twelve minutes,” he said, looking at his watch. “That must be a new record.” “A record for the slowest tent ever?” asked Jonas. “No,” said Dad. “A record for the best [teamwork|samarbeid] I have seen all year.”",
-    "After that, everything felt easy. They collected dry [firewood|ved] and made a small fire on the flat rocks by the water. Amira lit it with the very first match, and Jonas was so impressed that he almost dropped the sausages. They grilled the sausages on sticks and ate them with bread. Then they toasted marshmallows until they were golden brown, and a few until they were completely black.",
-    "When the sun went down, the lake turned pink and then dark blue. A bird called somewhere far away. Jonas and Amira crawled into their sleeping bags and played cards with the torch hanging from the roof of the tent. Outside, they could hear Dad snoring in his own tent. “Do you think he is scaring away the bears?” Amira whispered. “There are no bears here,” Jonas whispered back. “Exactly,” said Amira, and they both giggled until their stomachs hurt.",
-    "Before they fell asleep, Amira opened her notebook and wrote down one last important discovery: “A tent is easy to put up if you have a good friend and you don’t hurry.” Jonas read it, nodded and switched off the torch."
-   ]
-  },
-  {
-   "id": "auto-2026-12-14-2",
-   "title": "The Voice in the Old Radio",
-   "auto": true,
-   "paras": [
-    "The attic in Grandma’s house smelled of dust, old books and something sweet that Lea could never name. She was eleven, and she had spent every Christmas holiday of her life in this house in Røros, but she had never been allowed up here alone. This year, Grandma had finally given her the key. “Find the box of Christmas decorations,” she had said. “And don’t fall through the floor.”",
-    "Lea did not find the decorations. Instead, behind a [pile|bunke] of old curtains, she found a wooden radio. It was as big as a microwave, with two round knobs, a small window with numbers behind the glass, and a [faded|falmet] label that said: Property of A. Holm.",
-    "She carried it carefully down the stairs. “Grandma, look what I found!” Grandma was rolling out dough for Christmas biscuits. When she saw the radio, she stopped. For a moment she said nothing at all. Then she wiped her hands on her apron and smiled a strange, quiet smile. “That was your grandfather’s,” she said. “He used to sit with it every Sunday evening. I didn’t know it was still up there.”",
-    "“Does it work?” Lea asked. “I have no idea,” said Grandma. “Try it.” Lea found a socket and plugged it in. Nothing happened. Then, slowly, a little orange light began to glow behind the glass, and the radio started to [hiss|suse]. Lea turned one of the knobs. The hissing changed into [whistles|plystring], then into a man speaking German, then into music, then back to hissing.",
-    "She kept turning, very slowly, and suddenly she heard something different: short and long beeps, like a secret code. Beep, beep-beep, beeeep. “What is that?” she asked. Grandma came closer and listened with her head on one side. “That,” she said, “is Morse code. Your grandfather knew it by heart. He talked to people all over the world with dots and dashes.”",
-    "Lea grabbed a pencil and wrote down the beeps as dots and dashes. The same pattern came again and again, as if someone was calling. Grandma found an old notebook in a drawer, full of her husband’s neat handwriting. On the first page was the whole Morse alphabet. Together they [decoded|tydet] the message, letter by letter.",
-    "The first letters made no sense. “C-Q,” Lea read. “C-Q, C-Q. Is that a word?” “It means ‘calling anyone’,” said Grandma. “And the letters and numbers after it are a [call sign|kallesignal]. Every radio amateur has one. It is like a name, but on the air.”",
-    "Lea turned the pages of Grandpa’s notebook. On almost every page there were call signs and short notes: Germany, rainy. Iceland, good fishing. Italy, his daughter got married today. Then, on the very last page, she found the same call sign as in the message. It was underlined twice, and next to it Grandpa had written: Eivind, Tynset. Best friend on the air.",
-    "“Eivind!” Grandma laughed and put her hand over her mouth. “Oh, I remember him. They talked every Sunday for thirty years, but they only met once. Your grandfather always said that Eivind was the most [patient|tålmodig] man in Norway.”",
-    "“But Grandpa has been gone for five years,” Lea said. “Why is someone still calling him?” Grandma was quiet for a moment. “Maybe someone doesn’t know,” she said softly. “Or maybe someone is just hoping.”",
-    "Lea looked at the radio. Next to the knobs there was a small black key, like a tiny lever. She had seen it in the notebook. It was the [transmitter|sender]. “Can we answer?” she asked. Grandma hesitated. Then she pulled a chair up next to Lea’s. “I have my own licence too, you know,” she said. “Your grandfather made me take the exam, a long time ago. Let’s see if I remember how.”",
-    "Letter by letter, with Lea reading from the alphabet and Grandma tapping the key, they sent a short message: This is Holm’s radio. Grandma and granddaughter here. Merry Christmas. It took them nearly ten minutes. Then they waited. The radio hissed. Lea held her breath.",
-    "Then the beeps came back, fast and happy, so fast that Lea could hardly write them down. When they had decoded them, Grandma had tears in her eyes, but she was smiling. The message said: Merry Christmas to you both. I have called every Sunday for five years. Thank you for answering.",
-    "Lea and Grandma never found the box of Christmas decorations that day. They forgot all about it. Instead, they spent the whole evening at the kitchen table with the old radio, two cups of cocoa and a [stranger|fremmed] who was not really a stranger at all. And when the biscuits finally came out of the oven, they were a little bit burnt, but nobody minded."
    ]
   },
   {
