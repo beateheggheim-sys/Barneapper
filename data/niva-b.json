@@ -1,6 +1,93 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-25",
+   "name": "Dagens gloser: Uregelrette verb i fortid – del 2 (25. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "brakte (bringe)",
+     "en": "brought"
+    },
+    {
+     "no": "fanget (fange)",
+     "en": "caught"
+    },
+    {
+     "no": "valgte (velge)",
+     "en": "chose"
+    },
+    {
+     "no": "falt (falle)",
+     "en": "fell"
+    },
+    {
+     "no": "følte (føle)",
+     "en": "felt"
+    },
+    {
+     "no": "holdt (holde)",
+     "en": "held"
+    },
+    {
+     "no": "beholdt (beholde)",
+     "en": "kept"
+    },
+    {
+     "no": "forlot (forlate)",
+     "en": "left"
+    },
+    {
+     "no": "møtte (møte)",
+     "en": "met"
+    },
+    {
+     "no": "red (ri)",
+     "en": "rode"
+    },
+    {
+     "no": "satt (sitte)",
+     "en": "sat"
+    },
+    {
+     "no": "sto (stå)",
+     "en": "stood"
+    },
+    {
+     "no": "lærte bort (lære bort)",
+     "en": "taught"
+    },
+    {
+     "no": "fortalte (fortelle)",
+     "en": "told"
+    },
+    {
+     "no": "kastet (kaste)",
+     "en": "threw"
+    },
+    {
+     "no": "våknet (våkne)",
+     "en": "woke up"
+    },
+    {
+     "no": "hadde på seg (ha på seg)",
+     "en": "wore"
+    },
+    {
+     "no": "bygde (bygge)",
+     "en": "built"
+    },
+    {
+     "no": "gjemte (gjemme)",
+     "en": "hid"
+    },
+    {
+     "no": "snakket (snakke)",
+     "en": "spoke/talked"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-24",
    "name": "Dagens gloser: Detektiv og mysterier (24. desember)",
    "auto": true,
@@ -1048,85 +1135,6 @@
     {
      "no": "å forestille seg",
      "en": "to imagine"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-11",
-   "name": "Dagens gloser: Bygge og reparere (11. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "å bygge",
-     "en": "to build"
-    },
-    {
-     "no": "å reparere/fikse",
-     "en": "to repair/to fix"
-    },
-    {
-     "no": "å måle",
-     "en": "to measure"
-    },
-    {
-     "no": "en hammer",
-     "en": "a hammer"
-    },
-    {
-     "no": "en skrutrekker",
-     "en": "a screwdriver"
-    },
-    {
-     "no": "en spiker",
-     "en": "a nail"
-    },
-    {
-     "no": "en skrue",
-     "en": "a screw"
-    },
-    {
-     "no": "en stige",
-     "en": "a ladder"
-    },
-    {
-     "no": "en verktøykasse",
-     "en": "a toolbox"
-    },
-    {
-     "no": "et målebånd",
-     "en": "a tape measure"
-    },
-    {
-     "no": "sandpapir",
-     "en": "sandpaper"
-    },
-    {
-     "no": "lim",
-     "en": "glue"
-    },
-    {
-     "no": "en arbeidsbenk",
-     "en": "a workbench"
-    },
-    {
-     "no": "løs",
-     "en": "loose"
-    },
-    {
-     "no": "ødelagt",
-     "en": "broken"
-    },
-    {
-     "no": "forsiktig",
-     "en": "careful"
-    },
-    {
-     "no": "vernebriller",
-     "en": "safety goggles"
-    },
-    {
-     "no": "stødig",
-     "en": "steady"
     }
    ]
   },
@@ -2799,6 +2807,48 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-25-1",
+   "title": "The Christmas Day Power Cut",
+   "auto": true,
+   "paras": [
+    "On Christmas Day, the Berg family drove up to Grandma’s old farmhouse in the valley, as they did every year. The car was so full of presents, bags and dishes of food that Elias had to sit with a box of gingerbread biscuits on his lap for two whole hours. When they finally arrived, the snow was so deep that Dad had to dig a path from the car to the front door.",
+    "Grandma met them on the steps with a big smile and flour on her sleeves. “Come in, come in!” she said. “The pork ribs are in the oven, and the potatoes are almost ready. We will eat at five o’clock sharp.”",
+    "Elias and his older sister Hanna sat by the window and played cards while the adults [chatted|pratet] in the kitchen. Outside, the wind grew stronger and stronger. Snow flew past the glass like white birds, and the old trees behind the barn creaked and bent.",
+    "At exactly half past three, there was a loud click. Every light in the house went out at once. The radio stopped in the middle of a song, and the kitchen fan fell silent. For a moment, nobody said anything at all.",
+    "“Oh no,” Grandma whispered. “The oven.” Dad found his phone and switched on the torch. Mum checked the fuse box in the hall, but it was not a fuse. The whole valley was dark. “The storm must have brought down a [power line|strømledning],” said Dad. “It could take hours to fix.”",
+    "Hanna felt her stomach drop. No electricity meant no oven, and no oven meant no Christmas dinner. She looked at Elias, and she could see that he was thinking exactly the same thing. Even Grandma’s old dog, Bamse, looked worried.",
+    "But Grandma did not look worried for long. She stood very still for a moment, and then she clapped her hands. “Follow me,” she said, and she led them all into the old back room. In the corner, under a pile of newspapers and an old tablecloth, stood a heavy black stove made of [cast iron|støpejern].",
+    "“This was my mother’s wood stove,” Grandma told them. “Before we had electricity up here, everyone in the valley cooked on stoves like this one. It hasn’t been used for twenty years, but I’ve kept it clean, just in case.” Elias stared at it. It looked like something from a museum.",
+    "Everyone got a job. Dad and Elias carried firewood from the shed. Mum found candles in every drawer and placed them on the windowsills, until the whole house glowed with soft yellow light. Hanna held the matches while Grandma opened the little door of the stove and built a small, careful fire inside.",
+    "At first, smoke [drifted|drev] into the room and everyone coughed. “The [damper|spjeld]!” Grandma laughed, and she pulled a small handle on the chimney pipe. Immediately the smoke rose up the pipe, and the fire began to crackle happily. Soon the black iron was so hot that a drop of water danced and [hissed|freste] on top of it.",
+    "Cooking dinner on a wood stove turned out to be much harder than it looked. The potatoes boiled too fast, then too slowly. Grandma moved the pots back and forth across the stove like pieces in a board game. The ribs did not fit in the tiny oven, so Dad cut them into smaller pieces, and they took turns checking them. Elias was in charge of the sprouts, and he chose to stir them every single minute, just to be sure.",
+    "While they waited, nobody could watch television or play on a screen, because the phones needed to save their [batteries|batterier]. Instead, Grandma sat in her rocking chair and told stories about Christmas when she was a girl. She told them about the year the cow escaped into the snow on Christmas Eve, and about the time her brother hid the porridge almond in his sock. Hanna laughed so much that she nearly fell off her stool.",
+    "At seven o’clock, two hours later than planned, they finally sat down to eat. The table was crowded with candles, and the ribs had a crispy, [slightly|litt] smoky taste. “I think,” said Dad slowly, “that this is the best Christmas dinner we have ever had.” Nobody disagreed.",
+    "Just as they started on the dessert, the lights flickered and came back on. The fridge hummed, the radio began to play again, and the whole house was suddenly bright. Everyone [blinked|blunket] in surprise. “Should I switch them off again?” Elias asked. Grandma winked at him. “Yes,” she said. “Let’s keep the candles tonight.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-25-2",
+   "title": "The Christmas Day Bandy Match",
+   "auto": true,
+   "paras": [
+    "In the small village of Lia, there was a tradition that nobody could remember the beginning of. Every Christmas Day, at two o’clock, the families on the north side of the river played a bandy match against the families on the south side. The match took place on the frozen football pitch behind the school, and the prize was a battered old [trophy|pokal] shaped like a coffee pot.",
+    "For seven years in a row, the south side had won. The coffee pot stood proudly in the window of the grocery shop on the south side, and Mr Dahl, who owned the shop, polished it every morning so that the north-siders could see it shine when they walked past.",
+    "This year, eleven-year-old Nora was finally old enough to play for the north side. She had practised all autumn on the little pond near her house, and she could dribble the ball faster than anyone in her class. But when she arrived at the pitch on Christmas Day, her heart sank. Half the north team was missing. Three players were in bed with a cold, one was stuck at an airport, and Uncle Per had hurt his wrist while carrying the Christmas tree.",
+    "“We only have six players,” said her mother, who was the team’s [captain|kaptein]. “The south side has eleven. We’ll have to [forfeit|gi opp kampen].”",
+    "Nora looked around desperately. People from both sides were standing along the edge of the ice with thermos flasks and waffles, waiting for the match. Then she noticed her grandfather, sitting on a bench with a blanket over his knees. Next to him sat Mrs Lund from the house next door, who was eighty-three. A few metres away stood Ali, the new boy in Nora’s class, who had moved to the village in the summer and had never held a bandy stick in his life.",
+    "“Grandpa,” said Nora, “you played bandy, didn’t you? A long time ago?” Grandpa laughed. “Sixty years ago, maybe. My knees are older than this pitch.” “You don’t have to run,” said Nora. “You can be our goalkeeper. You just have to stand in front of the goal and look big.”",
+    "Grandpa thought about it for a moment, then threw off his blanket. “Fine,” he said. “But if I fall over, you have to help me up.” Mrs Lund put down her coffee. “If he is playing, so am I,” she [announced|kunngjorde]. “I was the fastest skater in this village in 1958.” Nobody dared to argue with her.",
+    "That left Ali. He stood with his hands in his pockets, looking at the ice as if it might bite him. “I can’t skate,” he said quietly. “I’ve only tried once, and I fell about twenty times.” Nora thought fast. “Then you can be our coach,” she said. “You watch the south team, find their weak spots and tell us what to do. Every good team needs someone with sharp eyes.”",
+    "Ali looked [doubtful|tvilende], but he nodded. And so, with eight players on the ice, a goalkeeper who was seventy-five and a coach who had never seen a bandy match, the north side walked out to face their opponents.",
+    "The first half was a [disaster|katastrofe]. The south side scored three goals in fifteen minutes. Grandpa stopped one shot with his stomach and another with his hat, but the others flew past him. Mrs Lund skated surprisingly well, but she kept stopping to wave at her friends in the crowd.",
+    "At half time, the north team stood in a tired circle, sipping hot blackcurrant juice. Ali had been writing in a little notebook the whole time. “I’ve noticed something,” he said. “Their [defenders|forsvarsspillere] always follow the ball. All of them. So if Nora passes to the left, they all go left, and the right side of the pitch is completely empty.” Nora stared at him. “Ali, you’re a genius.”",
+    "In the second half, the north side tried Ali’s plan. Every time the south players [crowded|stimlet] around Nora, she flicked the ball across to the other side, where Mrs Lund was waiting all alone. The first time, Mrs Lund was so surprised that she missed the ball completely. The second time, she hit it so hard that it flew straight into the net. The crowd went wild. Even some of the south-siders cheered.",
+    "In the last minute, the score was three–three. The whole village was shouting. Nora got the ball near the middle, and she saw the south defenders rush towards her again. Out of the corner of her eye, she spotted her mother racing up the empty right side. Nora passed, her mother shot, and the ball [bounced|spratt] off the post and into the goal.",
+    "The final whistle blew. For the first time in eight years, the coffee pot went to the north side. Mr Dahl handed it over with a slightly sad smile, and then he shook Ali’s hand. “Next year,” he said, “we want you as our coach.” Ali grinned. “Sorry,” he said. “But first I have to learn to skate. Nora has promised to teach me.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-24-1",
    "title": "The Puzzle of the Missing Mittens",
    "auto": true,
@@ -3196,48 +3246,6 @@
     "“Somebody was watching,” said a voice behind them. It was Grandpa, holding a third lantern. “I’ve seen you out here every night this week, Ingrid,” he said [gently|mildt]. “I was wondering when you would ask for help.” So that explained the twinkle!",
     "After that, nobody went skating alone. Every evening, Grandpa, Emil and Nora joined Mrs. Haugen on the ice. Emil held one of her arms and Nora held the other, and night by night she stopped wobbling. By the sixth evening, she did a small, careful spin, and Nora cheered so loudly that a dog started barking on the other side of the lake.",
     "On the twenty-third of December, Emil and Nora watched from the shore as Mrs. Haugen glided across the lake with three small children holding her hands. Nobody fell, except the smallest one, who landed in a [snowdrift|snøfonn] and thought it was the best thing that had ever happened. “Well,” said Grandpa, “I suppose that mystery is solved.” “Not quite,” said Nora. “Why didn’t you just tell us?” Grandpa smiled. “Because some secrets are not mine to tell.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-15-1",
-   "title": "The Balloon at the Edge of Space",
-   "auto": true,
-   "paras": [
-    "Nobody in class 6B had ever been so excited about a [science|naturfag] project. For three weeks they had worked on a small box made of foam, with a camera, a GPS tracker and a tiny Norwegian flag inside. The plan was simple, at least on paper: tie the box to a huge weather balloon, let it go, and see how high it could fly.",
-    "“If everything works,” said their teacher, Mr. Bakke, “the balloon will rise above most of the [atmosphere|atmosfæren]. The camera will see the curve of the Earth and a black sky in the middle of the day.” Amira put up her hand. “And then what happens?” she asked. “Then the balloon gets so big that it [bursts|sprekker],” said Mr. Bakke, “and the box falls back down on a little parachute. Somewhere.”",
-    "“Somewhere?” said Tobias. “Somewhere,” said Mr. Bakke with a smile. “That is the exciting part.”",
-    "On the morning of the [launch|oppskytingen], the whole class stood in the schoolyard in thick jackets and hats. The sky was clear and pale blue, and their breath made small clouds in the cold air. Two parents held the balloon, which was already as tall as a car. It wobbled in the wind as if it could not wait to leave.",
-    "Mr. Bakke started the [countdown|nedtellingen]. “Ten, nine, eight…” the class shouted together. Amira held her phone with the tracking app so tightly that her fingers hurt. “Three, two, one!” The parents let go. The balloon shot upwards much faster than anyone had expected. In less than a minute it was a white dot, and then it was gone.",
-    "For the next two hours, nobody could concentrate on anything else. During maths, Tobias kept looking at the screen. The little dot on the map moved east, over the forest, over a lake, higher and higher. “Twenty kilometres,” he whispered. “Twenty-five. Thirty!” In the end even Mr. Bakke gave up and put the tracker on the big screen.",
-    "At thirty-one kilometres, the numbers suddenly started to fall. “It burst!” Amira shouted. The whole class cheered and then went quiet, because now the box was falling, and nobody knew where it would land. The dot drifted over the hills, slowed down, and finally stopped.",
-    "Mr. Bakke zoomed in on the map. The dot was in the middle of a big white area. “That,” he said slowly, “is a frozen lake.” Tobias groaned. “What if the ice breaks? What if the camera sinks?” “The ice is thick in December,” said Mr. Bakke, “but we should still hurry.”",
-    "After school, Mr. Bakke, Amira, Tobias and Amira’s mum drove forty minutes into the countryside. They parked by a small farm, and the [farmer|bonden], an old man in a fur hat, came out to see what was going on. When they explained, he laughed. “A box from space? On my lake? Well, I have seen many strange things, but never that.”",
-    "He walked with them down to the shore. The lake was covered in snow, and far out on the white [surface|overflaten] they could see something orange. “That’s our parachute!” Amira shouted. The farmer tested the ice with a long stick. “It is safe,” he said. “I went ice fishing out there yesterday.”",
-    "They walked carefully across the lake. The box was lying on its side, half buried in snow, with the parachute spread out behind it. Tobias picked it up as if it were made of glass. The little Norwegian flag was still inside, a bit [crumpled|krøllete], but there.",
-    "Back at the farmhouse, the farmer made hot chocolate while Mr. Bakke opened the box. His hands were shaking a little. He took out the memory card and put it into his laptop. For a moment the screen was black, and everyone held their breath.",
-    "Then the pictures appeared. First the schoolyard, with thirty small faces looking up. Then the town, the forest, and the clouds from above. And then, far up, a thin blue line along the [curved|buede] edge of the Earth, and above it a sky as black as night. “Wow,” whispered Amira. Nobody else said anything at all.",
-    "The next day, the pictures were printed and hung on the wall outside the classroom. Under them, Tobias had written in big letters: “6B – the first class in space (almost).” The farmer got a copy too. He hung it in his kitchen, next to a photo of the biggest fish he had ever caught, and he told everyone who visited about the day space landed on his lake."
-   ]
-  },
-  {
-   "id": "auto-2026-12-15-2",
-   "title": "Waffles for Paws",
-   "auto": true,
-   "paras": [
-    "Every year on the second Saturday of December, the little town of Lien held a Christmas market in the square, and every year Nora and her best friend Ali said the same thing: “Next year, we’ll have our own stall.” This year, for once, they actually did it.",
-    "Their plan was to sell waffles and give the money to the local [animal shelter|dyrehjem], where Ali’s family had found their dog, Kasper. Nora’s grandmother taught them her secret recipe, which turned out to have cardamom in it. Ali painted a sign in red and gold letters: WAFFLES FOR PAWS – 20 KR. Nora’s dad promised to bring a table, two waffle irons and a long [extension cord|skjøteledning].",
-    "On Saturday morning everything went wrong at once. First the [batter|vaffelrøren], which they had made the evening before, had become so thick that it looked like cement. Then it started snowing heavily. And then, ten minutes before the market opened, Nora’s dad called. “The car won’t start,” he said. “I’m so sorry. I’ll come as soon as I can, but it might take an hour.”",
-    "Nora put her phone away and looked at Ali. “No table. No waffle irons. No electricity,” she said. “Just a bucket of cement and a sign.” Ali stared at the empty spot between the candle stall and the man who sold wool socks. For a moment he looked like he wanted to give up. Then he [shrugged|trakk på skuldrene]. “Well,” he said, “at least we have a very nice sign.”",
-    "That was when the woman from the candle stall leaned over. She had silver hair and a red apron, and she had clearly heard everything. “You two need a table?” she asked. Before they could answer, she pulled a folding table out from behind her stall. “I always bring an extra one. Just in case.”",
-    "Then the man with the wool socks joined in. “I have power,” he said, pointing to a cable that ran across the square to the café. “You can borrow my second socket, as long as you don’t blow the [fuse|sikringen].” Ali promised to be careful, although he was not completely sure what a fuse was.",
-    "Nora took care of the batter. She ran into the café and asked if they could spare some milk. The young man behind the counter laughed when he saw the bucket. “That’s not batter, that’s building material,” he said, but he gave her a whole litre. She stirred until her arm ached, and slowly the cement turned back into something that might become a waffle.",
-    "It was almost eleven when Nora’s dad finally came running across the square, red in the face, with a waffle iron under each arm. “The neighbour gave me a lift,” he panted. “Did I miss everything?” Nora and Ali looked at each other and grinned. “You missed the [disaster|katastrofen],” said Nora. “But you’re just in time for the waffles.”",
-    "The first waffle stuck to the iron and came out in pieces. The second one was burnt. But the third one was perfect: golden, soft and smelling of cardamom. Ali cut it into small pieces and handed them out as free [samples|smaksprøver]. Within five minutes there was a [queue|kø] in front of the table.",
-    "For the rest of the day, they hardly had time to breathe. Nora made waffles, Ali took the money and chatted with every single customer, and Nora’s dad ran back and forth to the café for more milk. A little boy bought a waffle just because he liked the sign. An old man paid with a hundred-kroner note and told them to keep the change.",
-    "When the market closed at four, it was already dark, and the snow had stopped. The square glittered under the street lights. Nora and Ali sat on the edge of the borrowed table and counted the money in a biscuit tin. They counted it twice, because neither of them could believe it. “Two thousand one hundred and forty kroner,” Ali said at last.",
-    "Before they went home, they did one more thing. They put the last six waffles on paper plates and carried them to the people who had helped them: the woman with the candles, the man with the wool socks and the young man in the café. “We couldn’t have done it without you,” Nora said each time, and each time she meant it a little more.",
-    "On Monday they brought the money to the animal shelter, together with Kasper, who was allowed to come along. The woman at the [reception|resepsjonen] was so happy that she took a photo of them for the shelter’s website. In the photo, Ali is holding the sign, Nora is holding the biscuit tin, and Kasper is looking at the camera as if the whole thing had been his idea.",
-    "On the way home, Ali kicked at the snow. “Next year we’ll need two more waffle irons,” he said. Nora laughed. “And a car that starts,” she said. “And a lot less cement.”"
    ]
   },
   {

@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-25",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "gaffel",
+       "gafel",
+       "gaffell"
+      ],
+      [
+       "rundt",
+       "runt",
+       "rungt"
+      ],
+      [
+       "kjøttkake",
+       "sjøttkake",
+       "kjøtkake"
+      ],
+      [
+       "hjerne",
+       "jerne",
+       "hjærne"
+      ]
+     ],
+     "og": [
+      [
+       "Vi dekket bordet ___ satte fram glassene.",
+       "og"
+      ],
+      [
+       "Det er gøy ___ hjelpe til på kjøkkenet.",
+       "å"
+      ],
+      [
+       "Mamma lærte meg ___ piske krem.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "middag",
+       "midag",
+       "middagg"
+      ],
+      [
+       "tallerken",
+       "talerken",
+       "tallerkenn"
+      ],
+      [
+       "gjerne",
+       "jerne",
+       "gjærne"
+      ],
+      [
+       "dessert",
+       "desert",
+       "dessertt"
+      ]
+     ],
+     "og": [
+      [
+       "Bestefar skrelte poteter ___ nynnet på en julesang.",
+       "og"
+      ],
+      [
+       "Det er hyggelig ___ samles rundt bordet.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ desserten er spist, skal vi spille brettspill.",
+       "Når"
+      ],
+      [
+       "Kom og spis, maten er klar ___!",
+       "nå"
+      ],
+      [
+       "Vi visste ikke ___ gjestene ville komme.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "porsjon",
+       "porsion",
+       "porsjonn"
+      ],
+      [
+       "delikatesse",
+       "delikatese",
+       "dellikatesse"
+      ],
+      [
+       "tillatelse",
+       "tilatelse",
+       "tillattelse"
+      ],
+      [
+       "ingrediens",
+       "ingredienz",
+       "ingrediense"
+      ]
+     ],
+     "dem": [
+      [
+       "Gjestene var mette, men vi ga ___ dessert likevel.",
+       "dem"
+      ],
+      [
+       "___ som har vasket opp, får det første kakestykket.",
+       "De"
+      ],
+      [
+       "Mormor lurte på om ___ ville spille kort etter middagen.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "oppvaskmaskin",
+       "oppvask maskin",
+       "oppvask-maskin"
+      ],
+      [
+       "kjøkkenbenk",
+       "kjøkken benk",
+       "kjøkken-benk"
+      ],
+      [
+       "brettspill",
+       "brett spill",
+       "brett-spill"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-24",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "ullgenser",
        "ull genser",
        "ull-genser"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-11",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "skjule",
-       "sjule",
-       "kjule"
-      ],
-      [
-       "hvitløk",
-       "vitløk",
-       "hvittløk"
-      ],
-      [
-       "fjell",
-       "fjel",
-       "fjæll"
-      ],
-      [
-       "kjøpesenter",
-       "sjøpesenter",
-       "kjøpesentter"
-      ]
-     ],
-     "og": [
-      [
-       "Vi gikk i butikken ___ kjøpte melk.",
-       "og"
-      ],
-      [
-       "Lillesøster øver på ___ skrive navnet sitt.",
-       "å"
-      ],
-      [
-       "Det er fint ___ få brev fra mormor.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "vanligvis",
-       "vanlivis",
-       "vanligviss"
-      ],
-      [
-       "hjelpsom",
-       "jelpsom",
-       "hjelpsomm"
-      ],
-      [
-       "sikkerhet",
-       "sikerhet",
-       "sikkerhett"
-      ],
-      [
-       "tirsdag",
-       "tisdag",
-       "tirsdagg"
-      ]
-     ],
-     "og": [
-      [
-       "Hun hentet en kurv ___ fylte den med epler.",
-       "og"
-      ],
-      [
-       "Det var vanskelig ___ velge en gave.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "___ vi har handlet, skal vi spise is.",
-       "Når"
-      ],
-      [
-       "Bussen kommer ___.",
-       "nå"
-      ],
-      [
-       "Kan du si fra ___ middagen er klar?",
-       "når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "konstruksjon",
-       "konstruskjon",
-       "konstrukson"
-      ],
-      [
-       "mekaniker",
-       "mekkaniker",
-       "mekanikker"
-      ],
-      [
-       "sjanse",
-       "skjanse",
-       "sjangse"
-      ],
-      [
-       "kvalitet",
-       "kvallitet",
-       "kvalitett"
-      ]
-     ],
-     "dem": [
-      [
-       "Vi lånte en stige av naboene og leverte den tilbake til ___ i dag.",
-       "dem"
-      ],
-      [
-       "Jeg lurer på om ___ har husket billettene.",
-       "de"
-      ],
-      [
-       "___ kom hjem fra ferien i går kveld.",
-       "De"
-      ]
-     ],
-     "sammen": [
-      [
-       "arbeidsbenk",
-       "arbeids benk",
-       "arbeids-benk"
-      ],
-      [
-       "handlevogn",
-       "handle vogn",
-       "handle-vogn"
-      ],
-      [
-       "verktøykasse",
-       "verktøy kasse",
-       "verktøy-kasse"
       ]
      ]
     }

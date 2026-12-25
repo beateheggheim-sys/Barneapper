@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-25",
+   "name": "Dagens gloser: Kjøkkenet (25. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "gaffel",
+     "en": "fork"
+    },
+    {
+     "no": "skje",
+     "en": "spoon"
+    },
+    {
+     "no": "kniv",
+     "en": "knife"
+    },
+    {
+     "no": "tallerken",
+     "en": "plate"
+    },
+    {
+     "no": "kopp",
+     "en": "cup"
+    },
+    {
+     "no": "bolle",
+     "en": "bowl"
+    },
+    {
+     "no": "mugge",
+     "en": "jug"
+    },
+    {
+     "no": "kjele",
+     "en": "saucepan/pot"
+    },
+    {
+     "no": "stekepanne",
+     "en": "frying pan"
+    },
+    {
+     "no": "stekeovn",
+     "en": "oven"
+    },
+    {
+     "no": "brødrister",
+     "en": "toaster"
+    },
+    {
+     "no": "kjøkkenvask",
+     "en": "sink"
+    },
+    {
+     "no": "serviett",
+     "en": "napkin"
+    },
+    {
+     "no": "brett",
+     "en": "tray"
+    },
+    {
+     "no": "vannkoker",
+     "en": "kettle"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-24",
    "name": "Dagens gloser: Leker og lekeplassen (24. desember)",
    "auto": true,
@@ -852,73 +919,6 @@
     {
      "no": "valp",
      "en": "puppy"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-11",
-   "name": "Dagens gloser: I butikken (11. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "penger",
-     "en": "money"
-    },
-    {
-     "no": "mynt",
-     "en": "coin"
-    },
-    {
-     "no": "lommebok",
-     "en": "wallet"
-    },
-    {
-     "no": "handlevogn",
-     "en": "trolley/cart"
-    },
-    {
-     "no": "handlekurv",
-     "en": "basket"
-    },
-    {
-     "no": "pris",
-     "en": "price"
-    },
-    {
-     "no": "billig",
-     "en": "cheap"
-    },
-    {
-     "no": "dyr (koster mye)",
-     "en": "expensive"
-    },
-    {
-     "no": "kasse",
-     "en": "till/checkout"
-    },
-    {
-     "no": "kø",
-     "en": "queue/line"
-    },
-    {
-     "no": "kvittering",
-     "en": "receipt"
-    },
-    {
-     "no": "hylle",
-     "en": "shelf"
-    },
-    {
-     "no": "flaske",
-     "en": "bottle"
-    },
-    {
-     "no": "pose",
-     "en": "bag"
-    },
-    {
-     "no": "eske",
-     "en": "box"
     }
    ]
   },
@@ -2607,6 +2607,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-25-1",
+   "title": "The Spoon Orchestra",
+   "auto": true,
+   "paras": [
+    "It is Christmas Day. Outside, the snow is soft and white. Inside, the house smells of oranges and warm bread. Grandma and Grandpa are coming for dinner at four o’clock.",
+    "Dad is in the kitchen. He has a big [apron|forkle] and a red Santa hat. “I need peace and quiet,” he says. “Cooking is serious work.”",
+    "Mia is eight, and her brother Jonas is six. They want to help, but Dad says the kitchen is too full. “Go and play,” he says. “But please be quiet.”",
+    "Mia and Jonas sit on the floor by the kitchen door. They are bored. Jonas picks up a [spoon|skje] and taps it on a pot lid. Ding! Mia takes a wooden spoon and hits an empty [saucepan|kjele]. Bong!",
+    "“Listen,” says Mia. “It sounds like music!” They find more things. A [fork|gaffel] on a glass goes ting, ting. A [bowl|bolle] upside down is a little drum. Two lids are [cymbals|cymbaler].",
+    "“We are the Spoon Orchestra,” says Jonas. He bows to the coat stand. The coat stand does not clap.",
+    "They play “Jingle Bells” very softly. Then they play it a little louder. Then they play it VERY loud. Ding! Bong! Ting! Crash!",
+    "Dad comes out of the kitchen. His face is red, and there is flour on his nose. “What is that noise?” he asks. Mia and Jonas look at the floor. “Sorry,” whispers Mia. “We were [practising|øvde]. For Grandma.”",
+    "Dad looks at the pots and the spoons. Then he starts to laugh. “You know what?” he says. “Grandma loves music. Let’s make it a [surprise|overraskelse].”",
+    "At four o’clock, the doorbell rings. Grandma and Grandpa come in with cold cheeks and big bags of presents. Dad opens the kitchen door and says, “Ladies and gentlemen… the Spoon Orchestra!”",
+    "Mia and Jonas march in. Dad marches behind them with a [frying pan|stekepanne] and a big spoon. They play “Jingle Bells” one more time, and this time it is VERY, VERY loud. Grandpa covers his ears, but he is smiling. Grandma laughs so much that she has to sit down.",
+    "“Bravo!” she shouts and claps her hands. “That was the best concert I have ever heard. Can you play it again after dinner?” Dad sighs. But then he picks up the frying pan again. “Just one more time,” he says. “And then we eat!”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-25-2",
+   "title": "The Hedgehog Who Woke Up Too Early",
+   "auto": true,
+   "paras": [
+    "On a grey morning after Christmas, Oskar goes out to the [woodshed|vedskjul] to get logs for the fire. It is not very cold today. The snow is wet, and water drips from the roof.",
+    "Behind the logs, he sees something round and brown. It looks like a pine cone. But it is much bigger than a pine cone. And it is breathing!",
+    "“Mum!” Oskar calls. “Come quickly!” Mum comes out in her slippers. She bends down and looks. “Oh,” she says softly. “It’s a [hedgehog|pinnsvin].”",
+    "The hedgehog opens one small black eye. It looks very sleepy. “Hedgehogs sleep all winter,” says Mum. “They [hibernate|går i dvale]. But this one has woken up too early.”",
+    "“Is it hungry?” asks Oskar. “Can we give it milk?” “No,” says Mum. “Milk makes hedgehogs ill. Let’s call someone who knows about hedgehogs.”",
+    "Mum calls a woman called Randi. Randi looks after sick and tired hedgehogs in her [cellar|kjeller]. “Put it in a box with some hay,” she says. “Keep it in a cool, quiet place. I will come in an hour.”",
+    "Oskar finds a big cardboard box. He puts soft hay in the bottom. Mum wears thick gloves and lifts the hedgehog [gently|forsiktig]. It rolls into a tight, [prickly|stikkete] ball.",
+    "Randi arrives in a little green car. She has a [torch|lommelykt] and a small scale. “Hmm,” she says. “This little one is too thin. It can sleep at my house this winter. In spring, I will bring it back.”",
+    "Oskar is a little sad. “Can I give it a name?” he asks. Randi smiles. “Of course.” Oskar thinks hard. “Pinecone,” he says. “Because it looks like one.”",
+    "All winter, Oskar thinks about Pinecone. Every week, Randi sends a photo. Pinecone is eating. Pinecone is sleeping. Pinecone is getting [fatter|tykkere].",
+    "One evening in April, the green car comes back. Randi opens the box by the woodshed. Pinecone is round and strong now, and his prickles shine. He sniffs the air, wiggles his nose and walks slowly into the bushes.",
+    "“Goodbye, Pinecone!” whispers Oskar. The next morning, there are tiny footprints in the mud by the woodshed. Pinecone has come home."
+   ]
+  },
+  {
    "id": "auto-2026-12-24-1",
    "title": "Mr Button and the Sledge Hill",
    "auto": true,
@@ -2937,41 +2975,6 @@
     "“He is not waiting for the bus,” laughs Ole. “He is waiting for breakfast!” “And the bus [scares|skremmer] him away every day,” says Sara. “Poor Ruben.”",
     "So the children make a plan. On Saturday, they [shovel|måker] the snow away from a big patch of lichen behind the bus stop, far from the road. Grandpa helps them.",
     "On Monday morning, Ruben is there. But he is not under the sign. He is behind the bus stop, eating his breakfast in peace. When the bus comes, he does not even look up. Sara and Ole wave to him from the window, and Ruben [chews|tygger] and chews."
-   ]
-  },
-  {
-   "id": "auto-2026-12-15-1",
-   "title": "The Juggler’s Missing Ball",
-   "auto": true,
-   "paras": [
-    "A small [circus|sirkus] has come to town. The big red and yellow tent stands in the field behind the school. Sofie and her little brother Emil have tickets for the Saturday show. They sit in the front row with a big bag of popcorn.",
-    "The lights go down. A drum begins to play. Then a man in a green hat runs into the [ring|manesjen]. He is the [juggler|sjongløren], and his name is Mr. Pepper. He throws five orange balls into the air. Up, down, up, down. The balls fly in a perfect circle.",
-    "The [audience|publikum] claps. Mr. Pepper bows. But when he counts his balls, he stops. “One, two, three, four…” he says. He looks under his hat. He looks in his pockets. Only four balls! Where is number five?",
-    "Emil pulls Sofie’s arm. “Look!” he whispers. Something orange is rolling across the floor. It rolls past the [clown|klovnen] with the big red nose. It rolls past the little white dog. Then it rolls under the curtain at the back.",
-    "“We have to help him,” says Sofie. The clown sees them. He waves and smiles. “Do you want to be my helpers?” he asks. Sofie and Emil nod. They follow him behind the curtain.",
-    "Behind the curtain it is dark and full of boxes. There is a [unicycle|enhjulssykkel], a pile of hats and a long ladder. A girl in a shiny suit is stretching her arms. She is the [acrobat|akrobaten]. “Are you looking for something?” she asks.",
-    "“An orange ball,” says Emil. The acrobat points up. On top of a tall box sits the circus cat. She has the ball between her paws, and she looks very pleased with herself.",
-    "“Come down, Biscuit,” says the clown. The cat does not move. Sofie has an idea. She takes a piece of popcorn and drops it on the floor. Biscuit jumps down to sniff it, and the ball rolls right into Emil’s hands.",
-    "They run back into the ring. Emil gives the ball to Mr. Pepper. The juggler laughs. “Thank you, my friends!” he says. Then he throws all five balls into the air again, higher than before. Everybody claps, and Emil claps the loudest.",
-    "At the end of the show, the clown gives Sofie and Emil a red nose each. “For my two [brave|modige] helpers,” he says. On the way home, they wear their red noses and try to juggle with two old mittens. They drop them all the time, but they laugh the whole way."
-   ]
-  },
-  {
-   "id": "auto-2026-12-15-2",
-   "title": "The Seagull and the Waffle",
-   "auto": true,
-   "paras": [
-    "It is a cold, sunny day at the [harbour|havna]. Jonas and his dad are sitting on a bench by the water. Dad has bought two warm waffles with butter and sugar from the little kiosk by the boats. They smell wonderful.",
-    "On a pole next to the bench sits a big grey [seagull|måke]. It has yellow eyes and a yellow [beak|nebb]. It looks at the waffles. Then it looks at Jonas. Then it looks at the waffles again.",
-    "“Don’t worry,” says Dad. “Seagulls are scared of people.” Jonas is not so sure. The seagull takes one small step closer. Then it takes another one.",
-    "Jonas holds his waffle tight. He takes a big bite. Mmm! The seagull tilts its head. It does not look scared at all. It looks [hungry|sulten].",
-    "Suddenly, a big boat sounds its horn. TOOOOT! Dad jumps so high that his waffle flies out of his hand. Before it can land, the seagull opens its wings and catches it in the air.",
-    "“Hey!” shouts Dad. “That was mine!” The seagull flies up on the roof of the fish shop with the waffle in its beak. It looks down at them. It looks very proud.",
-    "Jonas laughs so much that he almost falls off the bench. “Seagulls are scared of people,” he says in a deep voice, just like Dad. Dad laughs too. “All right, all right,” he says. “Maybe not this one.”",
-    "Jonas looks at his own waffle. It has five little hearts. He breaks it in two and gives half to Dad. “We can [share|dele],” he says.",
-    "“Thank you,” says Dad. “You are very [kind|snill].” He eats his half in three quick bites. He keeps one eye on the sky the whole time.",
-    "Up on the roof, the seagull has finished its waffle. It [screams|skriker] loudly, and then it flies away over the [waves|bølgene]. Maybe it is looking for more waffles.",
-    "Dad and Jonas walk home along the water. Dad holds his scarf over his head, just in case. “Next time,” he says, “we eat our waffles inside.” Jonas grins. “Or we buy three,” he says. “One for the seagull.”"
    ]
   },
   {
