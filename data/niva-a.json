@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-26",
+   "name": "Dagens gloser: I butikken (26. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "handlevogn",
+     "en": "trolley/cart"
+    },
+    {
+     "no": "kurv",
+     "en": "basket"
+    },
+    {
+     "no": "hylle",
+     "en": "shelf"
+    },
+    {
+     "no": "pris",
+     "en": "price"
+    },
+    {
+     "no": "billig",
+     "en": "cheap"
+    },
+    {
+     "no": "dyr (koster mye)",
+     "en": "expensive"
+    },
+    {
+     "no": "penger",
+     "en": "money"
+    },
+    {
+     "no": "mynt",
+     "en": "coin"
+    },
+    {
+     "no": "kasse",
+     "en": "checkout/till"
+    },
+    {
+     "no": "kasserer",
+     "en": "cashier"
+    },
+    {
+     "no": "kø",
+     "en": "queue/line"
+    },
+    {
+     "no": "kvittering",
+     "en": "receipt"
+    },
+    {
+     "no": "pose",
+     "en": "bag"
+    },
+    {
+     "no": "selge",
+     "en": "sell"
+    },
+    {
+     "no": "betale",
+     "en": "pay"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-25",
    "name": "Dagens gloser: Kjøkkenet (25. desember)",
    "auto": true,
@@ -856,69 +923,6 @@
     {
      "no": "vondt i magen",
      "en": "stomach ache/tummy ache"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-12",
-   "name": "Dagens gloser: Bondegården (12. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "geit",
-     "en": "goat"
-    },
-    {
-     "no": "låve",
-     "en": "barn"
-    },
-    {
-     "no": "traktor",
-     "en": "tractor"
-    },
-    {
-     "no": "høy",
-     "en": "hay"
-    },
-    {
-     "no": "gjerde",
-     "en": "fence"
-    },
-    {
-     "no": "esel",
-     "en": "donkey"
-    },
-    {
-     "no": "kalv",
-     "en": "calf"
-    },
-    {
-     "no": "lam",
-     "en": "lamb"
-    },
-    {
-     "no": "gås",
-     "en": "goose"
-    },
-    {
-     "no": "jorde",
-     "en": "field"
-    },
-    {
-     "no": "hane",
-     "en": "cockerel/rooster"
-    },
-    {
-     "no": "føll",
-     "en": "foal"
-    },
-    {
-     "no": "kattunge",
-     "en": "kitten"
-    },
-    {
-     "no": "valp",
-     "en": "puppy"
     }
    ]
   },
@@ -2607,6 +2611,42 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-26-1",
+   "title": "The Shopping List That Flew Away",
+   "auto": true,
+   "paras": [
+    "It is the day after Christmas. The fridge is almost empty, and Mum has a long shopping list. “Can you help me, Liv?” she asks. Liv nods. She loves going to the shop.",
+    "They walk down the snowy road together. Liv holds the list in her hand. It says: milk, bread, apples, cheese and a big bag of oats for the birds.",
+    "Suddenly the wind blows. Whoosh! The list flies out of Liv’s hand. It dances over the fence and lands on the roof of the bus stop. “Oh no!” says Liv.",
+    "Mum laughs. “Don’t worry. Let’s try to remember it together.” Liv closes her eyes and thinks very hard. She can see the list in her head, but some of the words are a bit blurry, like snow on a window.",
+    "Inside the shop it is warm and bright. Liv takes a [trolley|handlevogn], and Mum takes a [basket|kurv]. “Milk,” says Liv. “I remember milk!” She finds it on a low [shelf|hylle].",
+    "“Bread,” says Mum. “And apples,” says Liv. But what else was on the list? Liv looks at all the food. There are bananas, sausages and a very [expensive|dyr] cake with pink flowers on top.",
+    "“Was the cake on the list?” Liv asks with a big smile. Mum shakes her head. “Nice try,” she says. The cake has a [price|pris] tag that says 300 kroner.",
+    "Then Liv sees a picture of a little bird on a box. “Oats for the birds!” she shouts. A man next to them jumps, and then he laughs too.",
+    "Now they only need one more thing. Liv walks past the fridge with yoghurt and stops. “Cheese! It was cheese!” Mum gives her a high five.",
+    "There is a long [queue|kø] at the [checkout|kasse]. The [cashier|kasserer] is a kind woman in a red Santa hat. “Do you want a bag?” she asks. Liv says yes, and Mum [pays|betaler] with her card. The woman gives them a long [receipt|kvittering].",
+    "On the way home, Liv looks up at the bus stop. The list is still there on the roof, white with snow. “We don’t need you any more!” Liv calls. Then she goes home and feeds the happy birds."
+   ]
+  },
+  {
+   "id": "auto-2026-12-26-2",
+   "title": "The Hare Who Wanted a Brown Coat",
+   "auto": true,
+   "paras": [
+    "High up in the hills above a small village, there lives a young hare called Pip. Pip has long ears, quick feet and a soft white coat.",
+    "Most of the other animals in the forest are brown or grey. The fox is red and brown. The squirrel is brown. The little birds are brown and grey. Pip feels very [different|annerledes].",
+    "“I want a brown coat too,” Pip says to the old [crow|kråke] in the pine tree. The crow tilts her head. “Why?” she asks. “White is a fine colour.” “No,” says Pip. “White is boring.”",
+    "So Pip makes a plan. He rolls in the brown leaves under a big tree. Now he has brown spots. He rolls in the mud by the stream. Now he has brown legs too. Pip is very [proud|stolt].",
+    "Then it starts to snow. Big, soft flakes fall from the sky, and soon the whole forest is white. Pip hops out to play, but everyone can see him. He is a brown hare in a white world!",
+    "High in the sky, a big [eagle|ørn] flies in slow circles. Pip’s heart beats fast. “Quick, come here!” calls the crow. Pip [hides|gjemmer seg] under a [bush|busk] until the eagle flies far away.",
+    "“Now you know why your coat is white,” the crow says kindly. “In the snow, you are almost [invisible|usynlig]. Your coat is like a magic cape.”",
+    "Pip thinks about this for a long time. Then he hops to the stream and washes off all the mud. The cold water makes him [shiver|skjelve], but he does not mind.",
+    "He rolls in the fresh snow until every brown spot is gone. When he stands up, he is white from his nose to his tail. He sits very still. The crow looks around. “Pip? Where are you?” she asks.",
+    "Pip giggles. “I am right here, in front of you!” The crow laughs so much that snow falls off her branch.",
+    "In spring, the snow will melt, and Pip’s coat will slowly turn brown. But for now, Pip loves being white. Every day, he and the crow play hide and seek in the snow. The crow never wins."
+   ]
+  },
+  {
    "id": "auto-2026-12-25-1",
    "title": "The Spoon Orchestra",
    "auto": true,
@@ -2939,42 +2979,6 @@
     "It is Jonas’s hat! It is much too small for the captain. “Is this yours?” he laughs. “I found it on a seat. I wore it all day, so it would not get lost.”",
     "Jonas and Grandma laugh so much that they have to sit down. Jonas puts his hat back on. It is warm, and it [smells|lukter] a little bit of coffee.",
     "“Thank you!” says Jonas. Next time, he thinks, I will keep my hat in my [pocket|lomme]."
-   ]
-  },
-  {
-   "id": "auto-2026-12-16-1",
-   "title": "The Gingerbread Village",
-   "auto": true,
-   "paras": [
-    "It is three days before Christmas. Ella and her little brother Jon are in the kitchen with Dad. The kitchen smells of [ginger|ingefær] and sugar. Today they will make a gingerbread village!",
-    "Dad rolls out the dough on the table. Ella cuts out walls and roofs. Jon cuts out a reindeer and a little star. “Can I eat this one?” he asks. “Not yet,” says Dad. “First we build.”",
-    "The pieces go into the oven. Soon the whole house smells warm and sweet. When the pieces come out, they are brown and [crispy|sprø]. They must cool down on the table.",
-    "Then the building begins. Ella uses white [icing|melisglasur] as glue. She puts two walls together. Then she puts on the roof. The first house stands! It has a little [chimney|pipe] and a red door.",
-    "Jon makes a church with a tall tower. He puts small sweets on the roof. Dad makes a shop with a window made of sugar. Ella makes a tiny bakery. “A bakery in a gingerbread village,” laughs Dad. “That is funny.”",
-    "In the evening, there are six houses on a big plate. There is snow made of sugar, and a road made of [crumbs|smuler]. The reindeer stands in the middle of the village. It is the most beautiful village they have ever seen.",
-    "But the next morning, Ella gets a shock. The roof on the church is gone! There are only crumbs on the plate. “Who did this?” she asks.",
-    "Dad looks at the cat. The cat looks at the window. Jon looks at the floor. His cheeks are very red, and there is white icing on his chin.",
-    "“Jon?” says Ella. Jon [sighs|sukker]. “I only wanted to taste one little piece,” he says. “And then one more. The roof was so good.”",
-    "Ella wants to be angry, but she starts to [giggle|fnise] instead. Dad giggles too. “Well,” he says, “every village needs a [builder|byggmester]. Jon, you can make a new roof.”",
-    "So Jon makes a new roof, and this time he does not eat a single crumb. Well, maybe just one. On Christmas Eve, the gingerbread village shines in the candlelight, and everyone agrees that the church is the best house of all."
-   ]
-  },
-  {
-   "id": "auto-2026-12-16-2",
-   "title": "The Reindeer at the Bus Stop",
-   "auto": true,
-   "paras": [
-    "In a small town far up in the north of Norway, it is dark almost all day in December. The [streetlights|gatelys] are on in the morning, and they are on in the afternoon.",
-    "Every morning, Sara waits for the school bus with her friend Ole. They stand at the bus stop and stamp their feet to keep warm. Their [breath|pust] makes little white clouds in the air.",
-    "One morning, there is someone new at the bus stop. He is big and brown. He has a thick coat and long [antlers|gevir]. It is a reindeer!",
-    "The reindeer stands very still under the sign. He looks at the road, just like Sara and Ole. “I think he is waiting for the bus,” whispers Ole. Sara giggles. “Reindeer do not take the bus,” she says.",
-    "The bus comes around the corner. The driver opens the door and stares. “Good morning,” she says slowly. “Do you have a ticket?” The reindeer [sniffs|snuser på] the door. Then he walks away into the snow.",
-    "The next morning, the reindeer is back. And the morning after that. Every day he stands at the bus stop, and every day he walks away when the bus comes. The children at school give him a name. They call him Ruben.",
-    "“Why does Ruben come to the bus stop?” asks Sara at dinner. Grandpa smiles. He has lived in the north all his life. “Look at the ground under the sign,” he says. “I think you will find the [reason|grunnen] there.”",
-    "The next day, Sara and Ole look. The snow under the sign is not very deep, because the wind blows it away. Under the thin snow there is something grey and green. It is [lichen|lav], and reindeer love to eat it in winter!",
-    "“He is not waiting for the bus,” laughs Ole. “He is waiting for breakfast!” “And the bus [scares|skremmer] him away every day,” says Sara. “Poor Ruben.”",
-    "So the children make a plan. On Saturday, they [shovel|måker] the snow away from a big patch of lichen behind the bus stop, far from the road. Grandpa helps them.",
-    "On Monday morning, Ruben is there. But he is not under the sign. He is behind the bus stop, eating his breakfast in peace. When the bus comes, he does not even look up. Sara and Ole wave to him from the window, and Ruben [chews|tygger] and chews."
    ]
   },
   {

@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-26",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjøpmann",
+       "sjøpmann",
+       "kjøpman"
+      ],
+      [
+       "handle",
+       "hanle",
+       "handdle"
+      ],
+      [
+       "skjell",
+       "sjell",
+       "skjel"
+      ],
+      [
+       "hvitløk",
+       "vitløk",
+       "hvittløk"
+      ]
+     ],
+     "og": [
+      [
+       "Vi gikk på teater ___ så et eventyr.",
+       "og"
+      ],
+      [
+       "Det er spennende ___ stå på en scene.",
+       "å"
+      ],
+      [
+       "Lillesøster øvde på ___ bukke etter forestillingen.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "kostyme",
+       "kostume",
+       "kosstyme"
+      ],
+      [
+       "applaus",
+       "aplaus",
+       "applauss"
+      ],
+      [
+       "forestilling",
+       "forrestilling",
+       "forestiling"
+      ],
+      [
+       "publikum",
+       "pubblikum",
+       "publikkum"
+      ]
+     ],
+     "og": [
+      [
+       "Skuespilleren tok av seg hatten ___ bukket.",
+       "og"
+      ],
+      [
+       "Det er ikke lett ___ huske alle replikkene.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ teppet går opp, må alle være stille.",
+       "Når"
+      ],
+      [
+       "Forestillingen begynner ___, så vi må finne plassene våre.",
+       "nå"
+      ],
+      [
+       "Vi lurte på ___ pausen skulle begynne.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "regissør",
+       "regisør",
+       "resjissør"
+      ],
+      [
+       "inspirasjon",
+       "inspirashon",
+       "insperasjon"
+      ],
+      [
+       "rekvisitt",
+       "rekvisit",
+       "rekkvisitt"
+      ],
+      [
+       "dramatisk",
+       "drammatisk",
+       "dramatissk"
+      ]
+     ],
+     "dem": [
+      [
+       "Skuespillerne var nervøse, men publikum heiet på ___.",
+       "dem"
+      ],
+      [
+       "___ som har hovedrollene, må komme tidlig på generalprøven.",
+       "De"
+      ],
+      [
+       "Regissøren spurte om ___ kunne replikkene sine.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "generalprøve",
+       "general prøve",
+       "general-prøve"
+      ],
+      [
+       "handlekurv",
+       "handle kurv",
+       "handle-kurv"
+      ],
+      [
+       "billettluke",
+       "billett luke",
+       "billett-luke"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-25",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "tannlege",
        "tann lege",
        "tann-lege"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-12",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "jakke",
-       "jake",
-       "gjakke"
-      ],
-      [
-       "hvilken",
-       "vilken",
-       "hvilkken"
-      ],
-      [
-       "kjæledyr",
-       "sjæledyr",
-       "kjæledir"
-      ],
-      [
-       "deilig",
-       "deili",
-       "dejlig"
-      ]
-     ],
-     "og": [
-      [
-       "Jeg gleder meg til ___ se pepperkakebyen.",
-       "å"
-      ],
-      [
-       "Pappa kjøpte ribbe ___ pinnekjøtt.",
-       "og"
-      ],
-      [
-       "Det er lurt ___ kle seg godt når det er kaldt.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "nettopp",
-       "nettop",
-       "netopp"
-      ],
-      [
-       "ganske",
-       "gangske",
-       "gansje"
-      ],
-      [
-       "skuffet",
-       "skufet",
-       "sjuffet"
-      ],
-      [
-       "innimellom",
-       "inimellom",
-       "innimelom"
-      ]
-     ],
-     "og": [
-      [
-       "Hun tok på seg skøytene ___ gikk ut på isen.",
-       "og"
-      ],
-      [
-       "Det er ikke så lett ___ pakke inn en ball.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "Er du klar ___?",
-       "nå"
-      ],
-      [
-       "Vi skal bake lussekatter ___ vi kommer hjem.",
-       "når"
-      ],
-      [
-       "___ vi har spist, skal vi gå tur med hunden.",
-       "Når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "ambisjon",
-       "ambisjonn",
-       "ambision"
-      ],
-      [
-       "passasjer",
-       "pasasjer",
-       "passasjerr"
-      ],
-      [
-       "reaksjon",
-       "reaksjonn",
-       "reakksjon"
-      ],
-      [
-       "sjarmerende",
-       "skjarmerende",
-       "sjarrmerende"
-      ]
-     ],
-     "dem": [
-      [
-       "Vi takket ___ for den fine gaven.",
-       "dem"
-      ],
-      [
-       "Har ___ pyntet juletreet ennå?",
-       "de"
-      ],
-      [
-       "Kan du hjelpe ___ med å bære julegavene?",
-       "dem"
-      ]
-     ],
-     "sammen": [
-      [
-       "kirkeklokke",
-       "kirke klokke",
-       "kirke-klokke"
-      ],
-      [
-       "skolekjøkken",
-       "skole kjøkken",
-       "skole-kjøkken"
-      ],
-      [
-       "ullgenser",
-       "ull genser",
-       "ull-genser"
       ]
      ]
     }

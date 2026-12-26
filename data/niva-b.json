@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-26",
+   "name": "Dagens gloser: Teater og scenekunst (26. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "scene",
+     "en": "stage"
+    },
+    {
+     "no": "prøve (på teater)",
+     "en": "rehearsal"
+    },
+    {
+     "no": "å øve inn",
+     "en": "to rehearse"
+    },
+    {
+     "no": "kostyme",
+     "en": "costume"
+    },
+    {
+     "no": "teppe (på scenen)",
+     "en": "curtain"
+    },
+    {
+     "no": "manus",
+     "en": "script"
+    },
+    {
+     "no": "replikk",
+     "en": "line"
+    },
+    {
+     "no": "hovedrolle",
+     "en": "leading role/lead role"
+    },
+    {
+     "no": "rekvisitter",
+     "en": "props"
+    },
+    {
+     "no": "bak scenen",
+     "en": "backstage"
+    },
+    {
+     "no": "lyskaster",
+     "en": "spotlight"
+    },
+    {
+     "no": "pause (i forestillingen)",
+     "en": "interval/intermission"
+    },
+    {
+     "no": "å opptre",
+     "en": "to perform"
+    },
+    {
+     "no": "å bukke",
+     "en": "to bow"
+    },
+    {
+     "no": "å improvisere",
+     "en": "to improvise"
+    },
+    {
+     "no": "å glemme replikkene sine",
+     "en": "to forget your lines"
+    },
+    {
+     "no": "sminke",
+     "en": "make-up/makeup"
+    },
+    {
+     "no": "garderobe (for skuespillere)",
+     "en": "dressing room"
+    },
+    {
+     "no": "stående applaus",
+     "en": "standing ovation"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-25",
    "name": "Dagens gloser: Uregelrette verb i fortid – del 2 (25. desember)",
    "auto": true,
@@ -1052,89 +1135,6 @@
     {
      "no": "bestevenn",
      "en": "best friend"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-12",
-   "name": "Dagens gloser: Museum og kunst (12. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "museum",
-     "en": "museum"
-    },
-    {
-     "no": "utstilling",
-     "en": "exhibition"
-    },
-    {
-     "no": "maleri",
-     "en": "painting"
-    },
-    {
-     "no": "portrett",
-     "en": "portrait"
-    },
-    {
-     "no": "skulptur",
-     "en": "sculpture"
-    },
-    {
-     "no": "skisse",
-     "en": "sketch"
-    },
-    {
-     "no": "lerret",
-     "en": "canvas"
-    },
-    {
-     "no": "galleri",
-     "en": "gallery"
-    },
-    {
-     "no": "landskap",
-     "en": "landscape"
-    },
-    {
-     "no": "ramme",
-     "en": "frame"
-    },
-    {
-     "no": "statue",
-     "en": "statue"
-    },
-    {
-     "no": "berømt",
-     "en": "famous"
-    },
-    {
-     "no": "verdifull",
-     "en": "valuable"
-    },
-    {
-     "no": "skjør",
-     "en": "fragile"
-    },
-    {
-     "no": "inngang",
-     "en": "entrance"
-    },
-    {
-     "no": "utgang",
-     "en": "exit"
-    },
-    {
-     "no": "skjelett",
-     "en": "skeleton"
-    },
-    {
-     "no": "å beundre",
-     "en": "to admire"
-    },
-    {
-     "no": "å forestille seg",
-     "en": "to imagine"
     }
    ]
   },
@@ -2807,6 +2807,48 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-26-1",
+   "title": "The Night the Curtain Would Not Open",
+   "auto": true,
+   "paras": [
+    "For six weeks, the pupils in class 6B at Fjellvik School had been practising their Christmas play. It was called “The Lighthouse Keeper’s Cat”, and Sana had written most of the [script|manus] herself. She had not wanted the leading role. Instead, she had chosen to be the stage manager, the person who makes sure everything happens at the right time.",
+    "“Being stage manager is the most important job that nobody notices,” their teacher, Mr Aune, had told her. Sana liked that. She liked lists and clipboards, and she liked knowing exactly where everything was.",
+    "On the evening of the performance, the school hall was packed. Parents, grandparents and little brothers and sisters filled every chair, and some people were even standing along the walls. [Backstage|bak scenen], the air smelled of hairspray and nervous excitement.",
+    "Sana checked her clipboard one last time. The [props|rekvisitter] were ready: a toy cat, an old lantern, a fishing net and a paper moon on a stick. Everyone was in [costume|kostyme]. Even Jonas, who played the cat, had finally agreed to wear the furry ears.",
+    "“Two minutes,” Sana whispered. The actors took their places on the [stage|scene]. Mr Aune gave her a thumbs up from the side. Sana took a deep breath, grabbed the rope for the big red [curtain|teppe] and pulled.",
+    "Nothing happened. She pulled again, harder this time. The curtain shook a little, but it did not move. Somewhere high above her head, the rope had got stuck. On the other side, she could hear the audience starting to whisper.",
+    "“What do we do?” hissed Emil, who was playing the lighthouse keeper. His fake beard had slipped to one side. “We can’t do the play behind a curtain!” Sana’s mind was racing. In all their rehearsals, this had never happened. There was nothing about stuck curtains on her clipboard.",
+    "Mr Aune had already gone to fetch a ladder from the storeroom, but Sana knew it would take a while. The audience would not wait forever. Then she had an idea. It was a slightly crazy idea, but it was the only one she had.",
+    "She grabbed the lantern, slipped through the small gap at the edge of the curtain and stepped out in front of everyone. A [spotlight|lyskaster] found her at once. It was so bright that she could not see a single face, which was actually quite helpful. “Good evening,” she said, and her voice only shook a tiny bit. “Before our play begins, the lighthouse has a problem. The fog is so thick tonight that nobody can see anything. Not even the stage.”",
+    "A few people laughed. Sana held up the lantern. “Luckily, the lighthouse keeper has a cat,” she went on, “and that cat is very good at finding things in the fog.” She looked towards the gap in the curtain. “Cat? Are you there?”",
+    "For a second, nothing happened. Then a pair of furry ears appeared through the gap, followed by Jonas, who crawled out on his hands and knees and said “Meow?” in such a confused voice that the whole hall burst out laughing. Sana had to bite her lip so she would not giggle herself.",
+    "They began to [improvise|improvisere]. Jonas the cat searched for the lighthouse keeper among the audience, sniffed a grandfather’s shoe and sat on a little girl’s lap for a moment. Emil shouted his [lines|replikker] from behind the curtain as if he were lost in the fog: “Where is my cat? Where is my lantern?” Every time he spoke, the audience shouted back, “Behind the curtain!”",
+    "Meanwhile, Mr Aune had climbed the ladder. Just as Jonas pretended to pull on an invisible rope, the curtain suddenly jerked upwards and flew open. The timing was so perfect that the audience gasped. Then they started to clap and cheer.",
+    "The rest of the play went exactly as they had practised it, except that it was much funnier. Nobody forgot a single line, and the paper moon rose at just the right moment. At the end, all the actors stood in a row and held hands. They waved to Sana, and she walked out to join them. Together they [bowed|bukket], and the whole audience rose to its feet in a [standing ovation|stående applaus].",
+    "Afterwards, in the crowded [dressing room|garderobe], Jonas was still wearing his cat ears. “Can we have a stuck curtain every year?” he asked. Sana laughed and wrote one more line on her clipboard: Check the curtain rope. Twice."
+   ]
+  },
+  {
+   "id": "auto-2026-12-26-2",
+   "title": "The Telescope on Grandad’s Roof",
+   "auto": true,
+   "paras": [
+    "Theo had never been very interested in the sky. The sky was just the thing above his head when he played football, and in winter it was mostly dark. But that changed during the Christmas holidays, when he stayed with his grandad in a small red house by the sea, far away from the city lights.",
+    "On the second evening, Grandad came down from the attic carrying a long, dusty box. “I found this when I was clearing out,” he said. “It was my [telescope|stjernekikkert] when I was your age. I haven’t used it for fifty years.”",
+    "Inside the box were lenses wrapped in old newspaper, a wobbly [tripod|stativ] and a little booklet with drawings of stars. Theo picked up the booklet. On the first page, in neat, childish handwriting, someone had written: “Things I will see one day.” Below was a list: the rings of Saturn, the moons of Jupiter, a shooting star and the Andromeda galaxy.",
+    "“Did you see them all?” Theo asked. Grandad shook his head and smiled a little sadly. “Only the shooting star. The telescope was never quite good enough, and then I grew up and forgot all about it.”",
+    "Theo looked at the list for a long time. Then he looked at the telescope. “Let’s try,” he said. “Maybe the telescope just needs a bit of help. And maybe the list just needs a second person.” Grandad raised his eyebrows, but Theo could tell that he was pleased. He went to find his toolbox before Theo could change his mind.",
+    "They spent the whole next day cleaning and fixing. Grandad polished the lenses with a soft cloth, and Theo tightened every screw he could find. The tripod still wobbled, so they [attached|festet] it to the flat part of the garage roof with two old ropes. Grandad found a ladder, two pairs of thick mittens and a flask of hot cocoa.",
+    "That night, the sky was perfectly clear. The stars were so bright and so many that Theo felt slightly dizzy looking at them. They climbed up onto the roof, and Grandad pointed the telescope at a bright, steady dot low in the east. “Stars twinkle,” he explained. “[Planets|planeter] usually don’t. That one should be Jupiter.”",
+    "Theo put his eye to the [eyepiece|okular]. At first he saw only a blurry blob. Carefully, he turned the little wheel to [adjust|justere] the focus, and suddenly the blob became a small, sharp disc with faint stripes across it. Beside it, almost in a straight line, were four tiny points of light.",
+    "“Grandad,” he whispered. “There are dots next to it. Four of them.” Grandad leaned in, and for a long moment he said nothing at all. When he finally stood up, his eyes were shining. “Those are Jupiter’s moons,” he said quietly. “People have been looking at them for hundreds of years, and now we have too.” He took the booklet out of his pocket and, with a pencil that was almost too short to hold, put a tick next to the second item on the list.",
+    "They stayed on the roof until their toes were numb. Saturn had already sunk behind the hill in the west, and the Andromeda galaxy was only a faint, [fuzzy|uklar] smudge, even through the telescope. But it was there, and that counted. Grandad put a small question mark next to it.",
+    "Just as they were about to climb down, a bright streak of light shot across the sky and disappeared behind the lighthouse. “A shooting star!” Theo shouted, so loudly that a dog started barking somewhere in the village. Grandad laughed. “That’s my second one,” he said. “But this one is yours. Make a wish.”",
+    "Theo closed his eyes. He did not tell Grandad what he wished for, because then it might not come true. But the next morning, over breakfast, he asked if he could come back in the autumn holidays, when Saturn would be [visible|synlig] high in the evening sky. Grandad looked at him over his coffee cup. “I was hoping you would ask,” he said.",
+    "On the inside cover of the booklet, below the old list, Theo wrote a new heading in his own messy handwriting: “Things WE will see one day.” Then he added one more line at the very bottom: “Fix the tripod properly.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-25-1",
    "title": "The Christmas Day Power Cut",
    "auto": true,
@@ -3202,50 +3244,6 @@
     "When it was over, the applause was so loud that the paper trees shook. Mr Dahl walked onto the stage, [beaming|strålende fornøyd]. “I have just one thing to say,” he announced. “Troll Number Three was never supposed to move. She was never supposed to say a single word. And she was the best thing in the whole show.”",
     "Everybody turned to look at Nora. Her face was as red as the king’s cloak, but this time the knot in her stomach did not come. Instead, she felt warm all the way down to her furry troll feet.",
     "Afterwards, Amir found her by the coat hooks. “You saved me,” he said. “You didn’t say anything for three months of rehearsals, and then you saved me.” Nora pulled off her troll nose and grinned. “I was listening,” she said. “Somebody has to.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-16-1",
-   "title": "The Piggy Bank Plan",
-   "auto": true,
-   "paras": [
-    "Ida had exactly two hundred and twelve kroner in her piggy bank. She knew this because she had counted it four times on Sunday evening, spreading the coins out on her bedroom floor in neat little piles. The problem was that the blue teapot in the window of the little shop on the corner cost three hundred and forty-nine.",
-    "It was not just any teapot. It was round and fat, painted with tiny white flowers, and it looked exactly like the one Grandma had dropped on the kitchen floor last spring. Grandma had laughed and said it did not matter, but Ida had seen her face when she swept up the pieces. It had been a [wedding present|bryllupsgave], fifty years old.",
-    "“I need a hundred and thirty-seven kroner,” Ida announced at breakfast on Monday. “In twelve days.” Her older brother Magnus looked up from his cereal. “What for?” “It’s a secret.” “Then I can’t help you,” he said. Mum was more [helpful|hjelpsom]. “You could earn some,” she suggested. “The car hasn’t been washed since October.”",
-    "So Ida made a list. Washing the car: fifty kroner. Walking old Mr. Berg’s dog every afternoon for a week: sixty kroner. Taking the empty bottles from the garage back to the shop: whatever the machine gave her. She [underlined|understreket] the total twice. If everything went to plan, she could [afford|ha råd til] the teapot.",
-    "Washing the car in December turned out to be a terrible idea. The water froze on the windows almost as fast as she sprayed it, and by the end her fingers were so cold she could hardly hold the sponge. But Dad paid her the fifty kroner anyway, and added a cup of hot chocolate for [bravery|tapperhet].",
-    "Walking Mr. Berg’s dog was easier. The dog was called Pølse, and he was short and round and very slow. He stopped to sniff every lamppost and every single snowball. Some days they only got halfway around the block. Still, Mr. Berg paid her on Friday, and he said, “Pølse has never been happier.”",
-    "The bottles gave her thirty-four kroner. Ida counted again. Two hundred and twelve, plus fifty, plus sixty, plus thirty-four: three hundred and fifty-six. She had done it, with seven kroner to spare! She was so pleased that she spent the seven kroner on a bag of sweets on the way home.",
-    "The next afternoon, she ran all the way to the shop. A little bell rang above the door as she pushed it open. Then she stopped. The teapot was still in the window, but now there was a new [price tag|prislapp] hanging from its handle. Three hundred and ninety-nine kroner.",
-    "“The price went up?” Ida asked. Her voice came out smaller than she wanted. “I’m afraid so,” said the woman behind the counter. “The new delivery was more expensive. I’m sorry.” Ida walked home slowly. She was fifty kroner short. Without those sweets, she would only have been forty-three kroner short, which did not make her feel any better.",
-    "That evening, Magnus knocked on her door. He had noticed, he said, that she was walking around with a face like a rainy Monday. Ida [sighed|sukket] and told him everything. When she finished, Magnus was quiet for a moment. “Grandma’s teapot,” he said finally. “The one with the flowers?” Ida nodded.",
-    "“There’s a flea market at the church hall on Saturday,” Magnus said. “People sell all sorts of things there. Dishes, books, ugly lamps. You might find a [bargain|kupp].” It sounded like a long shot, but it was better than nothing.",
-    "On Saturday morning, the church hall was full of tables and noise and the smell of waffles. Ida and Magnus walked past boxes of records, old skis, knitted sweaters and more ugly lamps than Ida had ever seen. She was beginning to lose hope when Magnus suddenly grabbed her [sleeve|erme].",
-    "On a table in the corner, between a stack of old comics and a box of [mismatched|umake] spoons, stood a round, fat teapot covered in tiny white flowers. It had a small chip on the lid, but otherwise it was perfect. A paper label said: 120 kr.",
-    "Ida held it as carefully as if it were made of soap bubbles. The man behind the table smiled. “That one has been waiting a long time for someone,” he said, and wrapped it in three layers of newspaper. On the way out, Ida bought two waffles, one for herself and one for Magnus, because he had earned it.",
-    "On Christmas Eve, Grandma opened the parcel and went completely still. She turned the teapot slowly in her hands, and her eyes became a little [watery|fuktige]. “Where on earth did you find this?” she whispered. Ida grinned. “It’s a long story. It involves a frozen car, a very slow dog and a lot of bottles.” “Then you had better tell me all of it,” said Grandma, “over a cup of tea.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-16-2",
-   "title": "The Lights on the Frozen Lake",
-   "auto": true,
-   "paras": [
-    "The first time Emil saw the lights, he thought he was dreaming. It was the second night of the Christmas holiday, and he and his cousin Nora were sleeping in the little room under the roof of Grandpa’s cabin in Telemark. Emil had woken up thirsty, and when he went to the window, he saw them: two small yellow lights moving slowly across the frozen lake.",
-    "“Nora,” he whispered. “Wake up.” Nora groaned and pulled the duvet over her head. “It’s the middle of the night.” “Exactly. Come and look.” She came, mostly to make him stop talking. Then she saw the lights too. They were [gliding|gled] in a wide circle. Then they stopped, wobbled, and went out.",
-    "“Fishermen?” Nora suggested. “At two o’clock in the morning? In minus fifteen?” Emil shook his head. “Nobody goes fishing in circles.” They watched for a long time, but the lights did not come back. In the end they went back to bed, and Emil lay awake listening to the old house [creak|knirke] in the cold.",
-    "At breakfast, they told Grandpa. He was frying eggs and didn’t turn around. “Lights on the lake,” he said. “Well, well. Perhaps the northern lights came down for a closer look.” “Grandpa,” said Nora, “we’re eleven, not five.” Grandpa laughed, but he did not say anything else, and Emil was sure he had a strange [twinkle|glimt] in his eye.",
-    "After breakfast, they put on their warmest clothes and walked down to the lake. The wind had blown the snow off the ice in many places, and the surface was smooth and grey like glass. It did not take them long to find the [traces|sporene].",
-    "There were long, thin lines scratched into the ice. They curved and crossed each other, looped around in big, shaky circles and sometimes ended in a messy patch, as if someone had fallen over. “Skates,” said Nora, kneeling down. “Someone has been skating here.” “At night? In the dark? Why?” Nora shrugged. “That’s the mystery, isn’t it?”",
-    "They followed the lines across the ice. Most of them stayed close to the shore, near a red cabin with a [porch|veranda] full of firewood. That was where Mrs. Haugen lived. She was Grandpa’s neighbour, and she was at least eighty years old. She knitted, she baked enormous cakes, and she walked with a stick. She did not look like someone who went skating in the middle of the night.",
-    "That evening, they sat at the window wrapped in blankets, with a [flask|termos] of hot chocolate between them. Nora fell asleep at half past eleven. Emil fell asleep at a quarter to twelve. But at half past one, Nora woke up with her nose against the cold glass, and there they were again: two yellow lights, moving across the lake.",
-    "This time they did not wait. They pulled on boots and jackets over their pyjamas, crept down the stairs and slipped out of the door. The snow squeaked under their feet. The air was so cold that it made their noses [sting|svi]. Above them, the sky was full of stars.",
-    "As they came closer, they saw that the lights were two old lanterns standing on the ice. Between them, moving very slowly, was a small figure in a long coat and a woolly hat. The figure took three careful steps on a pair of old-fashioned skates, wobbled, waved its arms, and sat down on the ice with a soft bump.",
-    "“Mrs. Haugen?” said Emil. It was Mrs. Haugen, and she did not look hurt at all. She looked embarrassed. “Oh dear,” she said. “I’ve been caught.” The children helped her up. “What are you doing out here?” Nora asked.",
-    "Mrs. Haugen brushed the snow off her knees. “When I was a girl, I was the best skater in the whole valley. But I haven’t been on skates for sixty years. My great-grandchildren are coming on the twenty-third, and they have asked me to skate with them. I didn’t want them to see me fall. So I’ve been practising at night, when nobody is watching.”",
-    "“Somebody was watching,” said a voice behind them. It was Grandpa, holding a third lantern. “I’ve seen you out here every night this week, Ingrid,” he said [gently|mildt]. “I was wondering when you would ask for help.” So that explained the twinkle!",
-    "After that, nobody went skating alone. Every evening, Grandpa, Emil and Nora joined Mrs. Haugen on the ice. Emil held one of her arms and Nora held the other, and night by night she stopped wobbling. By the sixth evening, she did a small, careful spin, and Nora cheered so loudly that a dog started barking on the other side of the lake.",
-    "On the twenty-third of December, Emil and Nora watched from the shore as Mrs. Haugen glided across the lake with three small children holding her hands. Nobody fell, except the smallest one, who landed in a [snowdrift|snøfonn] and thought it was the best thing that had ever happened. “Well,” said Grandpa, “I suppose that mystery is solved.” “Not quite,” said Nora. “Why didn’t you just tell us?” Grandpa smiled. “Because some secrets are not mine to tell.”"
    ]
   },
   {
