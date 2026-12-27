@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-27",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "hjelpsom",
+       "jelpsom",
+       "gjelpsom"
+      ],
+      [
+       "kjekk",
+       "kjek",
+       "skjekk"
+      ],
+      [
+       "boller",
+       "boler",
+       "bollær"
+      ],
+      [
+       "fattig",
+       "fatti",
+       "fatig"
+      ]
+     ],
+     "og": [
+      [
+       "Bonden melket kua ___ ga kalven høy.",
+       "og"
+      ],
+      [
+       "Det er gøy ___ mate geitene.",
+       "å"
+      ],
+      [
+       "Lammet prøvde ___ hoppe over gjerdet.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "sjanse",
+       "skjanse",
+       "sjangse"
+      ],
+      [
+       "vennskap",
+       "venskap",
+       "vennskapp"
+      ],
+      [
+       "veldig",
+       "vældig",
+       "veldi"
+      ],
+      [
+       "gjerde",
+       "jerde",
+       "gjerrde"
+      ]
+     ],
+     "og": [
+      [
+       "Vi tok på oss refleksvest ___ gikk ut i mørket.",
+       "og"
+      ],
+      [
+       "Det er deilig ___ sove lenge i romjulen.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ traktoren kommer, må vi gå til side.",
+       "Når"
+      ],
+      [
+       "Vi må mate dyrene ___, før det blir mørkt.",
+       "nå"
+      ],
+      [
+       "Bonden lurte på ___ kalven skulle bli født.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "refleksjon",
+       "refleksion",
+       "refleksjonn"
+      ],
+      [
+       "ambisiøs",
+       "ambisjøs",
+       "ambissiøs"
+      ],
+      [
+       "tilfredsstille",
+       "tilfredstille",
+       "tilfredsstile"
+      ],
+      [
+       "millimeter",
+       "milimeter",
+       "millimetter"
+      ]
+     ],
+     "dem": [
+      [
+       "Vi inviterte ___ på nyttårsfest.",
+       "dem"
+      ],
+      [
+       "___ som vil ake, kan låne kjelken min.",
+       "De"
+      ],
+      [
+       "Bonden spurte om ___ ville hjelpe til i fjøset.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "nyttårsaften",
+       "nyttårs aften",
+       "nyttårs-aften"
+      ],
+      [
+       "høstferie",
+       "høst ferie",
+       "høst-ferie"
+      ],
+      [
+       "snøskuffe",
+       "snø skuffe",
+       "snø-skuffe"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-26",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "skrutrekker",
        "skru trekker",
        "skru-trekker"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-13",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "hval",
-       "val",
-       "hvall"
-      ],
-      [
-       "hjemmesko",
-       "jemmesko",
-       "hjemesko"
-      ],
-      [
-       "kjelke",
-       "sjelke",
-       "kjelk"
-      ],
-      [
-       "sand",
-       "san",
-       "sannd"
-      ]
-     ],
-     "og": [
-      [
-       "Vi var hos legen for ___ sjekke øret.",
-       "å"
-      ],
-      [
-       "Han hostet ___ nøs hele natten.",
-       "og"
-      ],
-      [
-       "Det er godt ___ hvile når man er syk.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "skikkelig",
-       "sjikkelig",
-       "skikelig"
-      ],
-      [
-       "sannhet",
-       "sanhet",
-       "sannheit"
-      ],
-      [
-       "hjemlengsel",
-       "jemlengsel",
-       "hjemlenksel"
-      ],
-      [
-       "forkjølet",
-       "forsjølet",
-       "forkjøllet"
-      ]
-     ],
-     "og": [
-      [
-       "Hun lå i sengen ___ hadde feber.",
-       "og"
-      ],
-      [
-       "Legen ba meg ___ gape høyt.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "___ du er frisk igjen, kan du gå på skolen.",
-       "Når"
-      ],
-      [
-       "Vi må dra til legen ___ med en gang.",
-       "nå"
-      ],
-      [
-       "___ har feberen gått ned.",
-       "Nå"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "konsultasjon",
-       "konsultasion",
-       "konsulltasjon"
-      ],
-      [
-       "resepsjon",
-       "resepsion",
-       "ressepsjon"
-      ],
-      [
-       "allergi",
-       "alergi",
-       "allergie"
-      ],
-      [
-       "symptom",
-       "symtom",
-       "sympthom"
-      ]
-     ],
-     "dem": [
-      [
-       "Sykepleieren ga ___ hvert sitt plaster.",
-       "dem"
-      ],
-      [
-       "___ måtte vente lenge på legevakten.",
-       "De"
-      ],
-      [
-       "Vet du om ___ har blitt friske?",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "legekontor",
-       "lege kontor",
-       "lege-kontor"
-      ],
-      [
-       "venterom",
-       "vente rom",
-       "vente-rom"
-      ],
-      [
-       "tannlege",
-       "tann lege",
-       "tann-lege"
       ]
      ]
     }

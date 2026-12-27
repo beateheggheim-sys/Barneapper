@@ -1,6 +1,65 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-27",
+   "name": "Dagens gloser: Bondegården (27. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "låve",
+     "en": "barn"
+    },
+    {
+     "no": "traktor",
+     "en": "tractor"
+    },
+    {
+     "no": "geit",
+     "en": "goat"
+    },
+    {
+     "no": "lam",
+     "en": "lamb"
+    },
+    {
+     "no": "kalv",
+     "en": "calf"
+    },
+    {
+     "no": "føll",
+     "en": "foal"
+    },
+    {
+     "no": "esel",
+     "en": "donkey"
+    },
+    {
+     "no": "høy",
+     "en": "hay"
+    },
+    {
+     "no": "gjerde",
+     "en": "fence"
+    },
+    {
+     "no": "hane",
+     "en": "cockerel/rooster"
+    },
+    {
+     "no": "gås",
+     "en": "goose"
+    },
+    {
+     "no": "stall",
+     "en": "stable"
+    },
+    {
+     "no": "gjørme",
+     "en": "mud"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-26",
    "name": "Dagens gloser: I butikken (26. desember)",
    "auto": true,
@@ -856,73 +915,6 @@
     {
      "no": "tang",
      "en": "pliers"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-13",
-   "name": "Dagens gloser: Hos legen (13. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "syk",
-     "en": "ill/sick"
-    },
-    {
-     "no": "medisin",
-     "en": "medicine"
-    },
-    {
-     "no": "plaster",
-     "en": "plaster/band-aid"
-    },
-    {
-     "no": "termometer",
-     "en": "thermometer"
-    },
-    {
-     "no": "feber",
-     "en": "fever"
-    },
-    {
-     "no": "hoste",
-     "en": "cough"
-    },
-    {
-     "no": "nyse",
-     "en": "sneeze"
-    },
-    {
-     "no": "ambulanse",
-     "en": "ambulance"
-    },
-    {
-     "no": "bandasje",
-     "en": "bandage"
-    },
-    {
-     "no": "krykker",
-     "en": "crutches"
-    },
-    {
-     "no": "tablett",
-     "en": "pill/tablet"
-    },
-    {
-     "no": "venterom",
-     "en": "waiting room"
-    },
-    {
-     "no": "frisk",
-     "en": "well/healthy"
-    },
-    {
-     "no": "hodepine",
-     "en": "headache"
-    },
-    {
-     "no": "vondt i magen",
-     "en": "stomach ache/tummy ache"
     }
    ]
   },
@@ -2611,6 +2603,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-27-1",
+   "title": "The Lamb Who Followed the Tractor",
+   "auto": true,
+   "paras": [
+    "Siri lives on a small farm by a fjord. There are cows, hens, one grumpy [goose|gås] and one little [lamb|lam]. The lamb is called Bobo.",
+    "Bobo is not like the other sheep. The other sheep eat grass all day and say nothing. Bobo likes noise. He likes the bell on the door and the radio in the kitchen. Most of all, he likes the big red [tractor|traktor].",
+    "Every morning Dad starts the tractor. Brrm, brrm! Bobo runs to the [fence|gjerde] and shouts, “Baa! Baa!” He wants to go too.",
+    "One morning Siri forgets to close the gate. Dad drives out of the yard with a big pile of [hay|høy] behind the tractor. Behind the hay runs a small white lamb. Nobody sees him.",
+    "Dad drives down the road to Uncle Per’s farm. Bobo runs and runs. He jumps over a puddle. He runs past the shop. A lady with a dog stops and laughs. “Look!” she says. “A lamb on the road!”",
+    "At home, Siri cannot find Bobo. She looks in the [barn|låve]. She looks in the [stable|stall] with the old horse. She looks in the [mud|gjørme] by the pond. No Bobo. Only the goose, who says, “Honk!”",
+    "Then the phone rings. It is Uncle Per. “Siri,” he says, “I have a visitor. He is white and woolly, and he is standing on my tractor.”",
+    "Siri and Mum jump on their bikes and ride to Uncle Per’s farm. There is Bobo. He is standing on the step of the tractor, and he looks very [proud|stolt].",
+    "“He ran all the way behind me,” says Dad. “I did not hear him. The tractor is too loud.”",
+    "Siri gives Bobo a big hug. “You silly lamb,” she says. “You can’t drive a tractor. You have no hands!” Bobo just says, “Baa.”",
+    "That evening Siri has an idea. She paints an old wooden box red and puts it in the field. She puts the radio next to it and turns on some music. Bobo lies down next to his very own tractor. He is [happy|glad] now, and he does not run away again.",
+    "And Siri? She always closes the gate. And Dad always looks behind him before he drives [anywhere|noe sted]."
+   ]
+  },
+  {
+   "id": "auto-2026-12-27-2",
+   "title": "Milo’s Cardboard Rocket",
+   "auto": true,
+   "paras": [
+    "Milo is eight, and he loves space. He has stars on his ceiling and a poster of the planets on his wall. “One day,” he says, “I will fly to the moon.”",
+    "On Saturday, a new fridge comes to the house. Mum and Dad put it in the kitchen. The big [cardboard|papp] box goes out in the garden. Milo looks at the box, and he gets an idea.",
+    "He finds paint, tape and scissors. He cuts a round window in the box. He paints it silver. On the top, he puts an orange cone from football training. Now it is a [rocket|rakett].",
+    "His little sister Ada comes out. “Can I come too?” she asks. “Yes,” says Milo. “But you must wear a [helmet|hjelm].” Ada puts on her bike helmet. Milo puts on his.",
+    "They climb inside. It is dark and a bit [cosy|koselig]. Milo pushes a button. It is only a bottle cap, but it is a very important button. “Ten, nine, eight…” he counts. Ada counts too. “Three, two, one… Go!”",
+    "Milo closes his eyes. He [imagines|forestiller seg] the rocket shaking. The garden gets smaller and smaller. Now they fly past the clouds. Now they fly past the moon. Look, there is a pink [planet|planet] with rings!",
+    "“I see an [alien|romvesen],” says Ada. “It has three eyes and a green hat.” “Hello, alien!” says Milo. They wave out of the window. The alien waves back.",
+    "Then they land on the moon. It is very quiet. They jump high, high, high. They [bounce|spretter] like balls, and Ada giggles.",
+    "Suddenly they hear a voice. “Milo! Ada! It is time for [dinner|middag]!” It is Mum.",
+    "Milo opens the door of the rocket. The garden is just the garden. The sky is getting dark, and the first star is shining above the trees.",
+    "At dinner, Ada tells everybody about the alien with the green hat. Dad laughs. “Did you bring me a [souvenir|suvenir]?” he asks. Milo thinks. Then he runs outside and comes back with a little grey stone. “Moon rock,” he says.",
+    "Dad puts the stone on the shelf in the living room. It is still there. And tomorrow, says Milo, they will fly to Mars."
+   ]
+  },
+  {
    "id": "auto-2026-12-26-1",
    "title": "The Shopping List That Flew Away",
    "auto": true,
@@ -2941,44 +2971,6 @@
     "“Rufus!” Mia says. “You are the thief!” Rufus opens one eye and licks his nose. He looks a little [guilty|skyldig]. Then he rolls over onto his back.",
     "Grandma laughs so much that she has to sit down. “Well,” she says, “good detectives always get a [reward|belønning].” She gives Oskar and Mia one piece of lefse each.",
     "And Rufus? He gets a dog biscuit. But this time Grandma puts the plate on the top shelf, where no nose can reach it."
-   ]
-  },
-  {
-   "id": "auto-2026-12-17-1",
-   "title": "The Princess and the Broken Bridge",
-   "auto": true,
-   "paras": [
-    "Princess Tilda lives in a small [castle|slott] on a hill. The castle has one tall [tower|tårn] and a big red door.",
-    "Tilda does not like to sit still. She likes to build things. She has a hammer, a saw and a box of nails under her bed. Last week she made a little house for the birds in the garden.",
-    "One morning, the [king|konge] looks out of the window. “Oh no!” he says. “The bridge over the river is broken!”",
-    "The bridge is very old. In the night, a strong wind came, and now there is a big hole in the middle. The farmers cannot cross the river. The children cannot go to school. Even the baker cannot bring his bread to the market.",
-    "“We must send for a [knight|ridder],” says the [queen|dronning]. “A knight is brave. A knight can fix it.” But the knight is far away. He is on holiday by the sea.",
-    "Tilda gets her toolbox. “I can fix it,” she says. The king smiles. “But you are a princess,” he says. “Princesses can use hammers too,” says Tilda, and off she goes.",
-    "Down by the river, she meets a [frog|frosk] on a stone. “Can I help?” asks the frog. “You are very small,” says Tilda. “Small is good,” says the frog. “I can swim under the bridge and hold the boards.”",
-    "Then a [giant|kjempe] comes walking over the hill. He is very tall and a little shy. “I can carry the heavy [planks|planker],” he says softly.",
-    "All day they work together. The giant carries the planks. The frog holds them still. Tilda uses her hammer. Bang, bang, bang! When they are hungry, they eat bread and apples on the grass. Then they go back to work.",
-    "In the evening, the bridge is ready. It is strong and [steady|stødig]. The farmers cross with their cows. The children cross with their school bags. Everybody cheers.",
-    "The king takes off his [crown|krone] and puts it on Tilda’s head for a moment. “You are the best builder in the kingdom,” he says.",
-    "Tilda smiles and shakes her head. “No,” she says. “We are the best builders. All three of us.” And the frog and the giant smile too."
-   ]
-  },
-  {
-   "id": "auto-2026-12-17-2",
-   "title": "The Hat on the Ferry",
-   "auto": true,
-   "paras": [
-    "It is Saturday. Jonas and his grandma are taking the [ferry|ferje] to the island. They are going to visit Aunt Mari. She lives in a little red house near the sea, and she always has a cake ready.",
-    "Jonas has a new woolly hat. It is green with a big white [pompom|dusk] on top. He loves it very much. Grandma made it for him, and he wears it every single day, even inside.",
-    "On the ferry, it is windy. Jonas and Grandma stand on the [deck|dekk] and look at the sea. The waves are grey, and a seagull flies next to the boat.",
-    "After a while, Jonas is cold. They go inside and drink hot chocolate by the window. Jonas takes off his hat and puts it on the seat next to him.",
-    "Soon the ferry stops at the island. Jonas and Grandma walk off. On the [pier|brygge], Jonas feels the cold wind on his ears. He touches his head. “My hat!” he cries. “It is gone!”",
-    "They turn around, but the ferry is already leaving. Jonas is sad. “It was my favourite hat,” he says quietly. He pulls up his jacket so it covers his cold ears.",
-    "Grandma gives him a hug. “We can ask the [captain|kaptein] on the way home,” she says. “Maybe somebody found it.”",
-    "They have a nice day with Aunt Mari. They eat waffles and walk on the beach. They find shells and a long piece of seaweed. But Jonas thinks about his hat all the time. Who has it now? Is it still on the seat? Or did somebody take it home?",
-    "In the afternoon, they go back to the pier. The ferry comes in. On the deck, the captain stands and waves at them. Something green is [flapping|blafrer] on his head.",
-    "It is Jonas’s hat! It is much too small for the captain. “Is this yours?” he laughs. “I found it on a seat. I wore it all day, so it would not get lost.”",
-    "Jonas and Grandma laugh so much that they have to sit down. Jonas puts his hat back on. It is warm, and it [smells|lukter] a little bit of coffee.",
-    "“Thank you!” says Jonas. Next time, he thinks, I will keep my hat in my [pocket|lomme]."
    ]
   },
   {

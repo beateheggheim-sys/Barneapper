@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-27",
+   "name": "Dagens gloser: Førstehjelp og skader (27. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "en ulykke",
+     "en": "an accident"
+    },
+    {
+     "no": "førstehjelp",
+     "en": "first aid"
+    },
+    {
+     "no": "et førstehjelpsskrin",
+     "en": "a first aid kit"
+    },
+    {
+     "no": "et sår",
+     "en": "a wound"
+    },
+    {
+     "no": "et blåmerke",
+     "en": "a bruise"
+    },
+    {
+     "no": "en skramme",
+     "en": "a scratch"
+    },
+    {
+     "no": "et plaster",
+     "en": "a plaster/a band-aid"
+    },
+    {
+     "no": "å blø",
+     "en": "to bleed"
+    },
+    {
+     "no": "å forstue",
+     "en": "to sprain"
+    },
+    {
+     "no": "hoven",
+     "en": "swollen"
+    },
+    {
+     "no": "smertefull",
+     "en": "painful"
+    },
+    {
+     "no": "å besvime",
+     "en": "to faint"
+    },
+    {
+     "no": "bevisstløs",
+     "en": "unconscious"
+    },
+    {
+     "no": "å puste",
+     "en": "to breathe"
+    },
+    {
+     "no": "puls",
+     "en": "pulse"
+    },
+    {
+     "no": "nødnummer",
+     "en": "emergency number"
+    },
+    {
+     "no": "å holde seg rolig",
+     "en": "to stay calm"
+    },
+    {
+     "no": "å bli frisk igjen",
+     "en": "to recover"
+    },
+    {
+     "no": "en fatle",
+     "en": "a sling"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-26",
    "name": "Dagens gloser: Teater og scenekunst (26. desember)",
    "auto": true,
@@ -1056,85 +1139,6 @@
     {
      "no": "lommekniv",
      "en": "penknife/pocket knife"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-13",
-   "name": "Dagens gloser: Vennskap og samarbeid (13. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "vennskap",
-     "en": "friendship"
-    },
-    {
-     "no": "å stole på",
-     "en": "to trust"
-    },
-    {
-     "no": "å be om unnskyldning",
-     "en": "to apologise/to apologize"
-    },
-    {
-     "no": "å tilgi",
-     "en": "to forgive"
-    },
-    {
-     "no": "å samarbeide",
-     "en": "to cooperate/to work together"
-    },
-    {
-     "no": "å krangle",
-     "en": "to argue/to quarrel"
-    },
-    {
-     "no": "å bli venner igjen",
-     "en": "to make up"
-    },
-    {
-     "no": "lojal",
-     "en": "loyal"
-    },
-    {
-     "no": "å holde et løfte",
-     "en": "to keep a promise"
-    },
-    {
-     "no": "å bryte et løfte",
-     "en": "to break a promise"
-    },
-    {
-     "no": "å støtte",
-     "en": "to support"
-    },
-    {
-     "no": "å inkludere",
-     "en": "to include"
-    },
-    {
-     "no": "å erte",
-     "en": "to tease"
-    },
-    {
-     "no": "å komme overens",
-     "en": "to get along"
-    },
-    {
-     "no": "å bli holdt utenfor",
-     "en": "to be left out"
-    },
-    {
-     "no": "lagarbeid",
-     "en": "teamwork"
-    },
-    {
-     "no": "vennlighet",
-     "en": "kindness"
-    },
-    {
-     "no": "bestevenn",
-     "en": "best friend"
     }
    ]
   },
@@ -2807,6 +2811,49 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-27-1",
+   "title": "The First Aid Badge",
+   "auto": true,
+   "paras": [
+    "When Ms Lunde announced that the class would take a first aid course in December, most of Class 6B groaned. Jonas groaned loudest of all. “We already know how to put on a plaster,” he said. “My little brother can do that.”",
+    "Hanna didn’t groan. She had always been curious about how the body worked, and she liked the idea of knowing what to do when something went wrong. Still, she had to admit that the first lesson was a bit [awkward|keitete]. They had to practise on each other, and Jonas insisted on pretending to [faint|besvime] every time someone touched his arm.",
+    "The instructor was a cheerful woman called Turid, who had worked on an ambulance for twenty years. “The most important thing,” she said, tapping the whiteboard, “is not the bandage. It’s your head. If you stay calm, you can think. If you panic, you can’t.” Then she wrote three words on the board: Stop. Think. Act.",
+    "Over the next three weeks, they learned how to check if someone was breathing, how to place a person in the [recovery position|stabilt sideleie] and how to clean a small [wound|sår]. They learned that the emergency number for an ambulance in Norway is 113, and that you should always say where you are first. At the end of the course, everybody got a small green badge. Jonas pinned his to his hat. “Doctor Jonas,” he announced. “At your service.”",
+    "Two days after Christmas, Hanna, Jonas and Hanna’s older cousin Mats went skiing in the hills above the village. The snow was perfect, the sky was pale blue, and the trail wound gently between the birch trees. They stopped at a small cabin, drank hot blackcurrant juice from a flask and ate oranges that were almost frozen.",
+    "On the way down, Jonas decided to take a shortcut. “I’ll meet you at the bottom!” he shouted, and before anyone could stop him, he had turned off the trail and was racing down a steep slope between the trees.",
+    "For a moment, everything was quiet. Then they heard a thump and a loud “Ow!”",
+    "Hanna and Mats found him sitting in the snow at the bottom of the slope, one ski still on his foot and the other stuck in a bush. His face was pale. “It’s my ankle,” he said through his teeth. “I think it’s broken. I think my whole leg is broken. I think I’ll have to live in this bush forever.”",
+    "Hanna felt her heart start to race. Then, almost without thinking, she heard Turid’s voice in her head. Stop. Think. Act. She took a deep breath. “You’re not going to live in a bush,” she said. “You’re talking, so you’re breathing. That’s a good start.”",
+    "She knelt down beside him and carefully took off his other ski. “Can you move your toes?” she asked. Jonas [wiggled|vrikket på] them inside his boot and winced. “Yes. But it hurts.” Hanna decided not to take off the boot, because Turid had said that a tight boot could support a [swollen|hoven] ankle until you got help. “I think it’s [sprained|forstuet], not broken,” she said. “But you mustn’t walk on it.”",
+    "Mats had already taken out his phone. “Should I call 113?” he asked. Hanna thought about it. Jonas was awake, he wasn’t bleeding, and they were only about fifteen minutes from the road. “Call your dad first,” she said. “He can meet us at the car park. If it gets worse, we call 113.”",
+    "While Mats was on the phone, Hanna opened the small [first aid kit|førstehjelpsskrin] she had kept in her backpack ever since the course. Jonas stared at it. “You actually carry that around?” “Of course,” said Hanna, and she cleaned a scratch on his cheek where the bush had caught him.",
+    "Getting down to the car park took much longer than fifteen minutes. Jonas hopped on one leg with an arm around each of their shoulders, and every few metres they had to stop and rest. To keep his mind off the pain, Hanna asked him questions about everything she could think of: his favourite football team, the worst Christmas present he had ever got, whether he would rather have fins or wings. By the time they saw the headlights of Mats’s dad’s car, Jonas was almost laughing.",
+    "At the [emergency clinic|legevakten], a doctor examined the ankle and confirmed that it was a bad sprain. “Whoever looked after you did a good job,” she said, as she handed Jonas a pair of crutches. Jonas pointed at Hanna. “She did. She’s got a badge.”",
+    "When school started again in January, Jonas told the story to anyone who would listen, and he [exaggerated|overdrev] a little more every time. By Wednesday, the slope had become a cliff and the bush had become a forest. But at the end of the story, he always said the same thing. “Maybe that first aid course wasn’t so useless after all.” And when Ms Lunde asked who wanted to take the advanced course in spring, his hand was the first one in the air."
+   ]
+  },
+  {
+   "id": "auto-2026-12-27-2",
+   "title": "Live from Room 14",
+   "auto": true,
+   "paras": [
+    "Every Friday at lunchtime, the speakers in the corridors of Fjellvik School [crackled|knitret], and a voice said, “Good afternoon, and welcome to Radio Fjellvik!” The voice belonged to Oskar, who was in seventh grade and took the school radio very seriously.",
+    "The radio station was really just an old [microphone|mikrofon], a laptop and a mixing desk in Room 14, a small room at the end of the corridor that used to be a storage cupboard and still smelled faintly of floor polish. Oskar ran it with his best friend Leila, who was in charge of the music and the jokes, and a quiet boy from sixth grade called Emil, who mostly pressed the buttons.",
+    "The week before the winter holiday, they had planned their biggest show yet. Leila had written a quiz, Emil had recorded the sound of the school’s ancient coffee machine for a competition called ‘Guess the Noise’, and Oskar had managed to get an interview with the headteacher, Mr Bakke, about the new climbing wall in the gym.",
+    "“Five minutes,” said Emil, looking at the clock. Oskar adjusted his headphones. Leila lined up the first song. Everything was ready. Then Mr Bakke’s head appeared round the door. “I’m terribly sorry,” he said, “but there’s a [leak|lekkasje] in the staff room, and I have to deal with it. Can we do the interview another day?”",
+    "The door closed. The three of them stared at each other. “That was eleven minutes of the show,” said Leila slowly. “What are we going to fill eleven minutes with?” “The noise competition?” Emil suggested. “That’s two minutes,” said Oskar. “Three if people guess slowly.” The clock on the wall said one minute to twelve.",
+    "“We could just play more music,” said Leila. Oskar shook his head. “Radio Fjellvik is not a playlist. It’s [journalism|journalistikk].” Leila rolled her eyes, but she was smiling. Then Emil, who almost never said anything, cleared his throat. “We could [interview|intervjue] someone else,” he said. “Live. Whoever walks past the door.”",
+    "It was such a strange idea that nobody could think of a reason not to do it. At exactly twelve o’clock, Oskar pressed the red button. “Good afternoon, and welcome to Radio Fjellvik!” he said in his best radio voice. “Today we have a very special programme. We are going to talk to the most interesting people in this school. We just don’t know who they are yet.”",
+    "Leila opened the door and peered into the corridor. The first person to walk past was a girl from third grade carrying a recorder. Within thirty seconds, she was sitting in front of the microphone, explaining in great detail why the school should have a pet goat. “It could eat the grass, so nobody would have to cut it,” she said. “And it could eat the fish cakes from the canteen as well.” Somewhere down the corridor, a whole class burst out laughing.",
+    "The second guest was the caretaker, Ruth, who had come to see why the door of Room 14 kept opening and closing. It turned out that she had been a sailor before she became a caretaker, and she told a story about a seagull that stole a whole sandwich from her hand on the deck of a ship. She told it in such a calm, [matter-of-fact|saklig] voice that Emil laughed too hard to press any buttons at all.",
+    "By now, people had started to gather outside the door. A group of fifth-graders wanted to sing a song they had [made up|diktet opp] about the school bus. A teacher wanted to tell everyone about a lost blue scarf. The kitchen staff sent a note saying they were listening, and that the pancakes on Thursday had not been burnt, they had been extra crispy. Leila read the note out loud in a very dramatic voice, and Oskar laughed so much that he had to switch off his microphone.",
+    "Then, with two minutes left, Mr Bakke came back. His trousers were wet up to the knees, and he looked tired. “I heard you on the speaker in the staff room,” he said. “While I was holding a bucket.” Oskar swallowed. “Are we in trouble?” Mr Bakke sat down in front of the microphone. “Not at all,” he said. “But I would like to [complain|klage] about the leak. Live, if that’s all right.”",
+    "So the last two minutes of the show were Mr Bakke describing the [disaster|katastrofe] in the staff room: the dripping pipe, the soggy biscuits and the teacher who had tried to stop the water with a rolled-up newspaper. When the final song started playing, the whole corridor outside Room 14 broke into applause.",
+    "After the holiday, Radio Fjellvik had a new [regular feature|fast innslag]. It was called ‘Who’s at the Door?’, and nobody, not even Oskar, ever knew who would be on it. It quickly became the most popular part of the show, more popular than the quiz, more popular than the jokes, and much more popular than the coffee machine.",
+    "“The best things happen when your plans fall apart,” Leila said afterwards, as they were packing up. Oskar thought about it for a moment. “Don’t say that on air,” he said. “Mr Bakke might cancel the next interview on purpose.” Emil pressed one last button, and the little red light went out."
+   ]
+  },
+  {
    "id": "auto-2026-12-26-1",
    "title": "The Night the Curtain Would Not Open",
    "auto": true,
@@ -3198,52 +3245,6 @@
     "At the prize-giving, the girl with the red mittens won first [prize|premie] for the biggest fish, and everybody clapped. Then the man with the loudspeaker cleared his throat. “And this year,” he announced, “for the first time ever, we have a special prize for the smallest fish of the day. It goes to Jonas, aged eleven, and his perch, aged… well, quite young!”",
     "Jonas walked up to collect a small wooden medal shaped like a fish. Then he went back to the hole and [gently|forsiktig] tipped the bucket. The little perch flicked its tail once and vanished into the dark water.",
     "On the way home under the first stars, Jonas was quiet for a long time. “Grandma,” he said finally, “can we come back next year?” “Of course,” said Grandma. “But I should warn you. Next year I’m going to catch a bigger one than you.” “We’ll see about that,” said Jonas, and grinned."
-   ]
-  },
-  {
-   "id": "auto-2026-12-17-1",
-   "title": "The Wrong Track on Ski Day",
-   "auto": true,
-   "paras": [
-    "Every December, the whole school at Lia went up to the forest for Ski Day. There were hot dogs, a bonfire and a race for every class. Oskar had been looking forward to it for weeks, mostly because of the hot dogs.",
-    "He was not the fastest skier in 6B. He was not the slowest either. He was, as his teacher kindly put it, “a skier with his own style.” Oskar’s own style mostly involved falling over in interesting ways.",
-    "“Remember,” said Ms Berg at the start line, “follow the red [ribbons|bånd]. Red ribbons all the way. If you see blue ribbons, that is the long track for the older pupils. Do not follow the blue ones.”",
-    "Oskar [nodded|nikket]. Red. Easy. He [bent|bøyde] his knees, gripped his poles and waited for the whistle.",
-    "When it blew, twenty-four skiers shot forward at once. Poles clicked, skis hissed, and somebody behind Oskar shouted, “Go, go, go!” For the first few minutes, everything went well. He was in the middle of the group, and he had not fallen once.",
-    "Then came the first long [downhill|nedoverbakke]. Oskar went faster and faster, and his hat slid down over his eyes. By the time he had pushed it back up, the others had disappeared around a bend. In front of him, the track split in two. There was a ribbon on each side, but both were covered in frost, and in the grey winter light he could not tell which one was red.",
-    "“Left,” Oskar decided, because left felt lucky.",
-    "Left was not lucky. The track went up. And up. And up some more. Oskar [panted|peste], and his legs began to burn. After a while, he realised that there were no other ski tracks in front of him, only the tiny footprints of a hare.",
-    "At the top of the hill, he stopped and looked around. Far below, he could see smoke from the bonfire and lots of small, coloured dots that had to be his classmates. He was on the blue track. He was on the very long track. He was, if he was honest, a little bit lost.",
-    "Just then, someone came gliding up behind him. It was a tall girl from tenth grade with a race number on her chest. She [frowned|rynket pannen]. “Are you in the race for the big pupils?” she asked. “Not on purpose,” said Oskar. The girl [giggled|fniste]. “Well, there is only one way back from here. You might as well come with me. It is all downhill now.”",
-    "That sounded wonderful. It was not entirely true. The way down was steep, narrow and full of [bumps|humper]. Oskar [wobbled|vaklet] all over the place. He fell twice, once into a soft pile of snow and once into a much less soft spruce tree. Each time, the girl waited for him. “Bend your knees more!” she called. “Look where you want to go, not where you are scared of going.”",
-    "Oskar tried it. He bent his knees until he was almost sitting down. He looked at the track instead of the trees. And suddenly, it worked. He swooped round a corner, past a frozen stream, and shot out of the forest right at the finish line.",
-    "The whole of 6B turned to stare. A few of them were already eating hot dogs. Ms Berg looked at her stopwatch, then at Oskar, then back at her stopwatch. “Oskar,” she said slowly, “you have been missing for forty minutes.” “I know,” said Oskar, still out of breath. “I took the [scenic|naturskjønne] route.”",
-    "Everybody laughed, and Ms Berg laughed too. The tall girl skied past and gave him a thumbs-up. “He did the whole blue track,” she told the teacher. “Seven kilometres. Not bad for a sixth-grader.”",
-    "Oskar did not win the race. In fact, he came last in his class by a very long way. But that afternoon, while he sat by the bonfire with two hot dogs and very tired legs, people kept coming over to ask him about the big hill. And when the prizes were handed out, Ms Berg made up a brand-new one just for him: a paper medal that said Best Explorer.",
-    "He kept it on his bedroom wall for years. And from that day on, whenever he came to a place where the track split in two, he stopped, pushed up his hat and checked the colour of the ribbons very, very carefully."
-   ]
-  },
-  {
-   "id": "auto-2026-12-17-2",
-   "title": "The Troll Who Never Spoke",
-   "auto": true,
-   "paras": [
-    "Every year, the fifth graders at Bakken School put on a Christmas play for the whole village. This year it was a fairy tale about a lost star, a grumpy king and a forest full of trolls. Everybody wanted a big part. Everybody except Nora.",
-    "Nora was not much of a talker. She talked to her dog, to her best friend Amir and sometimes to the cat next door. But the thought of standing on a stage in front of a hundred people tied her stomach into a [knot|knute]. So when Mr Dahl handed out the parts, she was secretly glad to be Troll Number Three. Troll Number Three had no lines at all.",
-    "“You just stand at the back and look trollish,” Amir [whispered|hvisket]. He was playing the king and had about a thousand lines. “You’re so lucky.”",
-    "Nora [shrugged|trakk på skuldrene]. She did feel lucky. But during the rehearsals, she noticed something strange. Standing at the back with nothing to say, she had plenty of time to listen. And because she listened, she slowly learned everybody’s lines: the king’s, the star’s, the old woman’s, even the trolls’ song. She did not mean to. The words just stuck.",
-    "The evening of the play arrived. The gym had been turned into a dark forest with paper trees and tiny lights. Parents squeezed onto the benches, and little brothers and sisters sat on the floor at the front.",
-    "Behind the [curtain|sceneteppet], Amir was walking in circles. “What if I forget everything?” he said. “You won’t,” said Nora. “You know it better than anyone.” He did not look convinced. He kept mumbling his first line over and over, and he had pulled his paper crown so far down that it almost covered his eyebrows. Nora straightened it for him and gave him a thumbs-up.",
-    "The play started well. The star fell from the sky. The trolls stomped and growled, and Nora growled very well indeed. Then the king came on, wearing a crown made of gold paper, and sat down on his [throne|trone].",
-    "He opened his mouth. Nothing came out.",
-    "The hall went completely silent. Somebody’s grandfather coughed. Amir stared out at the audience, and Nora could see that his hands were shaking. Every single word had flown out of his head.",
-    "Nora knew the line. It was “Who dares to wake the king in the middle of winter?” She could see the words as clearly as if they were painted on the wall. But trolls did not speak in this play. And Nora did not speak on stages.",
-    "She thought about it for exactly two seconds. Then she [tiptoed|listet seg] forward on her big furry troll feet, [knelt|knelte] beside the throne and pretended to scratch her ear. “Who dares to wake the king in the middle of winter?” she whispered, right next to his ear.",
-    "Amir blinked. Then he jumped up so suddenly that his crown slid down over one eye. “WHO DARES TO WAKE THE KING IN THE MIDDLE OF WINTER?” he thundered. The audience burst out laughing, because it looked as if the troll had reminded him. Which, of course, she had. A small boy in the front row shouted, “The troll is helping!”",
-    "From then on, every time Amir stopped, Nora was there. She shuffled across the stage, pretended to look for fleas in her fur and pretended to sniff the king’s boots, and somewhere in all that troll business, she always whispered the first few words. The audience loved it. They thought it was all part of the play.",
-    "When it was over, the applause was so loud that the paper trees shook. Mr Dahl walked onto the stage, [beaming|strålende fornøyd]. “I have just one thing to say,” he announced. “Troll Number Three was never supposed to move. She was never supposed to say a single word. And she was the best thing in the whole show.”",
-    "Everybody turned to look at Nora. Her face was as red as the king’s cloak, but this time the knot in her stomach did not come. Instead, she felt warm all the way down to her furry troll feet.",
-    "Afterwards, Amir found her by the coat hooks. “You saved me,” he said. “You didn’t say anything for three months of rehearsals, and then you saved me.” Nora pulled off her troll nose and grinned. “I was listening,” she said. “Somebody has to.”"
    ]
   },
   {
