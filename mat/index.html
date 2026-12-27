@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-27-2150">
+<meta name="versjon" content="2026-12-27-2200">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -155,7 +155,7 @@ const utenTall=n=>n.trim().replace(FORAN,'').replace(BAK,'').trim()||n,brok=t=>t
 const ENKEL={bokser:'boks',poser:'pose',pakker:'pakke',pk:'pakke',flasker:'flaske',kartonger:'kartong',ruller:'rull',begre:'beger',fileter:'filet',gram:'g',liter:'l'},en=e=>{e=(e||'').trim().toLowerCase();return ENKEL[e]||e};
 const mengde=n=>{const m=n.trim().match(FORAN)||n.trim().match(BAK);return m?{n:brok(m[1]),e:en(m[2])}:null};
 // Mengden i varens egen enhet, eller null når de ikke kan sammenlignes (400 g mot 1 pakke)
-const VEKT={g:['v',1],kg:['v',1000],dl:['l',1],l:['l',10]},iVare=(m,v)=>{if(!m||!telles(v))return null;const a=m.e,b=en(enh(v));if(a===b)return m.n;const x=VEKT[a],y=VEKT[b];if(x&&y)return x[0]===y[0]?m.n*x[1]/y[1]:null;if(x||y||a==='ss'||a==='ts'||b==='ss'||b==='ts')return null;return!a||a==='stk'||!b||b==='stk'?m.n:null};
+const VEKT={g:['v',1],kg:['v',1000],dl:['l',1],l:['l',10]},iVare=(m,v)=>{if(!m||!telles(v))return null;const a=m.e,b=en(enh(v));if(a===b)return m.n;/* «10 poteter» er ti stykker, ikke ti poser */if((!a||a==='stk')&&/^frukt/i.test(v.c||'')&&/^(pose|pakke|nett|boks|kartong|kg)$/.test(b))return null;const x=VEKT[a],y=VEKT[b];if(x&&y)return x[0]===y[0]?m.n*x[1]/y[1]:null;if(x||y||a==='ss'||a==='ts'||b==='ss'||b==='ts')return null;return!a||a==='stk'||!b||b==='stk'?m.n:null};
 const tett=i=>i.replace(/-/g,'');
 const passer=n=>{const id=slug(utenTall(n)),t=TYPER.find(([a])=>a.test(id)),l=Object.keys(V).filter(i=>i===id||tett(i)===tett(id)||i===id+'er'||i===id+'r'||i+'er'===id||t&&t[1].test(i));const f=l.filter(i=>V[i].lager);return f.length?f:l.includes(id)?[id]:l};
 const stat=n=>{const p=passer(n),f=p.filter(i=>V[i].lager);if(!f.length)return{s:-2,p};const m=mengde(n),k=f.map(i=>[i,iVare(m,V[i])]).filter(x=>x[1]!=null);
