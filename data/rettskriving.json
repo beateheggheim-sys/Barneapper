@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-28",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "hvilken",
+       "vilken",
+       "hvilkken"
+      ],
+      [
+       "skjønn",
+       "sjønn",
+       "skjøn"
+      ],
+      [
+       "rakett",
+       "raket",
+       "rakkett"
+      ],
+      [
+       "sted",
+       "ste",
+       "stedd"
+      ]
+     ],
+     "og": [
+      [
+       "Romvesenet vinket ___ smilte til oss.",
+       "og"
+      ],
+      [
+       "Hun drømmer om ___ fly til månen.",
+       "å"
+      ],
+      [
+       "Det er kaldt ute, så husk ___ ta på deg lue.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "unnskyld",
+       "unskyld",
+       "unnskylld"
+      ],
+      [
+       "sjalu",
+       "skjalu",
+       "sjallu"
+      ],
+      [
+       "hemmelighet",
+       "hemmelihet",
+       "hemmlighet"
+      ],
+      [
+       "krangle",
+       "krangele",
+       "kranngle"
+      ]
+     ],
+     "og": [
+      [
+       "Venninnene ga hverandre en klem ___ ble venner igjen.",
+       "og"
+      ],
+      [
+       "Det er modig ___ si unnskyld.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ du sier unnskyld, blir hun nok glad igjen.",
+       "Når"
+      ],
+      [
+       "Vi er bestevenner ___, selv om vi kranglet i går.",
+       "nå"
+      ],
+      [
+       "Jeg spurte ___ vi kunne leke sammen igjen.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "lojalitet",
+       "loyalitet",
+       "lojallitet"
+      ],
+      [
+       "misforståelse",
+       "misforstålse",
+       "missforståelse"
+      ],
+      [
+       "satellitt",
+       "sattelitt",
+       "satelitt"
+      ],
+      [
+       "konflikt",
+       "konflickt",
+       "kongflikt"
+      ]
+     ],
+     "dem": [
+      [
+       "Vennene mine kranglet, men jeg hjalp ___ å bli enige igjen.",
+       "dem"
+      ],
+      [
+       "___ som vil være med i romklubben, må melde seg på i dag.",
+       "De"
+      ],
+      [
+       "Tvillingene sa at ___ ville bygge et romskip av papp.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "stjerneskudd",
+       "stjerne skudd",
+       "stjerne-skudd"
+      ],
+      [
+       "romstasjon",
+       "rom stasjon",
+       "rom-stasjon"
+      ],
+      [
+       "nyttårsforsett",
+       "nyttårs forsett",
+       "nyttårs-forsett"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-27",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "julemarked",
        "jule marked",
        "jule-marked"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-14",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "hjelm",
-       "jelm",
-       "gjelm"
-      ],
-      [
-       "hvile",
-       "vile",
-       "hville"
-      ],
-      [
-       "skjorte",
-       "sjorte",
-       "kjorte"
-      ],
-      [
-       "sommer",
-       "somer",
-       "sommmer"
-      ]
-     ],
-     "og": [
-      [
-       "Morfar lærte meg ___ bruke hammer.",
-       "å"
-      ],
-      [
-       "Hun malte fuglekassen rød ___ hvit.",
-       "og"
-      ],
-      [
-       "Det er ikke farlig ___ spørre om hjelp.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "samtidig",
-       "samtidi",
-       "samtiddig"
-      ],
-      [
-       "forresten",
-       "foresten",
-       "forressten"
-      ],
-      [
-       "iallfall",
-       "ialfall",
-       "iallfal"
-      ],
-      [
-       "hjemmefra",
-       "jemmefra",
-       "hjemefra"
-      ]
-     ],
-     "og": [
-      [
-       "Vi slo opp teltet ___ krøp inn i soveposene.",
-       "og"
-      ],
-      [
-       "Det tok lang tid ___ tenne bålet.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "___ det blir mørkt, tenner vi lommelykten.",
-       "Når"
-      ],
-      [
-       "Vi må gå hjem ___, for det har begynt å regne.",
-       "nå"
-      ],
-      [
-       "___ står teltet endelig!",
-       "Nå"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "eksplosjon",
-       "eksplosion",
-       "ekplosjon"
-      ],
-      [
-       "intelligent",
-       "inteligent",
-       "intelligennt"
-      ],
-      [
-       "akkurat",
-       "akurat",
-       "akkuratt"
-      ],
-      [
-       "presentasjon",
-       "presentasion",
-       "presentasjonn"
-      ]
-     ],
-     "dem": [
-      [
-       "Vi lånte ___ teltet vårt i sommer.",
-       "dem"
-      ],
-      [
-       "___ hadde aldri sett nordlys før.",
-       "De"
-      ],
-      [
-       "Treneren sa at ___ måtte varme opp før kampen.",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "sovepose",
-       "sove pose",
-       "sove-pose"
-      ],
-      [
-       "ryggsekk",
-       "rygg sekk",
-       "rygg-sekk"
-      ],
-      [
-       "skrutrekker",
-       "skru trekker",
-       "skru-trekker"
       ]
      ]
     }

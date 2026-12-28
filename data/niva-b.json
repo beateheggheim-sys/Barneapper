@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-28",
+   "name": "Dagens gloser: Vennskap og uenighet (28. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "å stole på",
+     "en": "to trust"
+    },
+    {
+     "no": "å be om unnskyldning",
+     "en": "to apologise/to apologize"
+    },
+    {
+     "no": "å tilgi",
+     "en": "to forgive"
+    },
+    {
+     "no": "å komme godt overens",
+     "en": "to get along/to get on"
+    },
+    {
+     "no": "å krangle",
+     "en": "to argue/to quarrel"
+    },
+    {
+     "no": "å bli venner igjen",
+     "en": "to make up"
+    },
+    {
+     "no": "å erte",
+     "en": "to tease"
+    },
+    {
+     "no": "å støtte",
+     "en": "to support"
+    },
+    {
+     "no": "å trøste",
+     "en": "to comfort"
+    },
+    {
+     "no": "å muntre opp",
+     "en": "to cheer up"
+    },
+    {
+     "no": "å inkludere",
+     "en": "to include"
+    },
+    {
+     "no": "å holde utenfor",
+     "en": "to leave out"
+    },
+    {
+     "no": "å holde et løfte",
+     "en": "to keep a promise"
+    },
+    {
+     "no": "lojal",
+     "en": "loyal"
+    },
+    {
+     "no": "en misforståelse",
+     "en": "a misunderstanding"
+    },
+    {
+     "no": "bestevenn",
+     "en": "best friend"
+    },
+    {
+     "no": "å savne",
+     "en": "to miss"
+    },
+    {
+     "no": "en klassekamerat",
+     "en": "a classmate"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-27",
    "name": "Dagens gloser: Førstehjelp og skader (27. desember)",
    "auto": true,
@@ -1056,89 +1135,6 @@
     {
      "no": "romstasjon",
      "en": "space station"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-14",
-   "name": "Dagens gloser: Campingtur og friluftsliv (14. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "telt",
-     "en": "tent"
-    },
-    {
-     "no": "sovepose",
-     "en": "sleeping bag"
-    },
-    {
-     "no": "liggeunderlag",
-     "en": "sleeping mat/sleeping pad"
-    },
-    {
-     "no": "å slå opp teltet",
-     "en": "to pitch the tent/to put up the tent"
-    },
-    {
-     "no": "bål",
-     "en": "campfire/bonfire"
-    },
-    {
-     "no": "å tenne bål",
-     "en": "to light a fire"
-    },
-    {
-     "no": "å slukke bålet",
-     "en": "to put out the fire"
-    },
-    {
-     "no": "ved",
-     "en": "firewood"
-    },
-    {
-     "no": "fyrstikker",
-     "en": "matches"
-    },
-    {
-     "no": "lommelykt",
-     "en": "torch/flashlight"
-    },
-    {
-     "no": "kompass",
-     "en": "compass"
-    },
-    {
-     "no": "ryggsekk",
-     "en": "rucksack/backpack"
-    },
-    {
-     "no": "fjellstøvler",
-     "en": "hiking boots"
-    },
-    {
-     "no": "sti",
-     "en": "path/trail"
-    },
-    {
-     "no": "å gå seg vill",
-     "en": "to get lost"
-    },
-    {
-     "no": "mygg",
-     "en": "mosquito"
-    },
-    {
-     "no": "myggmiddel",
-     "en": "insect repellent"
-    },
-    {
-     "no": "vanntett",
-     "en": "waterproof"
-    },
-    {
-     "no": "lommekniv",
-     "en": "penknife/pocket knife"
     }
    ]
   },
@@ -2811,6 +2807,47 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-28-1",
+   "title": "The Note in the Pencil Case",
+   "auto": true,
+   "paras": [
+    "Maja and Selma had been best friends since the very first day of school, when they discovered that they both hated raisins and loved horses. For five years they had walked to school together and saved each other a seat on the bus. So when Selma walked straight past Maja’s desk one grey Monday morning without even saying hello, Maja felt as if someone had poured cold water down her back.",
+    "“Hi,” Maja tried at break time. Selma was standing by the climbing frame with two girls from the other class. She [glanced|kikket] at Maja, then turned away and said something that made the others giggle. Maja’s cheeks burned. She walked to the far end of the playground and pretended to be very interested in a puddle.",
+    "At lunch it got worse. When Maja came over with her lunch box, the chair next to Selma was suddenly taken by a jacket. “That seat’s saved,” Selma said quietly, without looking up. Maja sat down alone by the window and chewed her sandwich without tasting it.",
+    "That evening her older brother, Tobias, knocked on her door and came in without waiting for an answer, as usual. “Why do you look like a [grumpy|gretten] owl?” he asked. Maja told him everything. Tobias listened, which was unusual for him, and then he sat down on the end of the bed.",
+    "“Did something happen last week?” he asked. Maja thought hard. On Friday, they had been working on a group project about the solar system. Selma had been [absent|borte] with a cold, so Maja had finished the poster with Jonas and Amir. She had even written Selma’s name on it, so that she would get [credit|æren] too.",
+    "“Did you tell her you’d finished it without her?” Tobias asked. Maja opened her mouth and then closed it again. She hadn’t. “Well,” Tobias said, standing up, “if my best friend did our project with other people, I might feel a bit [left out|holdt utenfor].” He paused at the door. “Just a theory. I’m very wise.” Maja threw a pillow at him, but she was smiling a little.",
+    "The next morning Maja wrote a note: “Selma, I’m sorry I didn’t tell you about the poster. I wasn’t trying to leave you out. I put your name on it because it was OUR project. Can we talk? From Maja.” She folded it into a tiny square, the way they always did, and slipped it into Selma’s pencil case before the first lesson.",
+    "Maths went on for ever. Selma didn’t open the pencil case until the very end of the lesson. Maja watched her unfold the square, read it, and read it again. Selma’s face changed. She didn’t look angry any more. She looked confused.",
+    "At break, Selma came over to the bench where Maja was sitting. “What poster?” she asked. Maja blinked. “The solar system poster. I did it with Jonas and Amir when you were ill.” Selma sat down slowly. “I didn’t even know about the poster,” she said. “That’s not why I was upset.”",
+    "“Then why?” Maja asked. Selma looked down at her boots. “Lina told me you said I was boring,” she [mumbled|mumlet]. “She said you wanted a new best friend.” Maja’s mouth fell open. “I never said that!” Then she remembered. “Wait. On Friday, Amir asked me what I wanted for my birthday, and I said a new [board game|brettspill], because ours is so boring. Lina was sitting right behind us.”",
+    "For a moment they just stared at each other. Then Selma started to laugh, and Maja laughed too, so hard that the teacher on duty looked over to check they were all right. “I was angry with you for three days because of a board game,” Selma gasped. “It was a really boring board game,” Maja said, and they laughed even more.",
+    "When they had calmed down, Selma became serious. “I’m sorry,” she said. “I should have asked you instead of believing a [rumour|rykte]. I should have [trusted|stolt på] you.” Maja nodded. “And I should have told you about the poster. We both made mistakes.” “So you [forgive|tilgir] me?” Selma asked. “Only if you forgive me,” said Maja.",
+    "The next day, Maja brought the poster to school. Selma studied it for a long time. “You spelt Jupiter wrong,” she said. It was true. Selma took out a pen and fixed it, and then, in the corner, she drew two tiny horses next to the planet. “There,” she said. “Now it’s really ours.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-28-2",
+   "title": "The Blinking Light on the Mountain",
+   "auto": true,
+   "paras": [
+    "The cabin was so far up the valley that the road stopped two kilometres before it, and the last part had to be done on skis, pulling the luggage behind on a sledge. Eirik and his cousin Hedda had spent every Christmas holiday there for as long as they could remember. There was no internet and no TV, so the evenings were long, dark and full of card games.",
+    "It was Hedda who noticed the light first. They were brushing their teeth by the window on the third night when she suddenly froze. “Look,” she said, spraying a bit of toothpaste on the glass. High up on the [slope|fjellsiden] across the valley, where there were no cabins and no roads, a tiny yellow light was blinking.",
+    "“It’s probably a star,” Eirik said. “Stars don’t blink in a pattern,” Hedda replied. She was right. The light blinked three times quickly, then three times slowly, then three times quickly again. Then it was dark for a while, before the whole thing started again. Eirik felt a [shiver|grøsning] go down his back, and it wasn’t only because the floor was cold.",
+    "“Short, short, short, long, long, long, short, short, short,” Hedda whispered. “That’s SOS. Somebody needs help!” They ran into the living room, where Grandpa was reading by the fireplace and Aunt Kari was doing a crossword. Grandpa came to the window and watched the light for a long time with a deep [frown|rynke i pannen].",
+    "“That’s up by the old reindeer hunters’ [hut|bu],” he said finally. “Nobody has used it for years.” Aunt Kari was already reaching for her phone, but of course there was no signal. “We could ski over to the farm and call from there,” she said. “But it would take an hour in the dark.”",
+    "“If someone is hurt up there, an hour matters,” Grandpa said. “But let’s be sure first.” He took the big torch from the hook by the door, opened the window and flashed it three times towards the mountain. Everyone held their breath. Across the valley, the yellow light stopped. Then it blinked back, three times.",
+    "“Someone is definitely there,” Hedda said. Her voice was [trembling|skalv] a little. Aunt Kari pulled on her ski boots. “I’m going to the farm,” she decided. “Eirik, you come with me. Hedda, you stay with Grandpa and keep answering the light, so they know we have seen them.”",
+    "The trip to the farm felt endless. The snow squeaked under their skis, and their [headlamps|hodelykter] made two small circles of light in the huge darkness. Eirik kept thinking about the person on the mountain. Were they injured? Were they freezing? He tried to ski faster, even though his legs were burning.",
+    "The farmer, a tall woman called Solveig, opened the door in her dressing gown. When she heard the story, she didn’t laugh or ask a lot of questions. She simply picked up the phone and called the [rescue service|redningstjenesten]. Then she made them hot chocolate while they waited.",
+    "Less than an hour later, they heard a helicopter. Its powerful searchlight swept across the mountain like a giant finger, then stopped and [hovered|svevde] over the old hut. Eirik pressed his face against the kitchen window. He could hardly breathe.",
+    "The next morning, Solveig came over to the cabin on her snowmobile to tell them the news herself. The light had come from two young skiers on a long trip across the mountains. One of them had fallen and hurt her [ankle|ankel] badly, and their phones had died in the cold. They had found the old hut and used a headlamp to send the only signal they knew.",
+    "“The rescue team said they were very lucky,” Solveig said. “It’s not often that anyone looks at that mountain in the middle of the night.” She winked at Hedda. “Especially not while brushing their teeth.” Hedda went bright red, and everyone laughed.",
+    "A week after they had come home, a letter arrived. Inside was a card with a drawing of a mountain, a hut and a tiny blinking light. “To the two [detectives|detektivene] at the cabin,” it said. “Thank you for noticing. The ankle is getting better. Next winter we will bring better batteries, and maybe a better plan.”",
+    "Hedda pinned the card above her bed. And every time they went back to the cabin after that, she and Eirik always looked out of the window before going to sleep, just in case."
+   ]
+  },
+  {
    "id": "auto-2026-12-27-1",
    "title": "The First Aid Badge",
    "auto": true,
@@ -3200,51 +3237,6 @@
     "On the last morning of the holiday, they had to catch an early train. His mum came out of the bathroom in a hurry, expecting to drag Jonas out of bed. Instead, he was standing by the door, fully dressed, with his jacket on and his bag packed. She was so [astonished|forbløffet] that she nearly dropped her toothbrush.",
     "Aunt Solveig hugged him goodbye in the hallway, right next to the grandfather clock. “Tell me,” she said quietly, with a [twinkle|glimt] in her eye, “did the old clock give you some extra time?”",
     "Jonas looked at the pendulum, swinging slowly backwards and forwards. “No,” he said with a grin. “I think it just showed me how long a minute really is.” And for the first time in his life, Jonas was the first one at the station."
-   ]
-  },
-  {
-   "id": "auto-2026-12-18-1",
-   "title": "The Heaviest Suitcase",
-   "auto": true,
-   "paras": [
-    "The alarm went off at half past four in the morning, and Sigrid groaned into her pillow. It was still pitch dark outside, and the street lamps made orange circles on the snow. “Why do planes always leave so [early|tidlig]?” she mumbled, but nobody answered. Downstairs, her little brother Theo, who was seven, was singing a song about reindeer at the top of his voice.",
-    "They were flying north to Lofoten to spend Christmas with Grandma and Grandpa. Sigrid had packed her suitcase the night before, very carefully. She had laid out exactly what she needed: two pairs of jeans, three sweaters, her woolly socks, a book, and the presents she had made for her grandparents. When she had zipped it shut, it had felt pleasantly light.",
-    "But when she carried it down the stairs, something was wrong. The suitcase bumped against every step, and by the time she reached the hall, her arms were aching. “Dad,” she said, frowning, “did you put something in my suitcase?” “Not me,” said Dad, pouring coffee into a flask. “Maybe it just feels [heavy|tung] because you’re half asleep.”",
-    "Sigrid wasn’t convinced, but there was no time to argue. The taxi was already waiting, and soon they were driving along the dark, empty roads towards the airport. Theo fell asleep almost immediately, with his mouth open and his woolly hat pulled down over his eyes.",
-    "At the airport, the queue for the bag drop was long. When it was finally their turn, Dad lifted his own bag onto the belt. Twenty kilos. Then Sigrid heaved hers up, and the numbers on the little screen jumped and wobbled before they stopped. “Twenty-six kilos,” said the woman behind the counter, raising her eyebrows. “I’m afraid the limit is twenty-three. You’ll have to pay extra or take something out.”",
-    "Dad stared at the suitcase. Sigrid stared at Dad. Then, slowly, they both turned to look at Theo, who was suddenly very interested in his shoelaces. “Theo,” said Sigrid in her most patient voice, “is there anything you want to tell us?”",
-    "Theo shuffled his feet. “Maybe,” he said. “It’s a [surprise|overraskelse] for Grandpa. You’re not allowed to look.” “We have to look,” said Dad. “Otherwise it’s going to be a very expensive surprise.”",
-    "They pulled the suitcase off the belt and opened it on the floor, right there in the middle of the departure hall. Under Sigrid’s neatly folded sweaters lay a lumpy cloth bag. Dad untied it, and out rolled stones. Dozens of them. Grey ones and white ones, round ones and [rough|ru] ones with sharp edges, a striped one, and one that [sparkled|glitret] under the bright lights.",
-    "“Theo!” Sigrid cried. “That’s your whole stone collection!” “Grandpa said he misses the stones from the forest near our house,” Theo explained, his cheeks turning pink. “He says the stones on his beach all look the same. So I wanted to give him all of mine. Every single one.”",
-    "Sigrid opened her mouth to say something cross, but then she closed it again. It was, she had to admit, a rather sweet idea. A few people in the queue were smiling.",
-    "“Here’s the problem,” Dad said gently, crouching down. “The plane can only carry so much. If we take all of these, it will cost more than the tickets. So you need to choose. Just one stone, the very best one, and Grandpa will know how much you thought about him.” Theo picked up the striped stone, then the sparkly one, then a flat grey one, and put each of them down again. Somewhere a voice announced that boarding would soon begin.",
-    "In the end, Sigrid knelt down beside him. “What about this one?” she said, holding up a small, flat stone with a white line that went all the way round it, like a ribbon. “It looks as if it’s already wrapped.” Theo’s eyes went [wide|store]. “That’s the one,” he whispered.",
-    "Dad stuffed the rest of the stones into his coat pockets. “They’re coming back home with us after Christmas,” he said firmly. “In my pockets. Every single one.” As they walked towards security, he clinked and clanked like a knight in armour, and Sigrid laughed so much that she had to lean against a pillar.",
-    "That afternoon, the little plane came down through the clouds and landed on a [narrow|smal] runway squeezed between the mountains and the sea. Grandpa was waiting in the tiny arrivals hall, in his old blue hat. Theo ran straight into his arms. Then he pulled the ribbon stone out of his pocket. “Merry Christmas, Grandpa. It’s from home. I chose it myself.”",
-    "Grandpa turned the stone over in his big hands for a long time without saying anything. Then he laughed, reached into his own pocket and took out another stone. It was dark and [smooth|glatt] from the sea, and a thin white line went all the way round it. “I found this on the beach last week,” he said. “I’ve been keeping it for you.”",
-    "Theo held the two stones side by side. They were almost exactly the same. Sigrid looked at her suitcase, then at Dad’s bulging pockets, and grinned. “Well,” she said, “at least this present was [light|lett] enough.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-18-2",
-   "title": "The Smallest Fish on the Lake",
-   "auto": true,
-   "paras": [
-    "Every year on the last Saturday before Christmas, the village held an [ice fishing|isfiske] contest on the big lake behind the church, and every year Jonas begged to take part. This year, at last, Grandma said yes. “On one condition,” she said, pointing a knitting needle at him. “On the ice, you do exactly what I tell you. No running, no wandering off, and no complaining about the cold.” “Deal,” said Jonas, who had never been so sure of anything in his life.",
-    "They set off before sunrise, pulling a sled loaded with everything they needed: two short fishing rods, a box of bait, a flask of hot chocolate, reindeer skins to sit on, and Grandma’s old ice [auger|isbor], which looked like a giant corkscrew. The snow squeaked under their boots, and their breath hung in white clouds in front of their faces.",
-    "When they reached the lake, dozens of people were already spread out across the white surface, bent over little holes in the ice. “Is the ice safe?” Jonas asked, suddenly a little nervous. “The organisers measured it yesterday,” said Grandma. “It’s more than twenty centimetres [thick|tykk]. But we’ll check our own spot anyway. Always check.”",
-    "Grandma chose a place near a small island, where she said the water was [shallow|grunt] and the fish liked to gather in winter. She showed Jonas how to turn the auger, leaning his whole weight on the handle. It was much harder than it looked. Round and round he went, until his arms burned. Then, all of a sudden, the auger broke through, and dark water came bubbling up into the [hole|hullet]. “Look at the edge,” said Grandma, and Jonas saw the thick, blue-white layer of ice. “See? Solid as a floor.”",
-    "They put bait on the hooks, let the lines down into the darkness and sat down on the reindeer skins to wait. And wait. And wait.",
-    "After ten minutes, Jonas pulled up his line to check that the bait was still there. It was. After twenty minutes he did it again. A girl with red mittens held up a fish as long as her arm, and everybody cheered. “The fish don’t like us,” Jonas muttered. “The fish don’t know us yet,” said Grandma calmly. She hadn’t moved at all. “Ice fishing is mostly sitting still and thinking. The catching is only a tiny part of it.”",
-    "“What do you think about?” Jonas asked. Grandma considered this. “Today I’ve been thinking about the first time I came here,” she said. “I was about your age. My father brought me. I didn’t catch a single fish all day, and I cried all the way home.” Jonas looked at her in surprise. He couldn’t imagine Grandma crying about anything. “Did you catch one the next year?” “No,” said Grandma, and she smiled. “But I learned [patience|tålmodighet]. That turned out to be much more useful.”",
-    "They drank hot chocolate. Jonas lay on his back and watched the pale winter sun creep a little way above the hills and then give up. He told Grandma about the new boy in his class and about a strange dream he’d had about a talking moose, and Grandma laughed in the right places. Without noticing it, Jonas forgot to check his line for a whole hour.",
-    "Then a man with a loudspeaker called out, “Fifteen minutes left!” Jonas sat up with a jolt. Fifteen minutes! He stared down into the black hole. Nothing happened. Ten minutes left. Five.",
-    "And then, just as he was about to give up, he felt it: a tiny [tug|napp] on the [line|snøret], so small that he thought he had imagined it. Then another one, stronger. “Grandma!” he whispered. “Something’s there!” “Slowly,” she said. “Don’t pull too hard. Just lift, nice and steady.”",
-    "Jonas lifted. His heart was hammering. Hand over hand, he pulled the line up through the hole, and out of the water came a fish. A very, very small fish. It was a [perch|abbor], green and gold with dark stripes, and it was about as long as his finger. For a moment there was silence. Then Jonas burst out laughing, and Grandma laughed too, so loudly that people turned around to look.",
-    "“He’s too little to keep,” said Jonas, when he could breathe again. “He should go back and grow.” “I agree,” said Grandma. “But first we’ll show him to the judges. Rules are rules.” She filled a bucket with lake water, and the little perch swam round and round in it.",
-    "At the prize-giving, the girl with the red mittens won first [prize|premie] for the biggest fish, and everybody clapped. Then the man with the loudspeaker cleared his throat. “And this year,” he announced, “for the first time ever, we have a special prize for the smallest fish of the day. It goes to Jonas, aged eleven, and his perch, aged… well, quite young!”",
-    "Jonas walked up to collect a small wooden medal shaped like a fish. Then he went back to the hole and [gently|forsiktig] tipped the bucket. The little perch flicked its tail once and vanished into the dark water.",
-    "On the way home under the first stars, Jonas was quiet for a long time. “Grandma,” he said finally, “can we come back next year?” “Of course,” said Grandma. “But I should warn you. Next year I’m going to catch a bigger one than you.” “We’ll see about that,” said Jonas, and grinned."
    ]
   },
   {
