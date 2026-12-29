@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-29",
+   "name": "Dagens gloser: Nyttår, planer og mål (29. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "et nyttårsforsett",
+     "en": "a New Year's resolution"
+    },
+    {
+     "no": "å bestemme seg",
+     "en": "to decide/to make up your mind"
+    },
+    {
+     "no": "å gi opp",
+     "en": "to give up"
+    },
+    {
+     "no": "å forbedre",
+     "en": "to improve"
+    },
+    {
+     "no": "å klare",
+     "en": "to manage"
+    },
+    {
+     "no": "å oppnå",
+     "en": "to achieve"
+    },
+    {
+     "no": "å prøve hardt",
+     "en": "to try hard"
+    },
+    {
+     "no": "å begynne på nytt",
+     "en": "to start again/to start over"
+    },
+    {
+     "no": "framgang",
+     "en": "progress"
+    },
+    {
+     "no": "en vane",
+     "en": "a habit"
+    },
+    {
+     "no": "motivert",
+     "en": "motivated"
+    },
+    {
+     "no": "bestemt/målbevisst",
+     "en": "determined"
+    },
+    {
+     "no": "en plan",
+     "en": "a plan"
+    },
+    {
+     "no": "å planlegge",
+     "en": "to plan"
+    },
+    {
+     "no": "å telle ned",
+     "en": "to count down"
+    },
+    {
+     "no": "å feire",
+     "en": "to celebrate"
+    },
+    {
+     "no": "å skåle",
+     "en": "to toast/to make a toast"
+    },
+    {
+     "no": "et løfte",
+     "en": "a promise"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-28",
    "name": "Dagens gloser: Vennskap og uenighet (28. desember)",
    "auto": true,
@@ -1056,85 +1135,6 @@
     {
      "no": "sparegris",
      "en": "piggy bank"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-15",
-   "name": "Dagens gloser: Verdensrommet og romfart (15. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "astronaut",
-     "en": "astronaut"
-    },
-    {
-     "no": "romskip",
-     "en": "spaceship/spacecraft"
-    },
-    {
-     "no": "bane (rundt en planet)",
-     "en": "orbit"
-    },
-    {
-     "no": "tyngdekraft",
-     "en": "gravity"
-    },
-    {
-     "no": "vektløs",
-     "en": "weightless"
-    },
-    {
-     "no": "atmosfære",
-     "en": "atmosphere"
-    },
-    {
-     "no": "oppskyting",
-     "en": "launch"
-    },
-    {
-     "no": "å skyte opp",
-     "en": "to launch"
-    },
-    {
-     "no": "nedtelling",
-     "en": "countdown"
-    },
-    {
-     "no": "stjernebilde",
-     "en": "constellation"
-    },
-    {
-     "no": "komet",
-     "en": "comet"
-    },
-    {
-     "no": "galakse",
-     "en": "galaxy"
-    },
-    {
-     "no": "solsystem",
-     "en": "solar system"
-    },
-    {
-     "no": "overflate",
-     "en": "surface"
-    },
-    {
-     "no": "å utforske",
-     "en": "to explore"
-    },
-    {
-     "no": "romdrakt",
-     "en": "spacesuit"
-    },
-    {
-     "no": "krater",
-     "en": "crater"
-    },
-    {
-     "no": "romstasjon",
-     "en": "space station"
     }
    ]
   },
@@ -2807,6 +2807,52 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-29-1",
+   "title": "The Resolution Jar",
+   "auto": true,
+   "paras": [
+    "Two days before New Year’s Eve, Mum came home from the shop with an empty glass jar and a packet of coloured paper. She put them in the middle of the kitchen table as if they were something [precious|dyrebart].",
+    "“What’s that for?” asked Jonas, who was twelve and [suspicious|mistenksom] of anything that looked like a family project. His little sister Live, who was ten, was already choosing a pink piece of paper.",
+    "“This,” Mum said, “is our resolution jar. Everyone writes one [New Year’s resolution|nyttårsforsett] and puts it in the jar. But here is the twist: on New Year’s Day, everyone pulls out someone else’s note. Then you have to help that person keep it.”",
+    "Dad groaned. “So if I write that I want to stop eating chocolate after dinner, someone is going to follow me around the house all year?” “Exactly,” said Mum with a wide smile.",
+    "Jonas thought about it for a long time. He did not want to write something silly, but he did not want to write something too personal either. In the end he wrote: I want to [improve|bli bedre] at the guitar, but I always give up when it gets hard. He folded the note four times and dropped it into the jar.",
+    "Live wrote quickly and hid her paper with her hand. Dad wrote slowly and sighed. Mum wrote, crossed something out, and wrote again. Then the jar went up on the top shelf, next to the tin of old buttons.",
+    "On New Year’s Eve they ate a big dinner, played board games and watched the fireworks from the top of the hill. At midnight Dad raised his glass of fizzy apple juice. “To a new year,” he said, and they all [made a toast|skålte].",
+    "The next morning, a little sleepy, the family gathered around the table again. Mum took down the jar and shook it. “Live first, because she is the youngest.” Live closed her eyes and pulled out a yellow note. She read it and burst out laughing. “Dad! ‘I want to go for a walk every day, even when it is raining.’ I’m going to be your coach!”",
+    "Jonas pulled out Mum’s note: I want to read a whole book every month instead of looking at my phone in bed. “I can manage that,” he said. “I’ll hide your phone in the freezer.” “You will not,” said Mum, but she was smiling.",
+    "Mum pulled out Live’s note and read it quietly. Her face became soft. “Live wants to dare to put her hand up in class, even when she is not completely sure of the answer.” Live went red and looked at her plate. “It’s hard,” she mumbled. “Everyone looks at you.” “Then we’ll practise at dinner,” Mum said. “Every evening you can put up your hand and tell us one fact.”",
+    "That left Dad, who pulled out the last note. He read it twice and looked at Jonas. “I didn’t know you wanted to keep playing.” Jonas shrugged. “My fingers hurt, and the chords sound terrible. Everybody else learns faster.” Dad disappeared up into the attic and came back with a dusty guitar case. “I played in a band when I was fifteen,” he said. “We were awful. But I can teach you the [habit|vane] that helped me: ten minutes every day, no more and no less. Even on bad days.”",
+    "So the year began. Every morning Live dragged Dad out of the door in his raincoat. “Come on, the coach says so!” Every evening at dinner, Live put up her hand and told them a fact. Octopuses have three hearts. Snails can sleep for a very long time. Jonas made sure Mum’s phone stayed in the basket in the hall at bedtime, and Mum finished her first book in eleven days.",
+    "And every evening at seven, Jonas and Dad sat on the edge of the sofa with their guitars. For the first week, Jonas wanted to [give up|gi opp] almost every night. His fingers were sore, and the change from one chord to the next was so slow that Live called it “the snail song”. “Ten minutes,” Dad reminded him. “Then you can stop.”",
+    "But slowly, something happened. The chords started to sound like chords. His fingers stopped hurting. One evening in February, Jonas played a whole song without stopping, and when he looked up, Mum and Live were standing in the doorway, clapping. “That’s real [progress|framgang],” said Dad, grinning.",
+    "“I think the jar was a good idea,” Jonas [admitted|innrømmet] later, as they were tidying the kitchen. Mum raised an eyebrow. “Even though it was a family project?” “Even though,” Jonas said. “Helping someone else is easier than helping yourself. And it’s harder to give up when someone is sitting right next to you.”",
+    "On the top shelf, the empty jar was waiting for next year. Live had already stuck a new label on the lid. It said: Do not open until December. [Determined|Bestemt] people only."
+   ]
+  },
+  {
+   "id": "auto-2026-12-29-2",
+   "title": "The Bell at the Top of the Wall",
+   "auto": true,
+   "paras": [
+    "Ingrid had always liked having both feet on the ground. She did not climb trees, she did not like ladders, and when her class took the cable car up the mountain last spring, she spent the whole trip looking at her shoes.",
+    "So she was not exactly thrilled when her cousin Mathias, who was visiting for the Christmas holidays, announced that he had booked two tickets to the new climbing centre in town. “It’s going to be great,” he said. “You’ll love it.” “I’ll love watching you,” Ingrid said.",
+    "The climbing centre was an old factory with an enormous grey hall. Colourful plastic holds in every shape were screwed onto the walls, which went up and up, all the way to the [ceiling|tak]. Thick blue mats covered the floor, and children and grown-ups were hanging everywhere, like bright, chattering birds.",
+    "An [instructor|instruktør] called Sana met them at the desk. She had chalk on her hands and a calm, friendly voice. “Have you climbed before?” she asked. Mathias nodded eagerly. Ingrid shook her head. “And I’m not sure I want to,” she added honestly.",
+    "“That’s completely fine,” said Sana. “You decide how high you go. Nobody here will push you.” She helped Ingrid into a [harness|klatresele], tightened the straps and clipped a rope to the front. “The rope goes up to the top and back down to me. If you let go, I’ll hold you. You won’t fall more than a few centimetres.”",
+    "Mathias went first. He climbed like a squirrel, quick and [confident|selvsikker], and touched the bell at the top in less than two minutes. When Sana let him down, he was grinning from ear to ear. “Your turn!”",
+    "Ingrid put her hands on the first two holds. They were rough and cold. She lifted one foot, then the other. She was only half a metre above the mat, but her heart was already [pounding|hamret]. “Good,” said Sana below her. “Look for the next hold. Don’t look down. Look up.”",
+    "She climbed one metre. Two metres. At three metres she made the mistake of looking down, and the floor suddenly seemed very far away. Her legs began to shake. “I want to come down,” she said in a small voice. “Then we’ll come down,” Sana answered, and [lowered|senket] her gently to the mat. Ingrid sat there with burning cheeks. Mathias did not say anything, and she was grateful for that.",
+    "They took a break with a bottle of juice. “What did it feel like up there?” Sana asked, sitting down beside them. Ingrid thought about it. “Like my body didn’t [trust|stolte på] the rope.” “Most people feel like that at first,” Sana said. “Do you want to try a trick? Climb up a little bit, and then just sit back in the harness and let go. Not high. Just so your body learns that the rope really works.”",
+    "It sounded terrible. But Ingrid was also a little bit curious. She climbed two metres, took a deep breath and let go with both hands. For a second her stomach jumped. Then the rope caught her, and she was simply hanging there, swinging slowly, like a spider on a thread. “Oh,” she said. “Oh! It actually works.” Mathias laughed, and this time she laughed too.",
+    "She did it again at three metres, and then at four. Each time, the fear became a bit smaller, as if someone was turning down the volume. Sana showed her how to push with her legs instead of pulling with her arms, and how to rest on the big holds when her fingers got tired.",
+    "After an hour, Ingrid stood at the bottom of the wall again and looked up at the bell. It was very high. “I’m going to try to get halfway,” she said. “No pressure,” said Sana with a smile.",
+    "Halfway came faster than she had expected. Her arms were tired and her fingers were white with chalk, but she was not shaking. She looked up instead of down. The next hold was a big yellow one, shaped like a banana. Then a small red one. Then a blue one. “You’re nearly there!” Mathias shouted from somewhere far below.",
+    "Ingrid reached for the last hold, stretched as far as she could and hit the bell with her palm. Ding! The sound rang through the whole hall, and a few people turned around and clapped. She hung there at the top, out of breath, and looked out over the coloured walls, the tiny people on the blue mats and the snow falling outside the high windows. It was the best view she had ever seen inside a factory.",
+    "“How do you feel?” Sana asked when Ingrid was back on the ground. Ingrid thought about it. “Proud,” she said. “And a bit like jelly.”",
+    "On the bus home, Mathias was unusually quiet. “What?” Ingrid asked. “Nothing,” he said. “It’s just that I touched the bell four times today. But you were the one who really climbed something.” Ingrid looked out of the window and smiled. Then she took out her phone and checked when the climbing centre was open next week."
+   ]
+  },
+  {
    "id": "auto-2026-12-28-1",
    "title": "The Note in the Pencil Case",
    "auto": true,
@@ -3192,51 +3238,6 @@
     "“Did we win?” Theo gasped, falling into the snow. “We WON!” Amira screamed, and she hugged him so hard that his hat flew off. The twins came over and shook their hands. “That was a [sneaky|lur] plan,” one of them said with a grin. “We will beat you next year.” “You can try,” said Amira.",
     "When the [mayor|ordføreren] handed them the golden trophy, Theo looked around for Mrs Lund. She was standing at the back of the crowd with her coffee cup, smiling. Theo and Amira ran over and pressed the trophy into her hands. “We couldn’t have done it without you,” Amira said.",
     "Mrs Lund laughed and gave it back. “Nonsense. You did the kicking.” But that evening, when the names of the winners were painted on the board outside the shop, there were three names instead of two: Theo, Amira and, in small letters underneath, Coach Lund."
-   ]
-  },
-  {
-   "id": "auto-2026-12-19-1",
-   "title": "The Camera by the Bird Feeder",
-   "auto": true,
-   "paras": [
-    "Every winter, Ingrid’s grandad hung a bird feeder outside his kitchen window. It was a little wooden house on a pole, and every morning he filled it with seeds and a fresh ball of fat. Ingrid loved sitting at the window with a cup of cocoa, watching the great tits and the bullfinches arrive like tiny guests at a restaurant.",
-    "But this Christmas holiday, something strange was happening. Every morning the fat ball had vanished. It was not half eaten or pecked at. It was completely gone, string and all.",
-    "“A bird can’t carry off a whole fat ball,” Ingrid said on the third morning, pressing her nose against the cold glass. “Not even a big one.” “No,” Grandad agreed, stroking his beard. “I think we have a visitor at night.”",
-    "Ingrid’s eyes lit up. “Then we have to find out who it is!” Grandad disappeared into the [shed|bod] and came back with a small green box. “This,” he said proudly, “is a [wildlife camera|viltkamera]. When something moves in front of it, it takes pictures, even in the dark. I bought it last year, but I’ve never actually used it.”",
-    "They tied the camera to a birch tree and pointed it at the feeder. Back inside, Ingrid wrote a list of suspects on the back of an envelope: a squirrel, a fox, a magpie, or the neighbour’s fat grey cat. Grandad looked at the list and shook his head. “Squirrels sleep at night,” he said. “And magpies are far too lazy to work in the dark.”",
-    "“What about a bear?” Ingrid asked, half hoping and half worried. Grandad chuckled. “In December? Bears [hibernate|går i dvale] in their dens all winter. A bear would never wake up for a ball of fat.”",
-    "That night, Ingrid found it hard to fall asleep. Every time the old house creaked, she imagined something sneaking across the snow. In the morning she ran to the window in her pyjamas. The fat ball was gone again. “Quick, Grandad! The camera!”",
-    "They took out the little memory card and put it into Grandad’s laptop. The first pictures showed only snow and branches moving in the wind. Then came a picture from fourteen minutes past two. In the darkness there were two glowing eyes. Ingrid held her breath. In the next picture, a slim brown animal with a long, bushy tail was climbing straight up the pole. It had round ears and a creamy yellow patch on its [throat|strupe].",
-    "“Well, I never,” Grandad whispered. “That’s a [pine marten|mår].” Ingrid had never heard of one. Grandad explained that pine martens lived in the forest and could climb as well as squirrels. They were [nocturnal|nattaktive], so they hunted while people slept. “It’s a small [predator|rovdyr],” he said. “It eats mice, birds’ eggs and berries. And apparently fat balls, too. They are very shy. I have lived here for forty years, and I have only seen one twice.”",
-    "The best picture came last. The pine marten was hanging [upside down|opp ned] from the roof of the feeder, with the fat ball in its mouth, staring straight into the camera. Ingrid burst out laughing. “It looks like it’s posing for a photo!”",
-    "Then she stopped laughing. “Grandad, will it eat the little birds?” Grandad thought about it. “The small birds sleep deep inside the thick spruce trees at night,” he said. “They are quite safe there. I think our friend is just looking for an easy meal in the cold.”",
-    "Ingrid was quiet for a moment. Then she had an idea. “What if we give it its own breakfast? Far away from the bird feeder?” Grandad smiled slowly. “That,” he said, “is a very good idea.”",
-    "So they made a plan. Grandad wrapped the pole of the bird feeder in a piece of smooth metal, so that nothing could climb it. Then they found an old tree stump at the edge of the forest. Every evening, Ingrid put out a fat ball and a handful of frozen lingonberries on the stump, and they moved the camera to point at it.",
-    "It worked. Night after night, the pine marten came to the stump. Sometimes it ate quickly and ran off. Sometimes it sat and nibbled the berries one by one, as if it had all the time in the world. Ingrid named it Lingo, because it loved lingonberries more than anything.",
-    "On the last day of the holiday, Grandad gave Ingrid a present wrapped in brown paper. It was the upside-down picture of Lingo in a small wooden frame. Underneath, Grandad had written: The thief who became a friend. Ingrid hugged him so hard that his glasses slipped.",
-    "On the train home, she looked out at the dark forest rushing past and wondered how many other secret visitors were out there in the snow, [unseen|usett] by everyone, except sometimes by a little green camera."
-   ]
-  },
-  {
-   "id": "auto-2026-12-19-2",
-   "title": "The Clock That Ran Backwards",
-   "auto": true,
-   "paras": [
-    "Jonas was late for everything. He was late for school, late for football practice, and once he was even late for his own birthday party, because he had been building a model spaceship and had forgotten to look at the time.",
-    "“One day,” his mum sighed, “you will be late for something really important.” Jonas just shrugged. “Time goes too fast,” he said. “It isn’t my fault.”",
-    "That Christmas holiday, Jonas and his mum went to stay with Great-Aunt Solveig in her old flat in Trondheim. The flat was full of plants, books and a sleepy ginger cat called Pepper. But the strangest thing was in the hallway. There stood a tall wooden [grandfather clock|gulvur] with a shiny brass [pendulum|pendel] that swung slowly from side to side.",
-    "On the first evening, Jonas stood in front of it and frowned. Something was wrong. The minute hand was not moving forwards. It was moving backwards, from seven to six, from six to five. Tick, tock. Tick, tock.",
-    "“Oh, that old thing,” said Aunt Solveig, when he asked her about it. “It has always done that. My father said it was a [stubborn|sta] clock.” She lowered her voice. “People say that if you [wind it up|trekker det opp] at midnight, it gives you one extra minute. But nobody has ever tried. Who would want just one minute?”",
-    "Jonas would. That night he lay awake until the house was completely quiet. At two minutes to twelve, he tiptoed into the hallway. The little brass key was hanging on a hook beside the clock. With shaking fingers, he put it into the keyhole and turned it. Once, twice, three times.",
-    "The clock struck twelve. And then everything stopped. The ticking stopped. Outside the window, the snowflakes hung in the air like tiny white stars. In the living room, Pepper the cat was [frozen|stivnet] in the middle of a yawn, with her pink tongue sticking out. Only Jonas could move.",
-    "For a moment he just stood there with his mouth open. Then he laughed and ran around the flat. He touched a snowflake through the open window. He ate a gingerbread biscuit from the tin in the kitchen. He made a funny face at the frozen cat. And then, with a soft click, the clock started ticking again. The snow fell. Pepper finished her yawn and looked at him in surprise. The minute was over.",
-    "“That was too short,” Jonas whispered, disappointed. But as he crept back to bed, he started thinking. A minute was short, but it was not nothing. Maybe it could be [useful|nyttig].",
-    "The next night, he wound up the clock again. This time he did not run around. He sat down at the kitchen table and finished the drawing of the harbour that he had started earlier. He was surprised by how much he could do in sixty seconds when he did not waste them.",
-    "On the third night, something happened that he had not planned. When the minute began, he noticed that the balcony door in the living room had blown open. Snow was drifting in onto Aunt Solveig’s favourite plants, and she had fallen asleep in her armchair with her knitting on her lap. Jonas closed the door, brushed the snow off the leaves and laid a blanket over her knees. When the clock started ticking again, Aunt Solveig was still asleep, and she was smiling.",
-    "After that, Jonas began to notice minutes everywhere, even in the daytime. One minute was enough to put his shoes by the door before bed. One minute was enough to pack his bag the evening before. One minute was enough to help his mum carry the shopping up the stairs. Time did not go too fast at all. He had just never paid attention to it before.",
-    "On the last morning of the holiday, they had to catch an early train. His mum came out of the bathroom in a hurry, expecting to drag Jonas out of bed. Instead, he was standing by the door, fully dressed, with his jacket on and his bag packed. She was so [astonished|forbløffet] that she nearly dropped her toothbrush.",
-    "Aunt Solveig hugged him goodbye in the hallway, right next to the grandfather clock. “Tell me,” she said quietly, with a [twinkle|glimt] in her eye, “did the old clock give you some extra time?”",
-    "Jonas looked at the pendulum, swinging slowly backwards and forwards. “No,” he said with a grin. “I think it just showed me how long a minute really is.” And for the first time in his life, Jonas was the first one at the station."
    ]
   },
   {
