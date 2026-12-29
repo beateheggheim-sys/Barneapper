@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hjemmegym</title>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Hjemmegym"><meta name="theme-color" content="#15181d">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap" rel="stylesheet">
+<style>
+/* En treningslogg, ikke et barnespill. Mørkt gummigulv, slyngegult som eneste signalfarge. */
+:root{color-scheme:dark;--bg:#15181d;--card:#1f242b;--up:#2a3039;--line:#363e49;--ink:#f3f5f7;--mute:#a3adb9;--y:#ffd21f;--on:#1a1700;--bad:#ff8f7a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(170px + env(safe-area-inset-bottom));-webkit-tap-highlight-color:transparent}
+.wrap{max-width:600px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) 16px 0}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:750;font-stretch:112%;text-wrap:balance}
+h1{font-size:29px}h2{font-size:20px;margin:28px 0 10px}h3{font-size:18px}
+p{margin:0}.m{color:var(--mute);font-size:15px}.y{color:var(--y)}
+button,input,textarea,a.btn{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:var(--up);font-weight:650;text-decoration:none}
+.btn.p{background:var(--y);color:var(--on);border-color:var(--y)}.btn.full{width:100%}.btn.big{min-height:56px;font-size:18px}
+.btn.t{background:none;border-color:transparent;color:var(--mute);padding:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.sp{justify-content:space-between}
+.card{background:var(--card);border-radius:14px;padding:16px;margin-top:12px}
+.next{border:1px solid var(--y)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);margin-top:18px;border-block:1px solid var(--line)}
+.nums div{padding:12px 0 12px 12px;border-left:1px solid var(--line)}.nums div:first-child{border:0;padding-left:0}
+.nums b{display:block;font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums}.nums span{color:var(--mute);font-size:14px}
+ul.x{list-style:none;margin:10px 0 14px;padding:0}ul.x li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;font-size:15px}ul.x span{color:var(--mute);text-align:right;flex:0 1 auto}
+.li{display:flex;width:100%;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 0;min-height:56px}
+.li small{display:block;color:var(--mute);font-size:14px}.li .r{color:var(--mute);white-space:nowrap;font-size:14px}
+.hint{background:var(--up);border-radius:9px;padding:9px 12px;margin:10px 0;font-size:15px}
+.set{display:grid;grid-template-columns:20px 1fr 1fr 48px;gap:8px;align-items:center;padding:5px 0}.set.one{grid-template-columns:20px 1fr 48px}
+.set>b{color:var(--mute);font-weight:600}.hd{font-size:13px;color:var(--mute);text-align:center;padding:0}
+.st{display:grid;grid-template-columns:36px 1fr 36px;background:var(--up);border-radius:10px;height:48px;overflow:hidden}
+.st button{background:none;border:0;font-size:22px;color:var(--mute);padding:0}
+.st input{width:100%;border:0;background:none;text-align:center;font-size:18px;font-weight:700;padding:0;font-variant-numeric:tabular-nums}
+.ok{height:48px;border-radius:10px;border:2px solid var(--line);background:none;font-size:22px;color:transparent;padding:0}
+.set.done .st{background:#4a4115}.set.done .ok{background:var(--y);border-color:var(--y);color:var(--on)}
+.feel{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.sel{background:var(--ink)!important;color:var(--bg)!important}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#101317;border-top:1px solid var(--line);z-index:5}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);max-width:600px;margin:auto;padding-bottom:env(safe-area-inset-bottom)}
+.tabs button{background:none;border:0;min-height:58px;color:var(--mute);font-weight:600;font-size:15px;border-top:3px solid transparent}.tabs .on{color:var(--ink);border-color:var(--y)}
+.rest{background:var(--y);color:var(--on);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 16px}
+.rest b{font-size:26px;font-variant-numeric:tabular-nums}.rest .btn{background:#0002;border:0;color:inherit}
+.go{width:100%;border:0;background:var(--y);color:var(--on);font-weight:700;min-height:52px}
+.modal{position:fixed;inset:0;background:#000b;display:flex;align-items:flex-end;justify-content:center;z-index:9}
+.sheet{background:var(--card);border-radius:18px 18px 0 0;padding:22px 18px calc(22px + env(safe-area-inset-bottom));width:100%;max-width:600px;max-height:88dvh;overflow:auto}
+.field{width:100%;min-height:48px;background:var(--up);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.chip{border:1px solid var(--line);background:var(--up);border-radius:9px;min-height:44px;padding:6px 14px;font-weight:600}
+.toast{position:fixed;left:50%;top:max(16px,env(safe-area-inset-top));transform:translate(-50%,-300%);background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:10px;font-weight:650;transition:transform .25s;z-index:20;width:max-content;max-width:90vw}.toast.on{transform:translate(-50%,0)}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="../icons/hjemmegym.png">
+<script>window.goatcounter={path:function(p){try{var s=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true;return s?p.replace(/\/$/,'')+' (hjemskjerm)':p}catch(e){return p}}}</script><script data-goatcounter="https://barneapper.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></head>
+<body>
+<main class="wrap" id="app"></main>
+<div class="bar" id="bar"></div><div id="dlg"></div><div class="toast" id="toast" role="status"></div>
+<script>
+{
+const KEY='hjemmegym-v1',GR=['Bein','Dra','Press','Spenst','Kjerne','Hockey'];
+// n navn, g gruppe, u kg|reps|sek|treff, r [lav,høy], h teknikk, i i stedet for, s startvekt, ps per side, up tyngre variant, q søk
+const EX={
+kbdl:{n:'Markløft med kettlebell',g:'Bein',u:'kg',r:[8,12],s:12,i:'hexbar-markløft',h:'Kettlebellen mellom føttene. Skyv hofta bak, rett rygg, stram magen. Press gulvet vekk og reis deg.',q:'kettlebell deadlift'},
+suit:{n:'Koffertmarkløft',g:'Bein',u:'kg',r:[8,10],s:8,ps:1,i:'hexbar-markløft',h:'Kettlebellen på utsiden av den ene foten. Løft uten at overkroppen tipper til siden.',q:'suitcase deadlift'},
+goblet:{n:'Goblet-knebøy',g:'Bein',u:'kg',r:[8,12],s:8,i:'knebøy med stang',h:'Hold vekta mot brystet. Sitt rolig ned mellom knærne. Hele foten i gulvet.',q:'goblet squat'},
+split:{n:'Utfall på stedet',g:'Bein',u:'kg',r:[8,10],s:6,ps:1,h:'Lang splitt. Senk bakre kne rett ned og press opp med hele fremre fot.',q:'split squat'},
+bulg:{n:'Bulgarsk utfall',g:'Bein',u:'kg',r:[8,10],s:6,ps:1,i:'beinpress',h:'Bakre fot på stepkassa. Mesteparten av vekta på fremre bein. Start uten vekt første gang.',q:'bulgarian split squat'},
+slrdl:{n:'Rumensk markløft på ett bein',g:'Bein',u:'kg',r:[8,10],s:6,ps:1,h:'Lett bøy i kneet. Skyv hofta bak og hold den rett. Støtt en hånd mot veggen hvis du vingler.',q:'single leg rdl'},
+latl:{n:'Sideutfall',g:'Bein',u:'kg',r:[8,10],s:6,ps:1,h:'Langt steg til siden. Sitt ned på det beinet, det andre er strakt. Skyv deg tilbake.',q:'goblet lateral lunge'},
+step:{n:'Step-opp på kasse',g:'Bein',u:'kg',r:[8,10],s:6,ps:1,h:'Hele foten på kassa. Reis deg uten å sparke fra med nederste fot. Rolig ned.',q:'dumbbell step up'},
+bridge:{n:'Seteløft på ett bein',g:'Bein',u:'reps',r:[8,12],ps:1,h:'Ligg på ryggen, én fot i gulvet. Løft hofta til kroppen er rett, og hold ett sekund.',up:'foten på stepkassa',q:'single leg glute bridge'},
+pull:{n:'Pull-up med strikk',g:'Dra',u:'reps',r:[4,8],i:'nedtrekk',h:'Strikken rundt stanga, kne eller fot i løkka. Start med strake armer, dra brystet mot stanga, senk rolig.',up:'tynnere strikk',q:'band assisted pull up'},
+neg:{n:'Negativ pull-up',g:'Dra',u:'reps',r:[3,5],h:'Gå opp fra kassa til haka er over stanga. Senk deg så sakte du klarer, 3 til 5 sekunder.',up:'pull-up uten strikk',q:'negative pull up'},
+row:{n:'Slyngeroing',g:'Dra',u:'reps',r:[8,12],i:'roing i kabel',h:'Len deg bak med rett kropp. Dra brystet mot hendene og klem skulderbladene sammen.',up:'føttene lenger fram',q:'trx row'},
+kbrow:{n:'Enarmsroing',g:'Dra',u:'kg',r:[8,12],s:8,ps:1,h:'Hånd og kne på kassa. Dra vekta mot hofta uten å vri kroppen.',q:'one arm dumbbell row'},
+ring:{n:'Ringroing',g:'Dra',u:'reps',r:[6,10],h:'Som slyngeroing, men i ringene. Senk kontrollert. La en voksen sjekke festet først.',up:'føttene lenger fram',q:'ring row'},
+push:{n:'Push-up',g:'Press',u:'reps',r:[8,15],i:'benkpress',h:'Rett kropp fra hode til hæl. Brystet nesten i gulvet. Blir det tungt: hendene på stepkassa.',up:'føttene på stepkassa',q:'push up'},
+kpress:{n:'Knestående enarmspress',g:'Press',u:'kg',r:[8,10],s:6,ps:1,i:'landmine-press',h:'Ett kne i gulvet, vekta i hånda på samme side. Stram sete og mage. Press opp uten å svaie i ryggen.',q:'half kneeling dumbbell press'},
+trxp:{n:'Push-up i slynge',g:'Press',u:'reps',r:[6,10],h:'Stå skrått med hendene i slynga. Rett kropp, rolig ned. Jo mer oppreist, jo lettere.',up:'mer skrå kropp',q:'trx push up'},
+supp:{n:'Støtte i dipsstativ',g:'Press',u:'sek',r:[15,30],h:'Strake armer, skuldrene ned fra ørene, stram mage. Sjekk at stativet står støtt.',up:'knærne løftet',q:'parallel bar support hold'},
+box:{n:'Kassehopp',g:'Spenst',u:'reps',r:[3,5],i:'hopp med hexbar',h:'Hopp opp og land stille. Gå ned igjen, ikke hopp ned. Velg en høyde du lander mykt på.',up:'stillere landing før høyere kasse',q:'box jump'},
+skate:{n:'Skøytehopp med stopp',g:'Spenst',u:'reps',r:[4,6],ps:1,h:'Hopp sidelengs fra ett bein til det andre. Stå helt stille i to sekunder.',up:'lengre hopp',q:'skater jump stick landing'},
+slhop:{n:'Enbeinshopp med stopp',g:'Spenst',u:'reps',r:[4,5],ps:1,h:'Hopp fram på ett bein. Land med kneet over tærne og frys i to sekunder.',up:'lengre hopp',q:'single leg hop and stick'},
+broad:{n:'Lengdehopp uten tilløp',g:'Spenst',u:'reps',r:[3,5],h:'Sving armene, hopp fram og land mykt på begge bein. Rolig tilbake mellom hvert hopp.',up:'lengre hopp',q:'standing broad jump'},
+ladd:{n:'Stige: raske føtter',g:'Spenst',u:'sek',r:[15,20],h:'To føtter i hver rute, så sidelengs. Lett på tå, blikket opp.',up:'med kølle i hendene',q:'agility ladder hockey'},
+cop:{n:'Copenhagen-planke, kort',g:'Kjerne',u:'sek',r:[10,20],ps:1,h:'Sideplanke med øverste kne på stepkassa. Løft hofta. Trener lysken. Stopp hvis det gjør vondt.',up:'løft nederste bein opp mot kassa',q:'short lever copenhagen plank'},
+chop:{n:'Vedhugger med medisinball',g:'Kjerne',u:'reps',r:[8,10],ps:1,i:'landmine-rotasjon',h:'Ett kne i gulvet. Før ballen fra hofta og opp over motsatt skulder. Vri brystet, hold hofta i ro.',up:'stående, og raskere',q:'half kneeling medicine ball chop'},
+knee:{n:'Hengende kneløft',g:'Kjerne',u:'reps',r:[6,12],h:'Armene i stroppene på pull-up-stanga. Løft knærne uten å svinge, og senk rolig.',up:'strakere bein',q:'hanging knee raise ab straps'},
+side:{n:'Sideplanke',g:'Kjerne',u:'sek',r:[20,40],ps:1,h:'Albuen under skulderen, kroppen rett. Ikke la hofta synke.',up:'løft øverste bein',q:'side plank'},
+dead:{n:'Dead bug',g:'Kjerne',u:'reps',r:[6,10],ps:1,h:'Korsryggen i gulvet hele tiden. Strekk motsatt arm og bein sakte ut.',up:'lett vekt i hendene',q:'dead bug exercise'},
+carry:{n:'Koffertgang',g:'Kjerne',u:'kg',r:[20,30],s:8,ps:1,sec:1,h:'Kettlebell i én hånd. Gå rolig fram og tilbake og hold deg helt rak.',q:'suitcase carry'},
+stick:{n:'Kølleføring på flisene',g:'Hockey',u:'sek',r:[30,45],h:'Raske, små touch. Blikket opp annethvert sekund.',up:'blikket opp hele tiden',q:'hockey stickhandling drills at home'},
+toe:{n:'Toe-drag',g:'Hockey',u:'reps',r:[8,12],h:'Trekk pucken inn med tuppen av bladet og ut igjen. Rolig først.',up:'dra og skyt i samme bevegelse',q:'toe drag drill'},
+shot:{n:'Skudd på blink',g:'Hockey',u:'treff',r:[6,10],h:'10 skudd mot ett merke. Skriv hvor mange som traff.',up:'mindre blink',q:'hockey wrist shot technique'}
+};
+const PROG=[
+{id:'a',n:'Økt A: Kraft',d:'Tungt fra gulvet og sterk rygg',ex:[['skate',3],['kbdl',3],['pull',3],['split',3],['push',2],['cop',2]]},
+{id:'b',n:'Økt B: Skøytebein',d:'Ett bein om gangen, press og rotasjon',ex:[['box',3],['goblet',3],['kpress',3],['slrdl',2],['row',3],['chop',2]]},
+{id:'c',n:'Økt C: Eksplosiv',d:'Hopp, sideveis kraft og grep',ex:[['broad',3],['latl',3],['kbrow',3],['bulg',2],['knee',3],['carry',2]]},
+{id:'h',n:'Hender og skudd',d:'Lett dag på plata. Kan tas når som helst',lite:1,ex:[['ladd',3],['stick',4],['toe',3],['shot',3]]}];
+const WARM=['2 minutter hoppetau eller lett jogg','10 rolige knebøy','5 utfall med vridning på hver side','10 skulderbladtrekk i slynga'];
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nf=(v,d=1)=>Number(v).toLocaleString('no-NO',{maximumFractionDigits:d}),DAY=864e5;
+let S=null,view='home',mem=true,filt='Alle',build=null,lastSum=null,ac=null,tick=null,act={};
+const blank=()=>({v:1,name:'',kg:[6,8,24],log:[],own:[],cur:null,goal:2,seen:0});
+try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){mem=false}
+S=Object.assign(blank(),S||{});
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){mem=false}}
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e.t);e.t=setTimeout(()=>e.classList.remove('on'),2600)}
+const unit=e=>e.u==='kg'?(e.sec?'sek':'reps'):e.u;
+const range=(e,n)=>`${n} × ${e.r[0]}–${e.r[1]}${e.u==='sek'||e.sec?' sek':e.u==='treff'?' treff':''}${e.ps?' per side':''}`;
+const monday=t=>{const d=new Date(t);d.setHours(0,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);return d.getTime()};
+const inWeek=m=>S.log.filter(l=>monday(l.t)===m).length;
+function prevMon(m){return monday(m-3*DAY)}
+function streak(){let m=monday(Date.now()),n=0;if(inWeek(m)>=S.goal)n++;m=prevMon(m);while(inWeek(m)>=S.goal){n++;m=prevMon(m)}return n}
+const vol=l=>l.ex.reduce((a,x)=>a+(EX[x.k]&&EX[x.k].u==='kg'&&!EX[x.k].sec?x.sets.reduce((b,s)=>b+s.w*s.r*(EX[x.k].ps?2:1),0):0),0);
+const hist=k=>S.log.flatMap(l=>l.ex.filter(x=>x.k===k).map(x=>({...x,t:l.t})));
+const better=(k,a,b)=>!b||(EX[k].u==='kg'?(a.w>b.w||(a.w===b.w&&a.r>b.r)):a.r>b.r);
+// Rekord på vekt teller bare når repsene er innenfor planen, så ingen jager énreps-maks
+function best(k,arr){let b=null;arr.flatMap(x=>x.sets).forEach(s=>{if((EX[k].u!=='kg'||s.r>=EX[k].r[0])&&better(k,s,b))b=s});return b}
+const show=(k,s)=>EX[k].u==='kg'?`${s.w?nf(s.w)+' kg':'Uten vekt'} × ${s.r}${EX[k].sec?' sek':''}`:`${s.r} ${unit(EX[k])}`;
+const kgs=()=>S.kg.slice().sort((a,b)=>a-b);
+function plan(k,n){
+ const e=EX[k],h=hist(k),L=h[h.length-1],[lo,hi]=e.r;
+ if(!L){const w=e.u==='kg'?(kgs().filter(x=>x<=e.s).pop()??0):0;return{w,r:lo,tip:e.u==='kg'?`Første gang: velg en vekt der du kunne tatt to ${e.sec?'skritt':'reps'} til.`:'Første gang: finn et nivå med god teknikk.'}}
+ const top=L.sets.length>=Math.min(n,2)&&L.sets.every(s=>s.r>=hi),mn=Math.min(...L.sets.map(s=>s.r)),w=Math.max(...L.sets.map(s=>s.w||0));
+ if(e.u==='kg'){
+  if(top&&L.f!=='t'){const nx=kgs().find(x=>x>w);
+   if(nx&&(w===0||(nx<=w*1.5&&nx-w<=4)))return{w:nx,r:lo,tip:`Klar for mer: prøv ${nf(nx)} kg i dag.`};
+   return{w,r:hi,tip:nx?`Neste vekt er et stort hopp. Bli på ${nf(w)} kg og bruk 3 sekunder ned.`:'Tyngste vekta di. Bruk 3 sekunder ned på hver rep.'}}
+  if(L.f==='t'&&mn<lo){const pv=kgs().filter(x=>x<w).pop()??0;return{w:pv,r:lo,tip:'Det var tungt sist. Ett hakk ned og ren teknikk i dag.'}}
+  return{w,r:Math.min(hi,Math.max(lo,mn)),tip:'Samme vekt. Prøv å slå sist gang med én rep.'}}
+ if(top&&L.f!=='t')return{w:0,r:lo,tip:`Klar for tyngre variant: ${e.up}.`};
+ return{w:0,r:Math.min(hi,Math.max(1,mn)),tip:'Prøv å slå sist gang med litt.'};
+}
+const mk=(k,n)=>{const p=plan(k,n);return{k,n,tip:p.tip,f:null,sets:Array.from({length:n},()=>({w:p.w,r:p.r,d:0}))}};
+const all=()=>PROG.concat(S.own),find=id=>all().find(p=>p.id===id);
+function nextId(){const l=S.log.filter(x=>['a','b','c'].includes(x.id)).pop();return l?{a:'b',b:'c',c:'a'}[l.id]:'a'}
+const exlist=p=>`<ul class="x">${p.ex.map(([k,n])=>`<li>${EX[k].n}<span>${range(EX[k],n)}</span></li>`).join('')}</ul>`;
+const ago=t=>{const d=Math.round((new Date().setHours(0,0,0,0)-new Date(t).setHours(0,0,0,0))/DAY);return d<=0?'i dag':d===1?'i går':`for ${d} dager siden`};
+
+const V={
+home(){
+ const m=monday(Date.now()),nx=find(nextId()),str=S.log.filter(l=>!l.lite).pop(),rest=str&&new Date().setHours(0,0,0,0)-new Date(str.t).setHours(0,0,0,0)<1.5*DAY;
+ const tot=S.log.reduce((a,l)=>a+vol(l),0);
+ return `${mem?'':'<p class="hint" style="color:var(--bad)">Denne nettleseren lagrer ikke. Åpne i Safari eller Chrome.</p>'}
+ <h1>${S.name?esc(S.name)+', klar?':'Klar for økt?'}</h1>
+ <div class="nums"><div><b>${inWeek(m)} av ${S.goal}</b><span>økter i uka</span></div><div><b>${streak()}</b><span>uker på rad</span></div><div><b>${nf(tot,0)}</b><span>kg løftet totalt</span></div></div>
+ ${rest?`<p class="hint">Du trente styrke ${ago(str.t)}. Musklene trenger en dag imellom. Ta «Hender og skudd» i dag.</p>`:''}
+ <div class="card next"><p class="m">Neste i programmet</p><h3 style="font-size:23px;margin-top:2px">${nx.n}</h3><p class="m">${nx.d}</p>${exlist(nx)}<button class="btn p full big" data-a="start" data-v="${nx.id}">Start økta</button></div>
+ <h2>Andre økter</h2>${all().filter(p=>p!==nx).map(p=>{const l=S.log.filter(x=>x.id===p.id).pop();return `<button class="li" data-a="peek" data-v="${p.id}"><span><b>${esc(p.n)}</b><small>${esc(p.d||p.ex.length+' øvelser')}</small></span><span class="r">${l?ago(l.t):'ny'}</span></button>`}).join('')}
+ <button class="btn full" style="margin-top:16px" data-a="newprog">Lag egen økt</button>`},
+active(){
+ const c=S.cur;return `<div class="row sp"><h1 style="font-size:23px;flex:1">${esc(c.n)}</h1><span class="m" id="clock"></span></div>
+ <details class="card"><summary><b>Oppvarming, 5 minutter</b></summary><ul class="x" style="margin-bottom:0">${WARM.map(w=>`<li>${w}</li>`).join('')}</ul></details>
+ ${c.ex.map((x,i)=>{const e=EX[x.k],h=hist(x.k),L=h[h.length-1],kg=e.u==='kg',cls=kg?'':'one';
+ return `<section class="card" id="e${i}"><div class="row sp" style="flex-wrap:nowrap;align-items:flex-start"><div><h3>${e.n}</h3><p class="m">${range(e,x.n)}${e.i?` · erstatter ${e.i}`:''}</p></div><button class="btn t" data-a="exmenu" data-v="${i}">Bytt</button></div>
+ <p class="m" style="margin-top:6px">${e.h}</p>
+ <div class="hint">${L?`<span class="m">Sist: ${L.sets.map(s=>show(x.k,s)).join(', ')}</span><br>`:''}${x.tip}</div>
+ <div class="set hd ${cls}"><span></span>${kg?'<span>kg</span>':''}<span>${unit(e)}</span><span></span></div>
+ ${x.sets.map((s,j)=>`<div class="set ${cls} ${s.d?'done':''}"><b>${j+1}</b>${kg?stp(i,j,'w',s.w,'kilo'):''}${stp(i,j,'r',s.r,unit(e))}<button class="ok" data-a="tick" data-v="${i},${j}" aria-pressed="${!!s.d}" aria-label="Sett ${j+1} ferdig">✓</button></div>`).join('')}
+ <div class="row sp"><button class="btn t" data-a="addset" data-v="${i}">+ Sett</button>${x.sets.length>1?`<button class="btn t" data-a="delset" data-v="${i}">− Sett</button>`:''}<a class="btn t" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(e.q+' technique')}">Se teknikk ↗</a></div>
+ ${x.sets.every(s=>s.d)?`<p class="m" style="margin-top:6px">Hvordan føltes det?</p><div class="feel">${[['l','Lett'],['p','Passe'],['t','Tungt']].map(([f,t])=>`<button class="btn ${x.f===f?'sel':''}" data-a="feel" data-v="${i},${f}">${t}</button>`).join('')}</div>`:''}</section>`}).join('')}
+ <button class="btn full" style="margin-top:14px" data-a="addex">Legg til øvelse</button>
+ <button class="btn p full big" style="margin-top:10px" data-a="finish">Fullfør økta</button><button class="btn t full" data-a="abort">Avbryt økta</button>`},
+done(){const l=lastSum;return `<p class="m">${esc(l.n)}</p><h1>Økta er i boks</h1>
+ <div class="nums"><div><b>${l.min}</b><span>${l.min===1?'minutt':'minutter'}</span></div><div><b>${l.ex.reduce((a,x)=>a+x.sets.length,0)}</b><span>sett</span></div><div><b>${nf(vol(l),0)}</b><span>kg løftet</span></div></div>
+ ${l.pr.length?`<h2>${l.pr.length===1?'Ny rekord':l.pr.length+' nye rekorder'}</h2>${l.pr.map(k=>`<div class="li"><b>${EX[k].n}</b><span class="y">${show(k,best(k,l.ex.filter(x=>x.k===k)))}</span></div>`).join('')}`:''}
+ <h2>Det du gjorde</h2>${l.ex.map(x=>`<div class="li"><span><b>${EX[x.k].n}</b><small>${x.sets.map(s=>show(x.k,s)).join(', ')}</small></span></div>`).join('')}
+ <button class="btn full" style="margin-top:18px" data-a="share">Del økta</button><button class="btn p full" style="margin-top:10px" data-a="tab" data-v="home">Ferdig</button>`},
+lib(){const ks=Object.keys(EX).filter(k=>filt==='Alle'||EX[k].g===filt);
+ return `<h1>Øvelser</h1><h2>Sett på video?</h2><p class="m">Dette trener det samme her hjemme.</p>${Object.keys(EX).filter(k=>EX[k].i&&k!=='suit').map(k=>`<button class="li" data-a="info" data-v="${k}"><span><small>${EX[k].i[0].toUpperCase()+EX[k].i.slice(1)}</small><b>${EX[k].n}</b></span><span class="r">›</span></button>`).join('')}
+ <h2>Alle øvelser</h2><div class="row">${['Alle',...GR].map(g=>`<button class="chip ${filt===g?'sel':''}" data-a="filt" data-v="${g}">${g}</button>`).join('')}</div>
+ ${ks.map(k=>{const b=best(k,hist(k));return `<button class="li" data-a="info" data-v="${k}"><b>${EX[k].n}</b><span class="r">${b?show(k,b):''}</span></button>`}).join('')}`},
+stat(){const ks=[...new Set(S.log.flatMap(l=>l.ex.map(x=>x.k)))].filter(k=>EX[k]);
+ if(!S.log.length)return `<h1>Fremgang</h1><p class="m" style="margin-top:12px">Her kommer rekorder, grafer og alle øktene dine. Fullfør den første økta, så er du i gang.</p><button class="btn p" style="margin-top:16px" data-a="tab" data-v="home">Velg økt</button>`;
+ return `<h1>Fremgang</h1><h2>Rekorder</h2>${ks.map(k=>{const h=hist(k),b=best(k,h);return `<button class="li" data-a="info" data-v="${k}"><span><b>${EX[k].n}</b><small>${h.length} ${h.length===1?'økt':'økter'}</small></span><span class="y">${b?show(k,b):'–'}</span></button>`}).join('')}
+ <h2>Økter</h2>${S.log.map((l,i)=>[l,i]).reverse().slice(0,60).map(([l,i])=>`<button class="li" data-a="logitem" data-v="${i}"><span><b>${esc(l.n)}</b><small>${new Date(l.t).toLocaleDateString('no-NO',{weekday:'short',day:'numeric',month:'short'})} · ${l.min} min</small></span><span class="r">${vol(l)?nf(vol(l),0)+' kg':''}</span></button>`).join('')}`},
+more(){return `<h1>Oppsett</h1><h2>Navn</h2><input class="field" id="nm" maxlength="20" value="${esc(S.name)}" aria-label="Navn">
+ <h2>Vektene vi har</h2><p class="m">Les av kettlebeller og manualer. Appen foreslår bare vekter fra lista. Trykk på en for å fjerne den.</p>
+ <div class="row" style="margin:10px 0">${kgs().map(w=>`<button class="chip" data-a="kgdel" data-v="${w}" aria-label="Fjern ${w} kilo">${nf(w)} kg ×</button>`).join('')}</div>
+ <div class="row"><input class="field" style="width:120px" id="kgn" inputmode="decimal" placeholder="kg" aria-label="Ny vekt i kilo"><button class="btn" data-a="kgadd">Legg til</button></div>
+ <h2>Ukemål</h2><p class="m">Styrke 2 dager i uka holder i sesongen, med minst én dag imellom.</p><div class="row" style="margin-top:10px">${[1,2,3].map(n=>`<button class="chip ${S.goal===n?'sel':''}" data-a="goal" data-v="${n}">${n} ${n===1?'økt':'økter'}</button>`).join('')}</div>
+ <h2>Tre regler i rommet</h2><ul style="margin:0;padding-left:20px"><li>Teknikk før kilo. Stopp settet når formen ryker.</li><li>En voksen er med på nye øvelser og tyngre vekter.</li><li>Gjør det vondt i ledd, rygg eller lyske, stopper du.</li></ul>
+ <h2>Sikkerhetskopi</h2><p class="m">Alt ligger bare på denne enheten. Fjerner du appen fra hjemskjermen, forsvinner loggen. Kopier koden og lagre den i Notater.</p>
+ <div class="row" style="margin-top:10px"><button class="btn" data-a="copy">Kopier kode</button><button class="btn" data-a="restore">Gjenopprett</button></div>`},
+build(){return `<h1>${build.id?'Endre økt':'Egen økt'}</h1><h2>Navn</h2><input class="field" id="bn" maxlength="30" value="${esc(build.n)}" aria-label="Navn på økta">
+ <h2>Øvelser</h2>${build.ex.length?build.ex.map(([k,n],i)=>`<div class="li"><span><b>${EX[k].n}</b><small>${range(EX[k],n)}</small></span><span class="row" style="flex-wrap:nowrap"><button class="chip" data-a="bset" data-v="${i}" aria-label="Endre antall sett">${n} sett</button><button class="chip" data-a="bdel" data-v="${i}" aria-label="Fjern">×</button></span></div>`).join(''):'<p class="m">Velg 4 til 6. Hopp først, tungt i midten, kjerne til slutt.</p>'}
+ <button class="btn full" style="margin-top:14px" data-a="badd">Legg til øvelse</button><button class="btn p full" style="margin-top:10px" data-a="bsave">Lagre økta</button><button class="btn t full" data-a="tab" data-v="home">Avbryt</button>`}
+};
+const stp=(i,j,f,v,l)=>`<div class="st"><button data-a="dec" data-v="${i},${j},${f}" aria-label="Mindre ${l}">−</button><input inputmode="decimal" data-f="${i},${j},${f}" value="${String(v).replace('.',',')}" aria-label="${l}, sett ${j+1}"><button data-a="inc" data-v="${i},${j},${f}" aria-label="Mer ${l}">+</button></div>`;
+function render(top){$('#app').innerHTML=V[view]();bar();clock();if(top)scrollTo(0,0)}
+function bar(){
+ const c=S.cur,r=c&&c.rest>Date.now();
+ $('#bar').innerHTML=(r?`<div class="rest"><span>Pause <b id="rt"></b></span><span class="row"><button class="btn" data-a="rplus">+30 s</button><button class="btn" data-a="rskip">Hopp over</button></span></div>`:'')+(c&&view!=='active'?'<button class="go" data-a="resume">Økta pågår. Fortsett</button>':'')+
+ `<nav class="tabs">${[['home','Tren'],['lib','Øvelser'],['stat','Fremgang'],['more','Oppsett']].map(([v,t])=>`<button data-a="tab" data-v="${v}" class="${view===v||(v==='home'&&['active','done','build'].includes(view))?'on':''}">${t}</button>`).join('')}</nav>`;
+}
+const mmss=s=>`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;
+function clock(){const c=S.cur;if(!c)return;const e=$('#clock');if(e)e.textContent=mmss(Math.floor((Date.now()-c.t)/1000));
+ if(c.rest){const l=Math.ceil((c.rest-Date.now())/1000),b=$('#rt');if(l<=0){const late=l<-3;c.rest=0;save();bar();if(!late){beep();toast('Pausen er over. Neste sett!')}}else if(b)b.textContent=mmss(l)}}
+setInterval(clock,500);
+function beep(){try{[0,.22].forEach(d=>{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.value=.15;o.connect(g).connect(ac.destination);o.start(ac.currentTime+d);o.stop(ac.currentTime+d+.13)})}catch(e){}try{navigator.vibrate&&navigator.vibrate([150,80,150])}catch(e){}}
+async function awake(){try{if(S.cur&&!document.hidden)await navigator.wakeLock.request('screen')}catch(e){}}
+document.addEventListener('visibilitychange',awake);
+function dlg(h){$('#dlg').innerHTML=`<div class="modal" data-a="bg"><div class="sheet" role="dialog" aria-modal="true">${h}</div></div>`;const b=$('#dlg button');if(b)b.focus({preventScroll:true})}
+const close=()=>$('#dlg').innerHTML='';
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+function ask(t,p,yes,fn){dlg(`<h3>${t}</h3><p class="m" style="margin:6px 0 16px">${p}</p><button class="btn p full" data-a="yes">${yes}</button><button class="btn t full" data-a="close">Tilbake</button>`);act.yes=()=>{close();fn()}}
+function picker(t,fn,g){dlg(`<h3>${t}</h3>${(g?[g,...GR.filter(x=>x!==g)]:GR).map(G=>`<h2>${G}</h2>${Object.keys(EX).filter(k=>EX[k].g===G).map(k=>`<button class="li" data-a="pick" data-v="${k}"><b>${EX[k].n}</b><span class="r">${EX[k].u==='kg'?'vekt':''}</span></button>`).join('')}`).join('')}<button class="btn full" style="margin-top:16px" data-a="close">Tilbake</button>`);act.pick=k=>{close();fn(k)}}
+function graph(k){
+ const e=EX[k],p=hist(k).map(x=>({t:x.t,v:e.u==='kg'?Math.max(...x.sets.map(s=>s.w)):Math.max(...x.sets.map(s=>s.r))})).slice(-20);if(p.length<2)return'';
+ const vs=p.map(q=>q.v),lo=Math.min(...vs),hi=Math.max(...vs),X=i=>10+i*300/(p.length-1),Y=v=>hi===lo?55:90-(v-lo)/(hi-lo)*70,u=e.u==='kg'?'kg':unit(e);
+ return `<h2>Beste sett per økt</h2><svg viewBox="0 0 320 124" width="100%" role="img" aria-label="Fra ${vs[0]} til ${vs[vs.length-1]} ${u}"><path d="M10 100H310" stroke="#363e49"/><polyline fill="none" stroke="#ffd21f" stroke-width="3" stroke-linejoin="round" points="${p.map((q,i)=>X(i)+','+Y(q.v)).join(' ')}"/>${p.map((q,i)=>`<circle cx="${X(i)}" cy="${Y(q.v)}" r="4" fill="#ffd21f"/>`).join('')}<g fill="#f3f5f7" font-size="13" font-weight="700"><text x="6" y="${Y(vs[0])-9}">${nf(vs[0])} ${u}</text><text x="314" y="${Y(vs[vs.length-1])-9}" text-anchor="end">${nf(vs[vs.length-1])} ${u}</text></g><g fill="#a3adb9" font-size="12"><text x="8" y="118">${new Date(p[0].t).toLocaleDateString('no-NO',{day:'numeric',month:'short'})}</text><text x="312" y="118" text-anchor="end">${new Date(p[p.length-1].t).toLocaleDateString('no-NO',{day:'numeric',month:'short'})}</text></g></svg>`}
+function begin(p){S.cur={id:p.id,n:p.n,lite:p.lite||0,t:Date.now(),rest:0,ex:p.ex.map(([k,n])=>mk(k,n))};save();close();view='active';render(1);awake()}
+function text(l){return `${l.n} (${new Date(l.t).toLocaleDateString('no-NO')}), ${l.min} min\n`+l.ex.map(x=>`${EX[x.k].n}: ${x.sets.map(s=>show(x.k,s)).join(', ')}`).join('\n')}
+async function copy(t,m){try{await navigator.clipboard.writeText(t);toast(m)}catch(e){dlg(`<h3>Kopier teksten</h3><textarea class="field" rows="7" readonly style="margin:12px 0">${esc(t)}</textarea><button class="btn full" data-a="close">Lukk</button>`);$('#dlg textarea').select()}}
+const num=v=>{const n=parseFloat(String(v).replace(',','.'));return isFinite(n)&&n>=0?Math.min(n,999):0};
+const at=v=>{const[i,j,f]=v.split(',');return{x:S.cur.ex[i],s:S.cur.ex[i].sets[j],i:+i,j:+j,f}};
+function bump(v,d){const{x,s,f,j}=at(v),e=EX[x.k];
+ if(f==='w'){const l=[0,...kgs()];s.w=d>0?(l.find(w=>w>s.w)??s.w):(l.filter(w=>w<s.w).pop()??0)}
+ else s.r=Math.max(0,s.r+d*(e.u==='sek'||e.sec?5:1));
+ x.sets.forEach((q,n)=>{if(n>j&&!q.d)q[f]=s[f]});save();render()}
+const A={
+tab:v=>{view=v;render(1)},resume:()=>{view='active';render(1)},close,bg:(v,e)=>{if(e.target.classList.contains('modal'))close()},
+yes:()=>act.yes(),pick:k=>act.pick(k),
+start:v=>{if(S.cur)return ask('En økt pågår','Vil du forkaste den og starte en ny?','Start ny',()=>begin(find(v)));begin(find(v))},
+peek:v=>{const p=find(v),own=S.own.includes(p);dlg(`<h3>${esc(p.n)}</h3>${exlist(p)}<button class="btn p full" data-a="start" data-v="${v}">Start økta</button>${own?`<div class="row" style="margin-top:8px"><button class="btn" data-a="bedit" data-v="${v}">Endre</button><button class="btn" data-a="bkill" data-v="${v}">Slett</button></div>`:''}<button class="btn t full" data-a="close">Tilbake</button>`)},
+dec:v=>bump(v,-1),inc:v=>bump(v,1),
+tick:v=>{const{x,s}=at(v);s.d=s.d?0:1;if(s.d){try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+  const left=S.cur.ex.some(q=>q.sets.some(z=>!z.d));S.cur.rest=left?Date.now()+(EX[x.k].u==='kg'||x.k==='pull'?90:60)*1000:0}else S.cur.rest=0;save();render()},
+rplus:()=>{S.cur.rest+=3e4;save();clock()},rskip:()=>{S.cur.rest=0;save();bar()},
+feel:v=>{const[i,f]=v.split(',');S.cur.ex[i].f=f;save();render()},
+addset:i=>{const s=S.cur.ex[i].sets;if(s.length>=5)return toast('Fem sett holder');s.push({...s[s.length-1],d:0});save();render()},
+delset:i=>{S.cur.ex[i].sets.pop();save();render()},
+exmenu:i=>{const x=S.cur.ex[i],e=EX[x.k];picker('Bytt '+e.n.toLowerCase(),k=>{S.cur.ex[i]=mk(k,x.n);save();render()},e.g)},
+addex:()=>picker('Legg til øvelse',k=>{S.cur.ex.push(mk(k,3));save();render()}),
+abort:()=>ask('Avbryte økta?','Settene fra denne økta blir ikke lagret.','Avbryt økta',()=>{S.cur=null;save();view='home';render(1)}),
+finish:()=>{const c=S.cur,ex=c.ex.map(x=>({k:x.k,f:x.f,sets:x.sets.filter(s=>s.d&&s.r>0).map(s=>({w:s.w,r:s.r}))})).filter(x=>x.sets.length);
+ if(!ex.length)return toast('Huk av minst ett sett først');
+ const go=()=>{const pr=[...new Set(ex.map(x=>x.k))].filter(k=>{const o=best(k,hist(k)),n=best(k,ex.filter(x=>x.k===k));return o&&n&&better(k,n,o)});
+  const l={id:c.id,n:c.n,lite:c.lite,t:c.t,min:Math.max(1,Math.round((Date.now()-c.t)/6e4)),ex,pr};S.log.push(l);S.cur=null;save();lastSum=l;view='done';render(1)};
+ const left=c.ex.reduce((a,x)=>a+x.sets.filter(s=>!s.d).length,0);left?ask('Fullføre nå?',`${left} sett er ikke huket av. De blir ikke med i loggen.`,'Fullfør økta',go):go()},
+share:async()=>{const t=text(lastSum);if(navigator.share){try{await navigator.share({text:t});return}catch(e){if(e.name==='AbortError')return}}copy(t,'Kopiert')},
+filt:g=>{filt=g;const y=scrollY;render();scrollTo(0,y)},
+info:k=>{const e=EX[k],b=best(k,hist(k));dlg(`<h3>${e.n}</h3><p class="m">${e.g}${e.i?' · erstatter '+e.i:''}</p><p style="margin:12px 0">${e.h}</p><p class="m">Når det blir lett: ${e.u==='kg'?'neste vekt':e.up}.</p>${b?`<p style="margin-top:10px">Rekord: <b class="y">${show(k,b)}</b></p>`:''}${graph(k)}<a class="btn full" style="margin-top:16px" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(e.q+' technique')}">Se teknikk på YouTube ↗</a><button class="btn t full" data-a="close">Lukk</button>`)},
+logitem:i=>{const l=S.log[i];dlg(`<h3>${esc(l.n)}</h3><p class="m">${new Date(l.t).toLocaleDateString('no-NO',{weekday:'long',day:'numeric',month:'long'})} · ${l.min} min</p>${l.ex.map(x=>`<div class="li"><span><b>${EX[x.k].n}</b><small>${x.sets.map(s=>show(x.k,s)).join(', ')}</small></span></div>`).join('')}<button class="btn full" style="margin-top:14px" data-a="logdel" data-v="${i}">Slett økta</button><button class="btn t full" data-a="close">Lukk</button>`)},
+logdel:i=>ask('Slette økta?','Den forsvinner fra logg og rekorder.','Slett',()=>{S.log.splice(i,1);save();render()}),
+kgdel:w=>{S.kg=S.kg.filter(x=>x!==+w);save();render()},
+kgadd:()=>{const w=num($('#kgn').value);if(!w||w>60)return toast('Skriv en vekt mellom 0 og 60 kg');if(!S.kg.includes(w))S.kg.push(w);save();render()},
+goal:n=>{S.goal=+n;save();render()},
+copy:()=>copy('HG1:'+btoa(unescape(encodeURIComponent(JSON.stringify(S)))),'Koden er kopiert'),
+restore:()=>{dlg(`<h3>Gjenopprett</h3><p class="m" style="margin:6px 0 10px">Lim inn koden. Den erstatter det som ligger her nå.</p><textarea class="field" rows="5" id="rc" aria-label="Sikkerhetskode"></textarea><button class="btn p full" style="margin-top:12px" data-a="dorest">Gjenopprett</button><button class="btn t full" data-a="close">Tilbake</button>`)},
+dorest:()=>{try{const d=JSON.parse(decodeURIComponent(escape(atob($('#rc').value.trim().replace(/^HG1:/,'')))));if(!Array.isArray(d.log)||!Array.isArray(d.kg))throw 0;S=Object.assign(blank(),d);save();close();render(1);toast('Loggen er tilbake')}catch(e){toast('Koden er ikke gyldig. Kopier hele.')}},
+newprog:()=>{build={n:'',ex:[]};view='build';render(1)},
+bedit:v=>{const p=find(v);build={id:p.id,n:p.n,ex:p.ex.map(x=>x.slice())};close();view='build';render(1)},
+bkill:v=>ask('Slette økta?','Loggen din beholdes.','Slett',()=>{S.own=S.own.filter(p=>p.id!==v);save();render()}),
+badd:()=>picker('Velg øvelse',k=>{build.ex.push([k,3]);render()}),bset:i=>{build.ex[i][1]=build.ex[i][1]%4+1;render()},bdel:i=>{build.ex.splice(i,1);render()},
+bsave:()=>{const n=build.n.trim();if(!n)return toast('Gi økta et navn');if(!build.ex.length)return toast('Legg til minst én øvelse');const p={id:build.id||'o'+Date.now(),n,ex:build.ex,lite:build.ex.every(([k])=>EX[k].g==='Hockey')?1:0};const i=S.own.findIndex(x=>x.id===p.id);i<0?S.own.push(p):S.own[i]=p;save();view='home';render(1);toast('Økta er lagret')},
+hello:()=>{S.name=$('#hn').value.trim();S.seen=1;save();close();view='more';render(1);toast('Legg inn vektene dere har')}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&A[b.dataset.a])A[b.dataset.a](b.dataset.v,e)});
+document.addEventListener('focusin',e=>{if(e.target.dataset.f)e.target.select()});
+document.addEventListener('input',e=>{const t=e.target;if(t.id==='nm'){S.name=t.value.trim();save()}if(t.id==='bn')build.n=t.value;
+ if(t.dataset.f){const{x,s,f,j}=at(t.dataset.f);s[f]=f==='r'?Math.round(num(t.value)):num(t.value);x.sets.forEach((q,n)=>{if(n>j&&!q.d){q[f]=s[f];const el=document.querySelector(`[data-f="${S.cur.ex.indexOf(x)},${n},${f}"]`);if(el)el.value=String(q[f]).replace('.',',')}});save()}});
+if(S.cur)view='active';render(1);awake();
+if(!S.seen)dlg(`<h1>Hjemmegym</h1><p style="margin:10px 0 16px">Logg sett, reps og kilo. Appen husker sist gang og sier fra når du er klar for tyngre.</p><label for="hn" class="m">Navnet ditt</label><input class="field" id="hn" maxlength="20" autocomplete="off" style="margin:4px 0 14px"><button class="btn p full big" data-a="hello">Kom i gang</button>`);
+}
+</script>
+</body></html>

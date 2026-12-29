@@ -1,0 +1,1 @@
+{"name": "Hjemmegym", "short_name": "Hjemmegym", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#15181d", "theme_color": "#15181d", "icons": [{"src": "../icons/hjemmegym.png", "sizes": "512x512", "type": "image/png"}]}
