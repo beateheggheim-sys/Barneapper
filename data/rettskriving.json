@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-30",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "kjeks",
+       "sjeks",
+       "skjeks"
+      ],
+      [
+       "skjegg",
+       "sjegg",
+       "skjeg"
+      ],
+      [
+       "kjelke",
+       "sjelke",
+       "skjelke"
+      ],
+      [
+       "gammel",
+       "gamel",
+       "gammell"
+      ]
+     ],
+     "og": [
+      [
+       "Vi skal ___ ake i bakken i dag.",
+       "å"
+      ],
+      [
+       "Klovnen ___ akrobaten vinket til oss.",
+       "og"
+      ],
+      [
+       "Det er gøy ___ tegne katter.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "skuffet",
+       "skufet",
+       "sjuffet"
+      ],
+      [
+       "oppførsel",
+       "opførsel",
+       "oppførrsel"
+      ],
+      [
+       "kjedelig",
+       "sjedelig",
+       "kjedeli"
+      ],
+      [
+       "allerede",
+       "alerede",
+       "allerde"
+      ]
+     ],
+     "og": [
+      [
+       "Hun lovte ___ ringe i morgen.",
+       "å"
+      ],
+      [
+       "Vi kjøpte pinnekjøtt, poteter ___ kålrot.",
+       "og"
+      ]
+     ],
+     "naar": [
+      [
+       "___ du er ferdig, kan vi gå ut.",
+       "Når"
+      ],
+      [
+       "Vi må dra hjem ___, ellers kommer vi for sent.",
+       "nå"
+      ],
+      [
+       "Vet du ___ sirkuset begynner?",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "illustrasjon",
+       "ilustrasjon",
+       "illustrasion"
+      ],
+      [
+       "presentasjon",
+       "presentasion",
+       "presangtasjon"
+      ],
+      [
+       "arrangement",
+       "arangement",
+       "arrangemang"
+      ],
+      [
+       "appetitt",
+       "apetitt",
+       "appetit"
+      ]
+     ],
+     "dem": [
+      [
+       "Har du sett ___ nye skøytene mine?",
+       "de"
+      ],
+      [
+       "Vi inviterte ___ til nyttårsfesten.",
+       "dem"
+      ],
+      [
+       "___ som kommer først, får sitte foran.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "kunstutstilling",
+       "kunst utstilling",
+       "kunst-utstilling"
+      ],
+      [
+       "snøballkrig",
+       "snøball krig",
+       "snøball-krig"
+      ],
+      [
+       "vinterferie",
+       "vinter ferie",
+       "vinter-ferie"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-29",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "skøytebane",
        "skøyte bane",
        "skøyte-bane"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-16",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjøtt",
-       "sjøtt",
-       "kjøt"
-      ],
-      [
-       "hvorfor",
-       "vorfor",
-       "hvorfår"
-      ],
-      [
-       "glad",
-       "gla",
-       "glaad"
-      ],
-      [
-       "ballong",
-       "balong",
-       "ballonng"
-      ]
-     ],
-     "og": [
-      [
-       "Vi pyntet juletreet ___ spiste pepperkaker.",
-       "og"
-      ],
-      [
-       "Det er morsomt ___ bygge en snømann.",
-       "å"
-      ],
-      [
-       "Bestemor lærte meg ___ strikke.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "forskjell",
-       "forsjell",
-       "forskjel"
-      ],
-      [
-       "tjeneste",
-       "kjeneste",
-       "tjenneste"
-      ],
-      [
-       "matpakke",
-       "matpake",
-       "mattpakke"
-      ],
-      [
-       "gjerrig",
-       "jerrig",
-       "gjerig"
-      ]
-     ],
-     "og": [
-      [
-       "Vi gikk til butikken ___ handlet til middag.",
-       "og"
-      ],
-      [
-       "Han glemte helt ___ gi katten mat.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "___ vi har pyntet treet, kan vi tenne lysene.",
-       "Når"
-      ],
-      [
-       "Kakene er ferdige ___.",
-       "nå"
-      ],
-      [
-       "Mormor ringer alltid ___ hun har bakt.",
-       "når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "situasjon",
-       "situashon",
-       "sitvasjon"
-      ],
-      [
-       "komfortabel",
-       "konfortabel",
-       "komfortabell"
-      ],
-      [
-       "ambulanse",
-       "ambulangse",
-       "ammbulanse"
-      ],
-      [
-       "prosjekt",
-       "prosjekkt",
-       "prosjket"
-      ]
-     ],
-     "dem": [
-      [
-       "Vi bakte pepperkaker og ga ___ til naboene.",
-       "dem"
-      ],
-      [
-       "___ hadde laget en stor snølykt i hagen.",
-       "De"
-      ],
-      [
-       "Jeg spurte vennene mine om ___ ville bli med på kino.",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "pepperkakehus",
-       "pepperkake hus",
-       "pepperkake-hus"
-      ],
-      [
-       "adventskalender",
-       "advents kalender",
-       "advents-kalender"
-      ],
-      [
-       "sparegris",
-       "spare gris",
-       "spare-gris"
       ]
      ]
     }

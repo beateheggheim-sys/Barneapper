@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-30",
+   "name": "Dagens gloser: Sirkus (30. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "sirkus",
+     "en": "circus"
+    },
+    {
+     "no": "klovn",
+     "en": "clown"
+    },
+    {
+     "no": "tryllekunstner",
+     "en": "magician"
+    },
+    {
+     "no": "akrobat",
+     "en": "acrobat"
+    },
+    {
+     "no": "sjonglør",
+     "en": "juggler"
+    },
+    {
+     "no": "manesje",
+     "en": "ring"
+    },
+    {
+     "no": "trapes",
+     "en": "trapeze"
+    },
+    {
+     "no": "stram line",
+     "en": "tightrope"
+    },
+    {
+     "no": "publikum",
+     "en": "audience"
+    },
+    {
+     "no": "triks",
+     "en": "trick"
+    },
+    {
+     "no": "enhjulssykkel",
+     "en": "unicycle"
+    },
+    {
+     "no": "sirkustelt",
+     "en": "big top"
+    },
+    {
+     "no": "stylter",
+     "en": "stilts"
+    },
+    {
+     "no": "sirkusdirektør",
+     "en": "ringmaster"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-29",
    "name": "Dagens gloser: Verktøy og snekring (29. desember)",
    "auto": true,
@@ -840,73 +903,6 @@
     {
      "no": "frosk",
      "en": "frog"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-16",
-   "name": "Dagens gloser: Jul (16. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "juletre",
-     "en": "Christmas tree"
-    },
-    {
-     "no": "engel",
-     "en": "angel"
-    },
-    {
-     "no": "lys",
-     "en": "candle"
-    },
-    {
-     "no": "julestrømpe",
-     "en": "Christmas stocking/stocking"
-    },
-    {
-     "no": "reinsdyr",
-     "en": "reindeer"
-    },
-    {
-     "no": "slede",
-     "en": "sleigh"
-    },
-    {
-     "no": "pepperkake",
-     "en": "gingerbread biscuit/gingerbread cookie"
-    },
-    {
-     "no": "pipe",
-     "en": "chimney"
-    },
-    {
-     "no": "bjelle",
-     "en": "bell"
-    },
-    {
-     "no": "julenisse",
-     "en": "Father Christmas/Santa Claus"
-    },
-    {
-     "no": "snømann",
-     "en": "snowman"
-    },
-    {
-     "no": "julekule",
-     "en": "bauble/Christmas ornament"
-    },
-    {
-     "no": "krans",
-     "en": "wreath"
-    },
-    {
-     "no": "julaften",
-     "en": "Christmas Eve"
-    },
-    {
-     "no": "nisselue",
-     "en": "Santa hat"
     }
    ]
   },
@@ -2595,6 +2591,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-30-1",
+   "title": "The Clown Who Lost His Nose",
+   "auto": true,
+   "paras": [
+    "Every winter, a small [circus|sirkus] comes to the sports hall in our town. Nora and her little brother Elias have tickets for the first show. They sit in the front row with a big bag of popcorn.",
+    "The lights go down. A drum plays. Then a man on a [unicycle|enhjulssykkel] rolls into the ring. He waves with one hand and juggles three oranges with the other. Everybody claps.",
+    "But where is the clown? The poster says, “Meet Pip, the funniest clown in Norway!” Nora looks around. There is no clown anywhere.",
+    "Suddenly a sad face peeks out from behind the red curtain. It is Pip. He has big shoes, a yellow hat and white paint on his face. But his nose is not red. It is just a normal nose.",
+    "“I have lost my red nose,” Pip [whispers|hvisker] to Nora. “I cannot be funny without it. Can you help me look?” Nora nods. She takes Elias by the hand, and they slip behind the curtain.",
+    "Behind the curtain, it is very busy. An [acrobat|akrobat] stretches her legs. A magician practises a trick with a white rabbit. A big, fluffy dog in a little hat is having a nap on a mat.",
+    "They look under the chairs. They look in the magician’s tall hat. Only the rabbit is in there, and it [wiggles|vrikker på] its nose at them. They look in a box of balls. No red nose.",
+    "Then Elias stops. “Listen,” he says. Something goes crunch, crunch, crunch. The fluffy dog is not asleep any more. It is eating popcorn from Pip’s bag. And next to the popcorn lies a small, round, red thing.",
+    "“My nose!” cries Pip. The dog wags its tail. It looks very [proud|stolt], as if it found the nose all by itself. Pip laughs and gives the dog a pat on the head.",
+    "Pip puts on his nose. At once he looks [cheerful|blid] again. He runs into the ring, trips over his big shoes and lands in a bucket of water. The [audience|publikum] roars with laughter.",
+    "At the end of the show, Pip calls Nora and Elias into the ring. “These are my [helpers|hjelpere],” he says. “Without them, there would be no clown tonight!” Everyone claps, and Elias bows so low that his hat falls off.",
+    "On the way home, Nora holds a little red nose of her own. Pip gave it to her to say thank you. “Next year,” she says, “I want to be a clown too.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-30-2",
+   "title": "The Missing Party Hats",
+   "auto": true,
+   "paras": [
+    "It is New Year’s Eve. Tonight, Grandma and Grandpa are coming for dinner, and at midnight there will be fireworks over the fjord. Liv is very excited.",
+    "Liv has made six party hats. They are made of shiny paper in gold, silver and blue, and she has drawn stars on all of them. She puts them on the kitchen table in a neat [row|rad].",
+    "After lunch, Liv goes to the kitchen to look at her hats. The table is empty! “Mum!” she shouts. “Someone has taken my party hats!”",
+    "Mum comes in with flour on her hands. “I have been baking all morning,” she says. “I have not seen them.” Dad has been outside [shovelling|måke] snow, so it cannot be him.",
+    "Liv decides to be a [detective|detektiv]. She finds a magnifying glass in a drawer and starts to look for [clues|spor].",
+    "The first clue is on the floor: a tiny piece of gold paper. The second clue is in the hall: a silver star. The third clue is on the stairs: a bit of blue paper with a [chewed|tygget] corner.",
+    "“Chewed?” Liv thinks. “Who chews paper?” Her little brother Tor is only two, but he is asleep in his bed. That leaves only one [suspect|mistenkt].",
+    "The clues lead to the laundry room. Behind the basket, she hears a soft [snore|snorking]. Liv peeks behind it. There lies Bamse, the family’s old dog, on a big, shiny nest of party hats.",
+    "Bamse opens one eye and wags his tail. He looks so [cosy|koselig] that Liv cannot be angry with him. Most of the hats are bent, and one has lost its top.",
+    "“Oh, Bamse,” Liv sighs. “Did you want a party too?” She sits down on the floor next to him. Then she has an idea.",
+    "She fixes five of the hats with tape and glue. She cuts the broken one and folds it into a very small hat with a ribbon. It fits a dog perfectly.",
+    "At midnight, the whole family stands at the window in their party hats. The fireworks pop and sparkle over the fjord. Bamse sits in the middle, wearing the smallest hat of all, and he does not chew it even once."
+   ]
+  },
+  {
    "id": "auto-2026-12-29-1",
    "title": "Grandpa’s Wobbly Birdhouse",
    "auto": true,
@@ -2925,44 +2959,6 @@
     "The sun stayed for only a few hours. Then it went down again, and the first star came out. Rusk was a little sad. “Don’t worry,” said the moose. “Today was the shortest day. From tomorrow, the days get [longer|lengre] and longer.”",
     "“Really?” said Rusk. “Yes,” said the owl. “Every day, the sun will get up a little [earlier|tidligere].” Rusk yawned. He was very tired after the long walk.",
     "He went home to his warm den and put his tail over his nose. “Good night, sun,” he said. “Tomorrow you must wake up by yourself. I am going to sleep late!”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-20-1",
-   "title": "The Seal in the Harbour",
-   "auto": true,
-   "paras": [
-    "It is a cold Sunday morning in December. Ida and her little brother Jonas walk down to the harbour with Dad. The sky is grey, and the water is very still.",
-    "Ida likes the harbour. There are big boats and small boats. There is a red [lighthouse|fyrtårn] at the end of the [pier|brygge]. And there are always lots of noisy seagulls.",
-    "Suddenly Jonas stops. “Look!” he shouts. “There is a dog in the water!” Ida looks. A round, grey head is [floating|flyter] between two boats. It has big black eyes and long [whiskers|værhår].",
-    "Dad laughs. “That is not a dog,” he says. “That is a seal.” The seal looks at them for a moment. Then it [dives|dykker] under the water. Splash!",
-    "“Where did it go?” asks Jonas. They wait and wait. Ida counts to ten. Then the seal comes up again, right next to an old fishing boat. It has a fish in its mouth!",
-    "An old fisherman is standing on the boat. He has a blue hat and a big grey beard. “Good morning,” he says. “I see you have met Sofie.” “Sofie?” says Ida. “Does the seal have a name?”",
-    "The fisherman smiles. “I gave her that name. She comes here every winter. She is a little bit [cheeky|frekk]. She likes to steal fish from my [net|garn].”",
-    "Just then, the seal climbs up on a flat rock. She lies down and [stretches|strekker seg] like a cat. Then she yawns a big, long yawn.",
-    "“She looks so [lazy|lat],” says Jonas. Ida giggles. “She looks like Grandpa after Christmas dinner!” Dad and the fisherman laugh so much that the seagulls fly away.",
-    "“Can we touch her?” Jonas asks. “No,” says the fisherman kindly. “She is a wild animal. We must look at her from far away. Then she feels safe, and she comes back.”",
-    "They watch Sofie for a long time. Then she slides into the water and swims away. Ida waves. “Bye, Sofie! See you next Sunday!”",
-    "On the way home, Jonas is very quiet. Then he says, “When I grow up, I want to be a fisherman. Then I can see Sofie every day.” Dad smiles and takes his hand. Their cheeks are red and cold, but they are very happy."
-   ]
-  },
-  {
-   "id": "auto-2026-12-20-2",
-   "title": "Where Is Dad’s Other Slipper?",
-   "auto": true,
-   "paras": [
-    "Every morning, Dad puts on his old brown [slippers|tøfler]. They are soft and warm, and he loves them. But this morning, there is only one slipper by the bed.",
-    "“Where is my other slipper?” Dad asks. He looks under the bed. He looks behind the door. No slipper. He walks to the kitchen with one warm foot and one cold foot.",
-    "“Has anyone seen my slipper?” he asks. Emma is eating her [porridge|grøt]. “No,” she says. Mum is drinking coffee. “No,” she says. Bamse the puppy is sitting under the table. He says nothing. He just wags his tail.",
-    "“This is a [mystery|mysterium],” says Emma. She puts on Grandpa’s old hat. “I am a [detective|detektiv]. I will find the slipper!”",
-    "First, Emma looks for [clues|spor]. On the floor in the hall, she finds a little piece of brown [wool|ull]. Then she finds another piece by the stairs. And another one by the bathroom door.",
-    "“The clues go upstairs!” she shouts. She runs up the stairs. Dad runs after her, with only one slipper on. Bamse runs after Dad. His ears go up and down.",
-    "The clues stop at the [laundry basket|skittentøykurven]. Emma looks inside. There are socks, towels and a pink T-shirt. But there is no slipper.",
-    "Emma thinks hard. Then she sees something. Bamse is not looking at the basket. He is looking at his own bed in the corner. And he looks a little bit [guilty|skyldig].",
-    "Emma walks over to the dog bed. She lifts the blanket. And there it is! Dad’s brown slipper. It is a bit wet, and there are little holes in it. Next to it are two socks, a mitten and a toy car.",
-    "“Bamse!” says Dad. “You are a little [thief|tyv]!” Bamse wags his tail and licks Dad’s cold foot. Emma laughs so much that the hat falls off her head.",
-    "Dad puts on his wet slipper. “Yuck,” he says, but he is smiling. Mum comes upstairs and looks at the dog bed. “So that is where my mitten went!”",
-    "That afternoon, Emma and Dad buy Bamse a new toy. It is soft and brown, and it looks just like a slipper. Bamse loves it. And Dad’s slippers? They live on a high shelf now."
    ]
   },
   {
