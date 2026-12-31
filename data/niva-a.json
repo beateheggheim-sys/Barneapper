@@ -1,6 +1,69 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-31",
+   "name": "Dagens gloser: Sport (31. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "mål",
+     "en": "goal"
+    },
+    {
+     "no": "medalje",
+     "en": "medal"
+    },
+    {
+     "no": "dommerfløyte",
+     "en": "whistle"
+    },
+    {
+     "no": "løp",
+     "en": "race"
+    },
+    {
+     "no": "pokal",
+     "en": "trophy"
+    },
+    {
+     "no": "svømmebasseng",
+     "en": "swimming pool/pool"
+    },
+    {
+     "no": "håndball",
+     "en": "handball"
+    },
+    {
+     "no": "treningsdress",
+     "en": "tracksuit"
+    },
+    {
+     "no": "trener",
+     "en": "coach"
+    },
+    {
+     "no": "kaste",
+     "en": "throw"
+    },
+    {
+     "no": "sparke",
+     "en": "kick"
+    },
+    {
+     "no": "racket",
+     "en": "racket/racquet"
+    },
+    {
+     "no": "mållinje",
+     "en": "finish line"
+    },
+    {
+     "no": "gymsal",
+     "en": "gym/sports hall"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-30",
    "name": "Dagens gloser: Sirkus (30. desember)",
    "auto": true,
@@ -836,73 +899,6 @@
     {
      "no": "maurtue",
      "en": "anthill"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-17",
-   "name": "Dagens gloser: Eventyr (17. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "slott",
-     "en": "castle"
-    },
-    {
-     "no": "konge",
-     "en": "king"
-    },
-    {
-     "no": "dronning",
-     "en": "queen"
-    },
-    {
-     "no": "prins",
-     "en": "prince"
-    },
-    {
-     "no": "prinsesse",
-     "en": "princess"
-    },
-    {
-     "no": "drage",
-     "en": "dragon"
-    },
-    {
-     "no": "troll",
-     "en": "troll"
-    },
-    {
-     "no": "heks",
-     "en": "witch"
-    },
-    {
-     "no": "kjempe",
-     "en": "giant"
-    },
-    {
-     "no": "sverd",
-     "en": "sword"
-    },
-    {
-     "no": "krone",
-     "en": "crown"
-    },
-    {
-     "no": "tryllestav",
-     "en": "magic wand"
-    },
-    {
-     "no": "skatt",
-     "en": "treasure"
-    },
-    {
-     "no": "tårn",
-     "en": "tower"
-    },
-    {
-     "no": "frosk",
-     "en": "frog"
     }
    ]
   },
@@ -2591,6 +2587,42 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-31-1",
+   "title": "Where Is Coach Lise’s Whistle?",
+   "auto": true,
+   "paras": [
+    "It is Saturday morning in the little town of Moen. Twenty children are waiting in the big [gym|gymsal]. Today is sports day, and everybody is excited.",
+    "Their [coach|trener] is called Lise. She has a blue tracksuit and a loud silver [whistle|fløyte]. When Lise blows the whistle, every child listens.",
+    "“Good morning, team!” says Lise. “First we will run a [race|løp]. Then we will throw and kick balls. At the end, everybody gets a [medal|medalje].” The children cheer and clap.",
+    "The children stand in a long line. They are ready to run. Lise lifts her hand to her neck. But then she stops. Her face goes pink. “My whistle!” she says. “Where is my whistle?”",
+    "Nobody can start a race without a whistle. So the children start to [search|lete]. Jonas looks under the benches. Amira looks behind the big blue mats. Oskar looks inside the handball goal, but he only finds an old sock.",
+    "“Maybe a mouse took it,” says Oskar. “Mice don’t play sports,” laughs Amira. “Maybe it is in the swimming pool,” says Jonas. “We don’t have a swimming pool here,” says Lise, and she laughs too.",
+    "Little Siri does not look under the benches. She does not look behind the mats. She just looks at Lise. She looks for a long time. Then she [giggles|fniser].",
+    "“Coach Lise,” she says, “please turn around.” Lise turns around, and everybody looks at her back. There, on a long string, hangs the silver whistle! It has slipped round her neck, and now it is [dangling|dingler] between her shoulders.",
+    "The whole gym laughs. Lise laughs the loudest. “Siri, you are a real [detective|detektiv],” she says. “You can start the race today.”",
+    "Siri takes the whistle. She stands at the start line and takes a deep breath. Tweeeeet! Twenty children run as fast as they can. Their shoes squeak on the shiny floor.",
+    "Later, every child gets a shiny medal. But Siri gets something extra. Lise gives her a little paper [trophy|pokal] with the words “Best Whistle Finder in Moen”. Siri puts it on the shelf at home, right next to her bed."
+   ]
+  },
+  {
+   "id": "auto-2026-12-31-2",
+   "title": "Bamse’s Quiet New Year",
+   "auto": true,
+   "paras": [
+    "It is the last day of the year. Nora is eight years old. She lives in a yellow house in Tromsø with Mum, Dad and a big brown dog called Bamse.",
+    "Tonight is New Year’s Eve. At [midnight|midnatt], people all over the town will send up [fireworks|fyrverkeri]. Nora loves the colours. But Bamse does not like the noise at all.",
+    "At seven o’clock, the first rocket goes up. Bang! Bamse’s ears go flat. He runs into the bedroom and tries to [hide|gjemme seg] under the bed. Only his tail is sticking out, and it is [shaking|skjelver].",
+    "Nora lies down on the floor next to him. “Don’t worry, Bamse,” she [whispers|hvisker]. “I will stay with you.” Bamse looks at her with his big brown eyes.",
+    "Nora has a plan. She closes the curtains. She turns on some soft music. Then she gets her thick, woolly [blanket|teppe] and makes a little den in the corner of the room.",
+    "“Come, Bamse,” she says, and she pats the blanket. Slowly, slowly, Bamse comes out from under the bed. He crawls into the den and puts his heavy head on Nora’s knee.",
+    "Mum comes in with two cups. One cup has hot chocolate for Nora. The other cup has water for Bamse. “What a [cosy|koselig] den,” says Mum, and she sits down with them.",
+    "Outside, the noise gets louder and louder. Bang! Pop! Whizz! But inside the den, the music plays, and Nora tells Bamse a story about a dog who lives on the moon, where it is always quiet.",
+    "At midnight, Dad peeks in. “Happy New Year!” he whispers. He opens the curtains just a tiny bit. Far away over the sea, the sky [sparkles|glitrer] with red, green and gold. Bamse lifts his head and watches the lights. He is not shaking any more.",
+    "“You are so [brave|modig], Bamse,” says Nora. She gives him a big hug, and Bamse licks her nose.",
+    "When the last rocket is gone, Bamse falls asleep in the den. Nora falls asleep too, with her arm around him. “Next year we will do it again,” she says sleepily. “I [promise|lover].”"
+   ]
+  },
+  {
    "id": "auto-2026-12-30-1",
    "title": "The Clown Who Lost His Nose",
    "auto": true,
@@ -2921,44 +2953,6 @@
     "Then it jumps up and takes a nut! It holds the nut in its small paws and eats it very fast. Then it takes one more and runs away with it in its mouth.",
     "“Where is she going?” asks Emil. Grandma smiles. “She is hiding it, of course. For later.” Emil laughs. “But then she will forget it again!”",
     "“Maybe,” says Grandma. “And maybe one day there will be a new [hazel|hassel] tree in our garden.” Emil presses his nose against the window. He decides to give the squirrel nuts every morning this winter."
-   ]
-  },
-  {
-   "id": "auto-2026-12-21-1",
-   "title": "The Guest in the Igloo",
-   "auto": true,
-   "paras": [
-    "It is the first day of the Christmas holiday. Oda looks out of the window. The garden is full of deep, white snow. “Filip! Wake up!” she shouts. “Today we are going to build an igloo!”",
-    "Oda and her brother put on warm clothes and [woollen socks|ullsokker]. They take two buckets and a [snow shovel|snøskuffe]. It is cold outside, and a long [icicle|istapp] hangs from the roof.",
-    "They fill the buckets with snow and make big blocks. Oda puts the blocks in a circle. Filip fills the [holes|hullene] with more snow. It is hard work, and soon their cheeks are red.",
-    "After lunch, the igloo is almost as tall as Dad. It has a small, round door. The children [crawl|kryper] inside. It is quiet and blue in there. “This is the best house in the world,” says Filip.",
-    "Then Mum calls. “Come in! I have hot chocolate!” The children run inside and sit by the [fireplace|peisen]. They drink slowly and eat one bun each.",
-    "When they go out again, Oda stops. “Look!” she whispers. There are small [footprints|fotspor] in the snow. They go across the garden and right into the igloo. But they do not come out again!",
-    "“Somebody is in our igloo,” says Filip. He takes Oda’s hand. “Is it a troll?” Oda looks at the tiny footprints. “Then it is a very small troll,” she says.",
-    "They walk closer. They hear a funny little sound. Crunch, crunch, crunch! Oda gets down on her knees and looks inside. Two dark eyes look back at her.",
-    "It is a hare! It is as white as the snow, and it has long ears with black tips. It is eating a carrot. “That is the carrot for our snowman!” Filip whispers. The hare looks at him and takes another bite.",
-    "The children sit very [still|stille] in the snow. The hare finishes the carrot and washes its face with its paws. Then it jumps out of the door, runs past Filip’s boots and [disappears|forsvinner] into the forest.",
-    "In the evening, Oda makes a sign and puts it next to the igloo. It says: “Hotel Snow. Hares are [welcome|velkomne]. Breakfast is free.” Filip puts a new carrot inside the door.",
-    "The next morning, the carrot is gone. There are new footprints in the snow. This time, there are footprints from two hares. “Oh no,” laughs Filip. “We need a bigger hotel!”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-21-2",
-   "title": "The Fox Who Woke the Sun",
-   "auto": true,
-   "paras": [
-    "It was the shortest day of the year. High up on a mountain, a little fox called Rusk sat outside his den. He waited for the sun. He waited and waited, but the sky was still dark.",
-    "“The sun is late,” said Rusk. “Maybe it is [asleep|sovende]. Somebody must wake it up!” He looked around, but all the other animals were in bed. “Then I will do it,” he said.",
-    "Rusk ran down the hill. It was very [slippery|glatt], and he fell on his bottom. Whoosh! He went all the way down like a sledge. At the bottom, he landed in a big pile of snow.",
-    "“Who is there?” said a deep voice. It was an old [moose|elg] with snow on his nose. “I am going to wake the sun,” said Rusk. “Can you help me?” The moose thought for a long time. “I can shout,” he said.",
-    "They walked on together. Soon they met an [owl|ugle]. She was on her way home to bed. “I know where the sun sleeps,” she said. “It sleeps behind the highest hill. Follow me!”",
-    "The three friends climbed the hill. The snow was deep, and Rusk’s legs were short. “Sit on my back,” said the moose. From up there, Rusk could see the whole [valley|dalen]. Every tree was white with [frost|rim].",
-    "At last they stood on the top. “One, two, three!” said Rusk. The moose shouted, the owl hooted, and Rusk [barked|bjeffet] as loudly as he could. Then they were quiet. Nothing happened.",
-    "“Again!” said Rusk. They shouted once more. And then, far away, they saw a thin line of gold. It grew and grew. The snow turned pink, and the sun [peeped|tittet] over the hill.",
-    "“We did it!” cried Rusk. He danced around in the snow. The owl smiled. She knew that the sun always came back, but she did not say so.",
-    "The sun stayed for only a few hours. Then it went down again, and the first star came out. Rusk was a little sad. “Don’t worry,” said the moose. “Today was the shortest day. From tomorrow, the days get [longer|lengre] and longer.”",
-    "“Really?” said Rusk. “Yes,” said the owl. “Every day, the sun will get up a little [earlier|tidligere].” Rusk yawned. He was very tired after the long walk.",
-    "He went home to his warm den and put his tail over his nose. “Good night, sun,” he said. “Tomorrow you must wake up by yourself. I am going to sleep late!”"
    ]
   },
   {

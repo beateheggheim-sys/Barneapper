@@ -1,6 +1,85 @@
 {
  "lists": [
   {
+   "id": "auto-2026-12-31",
+   "name": "Dagens gloser: Natur og friluftsliv (31. desember)",
+   "auto": true,
+   "words": [
+    {
+     "no": "en foss",
+     "en": "a waterfall"
+    },
+    {
+     "no": "en isbre",
+     "en": "a glacier"
+    },
+    {
+     "no": "en fjelltopp",
+     "en": "a peak/a summit"
+    },
+    {
+     "no": "en bekk",
+     "en": "a stream/a brook"
+    },
+    {
+     "no": "en myr",
+     "en": "a bog/a marsh"
+    },
+    {
+     "no": "en eng",
+     "en": "a meadow"
+    },
+    {
+     "no": "mose",
+     "en": "moss"
+    },
+    {
+     "no": "en sti",
+     "en": "a path/a trail"
+    },
+    {
+     "no": "å gå på fjelltur",
+     "en": "to hike/to go hiking"
+    },
+    {
+     "no": "en hytte",
+     "en": "a cabin/a cottage"
+    },
+    {
+     "no": "bratt",
+     "en": "steep"
+    },
+    {
+     "no": "et kompass",
+     "en": "a compass"
+    },
+    {
+     "no": "å gå seg vill",
+     "en": "to get lost"
+    },
+    {
+     "no": "en utsikt",
+     "en": "a view"
+    },
+    {
+     "no": "et stup",
+     "en": "a cliff"
+    },
+    {
+     "no": "lyng",
+     "en": "heather"
+    },
+    {
+     "no": "å overnatte",
+     "en": "to spend the night/to stay the night"
+    },
+    {
+     "no": "en fjord",
+     "en": "a fjord"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-30",
    "name": "Dagens gloser: Kunst og kreativitet (30. desember)",
    "auto": true,
@@ -1044,93 +1123,6 @@
     {
      "no": "våt",
      "en": "wet"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-17",
-   "name": "Dagens gloser: Bevegelse og kroppsspråk (17. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "å bøye",
-     "en": "to bend"
-    },
-    {
-     "no": "å strekke seg",
-     "en": "to stretch"
-    },
-    {
-     "no": "å knele",
-     "en": "to kneel"
-    },
-    {
-     "no": "å krype",
-     "en": "to crawl"
-    },
-    {
-     "no": "å balansere",
-     "en": "to balance"
-    },
-    {
-     "no": "å løfte",
-     "en": "to lift"
-    },
-    {
-     "no": "å kaste",
-     "en": "to throw"
-    },
-    {
-     "no": "å fange",
-     "en": "to catch"
-    },
-    {
-     "no": "å sparke",
-     "en": "to kick"
-    },
-    {
-     "no": "å skli",
-     "en": "to slip"
-    },
-    {
-     "no": "å snuble",
-     "en": "to trip"
-    },
-    {
-     "no": "å snike seg",
-     "en": "to sneak"
-    },
-    {
-     "no": "å liste seg",
-     "en": "to tiptoe"
-    },
-    {
-     "no": "å nikke",
-     "en": "to nod"
-    },
-    {
-     "no": "å trekke på skuldrene",
-     "en": "to shrug"
-    },
-    {
-     "no": "å blunke",
-     "en": "to wink"
-    },
-    {
-     "no": "å hviske",
-     "en": "to whisper"
-    },
-    {
-     "no": "å rope",
-     "en": "to shout"
-    },
-    {
-     "no": "å rynke pannen",
-     "en": "to frown"
-    },
-    {
-     "no": "å fnise",
-     "en": "to giggle"
     }
    ]
   },
@@ -2803,6 +2795,51 @@
  ],
  "stories": [
   {
+   "id": "auto-2026-12-31-1",
+   "title": "The Waterfall That Was Not on the Map",
+   "auto": true,
+   "paras": [
+    "Every summer, Tobias spent a week at Granny Randi’s [cabin|hytte] high up in the mountains of Valdres. There was no Wi-Fi, no television and only one tap with ice-cold water. Tobias had complained about it for years, but secretly he loved it.",
+    "This year his cousin Mina came too. Mina was twelve, one year older than Tobias, and she never let him forget it. On the first morning, she spread an old paper map across the kitchen table.",
+    "“Look,” she said, pointing at a thin blue line. “There’s a river here, and it drops straight down a cliff. That has to be a [waterfall|foss]. But there’s no name on the map. Maybe nobody has ever found it.”",
+    "Granny Randi peered at them over her glasses. “Oh, people have found it,” she said with a little smile. “I found it myself when I was your age. But you’ll have to find it on your own. I’ll pack you some lunch.”",
+    "An hour later, the cousins set off along a narrow [trail|sti] with rucksacks, sandwiches, raincoats and Granny’s old brass [compass|kompass]. The sun was shining, and the air smelled of [heather|lyng] and wet grass. Far below them, the lake was glittering like a mirror.",
+    "For the first hour, everything went well. Then the trail became [steep|bratt], and soon it disappeared completely among the rocks. Mina stopped and turned the map round and round. “We should go east,” she said. “No, wait. North-east.”",
+    "“Let me see,” said Tobias. He held the compass flat on his hand, the way Granny had shown him, and waited for the needle to stop wobbling. “The river should be over there, behind that hill.” Mina frowned, but she followed him anyway.",
+    "Behind the hill there was no river. There was only a wide, brown [bog|myr]. Tobias stepped onto what looked like a firm tuft of grass, and his boot sank straight down into cold, black mud. “Yuck!” he shouted, pulling his foot out with a loud squelch. Mina laughed so hard that she had to sit down on a rock.",
+    "“Okay,” she said when she could breathe again. “I think we have [got lost|gått oss vill].” Tobias wanted to say something clever, but he was too busy trying to wipe the mud off his sock with a handful of [moss|mose].",
+    "They sat down and ate their sandwiches while they thought about what to do. Mina pulled her knees up to her chin and tried hard not to look worried. It was very quiet up there. A bird was calling somewhere, and the wind whispered in the grass. And then, under the wind, Tobias heard another sound: a soft, steady rushing, like a bath filling up far away.",
+    "“Do you hear that?” he asked. Mina held her breath and listened. Her eyes went wide. “Water,” she said. “Lots of water.” They packed their things and followed the sound, past the bog, across a little [stream|bekk] and over a ridge covered in tiny white flowers.",
+    "And there it was. The river came tumbling over the edge of a cliff and fell into a deep green pool, throwing up a cloud of spray that turned into a small rainbow in the sunlight. On the other side of the valley, the white edge of a [glacier|isbre] shone against the blue sky. For a long time, neither of them said anything. It was the most beautiful [view|utsikt] Tobias had ever seen. He took off his rucksack, sat down on a warm rock and forgot all about his wet sock.",
+    "Then Mina noticed something. On a flat stone next to the pool, someone had carved small letters. They were old and partly covered in yellow lichen, but the cousins could still read them: RANDI WAS HERE. Underneath, in slightly newer letters, someone had added: SO WAS GRANDAD.",
+    "When they got back to the cabin that evening, muddy, tired and a little sunburnt, Granny Randi was sitting on the steps with a pot of coffee. “Well?” she asked. “Did you find it?”",
+    "“We found it,” said Mina, “and we found your name.” Tobias held up his muddy sock. “And I found the bog,” he added. Granny laughed until she had to put down her cup. “Then next summer,” she said, “you two will have to carve your own names. I’ll lend you my knife, and I’ll even show you a shortcut that avoids the bog.”"
+   ]
+  },
+  {
+   "id": "auto-2026-12-31-2",
+   "title": "The Clock That Was Ten Minutes Fast",
+   "auto": true,
+   "paras": [
+    "In the Haugland family, New Year’s Eve always followed the same plan. Dad made far too much food, Grandma arrived with a cake shaped like a clock, and somebody had to be [responsible|ansvarlig] for the countdown. This year, for the very first time, that somebody was Emil.",
+    "Emil was twelve, and he took the job very seriously. He had practised in front of the mirror. He had written the numbers from ten to one on big sheets of paper so that his little sister Selma could hold them up. He had even made a list of everything that had to happen before midnight: plates cleared, glasses filled, coats on, and everybody out on the [balcony|balkong].",
+    "The evening went by quickly. They ate, they played charades, and Grandpa told the same story about the snowy winter of 1979 that he told every year. Selma fell asleep on the sofa twice and woke up twice, both times shouting, “Is it midnight yet?”",
+    "At last, Emil looked up at the big round clock above the kitchen door. It said a quarter to twelve. “Okay, everybody!” he called. “Fifteen minutes! Coats on! Glasses ready!”",
+    "There was a great rush. Dad poured sparkling apple juice for the children. Mum found the box of [sparklers|stjerneskudd]. Grandma hunted for her other glove, which turned out to be in the fridge, and nobody could explain how it had got there. At five to twelve, the whole family was squeezed together on the balcony, looking out over the roofs of Stavanger.",
+    "“Ten!” shouted Emil, and Selma held up the first sheet. “Nine! Eight! Seven!” Grandpa joined in, then Mum and Dad. “Three! Two! One! Happy New Year!” They hugged, they clinked their glasses, and Dad lit the sparklers, which hissed and crackled in the cold air.",
+    "Then something strange happened. Nothing. No rockets rose over the city. No bangs echoed between the buildings. On the balcony next door, their [neighbour|nabo] Mr Olsen was standing in his dressing gown with a cup of tea, staring at them. He looked extremely [puzzled|forvirret].",
+    "“Er… Happy New Year?” Dad called politely. Mr Olsen looked at his watch. “Not quite yet,” he said. “But thank you. Happy New Year to you too, in about nine minutes.”",
+    "Everybody turned slowly to look at Emil. Emil turned slowly to look through the window at the kitchen clock. Then he borrowed Mum’s phone and checked the time. It was nine minutes to midnight. His face went hot, even though it was minus four degrees outside.",
+    "“The kitchen clock,” he said in a small voice. “It’s ten minutes [fast|for fort].” Mum covered her mouth with her hand. “Oh no,” she [admitted|innrømmet]. “I meant to fix it in October, and I completely forgot.”",
+    "For a moment, nobody said anything. Emil wished he could disappear into the snow. He had planned everything so carefully, and now he had ruined the most important part. Then Grandma started to laugh. It began as a small giggle, but soon she was laughing so much that she had to hold on to the railing. Grandpa joined in, then Dad, and even Mr Olsen was chuckling into his tea.",
+    "“Do you know what this means?” Grandma said, wiping her eyes. “It means we are the only family in the whole of Norway who get to celebrate New Year twice!”",
+    "Emil looked at her [suspiciously|mistenksomt], as if she was only being kind. But Selma was already jumping up and down. “Again! Again!” she shouted. “Can I do the numbers again?” So they went back inside, warmed their hands and refilled their glasses. Dad found a new pack of sparklers in a drawer, and Emil put his sheets of paper back in the right order.",
+    "This time, Emil kept his eyes on the phone. When there were ten seconds left, he lifted his hand. “Ten!” Mr Olsen joined in from his balcony, and so did a family on the floor above whom they had never really talked to before. “Three! Two! One!” And this time the sky above Stavanger burst into colour, red and gold and green, with rockets whistling and popping over the harbour.",
+    "Later, when Selma was finally asleep and the dishes were piling up in the sink, Grandpa came over and put a hand on Emil’s shoulder. “You know,” he said, “I have had seventy-three New Year’s Eves, and I can’t remember most of them. But I will never forget this one.”",
+    "Emil smiled. Maybe, he thought, two midnights were better than one. Maybe it could even become a new family [tradition|tradisjon]. But next year, he would check the clock first."
+   ]
+  },
+  {
    "id": "auto-2026-12-30-1",
    "title": "The Painting That Changed Overnight",
    "auto": true,
@@ -3192,49 +3229,6 @@
     "Grandma, who had been woken up by all the whispering, put the kettle on. Soon four people were sitting around the kitchen table with mugs of hot chocolate, and Elias was showing them how he made ears and feathers with the tip of a teaspoon. He talked more and more, and by the time the sun came up over the hills, he did not seem shy at all.",
     "For the rest of the holiday, the three children built snow animals together. They made a whole row along the porch railing: an owl, a hare, a fox, a bird, an elk with antlers made of twigs, and a very strange creature that Tobias insisted was a dragon. People who walked past on the road stopped to take pictures.",
     "On the last morning, Live found one final figure on the railing. It was three little snow children holding hands. Underneath, someone had written two words in the snow with a finger: THANK YOU. Live smiled, pulled off her mitten and wrote her answer next to it: SEE YOU AT EASTER."
-   ]
-  },
-  {
-   "id": "auto-2026-12-21-1",
-   "title": "Grandpa’s English Homework",
-   "auto": true,
-   "paras": [
-    "Grandpa was seventy-four years old when he decided to learn English properly. He had an old friend in Scotland called Hamish, whom he had met on a fishing boat many years ago. In April, Hamish was going to turn seventy-five, and Grandpa was invited to the party.",
-    "“I even have to [give a speech|holde en tale],” he told Selma one rainy afternoon in December. They were sitting at his kitchen table, and in front of him lay a brand-new notebook. “My teacher at the evening class says that I speak like a dictionary. She wants us to learn idioms.”",
-    "“What are idioms?” asked Selma. “[Expressions|Uttrykk] that don’t mean exactly what they say,” Grandpa explained. “Listen to this one. It’s raining cats and dogs!” He pointed proudly at the window. Selma looked out. “I can only see rain,” she said, and Grandpa laughed until his glasses slid down his nose.",
-    "Selma was good at English, so she promised to lend a hand. Every Monday after school, she cycled to Grandpa’s flat. They drank tea, ate far too many biscuits and practised. “You have a sweet tooth,” said Selma. “No,” Grandpa answered seriously, “I have [false teeth|gebiss].” Selma nearly choked on her tea.",
-    "The biggest problem was that Grandpa mixed everything together. He loved Norwegian expressions, and he [translated|oversatte] them word for word. “There are owls in the moss,” he said when he could not find his keys. “Now you are completely out bicycling,” he said when Selma forgot the date.",
-    "“Grandpa, nobody in Scotland will understand that!” Selma groaned. “They will think there are real owls!” Grandpa scratched his chin. “But in Norwegian it’s a perfectly good way to say that something is [suspicious|mistenkelig].” Selma wrote a new rule in his notebook: No owls. No bicycles.",
-    "By February, Grandpa had filled three notebooks. He put yellow notes all over the flat. On the fridge it said “a piece of cake”, on the bathroom mirror “practice makes perfect”, and above his bed “to sleep like a log”. Even his neighbour, Mrs Dahl, had started saying “better late than never” whenever the lift was slow.",
-    "Then, one week before the trip, Grandpa rang. His voice sounded small. “I’m not going,” he said. “I’ll just send a card.” Selma put on her shoes at once and cycled over to him.",
-    "The speech lay on the table, and half of it was [crossed out|strøket over]. “What if I say everything wrong?” said Grandpa. “What if they laugh at me?” Selma sat down beside him. “You’ve got cold feet,” she said. Grandpa looked down at his slippers. “They are quite warm, actually,” he said, and then he understood, and a tiny smile appeared.",
-    "“Do you remember when I had to sing at school?” Selma asked. “I was so nervous that I wanted to hide in the [cloakroom|garderoben]. You told me that people don’t remember the mistakes. They remember that you dared.” Grandpa was silent for a while. “That was rather wise of me,” he [admitted|innrømmet]. Then he picked up his pen.",
-    "Two weeks later, Selma got a video from Scotland. There was Grandpa, in his best suit, in a room full of strangers. He held his paper with both hands. “Dear Hamish,” he began. “We meet only once in a blue moon, but you are always in my heart.” It was perfect. Selma held her breath.",
-    "Then Grandpa turned the page and stopped. He looked at the paper, turned it over and looked again. The next page was [missing|borte]. The room was completely quiet. Selma could hardly watch.",
-    "Grandpa put the paper in his pocket. “Well,” he said, “now there are owls in the moss.” For a second, nobody made a sound. Then Hamish began to laugh, and soon the whole room was laughing with him. Grandpa explained the owls, and after that he explained the bicycle. He told them about the fishing boat, the storm and the soup that had landed on the ceiling. He didn’t need the paper at all.",
-    "When he came home, Grandpa was on cloud nine. “It really broke the ice,” he told Selma. “And do you know what? Now everybody in Hamish’s village says that there are owls in the moss.” Selma opened his notebook and found her old rule. She drew a thick line through it and wrote a new one: Always bring an owl."
-   ]
-  },
-  {
-   "id": "auto-2026-12-21-2",
-   "title": "The Shop on the Longest Night",
-   "auto": true,
-   "paras": [
-    "On the way home from handball practice, Liv always took the shortcut through Smedgata. It was a narrow street with an empty bakery, a bicycle [repair shop|verksted] and a grey wall. She had walked past that wall hundreds of times. She was absolutely sure that there had never been a door in it.",
-    "But on the twenty-first of December, there was. It was round and green, and a warm light was shining through its little window. Above it hung a wooden sign: “Lost and Found. Open on the longest night.” Liv stood in the snow and read it twice. Then she pushed the door open.",
-    "A bell rang softly. Inside, there were shelves from the floor to the ceiling, and on every shelf stood glass jars with neat [labels|etiketter]. Behind the counter sat a tiny old woman with silver hair and an enormous yellow cardigan. “Good evening,” she said. “Better late than never. What have you lost?”",
-    "“Nothing, I think,” said Liv. She bent down to look at the jars. She had expected keys and mittens, but the labels were very strange. “The smell of Grandmother’s kitchen,” she read. “The name of a song. A good idea from the middle of the night.” She turned around. “Are these real?”",
-    "“Of course,” said the woman. “People lose such things all the time, and somebody has to [take care of|ta vare på] them. I collect them all year, and tonight people can have them back.” She lifted down a small blue jar and opened the lid [a crack|på gløtt]. For a moment, the whole shop smelled of summer rain. Then she closed it again.",
-    "Liv walked slowly along the shelves. There were lost jokes that giggled when she came near, and a jar of lost patience, which was very large and almost full. “That one belongs to parents, mostly,” the woman explained.",
-    "At the very end of the bottom shelf stood a jar that was glowing faintly, like a night light. Liv [knelt|knelte] down and wiped the dust off the label. Her heart jumped. It said: “Liv’s courage. Lost in October.”",
-    "She remembered it at once. In October, she had missed the last [penalty shot|straffekast] in the most important match of the autumn. Nobody had been angry, but since that day she had always passed the ball to someone else. Her coach had asked her why, and Liv had just [shrugged|trukket på skuldrene].",
-    "“How much does it cost?” she asked quietly. She had only twenty kroner in her pocket. “An arm and a leg,” said the woman. Then she saw Liv’s face and chuckled. “I’m only joking! It costs one story. You must tell me how you lost it, from beginning to end.”",
-    "So Liv told her. She told her about the noise in the hall, the sweaty ball in her hands and the sound when it hit the [post|stolpen]. She told her how she had lain awake that night and played the shot in her head again and again. She had never told anybody that before, and it was surprisingly good to say it out loud. The old woman didn’t interrupt her once. She was all ears.",
-    "When Liv had finished, the woman put the jar on the counter. “You may open it now,” she said. Liv [unscrewed|skrudde av] the lid and held her breath. But the jar was empty. There was no light, no smell and no sound. “There’s nothing in it!” she cried.",
-    "“No,” said the woman kindly, “not any more. It went back to you while you were talking.” Liv put a hand on her chest. Perhaps it was only the warm room, but something in there felt lighter than it had done for weeks.",
-    "A clock struck seven, and Liv [gasped|gispet]. Dinner! She thanked the woman, ran out into the snow and hurried down the street. At the corner she turned around to wave. The wall was grey and empty. There was no door, no sign and no light, only her own footprints, which began in the middle of nowhere.",
-    "In January, Liv’s team played in a [tournament|turnering] in the big hall. With ten seconds left, the score was level, and they got a penalty shot. The coach looked along the bench. “Who wants it?” Liv’s stomach was full of butterflies, but she was already on her feet. “I’ll take it,” she said.",
-    "She didn’t think about October. She took a deep breath, looked at the goalkeeper and threw. And while her teammates came running towards her, shouting and cheering, she was sure that she could hear a small bell ringing softly, somewhere far away."
    ]
   },
   {

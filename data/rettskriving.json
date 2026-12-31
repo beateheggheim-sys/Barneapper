@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2026-12-31",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "hvorfor",
+       "vorfor",
+       "hvorfår"
+      ],
+      [
+       "kjøtt",
+       "sjøtt",
+       "kjøt"
+      ],
+      [
+       "hjemme",
+       "jemme",
+       "hjeme"
+      ],
+      [
+       "rød",
+       "rø",
+       "rødd"
+      ]
+     ],
+     "og": [
+      [
+       "Vi så på rakettene ___ ønsket hverandre godt nytt år.",
+       "og"
+      ],
+      [
+       "Det er vanskelig ___ holde seg våken til midnatt.",
+       "å"
+      ],
+      [
+       "Treneren lærte oss ___ kaste ballen langt.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "fyrverkeri",
+       "fyrverkerie",
+       "fyrrverkeri"
+      ],
+      [
+       "midnatt",
+       "midnat",
+       "middnatt"
+      ],
+      [
+       "selvsagt",
+       "selsagt",
+       "selvsakt"
+      ],
+      [
+       "vennlig",
+       "venlig",
+       "vennli"
+      ]
+     ],
+     "og": [
+      [
+       "Vi tok på oss lue ___ votter før rakettene ble skutt opp.",
+       "og"
+      ],
+      [
+       "Lillebror gledet seg til ___ tenne stjerneskudd.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ klokka blir tolv, sier vi godt nytt år.",
+       "Når"
+      ],
+      [
+       "Vi må gå ut på balkongen ___, ellers går vi glipp av rakettene.",
+       "nå"
+      ],
+      [
+       "Mormor lurte på ___ fyrverkeriet skulle begynne.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "reaksjon",
+       "reaksion",
+       "reakksjon"
+      ],
+      [
+       "atmosfære",
+       "atmosfere",
+       "atmossfære"
+      ],
+      [
+       "umiddelbart",
+       "umidelbart",
+       "umiddelbarrt"
+      ],
+      [
+       "sesong",
+       "sessong",
+       "seson"
+      ]
+     ],
+     "dem": [
+      [
+       "Naboene sto på balkongen, og vi ønsket ___ godt nytt år.",
+       "dem"
+      ],
+      [
+       "___ som vil tenne stjerneskudd, må ha på seg votter.",
+       "De"
+      ],
+      [
+       "Søskenbarna mine sa at ___ ville holde seg våkne til midnatt.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "nyttårsrakett",
+       "nyttårs rakett",
+       "nyttårs-rakett"
+      ],
+      [
+       "fjelltur",
+       "fjell tur",
+       "fjell-tur"
+      ],
+      [
+       "klokkeslett",
+       "klokke slett",
+       "klokke-slett"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-30",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "vintersøvn",
        "vinter søvn",
        "vinter-søvn"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-17",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjeller",
-       "sjeller",
-       "kjeler"
-      ],
-      [
-       "hvete",
-       "vete",
-       "hvette"
-      ],
-      [
-       "kveld",
-       "kvell",
-       "kvel"
-      ],
-      [
-       "sokker",
-       "soker",
-       "sokre"
-      ]
-     ],
-     "og": [
-      [
-       "Prinsessen ___ dragen ble gode venner.",
-       "og"
-      ],
-      [
-       "Det er koselig ___ høre eventyr før leggetid.",
-       "å"
-      ],
-      [
-       "Vi trenger ikke ___ skynde oss i dag.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "umulig",
-       "ummulig",
-       "umullig"
-      ],
-      [
-       "gjenkjenne",
-       "jenkjenne",
-       "gjenkjene"
-      ],
-      [
-       "fjernkontroll",
-       "fjernkontrol",
-       "fjenkontroll"
-      ],
-      [
-       "ansvarlig",
-       "ansvarli",
-       "ansvalig"
-      ]
-     ],
-     "og": [
-      [
-       "Ridderen klatret opp i tårnet ___ åpnet vinduet.",
-       "og"
-      ],
-      [
-       "Det er ikke lett ___ gå på ski i oppoverbakke.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "Vet du ___ skøytebanen åpner?",
-       "når"
-      ],
-      [
-       "Vi har ventet lenge, men ___ er pakken her.",
-       "nå"
-      ],
-      [
-       "Lillebror ler alltid ___ katten jager halen sin.",
-       "når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "eksempel",
-       "eksemmpel",
-       "egsempel"
-      ],
-      [
-       "fenomen",
-       "fenomenn",
-       "phenomen"
-      ],
-      [
-       "vitenskapelig",
-       "vitenskapeli",
-       "vittenskapelig"
-      ],
-      [
-       "kollektiv",
-       "kolektiv",
-       "kollektif"
-      ]
-     ],
-     "dem": [
-      [
-       "Vi ville ikke vekke ___, så vi listet oss forbi.",
-       "dem"
-      ],
-      [
-       "___ hadde øvd på juleforestillingen i flere uker.",
-       "De"
-      ],
-      [
-       "Læreren lurte på om ___ hadde glemt replikkene sine.",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "skiløype",
-       "ski løype",
-       "ski-løype"
-      ],
-      [
-       "teaterstykke",
-       "teater stykke",
-       "teater-stykke"
-      ],
-      [
-       "skøytebane",
-       "skøyte bane",
-       "skøyte-bane"
       ]
      ]
     }
