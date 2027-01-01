@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="nb"><head><meta charset="utf-8">
 <title>Mat og lager</title>
-<meta name="versjon" content="2026-12-27-2210">
+<meta name="versjon" content="2027-01-01-1550">
 <meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mat og lager"><meta name="theme-color" content="#a3123a">
 <link rel="apple-touch-icon" href="../icons/mat.png"><link rel="icon" href="../icons/mat.png">
@@ -150,9 +150,9 @@ const addList=(arr,tving)=>{const a=[],h=[];for(let n of arr){const kj=tving?'':
 // En ingrediens kan passe flere varer: «Pasta» er oppfylt av hvilken som helst pasta
 const TYPER=[[/^pasta$/,/pasta(?!saus)|fusilli|makaroni|spagetti|penne|tagliatelle|farfalle/],[/^ris$/,/(^|-)(?!grotris)[a-z]*ris(-|$)/],[/^tomat(er)?$/,/^(cherry)?tomat(er)?$/],[/^(mat|krem)?flote$/,/^(mat|krem)?flote$/],[/^crispisalat$|^salat$|^isbergsalat$/,/^(crispi|isberg)?salat$/],[/^(hakkede?|hermetiske?|knuste?)-tomat(er)?$/,/^(hakkede?|hermetiske?|knuste?)-tomat(er)?$/],[/^tomatpurr?e$/,/^tomatpurr?e$/],[/^ost$/,/ost$/],[/^yoghurt$/,/yoghurt/],[/^(tomat)?ket(chup|sjup)$/,/^(tomat)?ket(chup|sjup)$/],[/^(hvete)?mel$/,/^(hvete)?mel$/],[/^laks(efilet)?$/,/^laks(efilet)?(-|$)/],[/^syltetoy$/,/syltetoy$/],[/^dressing(er)?$/,/dressing(er)?$/]];
 // Mengde i ingrediensen («2 stk») og mellomrom i navnet har ikke noe å si
-const TALL='(\\d+\\s+\\d/\\d|\\d/\\d|\\d+(?:[.,]\\d+)?\\s?½?|½)',ENH='(stk|bokser|boks|poser|pose|pakker|pakke|pk|flasker|flaske|glass|kartonger|kartong|ruller|rull|beger|begre|fileter|filet|egg|kg|g|gram|liter|l|dl|ss|ts)',FORAN=RegExp('^'+TALL+'(?:\\s*'+ENH+'\\.?)?\\s+(?=\\S)','i'),BAK=RegExp('\\s+'+TALL+'(?:\\s*'+ENH+')?\\.?$','i');
+const TALL='(\\d+\\s+\\d/\\d|\\d/\\d|\\d+(?:[.,]\\d+)?\\s?½?|½)',ENH='(stk|bokser|boks|poser|pose|pakker|pakke|pk|flasker|flaske|glass|kartonger|kartong|ruller|rull|beger|begre|fileter|filet|egg|kg|g|gram|liter|l|dl|ss|spiseskjeer|spiseskje|ts|tsk|teskjeer|teskje|klyper|klype)',FORAN=RegExp('^'+TALL+'(?:\\s*'+ENH+'\\.?)?\\s+(?=\\S)','i'),BAK=RegExp('\\s+'+TALL+'(?:\\s*'+ENH+')?\\.?$','i');
 const utenTall=n=>n.trim().replace(FORAN,'').replace(BAK,'').trim()||n,brok=t=>t.trim().split(/\s+/).reduce((s,x)=>s+(x.includes('/')?x.split('/')[0]/x.split('/')[1]:num(x)||0),0);
-const ENKEL={bokser:'boks',poser:'pose',pakker:'pakke',pk:'pakke',flasker:'flaske',kartonger:'kartong',ruller:'rull',begre:'beger',fileter:'filet',gram:'g',liter:'l'},en=e=>{e=(e||'').trim().toLowerCase();return ENKEL[e]||e};
+const ENKEL={bokser:'boks',poser:'pose',pakker:'pakke',pk:'pakke',flasker:'flaske',kartonger:'kartong',ruller:'rull',begre:'beger',fileter:'filet',gram:'g',liter:'l',spiseskje:'ss',spiseskjeer:'ss',tsk:'ts',teskje:'ts',teskjeer:'ts',klype:'ts',klyper:'ts'},en=e=>{e=(e||'').trim().toLowerCase();return ENKEL[e]||e};
 const mengde=n=>{const m=n.trim().match(FORAN)||n.trim().match(BAK);return m?{n:brok(m[1]),e:en(m[2])}:null};
 // Mengden i varens egen enhet, eller null når de ikke kan sammenlignes (400 g mot 1 pakke)
 const VEKT={g:['v',1],kg:['v',1000],dl:['l',1],l:['l',10]},iVare=(m,v)=>{if(!m||!telles(v))return null;const a=m.e,b=en(enh(v));if(a===b)return m.n;/* «10 poteter» er ti stykker, ikke ti poser */if((!a||a==='stk')&&/^frukt/i.test(v.c||'')&&/^(pose|pakke|nett|boks|kartong|kg)$/.test(b))return null;const x=VEKT[a],y=VEKT[b];if(x&&y)return x[0]===y[0]?m.n*x[1]/y[1]:null;if(x||y||a==='ss'||a==='ts'||b==='ss'||b==='ts')return null;return!a||a==='stk'||!b||b==='stk'?m.n:null};
