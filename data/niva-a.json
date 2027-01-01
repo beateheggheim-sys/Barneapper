@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2027-01-01",
+   "name": "Dagens gloser: Eventyr (1. januar)",
+   "auto": true,
+   "words": [
+    {
+     "no": "slott",
+     "en": "castle"
+    },
+    {
+     "no": "konge",
+     "en": "king"
+    },
+    {
+     "no": "dronning",
+     "en": "queen"
+    },
+    {
+     "no": "prins",
+     "en": "prince"
+    },
+    {
+     "no": "prinsesse",
+     "en": "princess"
+    },
+    {
+     "no": "drage",
+     "en": "dragon"
+    },
+    {
+     "no": "troll",
+     "en": "troll"
+    },
+    {
+     "no": "heks",
+     "en": "witch"
+    },
+    {
+     "no": "kjempe",
+     "en": "giant"
+    },
+    {
+     "no": "krone",
+     "en": "crown"
+    },
+    {
+     "no": "skatt",
+     "en": "treasure"
+    },
+    {
+     "no": "trollmann",
+     "en": "wizard"
+    },
+    {
+     "no": "fe",
+     "en": "fairy"
+    },
+    {
+     "no": "tryllestav",
+     "en": "magic wand"
+    },
+    {
+     "no": "tårn",
+     "en": "tower"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-31",
    "name": "Dagens gloser: Sport (31. desember)",
    "auto": true,
@@ -832,73 +899,6 @@
     {
      "no": "en konsert",
      "en": "concert"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-18",
-   "name": "Dagens gloser: Insekter og småkryp (18. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "maur",
-     "en": "ant"
-    },
-    {
-     "no": "bie",
-     "en": "bee"
-    },
-    {
-     "no": "sommerfugl",
-     "en": "butterfly"
-    },
-    {
-     "no": "marihøne",
-     "en": "ladybird/ladybug"
-    },
-    {
-     "no": "edderkopp",
-     "en": "spider"
-    },
-    {
-     "no": "snegl",
-     "en": "snail"
-    },
-    {
-     "no": "meitemark",
-     "en": "worm/earthworm"
-    },
-    {
-     "no": "bille",
-     "en": "beetle"
-    },
-    {
-     "no": "flue",
-     "en": "fly"
-    },
-    {
-     "no": "veps",
-     "en": "wasp"
-    },
-    {
-     "no": "larve",
-     "en": "caterpillar"
-    },
-    {
-     "no": "gresshoppe",
-     "en": "grasshopper"
-    },
-    {
-     "no": "øyenstikker",
-     "en": "dragonfly"
-    },
-    {
-     "no": "vinge",
-     "en": "wing"
-    },
-    {
-     "no": "maurtue",
-     "en": "anthill"
     }
    ]
   },
@@ -2587,6 +2587,43 @@
  ],
  "stories": [
   {
+   "id": "auto-2027-01-01-1",
+   "title": "The Little Troll Who Wanted a Crown",
+   "auto": true,
+   "paras": [
+    "High up on a mountain, far above a deep fjord, lives a little troll called Tufse. He has a round nose, hairy ears and a long tail with a bush at the end. He lives in a [cave|hule] with his granny.",
+    "Every evening Tufse looks down at the valley. Down there, next to the river, there is a white [castle|slott] with a tall [tower|tårn]. In the castle lives a [king|konge] with a shiny gold [crown|krone].",
+    "“I want a crown too,” says Tufse. “Then everybody will think I am important.”",
+    "Granny laughs. “Trolls do not wear crowns,” she says. “Trolls wear moss and pine needles.” But Tufse does not listen. He wants a crown, and that is that.",
+    "The next morning he walks down the mountain. It is a long way. He jumps over stones and climbs over old trees. At last he stands in front of the castle gate. He knocks three times. Knock, knock, knock.",
+    "A girl opens the gate. She has muddy boots and a [kind|snill] face. “Hello,” she says. “I am the princess. Who are you?”",
+    "“I am Tufse,” says the troll. “Can I borrow the king’s crown? Just for one day?” The princess thinks for a moment. “The crown is very heavy,” she says. “Father gets a headache when he wears it. But come in. We can make you your own crown.”",
+    "They sit down at the kitchen table. The princess finds paper, glue and [scissors|saks]. Tufse finds pine cones, red berries and a blue feather in his pocket. They cut and glue and laugh a lot. Tufse gets glue on his nose and berries in his ears.",
+    "At last the crown is ready. It is not gold. It is green and red and a little bit [crooked|skjev]. Tufse puts it on his head. It fits perfectly.",
+    "“You look great,” says the princess. “Like a real troll king.” Tufse feels warm inside. He does not feel important. He feels something better. He feels [happy|glad], because he has a new friend.",
+    "In the evening he walks back up the mountain. Granny looks at the crown for a long time. Then she smiles. “Well,” she says, “maybe trolls can wear crowns after all. If they are made of pine cones.”"
+   ]
+  },
+  {
+   "id": "auto-2027-01-01-2",
+   "title": "Who Took the Top of the Cake?",
+   "auto": true,
+   "paras": [
+    "It is the first day of the new year. Outside, the snow is soft and white. Inside, everybody in the Berg family is still sleepy after the [fireworks|fyrverkeri] last night.",
+    "On the kitchen table there is a kransekake. It is a tall Norwegian cake made of rings, one on top of the other, like a tower. Mum baked it for New Year’s Eve, and there is still a lot left.",
+    "Nora comes into the kitchen in her pyjamas. She stops. She looks. The top of the cake is [gone|borte]! The little flag is lying on the table, and there are [crumbs|smuler] everywhere.",
+    "“Someone has eaten the top of the cake!” Nora shouts. Dad comes in with messy hair. Mum comes in with a cup of coffee. Little brother Emil comes in with only one sock on.",
+    "“It was not me,” says Dad. “I was asleep.” “It was not me,” says Mum. “I do not even like the top.” “It was not me,” says Emil, but he looks at the floor.",
+    "Nora is a good [detective|detektiv]. She looks for [clues|spor]. There are crumbs on a chair. There are crumbs on the floor. There is a line of crumbs going out into the hall.",
+    "Everybody follows the crumbs. They go past the shoes, past the coats and into the living room. They stop at the big basket next to the fireplace.",
+    "In the basket lies Pepper, the family dog. His tail is wagging. His nose is covered in white [icing|glasur]. Next to his paws there is one little ring of cake.",
+    "“Pepper!” everybody says at the same time. Pepper looks up with big brown eyes. He looks very [proud|stolt]. Emil laughs so much that he falls onto the sofa.",
+    "“So that is why you looked at the floor,” Nora says to Emil. Emil turns red. “I saw him do it,” he [admits|innrømmer]. “But he looked so happy. I did not want him to get into trouble.”",
+    "Mum shakes her head, but she is smiling. “Dogs should not eat cake,” she says, and she takes the last ring away from Pepper. Then she gives him a dog biscuit instead.",
+    "The family sits down and eats the rest of the kransekake for breakfast. It is a funny way to start the new year. Nora writes in her diary: “Case closed. The thief had four legs and a tail.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-31-1",
    "title": "Where Is Coach Lise’s Whistle?",
    "auto": true,
@@ -2917,42 +2954,6 @@
     "At last, Lars opens his mouth. There is the almond! He has kept it in his cheek the whole time. “Why did you hide it?” asks Theo. Lars smiles. “Because it was fun to keep a [secret|hemmelighet],” he says.",
     "Everyone laughs. Grandma gives Lars the marzipan pig. Lars looks at it for a long time. Then he breaks it into small pieces and gives one piece to everyone at the table.",
     "“Now everyone wins,” says Lars. Grandma gives him a big hug. “That is the best almond story we have ever had,” she says. And tomorrow, it is Christmas Eve."
-   ]
-  },
-  {
-   "id": "auto-2026-12-22-1",
-   "title": "Ingrid’s Runaway Balloon",
-   "auto": true,
-   "paras": [
-    "Today is a special day. It is Ingrid’s birthday, and she is eight years old! She wakes up early and runs into the kitchen. Mum and Dad are there with a cake and a big, red [balloon|ballong].",
-    "“Happy birthday!” they sing. Ingrid blows out all the candles in one go. Then she ties the balloon to her school bag with a long, thin [string|snor]. “Everyone will see it,” she says with a big smile.",
-    "Outside, the snow is white and the air is cold. Ingrid walks to school with her friend Jonas. The red balloon dances above them in the wind. People at the bus stop wave and smile at her.",
-    "Then something happens. A strong wind comes round the corner. The string slips off the bag, and the balloon flies up, up, up! “Oh no!” Ingrid shouts. “My balloon!”",
-    "Ingrid and Jonas run after it. The balloon flies over a fence, past a tall tree and across the road. They stop at the [crossing|fotgjengerovergangen] and look left and right. Then they run on.",
-    "At last the balloon stops. It is stuck on the roof of the school! It moves a little in the wind, as if it is saying hello. Ingrid feels [tears|tårer] in her eyes. “Now it is gone,” she says quietly.",
-    "Just then, Mr Berg, the school [caretaker|vaktmester], comes out of the door. He has a long ladder and a big smile. “Is that red balloon yours?” he asks. Ingrid nods.",
-    "Mr Berg puts the ladder against the wall. He climbs up slowly and [carefully|forsiktig]. All the children in the schoolyard stand still and watch. Then he holds the balloon high in the air. Everyone [cheers|jubler]!",
-    "“Here you go,” says Mr Berg when he is back on the ground. “And happy birthday!” Ingrid hugs the balloon. “Thank you so much!” she says. Jonas claps his hands.",
-    "In the classroom, the teacher ties the balloon to Ingrid’s chair. The class sings for her, and she hands out buns with pink [icing|glasur]. It is the best birthday ever.",
-    "When school is over, Ingrid walks home with Jonas again. This time she holds the string very [tightly|hardt] all the way. The red balloon bobs happily above her head, and it does not fly away again."
-   ]
-  },
-  {
-   "id": "auto-2026-12-22-2",
-   "title": "Where Did the Squirrel Hide Her Nuts?",
-   "auto": true,
-   "paras": [
-    "It is a cold morning in December. Emil sits by the kitchen window with a cup of hot chocolate. Outside, everything is white. Then he sees something red and [fluffy|lodden] in the garden. It is a [squirrel|ekorn]!",
-    "The squirrel digs in the snow under the big tree. It digs here. It digs there. Snow flies everywhere. But it finds nothing. The squirrel sits up and looks around. It looks a little [puzzled|forvirret].",
-    "“What is she doing?” Emil asks. Grandma comes over to the window. “She is looking for her nuts,” Grandma says. “In the autumn, squirrels [hide|gjemmer] nuts in lots of places. In the winter, they have to find them again.”",
-    "“But there are so many places,” says Emil. “How can she remember them all?” Grandma laughs. “She can’t. Squirrels forget a lot of their nuts. That is why new trees grow in the spring.”",
-    "Emil thinks about this. The squirrel looks hungry, and the snow is deep. “Can we help her?” he asks. Grandma nods. “I have a bag of [hazelnuts|hasselnøtter] in the cupboard.”",
-    "Emil puts on his boots, his jacket and his hat. He takes the bag and goes out into the garden. The snow is up to his knees. The squirrel runs up the tree and watches him from a high branch.",
-    "Emil finds an old wooden box by the shed. He puts it on the [stump|stubben] under the tree and fills it with nuts. Then he goes back inside and waits by the window.",
-    "For a long time, nothing happens. Emil drinks his hot chocolate. Grandma reads the newspaper. Then the squirrel comes down from the tree, very slowly. It [sniffs|snuser] the air. It looks at the box.",
-    "Then it jumps up and takes a nut! It holds the nut in its small paws and eats it very fast. Then it takes one more and runs away with it in its mouth.",
-    "“Where is she going?” asks Emil. Grandma smiles. “She is hiding it, of course. For later.” Emil laughs. “But then she will forget it again!”",
-    "“Maybe,” says Grandma. “And maybe one day there will be a new [hazel|hassel] tree in our garden.” Emil presses his nose against the window. He decides to give the squirrel nuts every morning this winter."
    ]
   },
   {

@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2027-01-01",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "skjold",
+       "sjold",
+       "skjoll"
+      ],
+      [
+       "trollmann",
+       "trolmann",
+       "trollman"
+      ],
+      [
+       "kjeller",
+       "sjeller",
+       "kjeler"
+      ],
+      [
+       "slott",
+       "slot",
+       "sloott"
+      ]
+     ],
+     "og": [
+      [
+       "Prinsessen ___ dragen ble gode venner.",
+       "og"
+      ],
+      [
+       "Trollet prøvde ___ gjemme seg under brua.",
+       "å"
+      ],
+      [
+       "Det er gøy ___ lese eventyr før leggetid.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "dronning",
+       "droning",
+       "dronnig"
+      ],
+      [
+       "trylleformel",
+       "tryleformel",
+       "trylleformell"
+      ],
+      [
+       "hjemlengsel",
+       "jemlengsel",
+       "hjemlensel"
+      ],
+      [
+       "gjennomsiktig",
+       "jennomsiktig",
+       "gjennomsikti"
+      ]
+     ],
+     "og": [
+      [
+       "Kongen ___ dronningen inviterte hele landsbyen.",
+       "og"
+      ],
+      [
+       "Det er lurt ___ tenke seg om før man ønsker seg noe.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ dragen sovnet, listet prinsen seg forbi.",
+       "Når"
+      ],
+      [
+       "Vi må løpe hjem ___, før trollet våkner.",
+       "nå"
+      ],
+      [
+       "Ingen visste ___ trollmannen ville komme tilbake.",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "hypotese",
+       "hypothese",
+       "hyppotese"
+      ],
+      [
+       "mikroskop",
+       "mikroskopp",
+       "microskop"
+      ],
+      [
+       "laboratorium",
+       "labratorium",
+       "laboraturium"
+      ],
+      [
+       "legende",
+       "legennde",
+       "lejende"
+      ]
+     ],
+     "dem": [
+      [
+       "Ridderne var slitne, så kongen lot ___ hvile i slottet.",
+       "dem"
+      ],
+      [
+       "___ som finner skatten, må dele den med alle.",
+       "De"
+      ],
+      [
+       "Jeg spurte om ___ trodde på troll.",
+       "de"
+      ]
+     ],
+     "sammen": [
+      [
+       "tryllestav",
+       "trylle stav",
+       "trylle-stav"
+      ],
+      [
+       "slottsport",
+       "slotts port",
+       "slotts-port"
+      ],
+      [
+       "nyttårsdag",
+       "nyttårs dag",
+       "nyttårs-dag"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2026-12-31",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "konsertsal",
        "konsert sal",
        "konsert-sal"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-18",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "kjøleskap",
-       "sjøleskap",
-       "kjøleskapp"
-      ],
-      [
-       "gress",
-       "gres",
-       "græss"
-      ],
-      [
-       "kjenne",
-       "sjenne",
-       "kjene"
-      ],
-      [
-       "hvisle",
-       "visle",
-       "hvissle"
-      ]
-     ],
-     "og": [
-      [
-       "Marihøna krabbet opp ___ ned langs bladet.",
-       "og"
-      ],
-      [
-       "Det er spennende ___ se på maurene.",
-       "å"
-      ],
-      [
-       "Vi prøvde ___ telle beina på edderkoppen.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "edderkopp",
-       "ederkopp",
-       "edderkop"
-      ],
-      [
-       "forsiktig",
-       "forsikti",
-       "forsigtig"
-      ],
-      [
-       "bestemme",
-       "besteme",
-       "bestemmme"
-      ],
-      [
-       "oppmerksom",
-       "opmerksom",
-       "oppmerksomm"
-      ]
-     ],
-     "og": [
-      [
-       "Bien fløy fra blomst til blomst ___ samlet nektar.",
-       "og"
-      ],
-      [
-       "Det er ikke lurt ___ klappe en veps.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "___ våren kommer, våkner insektene.",
-       "Når"
-      ],
-      [
-       "Vet du ___ marihøna våkner av vintersøvnen?",
-       "når"
-      ],
-      [
-       "Vi må gå inn ___, for maten er klar.",
-       "nå"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "konkurranse",
-       "konkuranse",
-       "konkurrance"
-      ],
-      [
-       "symmetri",
-       "symetri",
-       "symmettri"
-      ],
-      [
-       "eksperiment",
-       "experiment",
-       "eksperimennt"
-      ],
-      [
-       "metamorfose",
-       "metamorfosse",
-       "metamorphose"
-      ]
-     ],
-     "dem": [
-      [
-       "Vi fant tre biller og slapp ___ ut i hagen igjen.",
-       "dem"
-      ],
-      [
-       "___ hadde bygget et insekthotell bak skolen.",
-       "De"
-      ],
-      [
-       "Læreren spurte om ___ ville se på maurene gjennom lupen.",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "maurtue",
-       "maur tue",
-       "maur-tue"
-      ],
-      [
-       "bikube",
-       "bi kube",
-       "bi-kube"
-      ],
-      [
-       "vintersøvn",
-       "vinter søvn",
-       "vinter-søvn"
       ]
      ]
     }

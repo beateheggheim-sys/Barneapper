@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2027-01-01",
+   "name": "Dagens gloser: Vitenskap og eksperimenter (1. januar)",
+   "auto": true,
+   "words": [
+    {
+     "no": "et eksperiment",
+     "en": "an experiment"
+    },
+    {
+     "no": "en hypotese",
+     "en": "a hypothesis"
+    },
+    {
+     "no": "et resultat",
+     "en": "a result"
+    },
+    {
+     "no": "å måle",
+     "en": "to measure"
+    },
+    {
+     "no": "å veie",
+     "en": "to weigh"
+    },
+    {
+     "no": "å observere",
+     "en": "to observe"
+    },
+    {
+     "no": "en magnet",
+     "en": "a magnet"
+    },
+    {
+     "no": "å løse seg opp",
+     "en": "to dissolve"
+    },
+    {
+     "no": "å fryse",
+     "en": "to freeze"
+    },
+    {
+     "no": "å smelte",
+     "en": "to melt"
+    },
+    {
+     "no": "en væske",
+     "en": "a liquid"
+    },
+    {
+     "no": "et fast stoff",
+     "en": "a solid"
+    },
+    {
+     "no": "et mikroskop",
+     "en": "a microscope"
+    },
+    {
+     "no": "et laboratorium",
+     "en": "a laboratory/a lab"
+    },
+    {
+     "no": "vernebriller",
+     "en": "safety goggles"
+    },
+    {
+     "no": "å forutsi",
+     "en": "to predict"
+    },
+    {
+     "no": "nøyaktig",
+     "en": "accurate/precise"
+    },
+    {
+     "no": "å bevise",
+     "en": "to prove"
+    },
+    {
+     "no": "en oppfinnelse",
+     "en": "an invention"
+    }
+   ]
+  },
+  {
    "id": "auto-2026-12-31",
    "name": "Dagens gloser: Natur og friluftsliv (31. desember)",
    "auto": true,
@@ -1044,85 +1127,6 @@
     {
      "no": "kamuflasje",
      "en": "camouflage"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-18",
-   "name": "Dagens gloser: Motsetninger (adjektiver) (18. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "glatt",
-     "en": "smooth"
-    },
-    {
-     "no": "ru",
-     "en": "rough"
-    },
-    {
-     "no": "dyp",
-     "en": "deep"
-    },
-    {
-     "no": "grunn (om vann)",
-     "en": "shallow"
-    },
-    {
-     "no": "bred",
-     "en": "wide/broad"
-    },
-    {
-     "no": "smal",
-     "en": "narrow"
-    },
-    {
-     "no": "tung",
-     "en": "heavy"
-    },
-    {
-     "no": "lett (i vekt)",
-     "en": "light"
-    },
-    {
-     "no": "bråkete",
-     "en": "noisy"
-    },
-    {
-     "no": "trygg",
-     "en": "safe"
-    },
-    {
-     "no": "farlig",
-     "en": "dangerous"
-    },
-    {
-     "no": "tidlig",
-     "en": "early"
-    },
-    {
-     "no": "sen",
-     "en": "late"
-    },
-    {
-     "no": "sterk",
-     "en": "strong"
-    },
-    {
-     "no": "svak",
-     "en": "weak"
-    },
-    {
-     "no": "myk",
-     "en": "soft"
-    },
-    {
-     "no": "tørr",
-     "en": "dry"
-    },
-    {
-     "no": "våt",
-     "en": "wet"
     }
    ]
   },
@@ -2795,6 +2799,51 @@
  ],
  "stories": [
   {
+   "id": "auto-2027-01-01-1",
+   "title": "The Ice Lantern Experiment",
+   "auto": true,
+   "paras": [
+    "On the first school day after the Christmas holidays, Mr Haugen walked into the classroom carrying a bucket of snow, a bag of salt and a box of empty yoghurt pots. Everyone in 6B stopped talking at once. When a teacher brought a bucket of snow indoors, something interesting was usually about to happen.",
+    "“This week,” he announced, “you are going to be scientists. In pairs, you will plan a real [experiment|eksperiment]. You will ask a question, make a [hypothesis|hypotese] and test it. And I want proper notes, not just drawings of cats.” Several people looked at Sander, who had drawn cats in every notebook since third grade.",
+    "Amira was paired with Jonas. They were good friends, but they were very different. Amira liked lists and neat handwriting. Jonas liked ideas, the bigger and stranger the better. Before Mr Haugen had even finished handing out the worksheets, Jonas had already suggested testing whether snow melted faster if you sang to it.",
+    "“We need something we can actually [measure|måle],” Amira said. “You cannot measure singing.” “You can measure anything if you believe in it,” Jonas replied, but he was grinning. In the end they agreed on a simpler question: does salt water freeze as fast as ordinary water?",
+    "Amira wrote the hypothesis at the top of the page in her best handwriting: We think salt water will take longer to [freeze|fryse] than fresh water, because people put salt on icy roads. Jonas added a small drawing of a road with a sad face just below it. Amira decided not to say anything.",
+    "The next day they filled two yoghurt pots with exactly the same amount of water. Amira used a measuring jug and checked the line three times, because the test had to be fair. Into one pot, Jonas stirred two spoonfuls of salt. They watched the grains [dissolve|løse seg opp] until the water was clear again. “It looks exactly the same,” Jonas said, slightly disappointed. “That is the whole point,” Amira said. “You cannot see the difference. We have to test it.”",
+    "It was minus eight degrees outside, so they put both pots on the wall outside the classroom window, next to a thermometer. Every fifteen minutes they went out to check. Amira wrote down the time and the temperature. Jonas poked the surface of the water with a lolly stick and described what he saw. “A thin skin of ice on the fresh water,” he reported. “The salty one is still completely liquid. It is laughing at us.”",
+    "By lunchtime, the fresh water had frozen solid. The salt water had a few crystals floating in it, but it was still mostly [slush|sørpe]. “So we were right,” Jonas said, punching the air. “We are geniuses.” “Our hypothesis was supported,” Amira corrected him. “That is not the same as being geniuses.” “It is close, though.”",
+    "Then something unexpected happened. When they brought the pots inside to look at them more closely, Jonas slipped on the wet floor by the door. The frozen pot flew out of his hand, bounced once and rolled under the radiator. When they finally got it back, the ice had come out of the pot in one piece. It was shaped like a small dome, with a hollow in the middle where the water in the centre had not frozen yet.",
+    "Amira held it up to the window. The grey winter light shone through it, and for a moment it looked like glass. “Jonas,” she said slowly, “this is a lantern.” Jonas stared at it. “If we put a candle inside,” he said, “it would glow.” “Not in the classroom,” said Mr Haugen, who had appeared behind them. “But outside, with an adult, I do not see why not.”",
+    "So their experiment grew. They made a new plan with a second question: how long does an ice lantern need outside before it is thick enough to hold a candle? Amira wanted to [predict|forutsi] the answer before they started, so they both wrote a guess on a piece of paper and folded it. Amira guessed four hours. Jonas guessed “a medium amount of time”. Amira made him write a number. He wrote six.",
+    "They filled buckets with water and put a smaller plastic cup, weighed down with stones, in the middle of each one. They checked them every hour for two days. Their notes became longer and more [accurate|nøyaktige]. On the second afternoon, the walls of ice were finally thick enough. The [result|resultat] surprised them both: it had taken almost nine hours, much longer than either of them had guessed.",
+    "“We were both wrong,” Jonas said. “That is fine,” said Amira, and she meant it. “Being wrong is part of science. Now we know something we did not know yesterday.”",
+    "On Friday, when it got dark, the whole class went out into the schoolyard. Mr Haugen lit the candles one by one and put them carefully inside the lanterns. Soon there was a row of small, glowing domes along the edge of the playground, shining orange against the blue snow.",
+    "Amira and Jonas stood next to each other with their hands deep in their pockets. “Next time,” Jonas said, “can we test whether snow melts faster if you sing to it?” Amira sighed. Then she smiled. “Only if you can measure it,” she said. “Deal,” said Jonas, and he started humming."
+   ]
+  },
+  {
+   "id": "auto-2027-01-01-2",
+   "title": "Grandma’s New Year’s Day Race",
+   "auto": true,
+   "paras": [
+    "Every year on the first of January, a small crowd gathered outside the community hall for the New Year’s Day race. It was not a serious race. It was five kilometres along the icy road to the lake and back, and most people walked it in silly costumes, carrying flasks of coffee.",
+    "This year, for the first time, Elias had decided to run it properly. He had trained all autumn. He had new running shoes with little spikes for the ice, and a plan. He wanted to finish in under twenty-five minutes, and he wanted to beat his cousin Tobias, who was thirteen and never stopped talking about how fast he was.",
+    "What Elias had not planned for was Grandma. “I am coming too,” she announced at breakfast. “Your grandfather and I ran it every year when we were young. It is time I did it again.” Grandma was seventy-four. She walked with a stick when the roads were slippery, and she often [complained|klaget] that her knees could tell her what the weather would be like.",
+    "“Grandma, it is five kilometres,” he said carefully. “I know how far it is,” she replied. “I am not going to run. I am going to walk, and I am going to enjoy myself. You go and chase your record.”",
+    "At the starting line, Elias felt a bit [embarrassed|flau]. Grandma was wearing a bright red knitted hat with a huge pom-pom, her old wool sweater and a pair of enormous grey mittens. “Nice hat, Grandma,” said Tobias, stretching dramatically. “Are you going to win?” “Of course,” said Grandma. “I always do.”",
+    "The starter, a man from the ski club dressed as a penguin, blew his whistle. Elias shot off like an arrow. For the first kilometre he felt fantastic. The cold air burned in his [lungs|lunger], the snow squeaked under his spikes, and he could hear Tobias breathing heavily somewhere behind him.",
+    "Then, just before the halfway point by the lake, he saw something that made him slow down. A small boy, maybe five years old, was sitting at the side of the road, crying. One of his boots had come off and was lying in a snowdrift, and his cheeks were red with cold. There was no adult anywhere nearby.",
+    "Elias [hesitated|nølte]. Every second he stood still, his record was slipping away. Tobias thundered past him, shouting, “See you at the finish, slowcoach!” Elias looked at his watch. Then he looked at the boy. He sighed and jogged over. “Hey,” he said gently. “What happened?” Between sobs, the boy explained that his name was Filip, that he had run ahead of his dad, and that now he did not know where his dad was.",
+    "Elias dug the boot out of the snow, shook it and helped Filip put it back on. The boy’s sock was wet, and his fingers were [numb|nummen] with cold. Then he heard a familiar voice behind him. “Well, well,” said Grandma. “What have we got here?”",
+    "She had kept walking the whole time and she had caught up with them. Without a word, she pulled off her enormous grey mittens and put them on Filip’s hands. They reached almost to his elbows. Filip stopped crying and stared at them in [amazement|forundring].",
+    "“Now,” said Grandma, “we will walk to the finish together, and we will find your father there. Fathers always go to the finish. It is a rule.” “Is it?” asked Filip. “It is now,” said Grandma. Elias took Filip’s other hand, and the three of them set off towards the village at Grandma’s pace, which was slow but very [steady|jevn].",
+    "It turned out to be the best part of the race. Grandma told Filip stories about the winter the lake froze so hard that someone drove a tractor across it, and about the year Grandpa ran the whole race dressed as a Christmas tree. Filip laughed so much that he forgot about his wet sock. Elias laughed too. He had never heard those stories before.",
+    "When they came round the last corner, a tall man in a yellow jacket came running towards them. “Filip!” he shouted, scooping the boy up in his arms. “I have been looking everywhere for you!” He thanked them again and again and tried to give the mittens back. “Keep them,” said Grandma. “I have plenty more.”",
+    "Elias and Grandma crossed the finish line together after forty-seven minutes. Tobias was waiting with a cup of hot blackcurrant juice and a very [smug|selvgod] look on his face. “Twenty-three minutes,” he said. “What happened to you?” Elias shrugged. “I stopped to help someone,” he said. Tobias opened his mouth, then closed it again.",
+    "At the prize-giving in the community hall, the penguin from the ski club read out the winners. Then he cleared his throat. “And this year,” he said, “we have a special award for the best [sportsmanship|sportsånd]. It goes to a young runner who gave up his record to help a lost boy, and to his grandmother, who gave up her mittens.” Everyone clapped.",
+    "On the way home, Grandma held Elias’s arm on the slippery road. “You know,” she said, “your grandfather never beat his record either. He always stopped to talk to people.” Elias smiled. “Next year,” he said, “I will run it properly.” “Of course you will,” said Grandma. “And I will win again.”"
+   ]
+  },
+  {
    "id": "auto-2026-12-31-1",
    "title": "The Waterfall That Was Not on the Map",
    "auto": true,
@@ -3185,50 +3234,6 @@
     "Grandpa laughed so hard he had to put down the coffee pot. “I should have guessed,” he said. “It has been a cold, snowy winter, and food is hard to find in the forest. A deer can stand on its back legs to reach things, you know. Especially if something delicious is hanging there.” “But what about the birds?” asked Ingrid. “They will be hungry now.”",
     "Grandpa went to the barn and came back with a second sheaf, which he had kept in case the first one blew away. This time, they hung it from the edge of the barn roof, where no deer could ever reach. Then Grandpa put a small pile of oats and a few apples at the edge of the field, close to the forest. “There,” he said. “Now everyone gets a Christmas dinner.”",
     "That evening, before the presents, Ingrid looked out of the window once more. In the blue [twilight|skumring], she could see two shadows by the edge of the forest, and on the barn roof, the sparrows had already found their sheaf. “Merry Christmas,” she whispered to all of them."
-   ]
-  },
-  {
-   "id": "auto-2026-12-22-1",
-   "title": "The Great Class Money Debate",
-   "auto": true,
-   "paras": [
-    "Every year, just before Christmas, class 6B had a meeting about the class money. They had earned almost four thousand kroner by selling waffles at the school concert and collecting bottles for recycling, and now they had to decide how to spend it. Ms Lunde, their teacher, wrote two words on the board: “Ideas, please.”",
-    "Sofie’s hand shot up first. She had been thinking about this for weeks. “We should make a reading corner,” she said. “With bean bags, a soft rug and a [shelf|hylle] full of comics. It would make the classroom so much cosier.”",
-    "Before she had finished, Aksel [interrupted|avbrøt] her. “Boring! We need a new football. Ours is flat, and the goal net has a hole the size of a car.” A few of the boys laughed. “The size of a car?” said Sofie. “Now you’re [exaggerating|overdriver].” “Only a little,” said Aksel with a grin.",
-    "Soon everyone was talking at the same time. Some wanted a class trip to the swimming pool. Some wanted a pizza party. Mia wanted to buy a hamster, which made Ms Lunde shake her head very quickly. The noise grew louder and louder, until the teacher clapped her hands three times.",
-    "“Stop,” she said. “This isn’t a discussion. It’s a [contest|konkurranse] to see who can talk the loudest. We are going to do this properly. You will work in groups for ten minutes, and then each group will try to [persuade|overtale] the rest of the class. After that, we vote.”",
-    "Sofie ended up in a group with Aksel, of all people. At first they just sat there with their arms crossed. “Reading corner,” said Sofie. “Football,” said Aksel. Jonas, the third person in the group, sighed loudly. “This is going to be the longest ten minutes of my life.”",
-    "Then Sofie remembered something her grandmother often said: if you want people to listen to you, you have to listen to them first. So she took a deep breath. “Okay,” she said. “Why do you want a football so much? Really?”",
-    "Aksel looked surprised. He had expected her to [complain|klage] again. “Because the breaks are boring when we can’t play,” he said slowly. “And the younger kids always ask to borrow our ball. When it’s flat, nobody can use it.” He paused. “Why do you want a reading corner, then?”",
-    "Sofie [admitted|innrømmet] something she had not told anyone before. “On rainy days, I don’t really like going outside. And there’s nowhere nice to sit inside. I think lots of people feel the same. They just don’t say it.” Jonas nodded. “Me too,” he said. “I always end up sitting on the floor next to the radiator.”",
-    "For a moment, nobody spoke. Then Jonas picked up the price list that Ms Lunde had handed out. “Wait a minute,” he said. “A good football costs about three hundred kroner. A new net is maybe two hundred. Bean bags are expensive, but the school library is giving away an old shelf. What if we [suggest|foreslår] doing both?”",
-    "Sofie and Aksel stared at him. Then they both started to grin. They spent the rest of the ten minutes writing down numbers, crossing them out and writing them down again. Aksel even [offered|tilbød seg] to bring some comics from home, and Sofie promised to help mend the goal net with a bag of [zip ties|strips] from her dad’s garage.",
-    "When it was their turn, the three of them stood at the front of the classroom together. Aksel explained the football part, Sofie described the reading corner, and Jonas wrote the numbers on the board. “We don’t have to choose,” Sofie said at the end. “Everyone in this class likes different things. The money should be for all of us.”",
-    "The classroom went quiet. Then Mia put up her hand. “Is there any money left for a hamster?” Everyone laughed, even Ms Lunde. “No hamster,” she said. “But I think this is the best [proposal|forslag] I have heard in years. Shall we vote?”",
-    "Twenty-two hands went up. Only one person voted against it, and that was Henrik, who still believed that pizza was more important than anything else in the world. Even he agreed to help carry the bean bags, as long as he could sit in one first.",
-    "After school, Sofie and Aksel walked out of the gate together. “You’re not as annoying as I thought,” said Aksel. “Thanks,” said Sofie. “You’re exactly as annoying as I thought. But at least you listen.” Aksel laughed so loudly that a magpie flew off the fence."
-   ]
-  },
-  {
-   "id": "auto-2026-12-22-2",
-   "title": "The Snow Figures on the Porch",
-   "auto": true,
-   "paras": [
-    "On the first morning of the Christmas holiday, Live found a tiny snow owl on the porch [railing|rekkverket] outside her grandparents’ cabin. It was no bigger than a coffee cup. It had two little stones for eyes and a beak made from a piece of bark, and it sat perfectly still, as if it were [guarding|voktet] the front door.",
-    "“Did you make this?” she asked her little brother, Tobias. He was still in his pyjamas, and he shook his head. “I was asleep,” he said. “Maybe Grandpa did it.” But Grandpa only raised his eyebrows over his newspaper. “Not me,” he said. “My fingers are far too [clumsy|klossete] for something that small.”",
-    "The next morning there was a snow hare next to the owl. It had long ears and a round little tail, and someone had used two [rowan berries|rognebær] for its eyes. The morning after that, a snow fox appeared, curled up as if it were asleep. Each figure was more beautiful than the last.",
-    "“This is a [mystery|mysterium],” said Live at breakfast. “And we are going to solve it.” Tobias was so excited that he spilled his milk. Grandma handed him a cloth and smiled. “Mysteries are best solved on a full stomach,” she said. “Eat your porridge first.”",
-    "After breakfast, they looked for clues. The cabin was at the end of a quiet road, and the only other house nearby belonged to a family who had moved in during the autumn. Grandma said they had a boy about Live’s age, but nobody had really talked to them yet. In the snow by the porch, Live found small [boot prints|støvelspor] that came from the forest path and went back the same way.",
-    "“We need to stay up and watch,” said Tobias. “All night.” “You always fall asleep at eight o’clock,” Live reminded him. “Not tonight,” he said firmly. “Tonight I am a [detective|detektiv].” He was asleep on the sofa by half past seven, with his torch still in his hand.",
-    "So Live decided to get up early instead. She set the alarm on her watch for six o’clock and went to bed with her clothes on. When the alarm beeped, the cabin was dark and silent. She [crept|listet seg] into the hall, past the sound of Grandpa snoring, and sat down by the small window next to the front door.",
-    "Outside, the sky was dark blue and full of stars. For a long time, nothing happened. Her feet got cold, and she began to [yawn|gjespe]. Then, at the edge of the forest, she saw a small light bobbing between the trees. It came closer and closer, and then it stopped right by the porch.",
-    "It was a boy in a green hat with a headlamp. He knelt down by the railing, took off his mittens and began to shape the snow with quick, careful fingers. Live watched as a little snow bird appeared, with its wings folded and its head tilted to one side. It looked so real that she almost expected it to sing.",
-    "Very quietly, Live opened the door. The boy jumped so high that his hat fell off. “Sorry!” he said, grabbing it. “I’ll go. I didn’t mean to…” “Wait,” said Live. “Are you the one who made all of them?” The boy turned red. He nodded and stared at his boots. “I’m Elias,” he said. “We live in the yellow house. I don’t really know anyone here yet.”",
-    "“Why didn’t you just knock on the door?” asked Live. Elias shrugged. “I wanted to,” he said. “But I’m not very good at saying hello. So I thought that if I made something nice first, maybe it would be easier.” He smiled a little. “I didn’t think anyone would actually catch me.”",
-    "Live laughed. “You haven’t met my brother. He’s been planning to catch you for three days.” Just then the door creaked behind her, and Tobias appeared in his pyjamas, pointing his torch straight ahead. “Who is the [culprit|skyldige]?” he whispered loudly. Then he saw the snow bird, and his mouth fell open. “Did you make that? Can you teach me?”",
-    "Grandma, who had been woken up by all the whispering, put the kettle on. Soon four people were sitting around the kitchen table with mugs of hot chocolate, and Elias was showing them how he made ears and feathers with the tip of a teaspoon. He talked more and more, and by the time the sun came up over the hills, he did not seem shy at all.",
-    "For the rest of the holiday, the three children built snow animals together. They made a whole row along the porch railing: an owl, a hare, a fox, a bird, an elk with antlers made of twigs, and a very strange creature that Tobias insisted was a dragon. People who walked past on the road stopped to take pictures.",
-    "On the last morning, Live found one final figure on the railing. It was three little snow children holding hands. Underneath, someone had written two words in the snow with a finger: THANK YOU. Live smiled, pulled off her mitten and wrote her answer next to it: SEE YOU AT EASTER."
    ]
   },
   {
