@@ -1,6 +1,89 @@
 {
  "lists": [
   {
+   "id": "auto-2027-01-02",
+   "name": "Dagens gloser: Motsetninger (adjektiv og verb) (2. januar)",
+   "auto": true,
+   "words": [
+    {
+     "no": "trygg",
+     "en": "safe"
+    },
+    {
+     "no": "farlig",
+     "en": "dangerous"
+    },
+    {
+     "no": "å tillate",
+     "en": "to allow"
+    },
+    {
+     "no": "å forby",
+     "en": "to forbid/to ban"
+    },
+    {
+     "no": "å øke",
+     "en": "to increase"
+    },
+    {
+     "no": "å minke",
+     "en": "to decrease"
+    },
+    {
+     "no": "bred",
+     "en": "wide"
+    },
+    {
+     "no": "smal",
+     "en": "narrow"
+    },
+    {
+     "no": "dyp",
+     "en": "deep"
+    },
+    {
+     "no": "grunn",
+     "en": "shallow"
+    },
+    {
+     "no": "glatt",
+     "en": "smooth"
+    },
+    {
+     "no": "ru",
+     "en": "rough"
+    },
+    {
+     "no": "moderne",
+     "en": "modern"
+    },
+    {
+     "no": "gammeldags",
+     "en": "old-fashioned"
+    },
+    {
+     "no": "feig",
+     "en": "cowardly"
+    },
+    {
+     "no": "tung",
+     "en": "heavy"
+    },
+    {
+     "no": "lett (i vekt)",
+     "en": "light"
+    },
+    {
+     "no": "å bestå (en prøve)",
+     "en": "to pass (a test)"
+    },
+    {
+     "no": "å stryke (på en prøve)",
+     "en": "to fail (a test)"
+    }
+   ]
+  },
+  {
    "id": "auto-2027-01-01",
    "name": "Dagens gloser: Vitenskap og eksperimenter (1. januar)",
    "auto": true,
@@ -1048,85 +1131,6 @@
     {
      "no": "foran",
      "en": "in front of"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-19",
-   "name": "Dagens gloser: Dyreliv (19. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "en art",
-     "en": "species"
-    },
-    {
-     "no": "et rovdyr",
-     "en": "predator"
-    },
-    {
-     "no": "et byttedyr",
-     "en": "prey"
-    },
-    {
-     "no": "utrydningstruet",
-     "en": "endangered"
-    },
-    {
-     "no": "å gå i dvale",
-     "en": "to hibernate"
-    },
-    {
-     "no": "pels",
-     "en": "fur"
-    },
-    {
-     "no": "fjær",
-     "en": "feathers"
-    },
-    {
-     "no": "klør",
-     "en": "claws"
-    },
-    {
-     "no": "et nebb",
-     "en": "beak"
-    },
-    {
-     "no": "en pote",
-     "en": "paw"
-    },
-    {
-     "no": "en hale",
-     "en": "tail"
-    },
-    {
-     "no": "et reir/et rede",
-     "en": "nest"
-    },
-    {
-     "no": "et hi",
-     "en": "den"
-    },
-    {
-     "no": "tam",
-     "en": "tame"
-    },
-    {
-     "no": "å jakte",
-     "en": "to hunt"
-    },
-    {
-     "no": "en flokk",
-     "en": "herd/flock"
-    },
-    {
-     "no": "nattaktiv",
-     "en": "nocturnal"
-    },
-    {
-     "no": "kamuflasje",
-     "en": "camouflage"
     }
    ]
   },
@@ -2799,6 +2803,49 @@
  ],
  "stories": [
   {
+   "id": "auto-2027-01-02-1",
+   "title": "The Flying Bathtub",
+   "auto": true,
+   "paras": [
+    "Every January, the school in Fagernes held a contest that everybody looked forward to: the Great Sledge Contest. The rules were simple. Each team had to build a sledge out of old things they found at home, and then race it down Kulebakken, the long hill behind the gym. The fastest sledge won a golden cardboard trophy, and the most creative sledge won a big box of chocolate.",
+    "This year, Sigrid and Emil were on the same team. That was a problem, because they never agreed about anything. If Sigrid said something was black, Emil said it was white. If Emil wanted pizza, Sigrid wanted tacos. Their teacher, Mr Haugen, had put them together on purpose. “You two are perfect [opposites|motsetninger],” he said with a grin. “Together you might make one good idea.”",
+    "On Monday they met in Emil’s garage to plan. Emil had already drawn a sketch. It showed a huge sledge made from an old door, with a steering wheel, two seats and a flag. “It has to be [heavy|tung],” he explained. “Heavy things go faster downhill. Everybody knows that.”",
+    "Sigrid shook her head. “No way. It has to be light, so we can carry it up the hill. And it has to be [narrow|smal], so it doesn’t get stuck between the trees at the bottom.” “Narrow sledges tip over,” said Emil. “A wide sledge is [safe|trygg].” “A wide sledge is slow,” said Sigrid. They argued for almost an hour, until Emil’s dad looked in and asked if they were building a sledge or starting a war.",
+    "In the end they agreed on only one thing: they needed runners, the long pieces under a sledge that touch the snow. Emil found two old skis in the attic. They were [old-fashioned|gammeldags] wooden skis with red tips, and the bottoms were [rough|ru] and scratched. “We can’t use these,” said Sigrid. “They will stick to the snow like glue.”",
+    "“Then we fix them,” said Emil. He found a tin of ski wax that had belonged to his grandfather. They took turns rubbing the wax on, and then they polished the wood with a cork until it was as [smooth|glatt] as glass. It took the whole evening, and their arms ached, but for once they were not arguing. They were laughing at the old label on the tin, which said, in shaky handwriting: “For very, very cold days. Do not eat.”",
+    "On Wednesday they built the rest. They used Emil’s idea of a seat made from an old plastic box, because it was strong. They used Sigrid’s idea of keeping the sledge light, so they left out the steering wheel. Instead they tied a rope to the front, so the driver could steer by pulling left or right.",
+    "Then came the hardest question of all: what should they call it? Emil wanted “The Thunder Machine”. Sigrid wanted “The Arrow”. They argued again, of course. Finally Emil’s little sister, who was four, looked at the sledge and said, “It looks like a bathtub with skis.” They both burst out laughing. From that moment, the sledge was called the Flying Bathtub.",
+    "On Friday the whole school gathered at the top of Kulebakken. There were sledges made of cardboard, sledges made of old chairs and one sledge made entirely of milk cartons. Mr Haugen blew his whistle. “Remember,” he shouted, “the rules do not [allow|tillate] pushing other teams!”",
+    "Sigrid and Emil still had to decide who would drive. “You drive,” said Emil. “You’re lighter.” “You drive,” said Sigrid. “You’re braver.” In the end they did something nobody had tried before. They both sat in the box, one behind the other, Sigrid steering with the rope and Emil leaning left and right to keep the balance.",
+    "The whistle blew again, and they pushed off. At first the Flying Bathtub moved slowly, and Emil groaned. “I knew it. Too light!” But then the waxed skis found the hard, icy track in the middle of the hill, and the sledge began to [speed up|øke farten]. Faster and faster they went. The wind roared in their ears. Sigrid pulled the rope to the left to avoid a bump, and Emil leaned the same way at exactly the right moment.",
+    "They flew past the milk carton sledge, which had lost half its cartons. They flew past the chair sledge, which had turned around and was sliding down backwards. At the bottom, where the path between the trees was narrow, the wide sledges slowed down and got stuck. The Flying Bathtub slipped straight through the gap.",
+    "They did not win the race. A team of ninth graders with a sledge made from an old snowboard came first, and the Flying Bathtub came second. But when Mr Haugen announced the prize for the most creative sledge, he looked at the two of them and smiled. “This one goes to the team that proved that opposites can work together,” he said. “The Flying Bathtub!”",
+    "Later, as they shared the box of chocolate on the bench outside the gym, Emil said, “You know, your idea about a light sledge was actually good.” Sigrid almost dropped her chocolate. “Did you just say I was right?” “Don’t get used to it,” said Emil. But he was smiling, and so was she. Next year, they agreed, they would build the Flying Bathtub 2. What colour it should be, they would argue about later."
+   ]
+  },
+  {
+   "id": "auto-2027-01-02-2",
+   "title": "The Beeping Radio in the Boathouse",
+   "auto": true,
+   "paras": [
+    "The boathouse at the end of the [jetty|brygge] had not been opened since the summer. It smelled of tar, old rope and salty wood. Ingrid was spending the Christmas holiday at Aunt Kari’s house on the island of Senja, and on the second day, tired of board games, she had asked if she could explore.",
+    "“Go ahead,” Aunt Kari had said. “Just don’t fall into the sea. It’s freezing.” So now Ingrid stood among fishing nets and broken oars, shining her torch into dusty corners. Behind a pile of life jackets she found a wooden box with dials, a small speaker and a long wire coiled on top. A faded label said: RADIO – DO NOT THROW AWAY.",
+    "She carried it back to the house. Her cousin Aksel, who was twelve and thought he knew everything about electronics, looked at it with great interest. “This is an old shortwave radio,” he said. “People used to talk to each other across the whole world with these. Let’s see if it still works.”",
+    "It took them most of the afternoon. Aksel found a [loose|løs] wire and fixed it with tape. Ingrid climbed onto a chair and hung the long wire out of the window as an [aerial|antenne]. When they finally plugged it in, the speaker [crackled|knitret] and hissed like a cat in a bad mood. They turned the big dial slowly. They heard a man reading the weather forecast for fishermen, a bit of music in a language they did not understand, and then … beeping.",
+    "Beep-beep-beeeep. Beep. Beep-beeeep. The sound was thin and far away. It came and went in waves. After about ten minutes it died away completely, as if someone had switched it off. “What was that?” Ingrid whispered. Aksel frowned. “No idea. It wasn’t a person talking. It sounded almost like a code.”",
+    "They wrote down the time: 17:42. The next evening they sat by the radio at twenty to six, notebooks ready. Nothing happened. Five minutes passed, then ten. Aksel was [disappointed|skuffet] and about to give up when the beeping came back, at 18:16 this time. Again it lasted about ten minutes and then disappeared. The day after, it came at a different time again.",
+    "“Maybe it’s a ship in trouble,” Ingrid suggested. “Ships in trouble don’t send the same message every day,” said Aksel. “Maybe it’s a secret message from spies.” “Spies on Senja?” Ingrid laughed. “What would they spy on? The fish?”",
+    "It was Aunt Kari who gave them the idea. She listened to the beeping one evening while she was drying the dishes. “You know,” she said, “your great-grandfather built that radio. He used to say he could hear the stars. We all thought he was joking.”",
+    "The stars. Aksel grabbed the tablet and began to search, and Ingrid read over his shoulder. There were lots of small [satellites|satellitter] circling the Earth. Some of them were built by university students, and many of them sent out simple signals that anyone with a radio could pick up. They went round the planet in about an hour and a half, so they passed over the same place at different times every day. “That’s why the time keeps changing!” said Ingrid. “And that’s why it stops,” said Aksel. “The satellite disappears below the [horizon|horisont].”",
+    "They found a website where people around the world shared what they had heard. Carefully, they compared their notes with a list of satellites. One of them, a tiny satellite no bigger than a milk carton, built by students in another country, was going to pass over northern Norway at 19:03 that very evening. It sent its name in [Morse code|morsekode] every minute.",
+    "At five to seven, the whole family was squeezed into the small living room: Ingrid, Aksel, Aunt Kari, Uncle Tor and the dog, who did not understand what was going on but did not want to miss it. Ingrid held the pencil. Aksel held the dial. Outside, the sky was dark blue, and a faint green stripe of northern lights was dancing above the mountains.",
+    "At 19:03 exactly, the speaker crackled. Beep-beep-beeeep. Beep. Ingrid wrote down each dot and dash as fast as she could, and Aksel [translated|oversatte] them letter by letter using a chart. Slowly, a word appeared on the page. It was the satellite’s name. They were listening to a machine flying high above the Earth, faster than any plane, and it was speaking to them through a box their great-grandfather had built.",
+    "Nobody said anything for a moment. Then Uncle Tor whistled, and Aunt Kari smiled. “So Grandad really could hear the stars,” she said quietly. She wiped her eyes with the tea towel and pretended it was because of the onions she had chopped earlier.",
+    "Before she went home, Ingrid wrote an email to the students who had built the satellite. She told them about the boathouse, the old radio and the island far up north. A week later an answer arrived, with a photo of a group of smiling students holding a tiny silver box. “You are the first listeners who have ever used a radio from the 1950s,” they wrote. “Thank you for hearing us.”",
+    "The radio now has a place of honour on the shelf in Aunt Kari’s living room, with a new label that Ingrid wrote herself: RADIO – DO NOT THROW AWAY. IT CAN HEAR THE STARS."
+   ]
+  },
+  {
    "id": "auto-2027-01-01-1",
    "title": "The Ice Lantern Experiment",
    "auto": true,
@@ -3189,51 +3236,6 @@
     "“Well,” said Mr Haugen with a smile, “I think that was better than any film.” He looked at Jonas. “And I think we had a guest teacher today. Thank you, Jonas.”",
     "Jonas sat down, embarrassed but happy. At break time, he did not stand alone by the fence. Mia, Oskar and three others followed him outside to look at the huge hoofprints in the snow. “Can you teach us more about animal tracks?” asked Mia. “After the holidays, maybe?” Jonas grinned. “Sure,” he said. “I know a place in the forest where you can find fox tracks too.”",
     "That afternoon, as the bus drove home through the snow, Jonas looked out of the window again. He did not see any more moose. But for the first time in a long while, he could hardly wait for school to start again."
-   ]
-  },
-  {
-   "id": "auto-2026-12-23-1",
-   "title": "The Wish List Mix-Up",
-   "auto": true,
-   "paras": [
-    "Two days before Christmas, Nora sat at the kitchen table with a pen in her mouth and a blank sheet of paper in front of her. Grandma had called that morning. “Send me a [wish list|ønskeliste], darling,” she had said. “And please do it today, or I will end up buying you socks again.”",
-    "Nora did not mind socks, but she had a plan. She wanted a proper [sketchbook|skisseblokk] and a set of watercolour paints, the kind real artists used. She wrote them at the top of the list in her neatest handwriting. Under them, she added a book about birds and a warm hat with a bobble.",
-    "Her little brother Emil climbed onto the chair next to her. He was eight, and he had opinions about everything. “That is a boring list,” he said. “Where are the dinosaurs?” “I don’t want dinosaurs,” said Nora. “I’m eleven.” “Eleven-year-olds can like dinosaurs too,” Emil said, deeply [offended|fornærmet].",
-    "Nora sighed, folded the list and put it in an envelope. She wrote Grandma’s name on the front in big letters. Then the doorbell rang. It was her friend Sara, with snow in her hair and a sledge under her arm. Nora left the envelope on the table and ran to find her boots.",
-    "When she came home two hours later, with red cheeks and wet mittens, the envelope was gone. “Mum, where is my letter?” she called. “Emil ran over to Grandma’s with it,” Mum answered from the living room. “She only lives three streets away, and he said he wanted to help. Wasn’t that kind of him?”",
-    "Nora looked at Emil. Emil looked at the [ceiling|tak]. “Emil,” she said slowly, “did you open my letter?” “No,” said Emil. Then, after a short [hesitation|nøling], he added, “Only a little bit.” “What does ‘only a little bit’ mean?” “It means I added a few things,” Emil said. “To make it more exciting.”",
-    "Nora’s stomach dropped. “What things?” Emil counted on his fingers. “A dinosaur. A real one, if possible. A pet penguin. A trampoline for the roof. And a hundred kilos of chocolate.” “A hundred kilos?” “I wrote it in your handwriting,” Emil said [proudly|stolt]. “I practised.”",
-    "Nora put her head down on the table. Grandma took everything very seriously. Last year, Nora had mentioned that she liked foxes, and she had received a fox calendar, a fox mug, fox slippers and a cushion shaped like a fox.",
-    "“We have to call her,” Nora said. “Now.” Mum tried to hide a smile and handed her the phone. Grandma answered after the first ring. “Nora! I was just going to call you. Your brother delivered your list an hour ago. What a helpful boy.”",
-    "“Grandma, about the list—” Nora began. “Such an [unusual|uvanlig] list,” Grandma said. “I must say, I had no idea you were so interested in penguins.” Nora closed her eyes. Behind her, Emil was rolling around on the floor, trying not to laugh out loud.",
-    "“Grandma, Emil wrote some of it,” Nora said quickly. “The dinosaur and the penguin and the trampoline. And the chocolate. Please don’t buy a hundred kilos of chocolate.” There was a long silence. Then Grandma began to laugh, a big, warm laugh that made the phone crackle.",
-    "“Oh, thank goodness,” she said. “I was getting worried. I had already started to [measure|måle] the roof.” Now Nora laughed too. “The sketchbook and the paints are mine,” she said. “And the bird book and the hat. That’s all.” “I understand,” said Grandma. “And I think I know what to get for a certain little brother as well.”",
-    "On Christmas Eve, the whole family gathered at Grandma’s house. Under the tree there was a flat, square present for Nora. Inside were a beautiful sketchbook and a box of watercolours, exactly as she had hoped.",
-    "Emil’s present was big and round. He tore off the paper with great [excitement|begeistring]. Inside was a soft, fluffy toy penguin, almost as tall as he was, and one single bar of chocolate. A note was tied around the penguin’s neck. It said: “For Emil. Sorry, real penguins are not allowed in flats. And one bar is plenty. Love, Grandma.”",
-    "Emil hugged the penguin so hard that its eyes nearly popped out. “Best Christmas ever,” he said. Nora opened her new sketchbook, picked up a pencil and started to draw. Her first picture showed a small boy, a very large penguin and a grandmother who was laughing so hard that she had to [hold on to|holde seg fast i] the Christmas tree."
-   ]
-  },
-  {
-   "id": "auto-2026-12-23-2",
-   "title": "The Mystery of the Missing Sheaf",
-   "auto": true,
-   "paras": [
-    "The day before Christmas Eve was always the same at Grandpa Leif’s farm. First, everyone ate rice porridge. Then they went out into the yard to put up the Christmas sheaf for the birds. It was a family [tradition|tradisjon] older than the red barn itself.",
-    "This year, Ingrid and her cousin Amir were in charge. Grandpa had grown the oats himself in the summer, dried them in the barn and tied them into a thick, golden bundle. “Higher,” he said, as Amir climbed the ladder. “If it hangs too low, it’s not only the birds who will have a feast.”",
-    "Amir tied the sheaf to the top of the tall pole by the gate with a double knot. Ingrid held the ladder and watched the first sparrows arrive before Amir had even climbed down. Within minutes, a dozen small birds were [pecking|hakket] at the oats, chattering as if they had been waiting all year.",
-    "That night it snowed, quietly and steadily, until the whole farm looked as if someone had covered it with a thick white blanket. When Ingrid woke up on Christmas Eve, she ran to the window to see the birds. The pole was still there. The ladder was leaning against the barn wall where they had left it. But the sheaf was gone.",
-    "“Amir!” she shouted, banging on the door of the guest room. “Someone has stolen the sheaf!” Amir appeared in his pyjamas with his hair standing straight up. “Who would steal a bunch of oats?” he mumbled. “That’s what we’re going to find out,” said Ingrid. “Get dressed. We have a [mystery|mysterium] to solve.”",
-    "Five minutes later, they were standing by the pole in boots and hats. The fresh snow was smooth and [untouched|urørt] almost everywhere, which was perfect. Any visitor would have left a trail. Amir knelt down and pointed. “Look. Footprints.”",
-    "They were small, neat prints, shaped like split hearts. They came from the direction of the forest, stopped right beneath the pole, and then went back the same way. Around the pole, the snow was trampled, and a few loose stalks of oats lay scattered about.",
-    "“A dog?” Ingrid suggested. Amir shook his head. “Dogs have round paws with claws. These are [hooves|hover].” “But the sheaf was so high up,” said Ingrid. “How could anything with hooves reach it?” They both looked up at the pole. A short piece of string was still hanging from the top, and the knot had been pulled loose.",
-    "“Something stood on its back legs,” said Amir slowly. “Or something was very, very tall.” “A moose?” whispered Ingrid. Amir thought about it. “Moose prints are much bigger. These are tiny.” They decided there was only one thing to do. They would follow the [trail|spor].",
-    "The prints led across the field, past the frozen pond and along the old stone wall. Every now and then they found another stalk of oats in the snow, like a clue someone had dropped on purpose. “Whoever it is, they are a messy eater,” said Amir. Ingrid giggled, then shushed him. They were getting close to the edge of the forest.",
-    "Behind a big spruce tree, the prints stopped. Ingrid and Amir crouched down and peeked around the trunk. In a small clearing, not twenty metres away, stood two roe deer, a mother and her young one. Between them, on the snow, lay the golden sheaf. The young deer was munching happily, while its mother kept lifting her head to listen.",
-    "“Don’t move,” breathed Amir. They stayed perfectly still. The mother deer looked straight at them for a long moment, her large dark eyes calm and [alert|årvåkne]. Then she lowered her head and went on eating, as if she had decided that two children in woolly hats were no danger at all.",
-    "They watched until their toes were numb. Then they crept back the way they had come and ran the last part to the farmhouse. Grandpa was in the kitchen, making coffee. “The thief is a roe deer!” Ingrid announced, out of breath. “Two roe deer, actually,” Amir [corrected|rettet] her.",
-    "Grandpa laughed so hard he had to put down the coffee pot. “I should have guessed,” he said. “It has been a cold, snowy winter, and food is hard to find in the forest. A deer can stand on its back legs to reach things, you know. Especially if something delicious is hanging there.” “But what about the birds?” asked Ingrid. “They will be hungry now.”",
-    "Grandpa went to the barn and came back with a second sheaf, which he had kept in case the first one blew away. This time, they hung it from the edge of the barn roof, where no deer could ever reach. Then Grandpa put a small pile of oats and a few apples at the edge of the field, close to the forest. “There,” he said. “Now everyone gets a Christmas dinner.”",
-    "That evening, before the presents, Ingrid looked out of the window once more. In the blue [twilight|skumring], she could see two shadows by the edge of the forest, and on the barn roof, the sparrows had already found their sheaf. “Merry Christmas,” she whispered to all of them."
    ]
   },
   {

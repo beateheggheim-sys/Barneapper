@@ -1,6 +1,153 @@
 {
  "extra": [
   {
+   "id": "auto-2027-01-02",
+   "auto": true,
+   "niva": {
+    "1": {
+     "ord": [
+      [
+       "hvalross",
+       "valross",
+       "hvalros"
+      ],
+      [
+       "hvete",
+       "vete",
+       "hvette"
+      ],
+      [
+       "kjøleskap",
+       "sjøleskap",
+       "kjøleskapp"
+      ],
+      [
+       "sommerfugl",
+       "somerfugl",
+       "sommerfugel"
+      ]
+     ],
+     "og": [
+      [
+       "Bien fløy fra blomst til blomst ___ samlet nektar.",
+       "og"
+      ],
+      [
+       "Maurene jobber hardt for ___ bygge tua si.",
+       "å"
+      ],
+      [
+       "Det er spennende ___ se på sommerfugler.",
+       "å"
+      ]
+     ]
+    },
+    "2": {
+     "ord": [
+      [
+       "edderkopp",
+       "ederkopp",
+       "edderkop"
+      ],
+      [
+       "gresshoppe",
+       "gresshope",
+       "gressoppe"
+      ],
+      [
+       "kjetting",
+       "sjetting",
+       "kjeting"
+      ],
+      [
+       "sjiraff",
+       "skjiraff",
+       "sjirraf"
+      ]
+     ],
+     "og": [
+      [
+       "Vi tok med kakao ___ brødskiver på turen.",
+       "og"
+      ],
+      [
+       "Det tok lang tid ___ finne veien hjem.",
+       "å"
+      ]
+     ],
+     "naar": [
+      [
+       "___ det blir vår, våkner insektene igjen.",
+       "Når"
+      ],
+      [
+       "Kom inn ___, maten er klar!",
+       "nå"
+      ],
+      [
+       "Vet du ___ toget går?",
+       "når"
+      ]
+     ]
+    },
+    "3": {
+     "ord": [
+      [
+       "frekvens",
+       "frekvenz",
+       "frekkvens"
+      ],
+      [
+       "konkurranse",
+       "konkuranse",
+       "konkurrense"
+      ],
+      [
+       "reparasjon",
+       "reperasjon",
+       "reparasion"
+      ],
+      [
+       "kollisjon",
+       "kolisjon",
+       "kollisjion"
+      ]
+     ],
+     "dem": [
+      [
+       "Insektene var så små at vi nesten ikke så ___.",
+       "dem"
+      ],
+      [
+       "Vet du om ___ har kommet hjem fra ferie?",
+       "de"
+      ],
+      [
+       "___ som vil være med på turen, må melde seg på i dag.",
+       "De"
+      ]
+     ],
+     "sammen": [
+      [
+       "radiosignal",
+       "radio signal",
+       "radio-signal"
+      ],
+      [
+       "maurtue",
+       "maur tue",
+       "maur-tue"
+      ],
+      [
+       "kjelkebakke",
+       "kjelke bakke",
+       "kjelke-bakke"
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "auto-2027-01-01",
    "auto": true,
    "niva": {
@@ -1906,153 +2053,6 @@
        "strandkant",
        "strand kant",
        "strand-kant"
-      ]
-     ]
-    }
-   }
-  },
-  {
-   "id": "auto-2026-12-19",
-   "auto": true,
-   "niva": {
-    "1": {
-     "ord": [
-      [
-       "hjørne",
-       "jørne",
-       "gjørne"
-      ],
-      [
-       "hverandre",
-       "verandre",
-       "hverrandre"
-      ],
-      [
-       "kjøpe",
-       "sjøpe",
-       "tjøpe"
-      ],
-      [
-       "tromme",
-       "trome",
-       "tråmme"
-      ]
-     ],
-     "og": [
-      [
-       "Bestefar lærte meg ___ spille munnspill.",
-       "å"
-      ],
-      [
-       "Vi sang ___ klappet i hendene.",
-       "og"
-      ],
-      [
-       "Det er moro ___ slå på tromma.",
-       "å"
-      ]
-     ]
-    },
-    "2": {
-     "ord": [
-      [
-       "fiolin",
-       "fiollin",
-       "fjolin"
-      ],
-      [
-       "dessuten",
-       "desuten",
-       "dessutten"
-      ],
-      [
-       "overrasket",
-       "overasket",
-       "overrasskett"
-      ],
-      [
-       "sjenert",
-       "skjenert",
-       "kjenert"
-      ]
-     ],
-     "og": [
-      [
-       "Han satte seg ved pianoet ___ begynte å spille.",
-       "og"
-      ],
-      [
-       "Det tar tid ___ lære seg noter.",
-       "å"
-      ]
-     ],
-     "naar": [
-      [
-       "___ konserten er ferdig, skal vi spise pizza.",
-       "Når"
-      ],
-      [
-       "Orkesteret begynner å spille ___.",
-       "nå"
-      ],
-      [
-       "Hun spurte ___ korøvelsen skulle begynne.",
-       "når"
-      ]
-     ]
-    },
-    "3": {
-     "ord": [
-      [
-       "orkester",
-       "orkerster",
-       "årkester"
-      ],
-      [
-       "dirigent",
-       "dirigennt",
-       "derigent"
-      ],
-      [
-       "improvisasjon",
-       "improvisasjonn",
-       "improvisajon"
-      ],
-      [
-       "harmonisk",
-       "harrmonisk",
-       "harmonnisk"
-      ]
-     ],
-     "dem": [
-      [
-       "Musikerne var slitne, så vi lot ___ hvile før konserten.",
-       "dem"
-      ],
-      [
-       "___ som spiller i korpset, øver hver torsdag.",
-       "De"
-      ],
-      [
-       "Jeg tror ___ har glemt notestativet.",
-       "de"
-      ]
-     ],
-     "sammen": [
-      [
-       "korpsøvelse",
-       "korps øvelse",
-       "korps-øvelse"
-      ],
-      [
-       "pianolærer",
-       "piano lærer",
-       "piano-lærer"
-      ],
-      [
-       "konsertsal",
-       "konsert sal",
-       "konsert-sal"
       ]
      ]
     }

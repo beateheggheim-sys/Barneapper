@@ -1,6 +1,73 @@
 {
  "lists": [
   {
+   "id": "auto-2027-01-02",
+   "name": "Dagens gloser: Insekter og småkryp (2. januar)",
+   "auto": true,
+   "words": [
+    {
+     "no": "maur",
+     "en": "ant"
+    },
+    {
+     "no": "bie",
+     "en": "bee"
+    },
+    {
+     "no": "sommerfugl",
+     "en": "butterfly"
+    },
+    {
+     "no": "marihøne",
+     "en": "ladybird/ladybug"
+    },
+    {
+     "no": "edderkopp",
+     "en": "spider"
+    },
+    {
+     "no": "spindelvev",
+     "en": "cobweb/spider's web"
+    },
+    {
+     "no": "meitemark",
+     "en": "earthworm/worm"
+    },
+    {
+     "no": "snegle",
+     "en": "snail"
+    },
+    {
+     "no": "larve",
+     "en": "caterpillar"
+    },
+    {
+     "no": "gresshoppe",
+     "en": "grasshopper"
+    },
+    {
+     "no": "flue",
+     "en": "fly"
+    },
+    {
+     "no": "veps",
+     "en": "wasp"
+    },
+    {
+     "no": "maurtue",
+     "en": "anthill"
+    },
+    {
+     "no": "vinge",
+     "en": "wing"
+    },
+    {
+     "no": "bikube",
+     "en": "beehive"
+    }
+   ]
+  },
+  {
    "id": "auto-2027-01-01",
    "name": "Dagens gloser: Eventyr (1. januar)",
    "auto": true,
@@ -836,69 +903,6 @@
     {
      "no": "sjømann",
      "en": "sailor"
-    }
-   ]
-  },
-  {
-   "id": "auto-2026-12-19",
-   "name": "Dagens gloser: Musikkinstrumenter (19. desember)",
-   "auto": true,
-   "words": [
-    {
-     "no": "en tromme",
-     "en": "drum"
-    },
-    {
-     "no": "en gitar",
-     "en": "guitar"
-    },
-    {
-     "no": "en fiolin",
-     "en": "violin"
-    },
-    {
-     "no": "et piano",
-     "en": "piano"
-    },
-    {
-     "no": "en fløyte",
-     "en": "flute"
-    },
-    {
-     "no": "en blokkfløyte",
-     "en": "recorder"
-    },
-    {
-     "no": "en trompet",
-     "en": "trumpet"
-    },
-    {
-     "no": "et trekkspill",
-     "en": "accordion"
-    },
-    {
-     "no": "en xylofon",
-     "en": "xylophone"
-    },
-    {
-     "no": "en harpe",
-     "en": "harp"
-    },
-    {
-     "no": "et munnspill",
-     "en": "harmonica/mouth organ"
-    },
-    {
-     "no": "en triangel",
-     "en": "triangle"
-    },
-    {
-     "no": "en sang",
-     "en": "song"
-    },
-    {
-     "no": "en konsert",
-     "en": "concert"
     }
    ]
   },
@@ -2587,6 +2591,44 @@
  ],
  "stories": [
   {
+   "id": "auto-2027-01-02-1",
+   "title": "The Ant Who Carried a Blueberry",
+   "auto": true,
+   "paras": [
+    "It is a warm morning in August. The sun shines on the forest floor, and the moss is soft and green. Under a big pine tree there is a tall [anthill|maurtue]. Thousands of ants live there.",
+    "One of them is a small [ant|maur] called Pim. Pim is the smallest ant in the whole anthill, but he has the biggest ideas.",
+    "“Today I will find the best food in the forest,” says Pim. The other ants laugh. “You are too small,” they say. “You can only carry a crumb.”",
+    "Pim walks and walks. He climbs over a stick and under a leaf. Then he sees it. A round, blue, shiny blueberry is lying on the path. It is as big as a house! Well, as big as an ant house.",
+    "Pim pushes the blueberry. It does not move. He pulls it. It does not move. It is very [heavy|tung]. Pim sits down and sighs.",
+    "A [ladybird|marihøne] lands next to him. She has red wings with black dots. “What are you doing?” she asks. “I want to take this blueberry home,” says Pim. “But I cannot do it alone.”",
+    "“I can help,” says the ladybird. A fat [caterpillar|larve] comes along the path too. “Me too,” he says slowly. Then a [snail|snegle] puts her head out of her shell. “Count me in,” she says.",
+    "They all push together. The caterpillar pushes with his round head. The ladybird pushes with her little legs. The snail pushes very, very slowly. And Pim pushes hardest of all. The blueberry starts to roll.",
+    "It rolls down a small hill, over a root and past a big [cobweb|spindelvev]. The spider waves from the middle of her web. “Good luck!” she calls.",
+    "At last the blueberry stops right in front of the anthill. All the ants come out. They look at the blueberry, and then they look at Pim. Their mouths fall open.",
+    "“How did you do that?” they ask. Pim feels very [proud|stolt]. “I am small,” he says, “but I have good friends. And friends make everything lighter.”",
+    "That evening there is a big party in the anthill. Everybody gets a piece of blueberry, even the ladybird, the caterpillar and the snail. And nobody ever says that Pim is too small again."
+   ]
+  },
+  {
+   "id": "auto-2027-01-02-2",
+   "title": "Who Is Knocking on the Window?",
+   "auto": true,
+   "paras": [
+    "It is a cold Saturday morning in January. Outside, the garden is white with snow. Nora is eating porridge in the kitchen with her little brother Jonas.",
+    "Suddenly they hear a sound. Tap, tap, tap. Nora stops eating. Jonas drops his spoon. “What was that?” he whispers.",
+    "Tap, tap, tap. The sound comes from the window. Nora looks out, but there is nobody there. There is only snow and the old apple tree.",
+    "“Maybe it is a snowman who wants to come in,” says Jonas. “Snowmen cannot knock,” says Nora. “They have no hands.” “They have stick hands,” says Jonas, and he looks very serious.",
+    "Nora decides to be a [detective|detektiv]. She finds Dad’s big [magnifying glass|forstørrelsesglass] in a drawer. Then she puts on her boots and her warm coat and goes out into the garden.",
+    "She looks for [footprints|fotspor] in the snow. There are big prints from Dad’s boots. There are small prints from the cat. But under the kitchen window there are tiny prints, like little forks.",
+    "“The knocker has very small feet,” says Nora. She writes it down in her notebook. Then she looks up at the apple tree. There, on a [branch|gren], sits a fat little bird. Its [chest|bryst] is bright red, and its head is black.",
+    "“It is a [bullfinch|dompap]!” says Nora. The bird looks at her with its small, dark eyes.",
+    "Tap, tap, tap. The bird flies to the window and knocks on the glass with its [beak|nebb]. Then it flies back to the branch and looks at Nora again.",
+    "Nora runs inside. “I know who it is,” she says. “It is a bird. I think it is [hungry|sulten].” Dad smiles. “The bird feeder is empty,” he says. “We forgot to fill it after Christmas.”",
+    "Nora and Jonas fill the bird feeder with seeds. They hang it in the apple tree. After a minute, the bullfinch comes back. It eats and eats. Soon two more bullfinches come, and a blue tit too.",
+    "Nobody knocks on the window for the rest of the day. But every morning after that, Nora checks the bird feeder before she eats her own porridge. “Detectives must take care of their friends,” she says."
+   ]
+  },
+  {
    "id": "auto-2027-01-01-1",
    "title": "The Little Troll Who Wanted a Crown",
    "auto": true,
@@ -2918,42 +2960,6 @@
     "Soon, more children come. They all want to seesaw with the goat. They stand in a long queue and wait for their [turn|tur]. Sara’s dad takes pictures and laughs.",
     "Then the farmer comes running. “Pelle! There you are!” He is out of [breath|pust], and his face is red. But when he sees the happy children, he starts to laugh too.",
     "Now there is a new [rule|regel] on the farm. Every Saturday at ten o’clock, Pelle can visit the playground. The children call it “Goat Day”. And the farmer? He always remembers to close the gate on all the other days."
-   ]
-  },
-  {
-   "id": "auto-2026-12-23-1",
-   "title": "The Owl Above the Tent",
-   "auto": true,
-   "paras": [
-    "Ella and her big brother Jonas are on a camping trip with Mum. They walk along a narrow [path|sti] into the forest. Ella carries a small [rucksack|ryggsekk] with a torch, a map and three apples.",
-    "“Here!” says Mum. She points to a flat place by a lake. The grass is soft, and the water is quiet. Jonas helps Mum put up the [tent|telt]. It is green and round, like a big turtle.",
-    "Ella looks for sticks. She finds long sticks and short sticks. Soon they have a small [campfire|bål]. Mum gives them sausages, and they hold them over the fire. The sausages turn brown and smell wonderful.",
-    "The sun goes down behind the hills. The sky turns pink, then purple, then dark blue. A few [mosquitoes|mygg] buzz around Ella’s ears. “Go away!” she laughs, and waves her hands.",
-    "At bedtime, Ella crawls into her [sleeping bag|sovepose]. It is warm and soft. Jonas reads a comic with his torch. Mum is already asleep. Outside, the forest is very still.",
-    "Then Ella hears a sound. “Hoo-hoo. Hoo-hoo.” She sits up. “Jonas! What is that?” Jonas turns off his torch and listens. “Hoo-hoo,” says the sound again. It comes from the tree above the tent.",
-    "Ella is a little bit [scared|redd]. Is it a troll? Is it a ghost? Jonas smiles. “I think it is an [owl|ugle],” he whispers. “Owls are awake at night. They sleep in the day.”",
-    "Very slowly, Ella opens the tent door. She shines her torch up into the tree. Two big yellow eyes look down at her. The owl has soft grey feathers and a round face. It turns its head, and then it turns it back again.",
-    "“Hello, owl,” whispers Ella. The owl blinks. It does not fly away. Maybe it is [curious|nysgjerrig] too. Maybe it has never seen a girl in a green tent before.",
-    "Then the owl opens its wide wings and flies over the lake without a sound. Ella watches it until it is gone. She closes the tent door and lies down again. Soon she is asleep too.",
-    "In the morning, Ella tells Mum everything. Mum laughs. “So you had a [visitor|besøkende] last night!” Ella nods. “Can we come back next weekend? I want to say good morning to the owl.”"
-   ]
-  },
-  {
-   "id": "auto-2026-12-23-2",
-   "title": "Who Hid the Almond?",
-   "auto": true,
-   "paras": [
-    "It is the twenty-third of December. In Norway, many families call this day Little Christmas Eve. At Grandma’s house, there is always rice [porridge|grøt] for lunch.",
-    "Grandma stirs the big pot. The porridge is white and thick. She puts butter, sugar and [cinnamon|kanel] on top. Then she takes out one small, white [almond|mandel]. “Close your eyes!” she says.",
-    "Theo, Mia and little Lars close their eyes. Grandma hides the almond in one of the bowls. “The person who finds the almond wins the [prize|premie],” she says. The prize is a pink marzipan pig with a red bow.",
-    "Everyone starts to eat. Theo eats very fast. Mia eats very slowly and looks at every spoonful. Little Lars eats a bit, then he looks at the pig, then he eats a bit more.",
-    "Soon Theo’s bowl is empty. “No almond,” he says. He is [disappointed|skuffet]. Mia’s bowl is empty too. “No almond here,” she says. Grandma’s bowl is empty. Grandpa’s bowl is empty. Dad’s bowl is empty.",
-    "Everyone looks at little Lars. He is chewing and chewing. His cheeks are round like apples. “Lars,” says Mum, “do you have the almond?” Lars shakes his head. Then he [giggles|fniser].",
-    "“That is strange,” says Grandpa. He puts on his glasses and looks under the table. “Maybe the cat has it?” But the cat is asleep on the sofa. It does not like porridge.",
-    "Mia thinks hard. She is a good [detective|detektiv]. “Lars,” she says, “can you open your mouth?” Lars shakes his head again. He giggles even more. Something small and white is hiding in his cheek.",
-    "At last, Lars opens his mouth. There is the almond! He has kept it in his cheek the whole time. “Why did you hide it?” asks Theo. Lars smiles. “Because it was fun to keep a [secret|hemmelighet],” he says.",
-    "Everyone laughs. Grandma gives Lars the marzipan pig. Lars looks at it for a long time. Then he breaks it into small pieces and gives one piece to everyone at the table.",
-    "“Now everyone wins,” says Lars. Grandma gives him a big hug. “That is the best almond story we have ever had,” she says. And tomorrow, it is Christmas Eve."
    ]
   },
   {
